@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "History holds merge-gate logs (corpus/captures, corpus/foundlings) and copied rule files (docs/from-foundlings, docs/coding.md). The owner decides before the first push.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Decide how to push the code without Foundlings material in its history",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T15:43:30Z",
+  "synced_event": "046wzsyo5",
+  "synced_hash": "1e08c2fe8b8b116d"
+}

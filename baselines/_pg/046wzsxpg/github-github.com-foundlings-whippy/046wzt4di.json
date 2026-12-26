@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Controls: `_`, a binding, `Known | _`, a non-exhaustive enum from another crate, a match over a type that is no enum. Agreement with Clippy: 0 missed, 0 false.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Implement wildcard_enum_match_arm",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T15:43:29Z",
+  "synced_event": "046wzsygz",
+  "synced_hash": "e47085c3ef24a35b"
+}

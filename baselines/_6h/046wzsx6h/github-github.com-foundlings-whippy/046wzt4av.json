@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Measured on a union of 356 changed paths: about 100 s user CPU and 5.5 GiB peak. Profile with `WHIPPY_TRACE=1`. Largest costs outside the questions themselves: finding files in the crate graph and resolving configured paths.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Bring a changed-files scan under 60 s user CPU and 4 GB",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T15:43:29Z",
+  "synced_event": "046wzsy38",
+  "synced_hash": "0ba67c654c49f364"
+}
