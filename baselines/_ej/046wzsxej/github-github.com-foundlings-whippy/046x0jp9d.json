@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "`python3 scripts/compare-ui.py` stops with `missing control cases`, so it compares nothing.",
-    "comments": [],
+    "comments": [
+      "8097198952"
+    ],
     "labels": [],
     "open": true,
     "title": "Repair compare-ui.py: no upstream case for collapsible_if",
     "type": ""
   },
-  "synced_at": "2026-12-26T15:43:29Z",
-  "synced_event": "046wzsybg",
-  "synced_hash": "00f96c1456c559d9"
+  "synced_at": "2026-12-26T15:59:01Z",
+  "synced_event": "046x0jmat",
+  "synced_hash": "cf002f38c96d8ed3"
 }
