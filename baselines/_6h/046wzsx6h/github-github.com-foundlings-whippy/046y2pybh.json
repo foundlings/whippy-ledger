@@ -7,14 +7,15 @@
     "body": "Measure time and peak memory with identical reports. Exercise invalidation for source edits and bound persistent entries.",
     "comments": [
       "8096886543",
-      "8111666633"
+      "8111666633",
+      "8112026993"
     ],
     "labels": [],
     "open": true,
     "title": "Bound disk reuse and measure cold and warm semantic scans",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:37:21Z",
-  "synced_event": "046y2ppki",
-  "synced_hash": "6e32c44cb5bfc940"
+  "synced_at": "2026-12-27T04:37:30Z",
+  "synced_event": "046y2pxm0",
+  "synced_hash": "88a2ccf83b8b680e"
 }
