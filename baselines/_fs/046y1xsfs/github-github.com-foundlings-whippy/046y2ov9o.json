@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Strengthen comparison to reject false positives and duplicate locations across all scored Clippy rules. Compare the same corpus before and after.",
-    "comments": [],
+    "comments": [
+      "8112016484"
+    ],
     "labels": [],
     "open": true,
     "title": "Reduce UI misses while rejecting every extra site",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:21:40Z",
-  "synced_event": "046y1xudp",
-  "synced_hash": "ea26f894307a7d24"
+  "synced_at": "2026-12-27T04:36:52Z",
+  "synced_event": "046y2oti0",
+  "synced_hash": "2befc294a13072a1"
 }
