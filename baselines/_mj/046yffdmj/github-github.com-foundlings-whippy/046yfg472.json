@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8116390217"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect direct Option and Result map fallback chains",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:57:21Z",
-  "synced_event": "046yffe7v",
-  "synced_hash": "0da97438a3da80e5"
+  "synced_at": "2026-12-27T08:57:46Z",
+  "synced_event": "046yfg29o",
+  "synced_hash": "9a8b863a4adec4cc"
 }
