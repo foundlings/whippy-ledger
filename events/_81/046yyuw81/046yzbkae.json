@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T15:23:00Z", "branch": "main", "commits": ["1a0efe2db8164471c8daae5c2b069dc9ee409cb9", "603207e97c3928c10ee19b882b2e06e026386426"], "evidence": ["ysqlxntk", "mpzouwxm"], "reason": "Landed on public main 603207e97c39 with full local gate green.", "type": "completed"}
