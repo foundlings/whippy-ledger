@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T09:11:35Z", "commits": ["80106f3c09740ffe06372622b7a769ba2132f423"], "evidence_ref": "046yg4v9e", "results": [{"actual": "Parent binary missed all six direct string ranges with no extras.", "check": 1, "outcome": "fail"}], "revision": "046yffebf", "type": "observation"}
