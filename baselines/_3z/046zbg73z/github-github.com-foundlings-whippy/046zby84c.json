@@ -10,11 +10,11 @@
       "8128639569"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove numeric fallback for unused closures with inferred outputs",
     "type": ""
   },
-  "synced_at": "2026-12-27T19:31:03Z",
-  "synced_event": "046zby1gu",
-  "synced_hash": "a278f68c348a6f23"
+  "synced_at": "2026-12-27T19:40:41Z",
+  "synced_event": "046zby75e",
+  "synced_hash": "389645b5c6314ba0"
 }
