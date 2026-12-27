@@ -10,11 +10,11 @@
       "8126563713"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Use declared tuple fields for function and method borrow checks",
     "type": ""
   },
-  "synced_at": "2026-12-27T17:45:32Z",
-  "synced_event": "046z6rc61",
-  "synced_hash": "c0c566f11e1fa7bd"
+  "synced_at": "2026-12-27T17:54:42Z",
+  "synced_event": "046z6rjdg",
+  "synced_hash": "e13bb29f9cf4bd5b"
 }
