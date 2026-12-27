@@ -10,11 +10,11 @@
       "8120301722"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize forwarding closures that only call a receiver method",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:27:49Z",
-  "synced_event": "046yrh0g6",
-  "synced_hash": "0d2c395b9676df2d"
+  "synced_at": "2026-12-27T12:43:14Z",
+  "synced_event": "046yrhk4b",
+  "synced_hash": "d5c58e95848dd196"
 }
