@@ -10,11 +10,11 @@
       "8120033053"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish leading comments from trailing comments in nested if checks",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:13:29Z",
-  "synced_event": "046yqeg79",
-  "synced_hash": "a25935c9c3ebf8ea"
+  "synced_at": "2026-12-27T12:21:07Z",
+  "synced_event": "046yqeof6",
+  "synced_hash": "f513978bc6dd3f3d"
 }
