@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Avoid repeated whole-graph scans during changed-type propagation",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:49:36Z",
+  "synced_event": "046y96eae",
+  "synced_hash": "2e7f41a4fa258b3f"
+}
