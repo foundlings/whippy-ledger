@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T04:26:23Z", "branch": "main", "commits": ["b36782b9b5e66dc6cdee0e1696492b685aeaba4e"], "evidence": ["tkqvqorw"], "reason": "Pinned collapsible_if cases verified with all 34 Clippy names and zero extras.", "type": "completed"}
