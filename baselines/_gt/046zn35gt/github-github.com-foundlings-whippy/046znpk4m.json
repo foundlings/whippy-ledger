@@ -10,11 +10,11 @@
       "8132797470"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Implement needless_update for complete written struct literals",
     "type": ""
   },
-  "synced_at": "2026-12-27T23:08:06Z",
-  "synced_event": "046znpbft",
-  "synced_hash": "7cbcd2bb65dd8409"
+  "synced_at": "2026-12-27T23:20:12Z",
+  "synced_event": "046znpi26",
+  "synced_hash": "38be8e7a33dba67c"
 }
