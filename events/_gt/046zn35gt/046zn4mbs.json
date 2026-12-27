@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T23:08:31Z", "commits": ["034e0f791904c9391293ee3ed6a86080a91d0685"], "evidence_ref": "046zn4m03", "results": [{"actual": "All three live base diagnostics missing including deny at 14:36. No extras.", "check": 1, "outcome": "fail"}], "revision": "046zn35mt", "type": "observation"}
