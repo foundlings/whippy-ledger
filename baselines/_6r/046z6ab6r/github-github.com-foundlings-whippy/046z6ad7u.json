@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Use declared tuple fields for function and method borrow checks",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T17:45:13Z",
+  "synced_event": "046z6aba0",
+  "synced_hash": "67f2e226f69a3607"
+}
