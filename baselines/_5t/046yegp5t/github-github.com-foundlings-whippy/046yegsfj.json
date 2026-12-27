@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check custom indexing when an inherent get returns Option",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T08:37:42Z",
+  "synced_event": "046yegpa4",
+  "synced_hash": "e71f9506d4d078d1"
+}
