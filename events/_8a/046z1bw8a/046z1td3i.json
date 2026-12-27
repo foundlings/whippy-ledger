@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T16:13:38Z", "branch": "main", "commits": ["05c6ac1bf4b39a4eb394d4fa0043c08f0ee9c235", "381ff7362e1c117ed4577a5ebf9fc4d8c11925f8"], "evidence": ["kqzyzwyt", "rvxokvtv"], "reason": "Landed on main 381ff7362e1c after full local gate.", "type": "completed"}
