@@ -10,11 +10,11 @@
       "8114382362"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve explicit Add, AddAssign and SubAssign arithmetic methods",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:00:37Z",
-  "synced_event": "046ya76ci",
-  "synced_hash": "33b6244f034e45d7"
+  "synced_at": "2026-12-27T07:10:42Z",
+  "synced_event": "046ya7j1p",
+  "synced_hash": "5fab35a1621423b2"
 }
