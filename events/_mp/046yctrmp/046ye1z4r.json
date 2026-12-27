@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T08:29:04Z", "commits": ["a7436f90bdeec29df80976fc76ab826b7c0663f1"], "evidence_ref": "046ye1z22", "results": [{"actual": "Replayed final direct cast control against previous release, 15 missed zero matched.", "check": 1, "outcome": "fail"}], "revision": "046yctrtv", "type": "observation"}
