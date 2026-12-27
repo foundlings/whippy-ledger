@@ -10,11 +10,11 @@
       "8115089650"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect lossless widening casts on fixed-width integers",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:42:29Z",
-  "synced_event": "046ycn0eb",
-  "synced_hash": "209fac607a1c111d"
+  "synced_at": "2026-12-27T08:00:21Z",
+  "synced_event": "046ycnn4j",
+  "synced_hash": "f0cf51d478240119"
 }
