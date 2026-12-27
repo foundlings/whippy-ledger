@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T12:34:28Z", "commits": ["e79b351400b28be87dbd36eb8ac56f8fdb3a4c7a"], "evidence_ref": "046yr2o8d", "results": [{"actual": "Parent release missed all six method forwarding reports. Zero extras.", "check": 1, "outcome": "fail"}], "revision": "046yqqho6", "type": "observation"}
