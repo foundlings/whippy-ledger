@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8114210779"
+    ],
     "labels": [],
     "open": true,
     "title": "Avoid repeated whole-graph scans during changed-type propagation",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:49:36Z",
-  "synced_event": "046y96eae",
-  "synced_hash": "2e7f41a4fa258b3f"
+  "synced_at": "2026-12-27T06:50:01Z",
+  "synced_event": "046y972eu",
+  "synced_hash": "134c4c2cf5c7921d"
 }
