@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T11:17:43Z", "commits": ["4c78ad31cd4aa6119f2fd26b8919278de3d3a765"], "evidence_ref": "046ynb34c", "results": [{"actual": "Parent scanner missed all 16 scoped equal operand sites without extras.", "check": 1, "outcome": "fail"}], "revision": "046ymd0ci", "type": "observation"}
