@@ -10,11 +10,11 @@
       "8124200449"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check borrowed local forwarding for immediate standard consumers",
     "type": ""
   },
-  "synced_at": "2026-12-27T15:48:03Z",
-  "synced_event": "046z0zd3b",
-  "synced_hash": "204e36d6d12979a8"
+  "synced_at": "2026-12-27T15:56:54Z",
+  "synced_event": "046z0zk2h",
+  "synced_hash": "df9baab9dcdcabb0"
 }
