@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve float truncations written in local declarative macro bodies",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T08:19:17Z",
+  "synced_event": "046ydk4bt",
+  "synced_hash": "f2c74c3dc206b8d5"
+}
