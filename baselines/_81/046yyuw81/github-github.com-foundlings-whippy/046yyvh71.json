@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8123515205"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect numeric fallback in literal match expressions",
     "type": ""
   },
-  "synced_at": "2026-12-27T15:13:18Z",
-  "synced_event": "046yyuwfn",
-  "synced_hash": "c3e7b7793c8d1bea"
+  "synced_at": "2026-12-27T15:13:39Z",
+  "synced_event": "046yyvf66",
+  "synced_hash": "e00f7836dd9909e9"
 }
