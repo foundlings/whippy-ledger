@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T19:48:49Z", "commits": ["91376d201151ffc1fdf21a28f8758f6743212bfe"], "evidence_ref": "046zcc907", "results": [{"actual": "Whippy missed both method warnings at 13:15 and 14:15, no extras.", "check": 1, "outcome": "fail"}], "revision": "046zcardu", "type": "observation"}
