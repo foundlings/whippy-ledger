@@ -10,11 +10,11 @@
       "8126226311"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check redundant shared borrows in tuple elements",
     "type": ""
   },
-  "synced_at": "2026-12-27T17:28:42Z",
-  "synced_event": "046z5xrho",
-  "synced_hash": "00e581d8965327f7"
+  "synced_at": "2026-12-27T17:38:01Z",
+  "synced_event": "046z5xyax",
+  "synced_hash": "82a476779d8a52d6"
 }
