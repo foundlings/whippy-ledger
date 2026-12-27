@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Exercise mod_module_files across inline, external, renamed and generated modules.",
-    "comments": [],
+    "comments": [
+      "8116801316"
+    ],
     "labels": [],
     "open": true,
     "title": "Check module naming policy",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:21:43Z",
-  "synced_event": "046y8cn9c",
-  "synced_hash": "01c8b8d0793b119f"
+  "synced_at": "2026-12-27T09:20:45Z",
+  "synced_event": "046ygkga4",
+  "synced_hash": "a9af094e34c370e8"
 }
