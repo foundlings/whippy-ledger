@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T21:34:54Z", "commits": ["c486db719d3e815842da06677229d2fb2f7dfd40"], "evidence_ref": "046zhj44f", "results": [{"actual": "All four borrowed nullary sites missed at 9:12, 10:10, 15:20 and 18:11. Zero extras.", "check": 1, "outcome": "fail"}], "revision": "046zhhe70", "type": "observation"}
