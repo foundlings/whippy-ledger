@@ -10,11 +10,11 @@
       "8114830538"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish narrow and wide floating-point arithmetic from f32 and f64",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:27:08Z",
-  "synced_event": "046ybmkgz",
-  "synced_hash": "e013d26507e2bafb"
+  "synced_at": "2026-12-27T07:39:38Z",
+  "synced_event": "046ybn5bw",
+  "synced_hash": "c2145525bc08257e"
 }
