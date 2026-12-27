@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T10:46:11Z", "commits": ["c3798a767e1624696410cf168def4dbe240dcbb4"], "evidence_ref": "046yks15d", "results": [{"actual": "Parent release missed all five pinned element sites. The first bounds implementation lacked severity in JSON.", "check": 1, "outcome": "fail"}], "revision": "046yjo7sd", "type": "observation"}
