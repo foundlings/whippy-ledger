@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T20:58:35Z", "commits": ["7ea506c7e129efafcb89f9ffd00be8c622ac70dc"], "evidence_ref": "046zfrv5b", "results": [{"actual": "Live comparison missed two warnings at 3:13 and the denied cast at 7:17 with no extras.", "check": 1, "outcome": "fail"}], "revision": "046zfqi8y", "type": "observation"}
