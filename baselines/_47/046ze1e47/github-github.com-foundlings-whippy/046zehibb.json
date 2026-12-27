@@ -10,11 +10,11 @@
       "8129653035"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose integer narrowing in invoked local macro templates",
     "type": ""
   },
-  "synced_at": "2026-12-27T20:23:44Z",
-  "synced_event": "046zeh9b8",
-  "synced_hash": "4181cf5943043eda"
+  "synced_at": "2026-12-27T20:32:45Z",
+  "synced_event": "046zehg2q",
+  "synced_hash": "a71ec0f54d52ef05"
 }
