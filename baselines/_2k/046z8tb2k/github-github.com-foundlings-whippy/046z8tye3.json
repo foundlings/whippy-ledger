@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8127583866"
+    ],
     "labels": [],
     "open": true,
     "title": "Prove additional trait obligations for iterator argument conversions",
     "type": ""
   },
-  "synced_at": "2026-12-27T18:36:34Z",
-  "synced_event": "046z8tbdx",
-  "synced_hash": "f7098f56bcdbf8cc"
+  "synced_at": "2026-12-27T18:36:55Z",
+  "synced_event": "046z8txh0",
+  "synced_hash": "58f7f2119f1602b2"
 }
