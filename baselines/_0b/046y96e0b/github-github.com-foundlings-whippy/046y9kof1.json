@@ -10,11 +10,11 @@
       "8114210779"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Avoid repeated whole-graph scans during changed-type propagation",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:50:01Z",
-  "synced_event": "046y9k1ga",
-  "synced_hash": "134c4c2cf5c7921d"
+  "synced_at": "2026-12-27T06:57:55Z",
+  "synced_event": "046y9kn5p",
+  "synced_hash": "f96848b1be0eaa4c"
 }
