@@ -10,11 +10,11 @@
       "8118313632"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Expose effective lint severity in diagnostic JSON",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:41:34Z",
-  "synced_event": "046ymag6q",
-  "synced_hash": "63f4c3a119a9f00a"
+  "synced_at": "2026-12-27T10:57:26Z",
+  "synced_event": "046ymb8ba",
+  "synced_hash": "1771df496a5d687f"
 }
