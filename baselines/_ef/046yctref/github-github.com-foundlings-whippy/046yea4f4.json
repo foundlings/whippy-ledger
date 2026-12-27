@@ -10,11 +10,11 @@
       "8115455192"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Flag redundant IntoIterator on existing iterators",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:04:11Z",
-  "synced_event": "046ye92gx",
-  "synced_hash": "683e257c76668b24"
+  "synced_at": "2026-12-27T08:33:52Z",
+  "synced_event": "046yea31j",
+  "synced_hash": "1cee761b1045764d"
 }
