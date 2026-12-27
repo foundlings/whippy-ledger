@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T06:29:30Z", "proof": "Inspect main 245525a8 CLAUDE.md and CONTRIBUTING.md", "results": [{"actual": "AGENTS.md links to CLAUDE.md. Neither guide specifies acceptance scopes, reviewed revisions or measured evidence.", "check": 1, "outcome": "fail"}], "revision": "046y867fy", "type": "observation"}
