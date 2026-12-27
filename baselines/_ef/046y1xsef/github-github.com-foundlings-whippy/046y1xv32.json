@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Resolve the actual record, require complete field evidence and exclude updates, generated fields and inaccessible definitions. Compare with rustc.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect missing fields in direct record expressions (E0063)",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:40Z",
+  "synced_event": "046y1xu0s",
+  "synced_hash": "6ba856484141f909"
+}

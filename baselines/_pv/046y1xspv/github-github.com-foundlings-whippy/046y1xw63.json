@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Use an opt-in isolated server with compatible artifacts and explicit unavailable outcomes. Never run builds during inspection.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Supply trusted prebuilt proc macros and generated inputs",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:41Z",
+  "synced_event": "046y1xum0",
+  "synced_hash": "d5de80c9387825e6"
+}

@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Demonstrate an independent consumer of the evidence interface with no compiler dependency in the scanner.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Exercise external rule extension",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:44Z",
+  "synced_event": "046y1xv8z",
+  "synced_hash": "43f3b4bfb91ea23d"
+}

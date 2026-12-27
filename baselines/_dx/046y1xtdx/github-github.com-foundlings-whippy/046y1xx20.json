@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Cover map_err_ignore, map_unwrap_or, needless_lifetimes, needless_update, redundant_closure and redundant_closure_for_method_calls.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Implement remaining expression and signature checks",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:42Z",
+  "synced_event": "046y1xuy0",
+  "synced_hash": "6e35309aae50b198"
+}

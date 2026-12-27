@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Compare nested local and external expansion spans and diagnose only when provenance permits.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Support macro-generated arithmetic and casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:40Z",
+  "synced_event": "046y1xuif",
+  "synced_hash": "97921bd2a3b0f707"
+}

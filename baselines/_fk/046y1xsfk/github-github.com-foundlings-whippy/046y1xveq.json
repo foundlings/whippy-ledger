@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Use direct and async function controls, avoid unknown targets, and preserve inherited levels.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check unmet parameter lint expectations",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:40Z",
+  "synced_event": "046y1xu81",
+  "synced_hash": "e4d4dd1ce31c4554"
+}

@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Track all partial rows in docs/lint-status.md including pattern usefulness, opaque calls, receivers, effects, layout failures, item-declaring arms and unsafe attributes. Require paired oracle proof per rule.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Close gaps in partial rules",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:43Z",
+  "synced_event": "046y1xv4f",
+  "synced_hash": "be008765367e79f3"
+}

@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Prove numeric fallback provenance with paired constrained and unconstrained controls. Leave unsupported without a reliable signal.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Complete numeric inference evidence",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:41Z",
+  "synced_event": "046y1xup5",
+  "synced_hash": "af89e75984e33430"
+}

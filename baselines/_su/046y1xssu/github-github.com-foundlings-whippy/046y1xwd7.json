@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Model custom harnesses, path aliases, target flags, shared cfg, deleted files and multiple crate instances. Keep gaps visible.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve target and feature ambiguity",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:41Z",
+  "synced_event": "046y1xuos",
+  "synced_hash": "442c59162267e3e2"
+}

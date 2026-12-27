@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Exercise mod_module_files across inline, external, renamed and generated modules.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check module naming policy",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:43Z",
+  "synced_event": "046y1xv4a",
+  "synced_hash": "01c8b8d0793b119f"
+}
