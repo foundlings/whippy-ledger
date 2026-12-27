@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Demonstrate an independent consumer of the evidence interface with no compiler dependency in the scanner.",
-    "comments": [],
+    "comments": [
+      "8123189183"
+    ],
     "labels": [],
     "open": true,
     "title": "Exercise external rule extension",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:21:44Z",
-  "synced_event": "046y8d0ep",
-  "synced_hash": "43f3b4bfb91ea23d"
+  "synced_at": "2026-12-27T14:57:25Z",
+  "synced_event": "046yy2mbt",
+  "synced_hash": "8b5ed15ec7b6abc3"
 }
