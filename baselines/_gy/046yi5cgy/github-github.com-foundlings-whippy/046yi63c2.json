@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8117384270"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect elidable lifetimes in written function signatures",
     "type": ""
   },
-  "synced_at": "2026-12-27T09:52:44Z",
-  "synced_event": "046yi5cp6",
-  "synced_hash": "62e03443d5268b4c"
+  "synced_at": "2026-12-27T09:53:10Z",
+  "synced_event": "046yi61ar",
+  "synced_hash": "397df756a4b57557"
 }
