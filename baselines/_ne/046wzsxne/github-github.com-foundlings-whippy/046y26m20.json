@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "`--changed` walks only packages with a changed source. Widen it to users of changed types and, after a clippy.toml change, to callers of the added paths.",
-    "comments": [],
+    "comments": [
+      "8111824845"
+    ],
     "labels": [],
     "open": true,
     "title": "Check unchanged packages that hold a grown type or call a newly refused path",
     "type": ""
   },
-  "synced_at": "2026-12-26T15:43:29Z",
-  "synced_event": "046wzsyco",
-  "synced_hash": "c3aefff954ba2c71"
+  "synced_at": "2026-12-27T04:26:48Z",
+  "synced_event": "046y26jd8",
+  "synced_hash": "f98c31b8c15cea6f"
 }
