@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T08:29:27Z", "commits": ["7658184537c5d54912180f37ba779ff954a70e10"], "evidence_ref": "046ye2nfx", "results": [{"actual": "Integrated all-target gate found a missing Want::Indexing arm in the arithmetic test adapter.", "check": 2, "outcome": "fail"}], "revision": "046yctrrh", "type": "observation"}
