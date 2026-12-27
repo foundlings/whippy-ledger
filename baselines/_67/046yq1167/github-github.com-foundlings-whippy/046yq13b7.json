@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish leading comments from trailing comments in nested if checks",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T12:13:08Z",
+  "synced_event": "046yq11ai",
+  "synced_hash": "475bc49fc1302823"
+}
