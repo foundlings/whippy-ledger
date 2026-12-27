@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T13:48:49Z", "commits": ["8e59f9ccf065a16c5a7e55468c9eb62dc2409cab"], "evidence_ref": "046yuq43q", "results": [{"actual": "Parent binary missed eight nested lifetime controls, zero extras.", "check": 1, "outcome": "fail"}], "revision": "046ytkiug", "type": "observation"}
