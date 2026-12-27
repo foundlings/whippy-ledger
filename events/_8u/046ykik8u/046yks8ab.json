@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T10:46:18Z", "commits": ["be9eaef9cfa69db82ce0290e6762cbf92f4c565e"], "evidence_ref": "046yks80v", "results": [{"actual": "Integrated scanner matched five index positions but all five severity comparisons failed because the field was absent.", "check": 1, "outcome": "fail"}], "revision": "046ykikdd", "type": "observation"}
