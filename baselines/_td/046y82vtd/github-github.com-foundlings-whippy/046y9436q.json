@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Choose diagnostics by usefulness, reliability and measured analysis cost. Validate each selected check against Clippy with positive and negative controls and preserve known coverage. The full catalog provides context for gaps.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify high-value diagnostics against Clippy",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:48:13Z",
+  "synced_event": "046y940at",
+  "synced_hash": "179605e4133a7a36"
+}
