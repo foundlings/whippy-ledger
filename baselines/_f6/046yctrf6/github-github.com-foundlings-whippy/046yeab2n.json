@@ -10,11 +10,11 @@
       "8115457679"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect potentially panicking standard sequence indexing and slicing",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:04:19Z",
-  "synced_event": "046ye99ce",
-  "synced_hash": "d1f2e926dc8f2e72"
+  "synced_at": "2026-12-27T08:33:58Z",
+  "synced_event": "046yeaa04",
+  "synced_hash": "0d8d62e8c12b8c0b"
 }
