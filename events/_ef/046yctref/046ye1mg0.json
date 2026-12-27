@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T08:28:51Z", "commits": ["1a34248d0c7069bca3b039247f057b36bea3272e"], "evidence_ref": "046ye1m3j", "results": [{"actual": "Previous release missed 11 of 11 iterator sites.", "check": 1, "outcome": "fail"}], "revision": "046yctrok", "type": "observation"}
