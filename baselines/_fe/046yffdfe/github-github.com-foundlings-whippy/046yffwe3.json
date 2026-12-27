@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8116387970"
+    ],
     "labels": [],
     "open": true,
     "title": "Fingerprint one loaded source snapshot once per batch request",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:57:21Z",
-  "synced_event": "046yffe0x",
-  "synced_hash": "6df4ebfdc2e79e6c"
+  "synced_at": "2026-12-27T08:57:38Z",
+  "synced_event": "046yffuhm",
+  "synced_hash": "c76add0957cf1c26"
 }
