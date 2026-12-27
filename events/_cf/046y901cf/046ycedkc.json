@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T07:55:28Z", "commits": ["ce40e4cbb1afad6887ad3cabd802aed961061611"], "evidence_ref": "046ycedc7", "results": [{"actual": "Replayed against previous release. Zero of eleven direct identity sites reported.", "check": 1, "outcome": "fail"}], "revision": "046y901g2", "type": "observation"}
