@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 28,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve saturating and wrapping integer division and remainder calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:33:42Z",
+  "synced_event": "046y8e3y2",
+  "synced_hash": "734bb3c419d64a61"
+}
