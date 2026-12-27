@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T18:37:43Z", "commits": ["5570cf7cfae8b0f3cf8622a7e1bbee460429b528"], "evidence_ref": "046z8vde0", "results": [{"actual": "Reference driver accepted both positive removals. Other three rejected with E0277, E0308 and E0308. Whippy missed both valid sites.", "check": 1, "outcome": "fail"}], "revision": "046z8tbdx", "type": "observation"}
