@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8132428130"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve concrete trait arguments for generic and impl Trait value parameters",
     "type": ""
   },
-  "synced_at": "2026-12-27T22:48:12Z",
-  "synced_event": "046zm4pcv",
-  "synced_hash": "35b600e605a5218c"
+  "synced_at": "2026-12-27T22:48:33Z",
+  "synced_event": "046zm5a4q",
+  "synced_hash": "f525d7219d0a2450"
 }
