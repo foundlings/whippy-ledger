@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8120299313"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect identity conversion function items passed to map operations",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:27:25Z",
-  "synced_event": "046yqqhkw",
-  "synced_hash": "0060a40e926989c1"
+  "synced_at": "2026-12-27T12:27:42Z",
+  "synced_event": "046yqqyde",
+  "synced_hash": "e2a843e6dda2ea62"
 }
