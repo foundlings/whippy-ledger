@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Reuse the unchanged mode when only semantic questions change",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T12:49:32Z",
+  "synced_event": "046yrtee5",
+  "synced_hash": "8d1766273b45b68c"
+}
