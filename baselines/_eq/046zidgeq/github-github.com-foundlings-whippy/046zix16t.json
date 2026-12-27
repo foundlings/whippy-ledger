@@ -10,11 +10,11 @@
       "8131357659"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Count known payloads inside generic tuple variants",
     "type": ""
   },
-  "synced_at": "2026-12-27T21:52:27Z",
-  "synced_event": "046ziwt9r",
-  "synced_hash": "da58584a65325f68"
+  "synced_at": "2026-12-27T22:02:53Z",
+  "synced_event": "046zix01a",
+  "synced_hash": "7a5610b218df824d"
 }
