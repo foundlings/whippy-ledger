@@ -10,11 +10,11 @@
       "8115727030"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve float truncations written in local declarative macro bodies",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:19:37Z",
-  "synced_event": "046ye9g8z",
-  "synced_hash": "c88f3c66e6ad7e88"
+  "synced_at": "2026-12-27T08:34:05Z",
+  "synced_event": "046yeagdc",
+  "synced_hash": "bb833ab5dd86ba25"
 }
