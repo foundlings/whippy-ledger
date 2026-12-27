@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8117940749"
+    ],
     "labels": [],
     "open": true,
     "title": "Warn on direct casts that can lose the sign",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:23:35Z",
-  "synced_event": "046yjo7oy",
-  "synced_hash": "b8f03a34caef2d1d"
+  "synced_at": "2026-12-27T10:24:03Z",
+  "synced_event": "046yjoziu",
+  "synced_hash": "0745fee1e083ee47"
 }
