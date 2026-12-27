@@ -8,14 +8,15 @@
     "body": "Compare custom binary, assignment, shift and negation operators plus borrowed integers. Keep primitive shifts, wrapper operations and unrelated bitwise operations quiet.",
     "comments": [
       "8113844137",
-      "8113849714"
+      "8113849714",
+      "8113884047"
     ],
     "labels": [],
     "open": true,
     "title": "Resolve overloaded arithmetic operators and reference operands",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:28:18Z",
-  "synced_event": "046y8836y",
-  "synced_hash": "146654b5879b23ff"
+  "synced_at": "2026-12-27T06:30:21Z",
+  "synced_event": "046y88bm8",
+  "synced_hash": "918481877ff12459"
 }
