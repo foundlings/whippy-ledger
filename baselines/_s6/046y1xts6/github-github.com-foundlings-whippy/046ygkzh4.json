@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Reduce the large source_policy module through narrow typed question and emission interfaces, retaining independent scope and target edges.",
-    "comments": [],
+    "comments": [
+      "8116805871"
+    ],
     "labels": [],
     "open": true,
     "title": "Separate rule selection from source policy",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:21:45Z",
-  "synced_event": "046y8ddb7",
-  "synced_hash": "757fb8daacf7df9c"
+  "synced_at": "2026-12-27T09:21:01Z",
+  "synced_event": "046ygkxis",
+  "synced_hash": "34f4d992a569e3ec"
 }
