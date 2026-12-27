@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check redundant borrows on field, callable and method receivers",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T13:25:45Z",
+  "synced_event": "046ytkiom",
+  "synced_hash": "81e42898c6c756dc"
+}

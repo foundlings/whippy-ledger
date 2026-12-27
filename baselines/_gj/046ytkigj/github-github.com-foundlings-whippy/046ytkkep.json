@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish nested output references and independent function lifetimes",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T13:25:45Z",
+  "synced_event": "046ytkiug",
+  "synced_hash": "34ee704a9c314ef0"
+}

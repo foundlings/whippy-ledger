@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check into_iter arguments passed to generic IntoIterator parameters",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T13:25:45Z",
+  "synced_event": "046ytkio0",
+  "synced_hash": "46234ff1df22e857"
+}
