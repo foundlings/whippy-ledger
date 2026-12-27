@@ -10,11 +10,11 @@
       "8125210233"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check narrowing after standard integer min and clamp",
     "type": ""
   },
-  "synced_at": "2026-12-27T16:38:05Z",
-  "synced_event": "046z3g1jm",
-  "synced_hash": "e55a9a9ced07b459"
+  "synced_at": "2026-12-27T16:47:26Z",
+  "synced_event": "046z3g7g6",
+  "synced_hash": "a25aea7fd6e01433"
 }
