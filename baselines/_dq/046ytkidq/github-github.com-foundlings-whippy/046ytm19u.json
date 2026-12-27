@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8121398631"
+    ],
     "labels": [],
     "open": true,
     "title": "Check into_iter arguments passed to generic IntoIterator parameters",
     "type": ""
   },
-  "synced_at": "2026-12-27T13:25:45Z",
-  "synced_event": "046ytkio0",
-  "synced_hash": "46234ff1df22e857"
+  "synced_at": "2026-12-27T13:26:03Z",
+  "synced_event": "046ytkzap",
+  "synced_hash": "a8837638abf48aad"
 }
