@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prove numeric fallback for unused closures with inferred outputs",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T19:30:45Z",
+  "synced_event": "046zbg76r",
+  "synced_hash": "9e62d256e7389738"
+}
