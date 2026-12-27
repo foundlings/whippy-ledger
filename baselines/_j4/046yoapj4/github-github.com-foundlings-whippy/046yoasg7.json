@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect redundant closures forwarding arguments to functions",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T11:37:57Z",
+  "synced_event": "046yoapq8",
+  "synced_hash": "215c9568d2946447"
+}
