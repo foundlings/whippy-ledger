@@ -10,11 +10,11 @@
       "8123515205"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect numeric fallback in literal match expressions",
     "type": ""
   },
-  "synced_at": "2026-12-27T15:13:39Z",
-  "synced_event": "046yzbd8i",
-  "synced_hash": "e00f7836dd9909e9"
+  "synced_at": "2026-12-27T15:23:03Z",
+  "synced_event": "046yzbkae",
+  "synced_hash": "9215266fe9ed1910"
 }
