@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T21:52:51Z", "commits": ["a241817db96962fbc86d72a01d58e5140a92f6df"], "evidence_ref": "046ziewen", "results": [{"actual": "Live controls missed direct and nested payloads at 3:1 and 8:1 and falsely warned on balanced 512 vs 510 bytes at 16:1.", "check": 1, "outcome": "fail"}], "revision": "046zidgi0", "type": "observation"}
