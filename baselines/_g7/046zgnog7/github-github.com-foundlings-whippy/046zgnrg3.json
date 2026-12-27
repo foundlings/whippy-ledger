@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve borrowed generic callbacks in immediate forwarding closures",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T21:16:36Z",
+  "synced_event": "046zgnogt",
+  "synced_hash": "c0c8e0c7b628e1c2"
+}
