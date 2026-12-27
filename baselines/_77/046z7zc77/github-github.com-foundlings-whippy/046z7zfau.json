@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prove iterator arguments through receiver adjustments",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T18:19:40Z",
+  "synced_event": "046z7zc7j",
+  "synced_hash": "bb66418d379a1da7"
+}
