@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 28,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8114077677"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve saturating and wrapping integer division and remainder calls",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:33:42Z",
-  "synced_event": "046y8e3y2",
-  "synced_hash": "734bb3c419d64a61"
+  "synced_at": "2026-12-27T06:41:55Z",
+  "synced_event": "046y8t6f0",
+  "synced_hash": "39ad9d6e5385f478"
 }
