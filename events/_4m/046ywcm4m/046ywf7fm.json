@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T14:23:52Z", "commits": ["6c02bc46c9ea5cc1fb93473c571f79aad88c0aee"], "evidence_ref": "046ywf7dv", "results": [{"actual": "Parent scanner resolved alloc vec and core cfg in evidence but missed all eight configured reports with zero extras.", "check": 1, "outcome": "fail"}], "revision": "046ywcm63", "type": "observation"}
