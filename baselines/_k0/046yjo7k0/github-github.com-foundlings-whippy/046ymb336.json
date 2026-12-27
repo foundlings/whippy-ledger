@@ -10,11 +10,11 @@
       "8117944262"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose constant out-of-bounds array indexing and slicing",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:24:11Z",
-  "synced_event": "046ym1gen",
-  "synced_hash": "4e37b208dc57ce2f"
+  "synced_at": "2026-12-27T10:57:20Z",
+  "synced_event": "046ymb12a",
+  "synced_hash": "628ef9b23b0acc5e"
 }
