@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8122193389"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve external method and type restrictions in the pinned UI workspace",
     "type": ""
   },
-  "synced_at": "2026-12-27T14:05:27Z",
-  "synced_event": "046yvijcv",
-  "synced_hash": "0c368915cf00dc70"
+  "synced_at": "2026-12-27T14:06:28Z",
+  "synced_event": "046yvk9gq",
+  "synced_hash": "febd0a5a1dcaf7f7"
 }
