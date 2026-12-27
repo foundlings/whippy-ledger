@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 28,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8114382362"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve explicit Add, AddAssign and SubAssign arithmetic methods",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:45:19Z",
-  "synced_event": "046y8z1pf",
-  "synced_hash": "ae78eddfa985dccf"
+  "synced_at": "2026-12-27T07:00:37Z",
+  "synced_event": "046y9q8dx",
+  "synced_hash": "33b6244f034e45d7"
 }
