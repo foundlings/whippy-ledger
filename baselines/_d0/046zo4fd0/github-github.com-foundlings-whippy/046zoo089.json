@@ -10,11 +10,11 @@
       "8133202714"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect discarded Result errors in map_err wildcard closures",
     "type": ""
   },
-  "synced_at": "2026-12-27T23:29:12Z",
-  "synced_event": "046zons47",
-  "synced_hash": "1dc8742ee632ecd5"
+  "synced_at": "2026-12-27T23:39:42Z",
+  "synced_event": "046zonyaa",
+  "synced_hash": "e2417549154899f4"
 }
