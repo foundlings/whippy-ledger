@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T13:10:18Z", "commits": ["21d7a0dc5cce1844b8780df6741d66bf565aa3cf"], "evidence_ref": "046ysu30g", "results": [{"actual": "Live release missed all five warnings and one error from the configured Clippy comparison. No extras.", "check": 1, "outcome": "fail"}], "revision": "046yss7ir", "type": "observation"}
