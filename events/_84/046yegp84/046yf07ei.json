@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T08:48:27Z", "commits": ["0128fab140256f8586b401294a85f4d593e6ede2"], "evidence_ref": "046yf074a", "results": [{"actual": "First all-target gate found duplicate false arms in the primitive type classifier.", "check": 2, "outcome": "fail"}], "revision": "046yegpf0", "type": "observation"}
