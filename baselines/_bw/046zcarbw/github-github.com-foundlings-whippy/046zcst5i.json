@@ -10,11 +10,11 @@
       "8128972765"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize unconstrained numeric arguments to generic methods",
     "type": ""
   },
-  "synced_at": "2026-12-27T19:48:19Z",
-  "synced_event": "046zcsjbb",
-  "synced_hash": "34696016f245186c"
+  "synced_at": "2026-12-27T19:57:55Z",
+  "synced_event": "046zcsr84",
+  "synced_hash": "f444bf4cfeeb486a"
 }
