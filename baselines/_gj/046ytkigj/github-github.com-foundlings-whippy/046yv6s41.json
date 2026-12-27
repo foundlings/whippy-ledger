@@ -10,11 +10,11 @@
       "8121403886"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish nested output references and independent function lifetimes",
     "type": ""
   },
-  "synced_at": "2026-12-27T13:26:19Z",
-  "synced_event": "046yv66c1",
-  "synced_hash": "dc403d37ec67e9a0"
+  "synced_at": "2026-12-27T13:58:34Z",
+  "synced_event": "046yv6r7r",
+  "synced_hash": "6c4e91006745dba7"
 }
