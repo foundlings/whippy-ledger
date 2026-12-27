@@ -10,11 +10,11 @@
       "8114609127"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Reuse one loaded source snapshot across normal and test graphs",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:13:53Z",
-  "synced_event": "046yavtfd",
-  "synced_hash": "cfdad3179d3b8e5e"
+  "synced_at": "2026-12-27T07:24:29Z",
+  "synced_event": "046yaw61g",
+  "synced_hash": "959c85a9ad34acc3"
 }
