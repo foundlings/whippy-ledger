@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T04:36:14Z", "branch": "main", "commits": ["c2c868601353e0b747da7970f56b8a5774562a30", "d53d48db9ac468cfa56a49663c456991ae502188"], "evidence": ["nwsynomw", "kxutokuo"], "reason": "Both licenses included and cargo metadata confirms the choice for all packages", "type": "completed"}
