@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Goal\n\nOffer either license for original code.\n\n## Done when\n\nBoth texts ship and every package inherits the SPDX expression.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Offer Whippy under MIT OR Apache-2.0",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:34:30Z",
+  "synced_event": "046y2jtay",
+  "synced_hash": "e34f24cdbb2d98e8"
+}
