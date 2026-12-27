@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check macro shadowing across a function-local declaration",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T14:24:02Z",
+  "synced_event": "046ywfenv",
+  "synced_hash": "d492594556f681e0"
+}
