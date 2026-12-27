@@ -10,11 +10,11 @@
       "8128329788"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check input lifetime elision for returned callable impl traits",
     "type": ""
   },
-  "synced_at": "2026-12-27T19:14:52Z",
-  "synced_event": "046zb36co",
-  "synced_hash": "2049950cd7be60d4"
+  "synced_at": "2026-12-27T19:23:16Z",
+  "synced_event": "046zb3da6",
+  "synced_hash": "a367a075c5cc2fe4"
 }
