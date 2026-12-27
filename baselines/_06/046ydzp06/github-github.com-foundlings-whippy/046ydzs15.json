@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Respect opt-in pedantic truncation diagnostics",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T08:27:47Z",
+  "synced_event": "046ydzp47",
+  "synced_hash": "aae9687bb65fadb0"
+}
