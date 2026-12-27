@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Use release documentation and the black-box binary on original fixtures as a performance and design reference. Keep measurements comparable by reporting scope, checks and findings. Do not copy source, fixtures or require CLI compatibility.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Compare scan costs and workflows against published nagz behavior",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:48:26Z",
+  "synced_event": "046y94dmf",
+  "synced_hash": "02707a91107a9974"
+}
