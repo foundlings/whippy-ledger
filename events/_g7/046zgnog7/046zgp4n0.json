@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T21:17:24Z", "commits": ["318e66901fef8ed7e8f01e4fd877b295eb3b6a9c"], "evidence_ref": "046zgp4ga", "results": [{"actual": "Both nested Fn warnings and both FnMut errors missed. No extras on consuming, indirect or adjusted controls.", "check": 1, "outcome": "fail"}], "revision": "046zgnogt", "type": "observation"}
