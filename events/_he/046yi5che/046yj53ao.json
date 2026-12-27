@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T10:12:58Z", "commits": ["b0f644d4a3f0219b41d626c07084eb8b79d520b6"], "evidence_ref": "046yj539w", "results": [{"actual": "Verified e585c74c missed six original needless borrow sites, zero extras.", "check": 1, "outcome": "fail"}], "revision": "046yi5cqu", "type": "observation"}
