@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T14:40:30Z", "commits": ["6fd48f28782b3634f07dd0b58493a2233ee971f5"], "evidence_ref": "046yx8q3x", "results": [{"actual": "Nine of ten matched. The earlier bare call at 30:13 incorrectly resolved to exports::vec, matching the later call at 32:13.", "check": 1, "outcome": "fail"}], "revision": "046ywfenv", "type": "observation"}
