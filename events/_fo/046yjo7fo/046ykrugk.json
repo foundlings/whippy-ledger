@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T10:46:04Z", "commits": ["89b325c87f57d669965b2cbe285217f73a1324ea"], "evidence_ref": "046ykru64", "results": [{"actual": "Parent release missed all ten initial runtime sign-loss controls without extras.", "check": 1, "outcome": "fail"}], "revision": "046yjo7oy", "type": "observation"}
