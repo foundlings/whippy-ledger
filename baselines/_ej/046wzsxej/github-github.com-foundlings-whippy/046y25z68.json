@@ -9,11 +9,11 @@
       "8097198952"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Repair compare-ui.py: no upstream case for collapsible_if",
     "type": ""
   },
-  "synced_at": "2026-12-26T15:59:01Z",
-  "synced_event": "046y25r12",
-  "synced_hash": "cf002f38c96d8ed3"
+  "synced_at": "2026-12-27T04:26:26Z",
+  "synced_event": "046y25y0v",
+  "synced_hash": "bcc2974eca214965"
 }
