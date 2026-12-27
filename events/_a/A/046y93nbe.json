@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T06:47:57Z", "key": "title", "new": "Build a fast independent Rust linter without compiling inspected projects", "old": "Demonstrate full lint parity with Clippy and nagz", "type": "field"}

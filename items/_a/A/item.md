@@ -1,6 +1,6 @@
 id: A
 kind: epic
-title: Demonstrate full lint parity with Clippy and nagz
+title: Build a fast independent Rust linter without compiling inspected projects
 parent: 
 needs: 
 labels: 
@@ -8,4 +8,4 @@ owner:
 priority: 1
 created: 2026-12-27T06:26:25Z
 ---
-Measure each upstream independently across its full catalog for general Rust projects without compiling inspected packages. Require pinned inventories, live controls, full applicable suites, independent projects and zero unexplained discrepancies across levels, diagnostics, fixes, macros and configuration. Preserve bounded cache reuse and verify published evidence.
+Give any Rust project fast, useful diagnostics with no project compilation or execution of its build scripts or proc macros. Prioritize time to feedback on cold, repeated and edited scans, bounded storage and memory, high signal and explicit coverage gaps. Use Clippy to check individual diagnostics, rust-analyzer libraries for selective semantic evidence, and public nagz behavior for performance and design comparisons. Exhaustive compatibility is outside this goal.
