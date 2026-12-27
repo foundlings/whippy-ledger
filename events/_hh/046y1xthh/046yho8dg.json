@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T09:42:43Z", "commits": ["f566d9397e137abed99d2275ca1ab821ac7d372c"], "evidence_ref": "046yho81k", "results": [{"actual": "The ca9dadd0 binary missed both external module findings, one each for control_lib and control_bin.", "check": 1, "outcome": "fail"}], "revision": "046y8cn9c", "type": "observation"}
