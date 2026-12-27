@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T15:31:07Z", "commits": ["717bdf205a2185ce6eb8c2e78b85fb14a6135ae3"], "evidence_ref": "046yzqh4d", "results": [{"actual": "Live forwarding comparison missed only the two new warnings at 64:25 and 66:25, no extras.", "check": 1, "outcome": "fail"}], "revision": "046yzp3am", "type": "observation"}
