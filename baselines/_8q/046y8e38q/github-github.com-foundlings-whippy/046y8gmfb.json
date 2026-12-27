@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 26,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8113964479"
+    ],
     "labels": [],
     "open": true,
     "title": "Pin and compare the complete Clippy driver inventory",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:33:42Z",
-  "synced_event": "046y8e3ks",
-  "synced_hash": "8d3a021f4f29f7c9"
+  "synced_at": "2026-12-27T06:35:08Z",
+  "synced_event": "046y8gjkk",
+  "synced_hash": "a9af28439b64f3ee"
 }
