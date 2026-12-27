@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T06:54:56Z", "commits": ["b82da779160956f35b53614b79a2915ff9bfb64d"], "evidence_ref": "046y9fmgk", "results": [{"actual": "rg matched the headroom and isolation rule in both instruction paths and jobs = 4 in .cargo/config.toml.", "check": 1, "outcome": "pass"}], "revision": "046y9dsbz", "type": "observation"}
