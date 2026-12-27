@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8128972765"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize unconstrained numeric arguments to generic methods",
     "type": ""
   },
-  "synced_at": "2026-12-27T19:47:59Z",
-  "synced_event": "046zcardu",
-  "synced_hash": "dc676b23b684c828"
+  "synced_at": "2026-12-27T19:48:19Z",
+  "synced_event": "046zcbab9",
+  "synced_hash": "34696016f245186c"
 }
