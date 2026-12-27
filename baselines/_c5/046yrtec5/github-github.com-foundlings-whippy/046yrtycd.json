@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8120708898"
+    ],
     "labels": [],
     "open": true,
     "title": "Reuse the unchanged mode when only semantic questions change",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:49:32Z",
-  "synced_event": "046yrtee5",
-  "synced_hash": "8d1766273b45b68c"
+  "synced_at": "2026-12-27T12:49:50Z",
+  "synced_event": "046yrtwfp",
+  "synced_hash": "950cc3b1533379b5"
 }
