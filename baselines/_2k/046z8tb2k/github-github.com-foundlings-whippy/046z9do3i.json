@@ -10,11 +10,11 @@
       "8127583866"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove additional trait obligations for iterator argument conversions",
     "type": ""
   },
-  "synced_at": "2026-12-27T18:36:55Z",
-  "synced_event": "046z9dfc5",
-  "synced_hash": "58f7f2119f1602b2"
+  "synced_at": "2026-12-27T18:48:25Z",
+  "synced_event": "046z9dndd",
+  "synced_hash": "530fd070d648b9a9"
 }
