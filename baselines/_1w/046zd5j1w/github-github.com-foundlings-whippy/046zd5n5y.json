@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prove fallback for discarded generic record and tuple constructors",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T20:05:22Z",
+  "synced_event": "046zd5jg2",
+  "synced_hash": "4169675e4b502aa5"
+}
