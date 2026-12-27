@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T04:26:10Z", "branch": "main", "commits": ["b36782b9b5e66dc6cdee0e1696492b685aeaba4e", "8287a6736b999624918a0d1cebc7952dd68be128"], "evidence": ["tkqvqorw", "kkxkmnrw"], "reason": "Standalone main passed the gate in a fresh clone. Both repositories audited and public.", "type": "completed"}
