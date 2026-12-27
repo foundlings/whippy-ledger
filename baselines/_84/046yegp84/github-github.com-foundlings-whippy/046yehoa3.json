@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8116051616"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect direct primitive integer division",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:37:42Z",
-  "synced_event": "046yegpf0",
-  "synced_hash": "37ec47ef93bb31f6"
+  "synced_at": "2026-12-27T08:38:15Z",
+  "synced_event": "046yehmhp",
+  "synced_hash": "80fdfd39716ee82f"
 }
