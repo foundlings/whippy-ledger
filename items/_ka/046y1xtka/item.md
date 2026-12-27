@@ -5,7 +5,7 @@ parent:
 needs: 
 labels: 
 owner: 
-priority: 3
+priority: 1
 created: 2026-12-27T04:21:37Z
 ---
 Publish reproducible portable benchmark data with positive controls and memory costs. Check self-scan and compare per-rule before proposing rollout.
