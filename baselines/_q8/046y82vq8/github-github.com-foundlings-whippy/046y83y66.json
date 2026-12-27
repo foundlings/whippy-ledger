@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 28,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Verify method identity, divisors, conversions, wide constants, nested operators and configured exemptions with live and pinned controls.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check arithmetic method calls and remaining constant expressions",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:27:43Z",
+  "synced_event": "046y82wms",
+  "synced_hash": "ff923a8f3cb39d6b"
+}
