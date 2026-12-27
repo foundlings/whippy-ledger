@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Warn about byte slicing of UTF-8 strings",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T08:57:21Z",
+  "synced_event": "046yffebf",
+  "synced_hash": "d41b05fe8bee0e2c"
+}

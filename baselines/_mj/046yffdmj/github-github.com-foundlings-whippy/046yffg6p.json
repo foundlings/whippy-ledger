@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect direct Option and Result map fallback chains",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T08:57:21Z",
+  "synced_event": "046yffe7v",
+  "synced_hash": "0da97438a3da80e5"
+}
