@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Use licensed inputs and synthetic captures to test repeated sites, independent holdouts and strict per-lint scoring. Keep private corpora out of the project.",
-    "comments": [],
+    "comments": [
+      "8117379367"
+    ],
     "labels": [],
     "open": true,
     "title": "Complete portable replay evidence",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:21:45Z",
-  "synced_event": "046y8dj2v",
-  "synced_hash": "12b9252beba61f2c"
+  "synced_at": "2026-12-27T09:52:53Z",
+  "synced_event": "046yi5kjs",
+  "synced_hash": "b2b0f7b05f06d02b"
 }
