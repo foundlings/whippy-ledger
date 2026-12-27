@@ -10,11 +10,11 @@
       "8116392399"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Warn about byte slicing of UTF-8 strings",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:57:53Z",
-  "synced_event": "046ygcsgk",
-  "synced_hash": "8e48e1a99d4da61a"
+  "synced_at": "2026-12-27T09:16:41Z",
+  "synced_event": "046ygdi4d",
+  "synced_hash": "dad12a9f2fff823b"
 }
