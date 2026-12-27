@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8120033053"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish leading comments from trailing comments in nested if checks",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:13:08Z",
-  "synced_event": "046yq11ai",
-  "synced_hash": "475bc49fc1302823"
+  "synced_at": "2026-12-27T12:13:29Z",
+  "synced_event": "046yq1j8a",
+  "synced_hash": "a25935c9c3ebf8ea"
 }
