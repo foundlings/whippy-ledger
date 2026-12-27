@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recover grouped and debug assertion integer divisions",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T10:06:28Z",
+  "synced_event": "046yitva4",
+  "synced_hash": "f717e0b778aa7fac"
+}
