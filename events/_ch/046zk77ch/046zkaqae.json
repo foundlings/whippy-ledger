@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T22:31:15Z", "commits": ["5eb2924b2ef2119f643625ce24ddbb3184decfe9"], "evidence_ref": "046zkaqa1", "results": [{"actual": "Mixed bounds emitted at 19:41 but not 20:44 when order reversed. Both have type arguments outside this proof.", "check": 1, "outcome": "fail"}], "revision": "046zk77kh", "type": "observation"}
