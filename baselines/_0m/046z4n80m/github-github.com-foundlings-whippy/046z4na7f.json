@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Trace redundant shared references through inferred match arms",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T17:11:20Z",
+  "synced_event": "046z4n8df",
+  "synced_hash": "bc606c9affa46eba"
+}
