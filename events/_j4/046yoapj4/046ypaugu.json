@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T11:58:24Z", "commits": ["2de9f71f58d18affb82b7787c91de3dd29300c26"], "evidence_ref": "046ypauf5", "results": [{"actual": "Parent binary missed all seven forwarding reports, zero extras.", "check": 1, "outcome": "fail"}], "revision": "046yoapq8", "type": "observation"}
