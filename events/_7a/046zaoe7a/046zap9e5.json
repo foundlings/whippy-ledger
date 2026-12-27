@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T19:14:59Z", "commits": ["cb57618047076d8182d36e536a634ded454cbab7"], "evidence_ref": "046zap9ce", "results": [{"actual": "Live Clippy reported two warnings and one deny at 114:13, 116:21 and 117:13. Whippy missed all three and had no extras.", "check": 1, "outcome": "fail"}], "revision": "046zaoea0", "type": "observation"}
