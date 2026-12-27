@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T19:31:30Z", "commits": ["4ec63ee2110bfac65bb120efac1b10600e2302db"], "evidence_ref": "046zbhk70", "results": [{"actual": "Both inferred closure results missed at 3:30 and 4:21 with no extras.", "check": 1, "outcome": "fail"}], "revision": "046zbg76r", "type": "observation"}
