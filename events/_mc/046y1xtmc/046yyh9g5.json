@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T15:05:54Z", "branch": "main", "commits": ["c09f72195a8f17e4193a891a98979f5b48a6996a", "85e6e81895986815f7b8c1dd06f697c3bb0fae29"], "evidence": ["wpunrwwr", "ysttxkkx"], "reason": "Public main 85e6e8189598 passed scripts/gate.sh.", "type": "completed"}
