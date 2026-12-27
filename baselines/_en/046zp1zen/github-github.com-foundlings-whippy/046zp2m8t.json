@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8133551973"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve borrowed binary callbacks in Iterator::reduce",
     "type": ""
   },
-  "synced_at": "2026-12-27T23:47:52Z",
-  "synced_event": "046zp1zg3",
-  "synced_hash": "4035dbb8dcbe5030"
+  "synced_at": "2026-12-27T23:48:13Z",
+  "synced_event": "046zp2k8w",
+  "synced_hash": "501dee1c2575a155"
 }
