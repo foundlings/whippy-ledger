@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8117944262"
+    ],
     "labels": [],
     "open": true,
     "title": "Diagnose constant out-of-bounds array indexing and slicing",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:23:35Z",
-  "synced_event": "046yjo7sd",
-  "synced_hash": "126d7f973fabd9b0"
+  "synced_at": "2026-12-27T10:24:11Z",
+  "synced_event": "046yjp7j0",
+  "synced_hash": "4e37b208dc57ce2f"
 }
