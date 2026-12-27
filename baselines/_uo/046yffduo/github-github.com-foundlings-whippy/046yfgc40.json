@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8116392399"
+    ],
     "labels": [],
     "open": true,
     "title": "Warn about byte slicing of UTF-8 strings",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:57:21Z",
-  "synced_event": "046yffebf",
-  "synced_hash": "d41b05fe8bee0e2c"
+  "synced_at": "2026-12-27T08:57:53Z",
+  "synced_event": "046yfgag7",
+  "synced_hash": "8e48e1a99d4da61a"
 }
