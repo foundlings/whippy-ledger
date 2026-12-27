@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T12:14:05Z", "commits": ["36cdb90171b5385380763552904d5006bdaa1cb0"], "evidence_ref": "046yq2qan", "results": [{"actual": "Grouping test returned zero instead of one. Live comparison missed five warnings and one error with zero extras.", "check": 1, "outcome": "fail"}], "revision": "046yq11ai", "type": "observation"}
