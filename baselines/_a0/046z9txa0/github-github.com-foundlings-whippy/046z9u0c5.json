@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve the pinned external macro_rules dependency in UI comparisons",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T18:57:20Z",
+  "synced_event": "046z9txgo",
+  "synced_hash": "6825f7c5acb186c4"
+}
