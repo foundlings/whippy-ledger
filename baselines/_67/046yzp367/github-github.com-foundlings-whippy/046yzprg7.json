@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8123855298"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize forwarding to immutable stateless local callables",
     "type": ""
   },
-  "synced_at": "2026-12-27T15:30:21Z",
-  "synced_event": "046yzp3am",
-  "synced_hash": "4be4b1ab37f7159a"
+  "synced_at": "2026-12-27T15:30:43Z",
+  "synced_event": "046yzppbx",
+  "synced_hash": "96cd896d68b8da50"
 }
