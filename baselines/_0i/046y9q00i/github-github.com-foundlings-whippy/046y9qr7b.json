@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8114386812"
+    ],
     "labels": [],
     "open": true,
     "title": "Attribute worker source costs to module lookup and parsing",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:00:28Z",
-  "synced_event": "046y9q08b",
-  "synced_hash": "b0387e9d2832c3bc"
+  "synced_at": "2026-12-27T07:00:53Z",
+  "synced_event": "046y9qpfr",
+  "synced_hash": "294c3a0f42cff72a"
 }
