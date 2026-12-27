@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Implement needless_update for complete written struct literals",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T23:07:42Z",
+  "synced_event": "046zn35mt",
+  "synced_hash": "debf29a68bfb5a04"
+}
