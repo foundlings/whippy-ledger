@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8122837398"
+    ],
     "labels": [],
     "open": true,
     "title": "Check macro shadowing across a function-local declaration",
     "type": ""
   },
-  "synced_at": "2026-12-27T14:24:02Z",
-  "synced_event": "046ywfenv",
-  "synced_hash": "d492594556f681e0"
+  "synced_at": "2026-12-27T14:39:21Z",
+  "synced_event": "046yx6na6",
+  "synced_hash": "0e9a20b4fea346f5"
 }
