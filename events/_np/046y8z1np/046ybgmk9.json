@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T07:36:21Z", "commits": ["777b1f569b7ad3c6d7bdcbc188cfdeb81df356fe"], "evidence_ref": "046ybgmf2", "results": [{"actual": "Replayed extended_float_widths in the red workspace. Observed no sites at offsets 208, 324, 547, 663.", "check": 1, "outcome": "fail"}], "revision": "046y8z26i", "type": "observation"}
