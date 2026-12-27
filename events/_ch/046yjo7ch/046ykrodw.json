@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T10:45:58Z", "commits": ["3bb82911100a4bd1552a1436e8a9178eee0f9f7d"], "evidence_ref": "046ykroc8", "results": [{"actual": "Parent release missed all 23 in-scope width sites without extras.", "check": 1, "outcome": "fail"}], "revision": "046yjo7ky", "type": "observation"}
