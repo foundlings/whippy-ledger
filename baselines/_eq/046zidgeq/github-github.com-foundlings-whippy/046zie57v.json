@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8131357659"
+    ],
     "labels": [],
     "open": true,
     "title": "Count known payloads inside generic tuple variants",
     "type": ""
   },
-  "synced_at": "2026-12-27T21:52:04Z",
-  "synced_event": "046zidgi0",
-  "synced_hash": "a50bcb8c68c2f3c0"
+  "synced_at": "2026-12-27T21:52:27Z",
+  "synced_event": "046zie3h6",
+  "synced_hash": "da58584a65325f68"
 }
