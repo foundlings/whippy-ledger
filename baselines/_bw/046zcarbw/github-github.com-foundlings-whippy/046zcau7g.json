@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize unconstrained numeric arguments to generic methods",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T19:47:59Z",
+  "synced_event": "046zcardu",
+  "synced_hash": "dc676b23b684c828"
+}
