@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Check tool and environment inputs, unsupported globs, implicit targets and invalidation on dependency edits. Preserve fresh-scan equivalence.",
-    "comments": [],
+    "comments": [
+      "8115085561"
+    ],
     "labels": [],
     "open": true,
     "title": "Audit incremental cache validity",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:21:44Z",
-  "synced_event": "046y8d7au",
-  "synced_hash": "55ab215b136102be"
+  "synced_at": "2026-12-27T07:42:14Z",
+  "synced_event": "046ybrmn7",
+  "synced_hash": "fbe3f05ac5a093d6"
 }
