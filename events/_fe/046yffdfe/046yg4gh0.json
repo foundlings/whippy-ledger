@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T09:11:21Z", "commits": ["6a508971e4acc75acce4f87a40d4ce1db6c28558"], "evidence_ref": "046yg4g7b", "results": [{"actual": "Two fingerprints per request and one graph switch even on two hits in check-mode-cache.py.", "check": 1, "outcome": "fail"}], "revision": "046yffe0x", "type": "observation"}
