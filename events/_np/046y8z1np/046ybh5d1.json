@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T07:36:40Z", "commits": ["e955b63ab7bca8127c7724159edd03f122693278"], "evidence_ref": "046ybh54h", "results": [{"actual": "Integrated Clippy rejected integer division in the expected-offset test. Replaced index arithmetic with explicit occurrence ordinals.", "check": 2, "outcome": "fail"}], "revision": "046y8z26i", "type": "observation"}
