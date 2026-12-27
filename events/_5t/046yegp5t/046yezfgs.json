@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T08:48:00Z", "commits": ["60c2df5ed118f3984b08ad733158ca9f78949b7f"], "evidence_ref": "046yezfbn", "results": [{"actual": "Previous release matched zero and missed all five custom indexing sites.", "check": 1, "outcome": "fail"}], "revision": "046yegpa4", "type": "observation"}
