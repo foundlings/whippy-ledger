@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8114609127"
+    ],
     "labels": [],
     "open": true,
     "title": "Reuse one loaded source snapshot across normal and test graphs",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:13:29Z",
-  "synced_event": "046yacc36",
-  "synced_hash": "fd08d6cf1f70eab4"
+  "synced_at": "2026-12-27T07:13:53Z",
+  "synced_event": "046yaczbk",
+  "synced_hash": "cfdad3179d3b8e5e"
 }
