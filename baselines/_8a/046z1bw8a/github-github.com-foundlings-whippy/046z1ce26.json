@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8124527267"
+    ],
     "labels": [],
     "open": true,
     "title": "Respect method MSRV when checking explicit receiver lifetimes",
     "type": ""
   },
-  "synced_at": "2026-12-27T16:04:04Z",
-  "synced_event": "046z1bwet",
-  "synced_hash": "907f02e718b7a68b"
+  "synced_at": "2026-12-27T16:04:21Z",
+  "synced_event": "046z1cch5",
+  "synced_hash": "0d8ab39c0d3cb207"
 }
