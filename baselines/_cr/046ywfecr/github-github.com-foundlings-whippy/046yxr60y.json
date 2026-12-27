@@ -10,11 +10,11 @@
       "8122837398"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check macro shadowing across a function-local declaration",
     "type": ""
   },
-  "synced_at": "2026-12-27T14:39:21Z",
-  "synced_event": "046yxqrfs",
-  "synced_hash": "0e9a20b4fea346f5"
+  "synced_at": "2026-12-27T14:50:43Z",
+  "synced_event": "046yxr5go",
+  "synced_hash": "7c4a113eeb38d798"
 }
