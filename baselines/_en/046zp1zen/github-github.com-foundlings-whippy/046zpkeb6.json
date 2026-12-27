@@ -10,11 +10,11 @@
       "8133551973"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve borrowed binary callbacks in Iterator::reduce",
     "type": ""
   },
-  "synced_at": "2026-12-27T23:48:13Z",
-  "synced_event": "046zpk6e5",
-  "synced_hash": "501dee1c2575a155"
+  "synced_at": "2026-12-27T23:58:36Z",
+  "synced_event": "046zpkdcy",
+  "synced_hash": "a41e5b4b91b09e5f"
 }
