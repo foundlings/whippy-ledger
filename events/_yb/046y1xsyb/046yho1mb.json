@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T09:42:36Z", "commits": ["5dc1cea6fd4e2d35d84a2dd285e2f459ba5f72d5"], "evidence_ref": "046yho1d9", "results": [{"actual": "The ca9dadd0 binary missed all 14 independent numeric sites in check-numeric-fallback.py.", "check": 1, "outcome": "fail"}], "revision": "046y8cfez", "type": "observation"}
