@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8114280649"
+    ],
     "labels": [],
     "open": true,
     "title": "Allow concurrent small builds within the host budget",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:53:55Z",
-  "synced_event": "046y9dsbz",
-  "synced_hash": "b9a8539012c518b7"
+  "synced_at": "2026-12-27T06:54:17Z",
+  "synced_event": "046y9edfi",
+  "synced_hash": "d1e53b5419774e28"
 }
