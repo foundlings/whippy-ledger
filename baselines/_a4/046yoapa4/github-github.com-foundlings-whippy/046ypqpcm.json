@@ -10,11 +10,11 @@
       "8119411676"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve clone on Copy through qualified calls and value receivers",
     "type": ""
   },
-  "synced_at": "2026-12-27T11:39:27Z",
-  "synced_event": "046ypq3jj",
-  "synced_hash": "0cd92bda3b1d8404"
+  "synced_at": "2026-12-27T12:07:06Z",
+  "synced_event": "046ypqo8t",
+  "synced_hash": "9c012dc5312e3bbf"
 }
