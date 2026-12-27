@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8125549749"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize needless borrows at typed let and match coercion sites",
     "type": ""
   },
-  "synced_at": "2026-12-27T16:54:37Z",
-  "synced_event": "046z3tjbz",
-  "synced_hash": "c3c00bf5966e29cc"
+  "synced_at": "2026-12-27T16:55:01Z",
+  "synced_event": "046z3u6k4",
+  "synced_hash": "502bd20f957f1ee5"
 }
