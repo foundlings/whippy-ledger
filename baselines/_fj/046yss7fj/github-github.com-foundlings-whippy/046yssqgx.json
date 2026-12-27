@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8121078625"
+    ],
     "labels": [],
     "open": true,
     "title": "Honor configured disallowed methods on primitive types and slices",
     "type": ""
   },
-  "synced_at": "2026-12-27T13:09:15Z",
-  "synced_event": "046yss7ir",
-  "synced_hash": "c990e71bf6f36bcb"
+  "synced_at": "2026-12-27T13:09:32Z",
+  "synced_event": "046yssoj4",
+  "synced_hash": "171a094259ff4c02"
 }
