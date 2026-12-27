@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Publish reproducible portable benchmark data with positive controls and memory costs. Check self-scan and compare per-rule before proposing rollout.",
-    "comments": [],
+    "comments": [
+      "8114208344"
+    ],
     "labels": [],
     "open": true,
     "title": "Measure full, incremental and edited scans",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:48:34Z",
-  "synced_event": "046y94me2",
-  "synced_hash": "4adfd14181086a79"
+  "synced_at": "2026-12-27T06:49:52Z",
+  "synced_event": "046y96tfi",
+  "synced_hash": "6d8db7b2064c15c1"
 }
