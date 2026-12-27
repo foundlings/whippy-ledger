@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify zero-argument mutable callback reborrows at free function consumers",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T21:33:57Z",
+  "synced_event": "046zhhe70",
+  "synced_hash": "28f4df50cfeefdfa"
+}
