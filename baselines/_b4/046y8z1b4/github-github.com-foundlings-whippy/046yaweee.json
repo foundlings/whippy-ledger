@@ -10,11 +10,11 @@
       "8114605090"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report the first unsafe operation in nested integer expressions and boxed negation",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:13:38Z",
-  "synced_event": "046yaw0c3",
-  "synced_hash": "4ee1dfff3aedb52e"
+  "synced_at": "2026-12-27T07:24:36Z",
+  "synced_event": "046yawd0s",
+  "synced_hash": "6fd033f28d915864"
 }
