@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8118659681"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect self-named source files for external modules",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:58:28Z",
-  "synced_event": "046ymd0jw",
-  "synced_hash": "7b5ed9f01d90e5bc"
+  "synced_at": "2026-12-27T10:59:03Z",
+  "synced_event": "046yme0gm",
+  "synced_hash": "4c08a8eee4a4a06d"
 }
