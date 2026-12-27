@@ -10,11 +10,11 @@
       "8116049323"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect narrowing integer casts with typed scalar sources",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:38:07Z",
-  "synced_event": "046yf7dm6",
-  "synced_hash": "a18f108346a05d07"
+  "synced_at": "2026-12-27T08:53:02Z",
+  "synced_event": "046yf7ya6",
+  "synced_hash": "e3e456c14cb7fab2"
 }
