@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prove additional trait obligations for iterator argument conversions",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T18:36:34Z",
+  "synced_event": "046z8tbdx",
+  "synced_hash": "f7098f56bcdbf8cc"
+}
