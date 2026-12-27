@@ -10,11 +10,11 @@
       "8116051616"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect direct primitive integer division",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:38:15Z",
-  "synced_event": "046yf7kgv",
-  "synced_hash": "80fdfd39716ee82f"
+  "synced_at": "2026-12-27T08:53:09Z",
+  "synced_event": "046yf858o",
+  "synced_hash": "b52b204873e5cf9f"
 }
