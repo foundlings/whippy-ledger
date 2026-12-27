@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T22:11:53Z", "commits": ["422c1b49560721b54c9a2428d46bdd03454c3cc1"], "evidence_ref": "046zjci5m", "results": [{"actual": "Isolated removals checked by Clippy. Whippy missed 23:22, 24:22, 26:22 and 27:22, no extras.", "check": 1, "outcome": "fail"}], "revision": "046zjarat", "type": "observation"}
