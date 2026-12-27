@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Bound unsigned reductions before narrowing casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T16:20:58Z",
+  "synced_event": "046z25vix",
+  "synced_hash": "a79f7655b4acda83"
+}
