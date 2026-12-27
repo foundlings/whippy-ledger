@@ -10,11 +10,11 @@
       "8129976929"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect sign loss in local declarative macro casts",
     "type": ""
   },
-  "synced_at": "2026-12-27T20:40:42Z",
-  "synced_event": "046zfca6y",
-  "synced_hash": "eb931bbfbc8d7336"
+  "synced_at": "2026-12-27T20:50:15Z",
+  "synced_event": "046zfchg2",
+  "synced_hash": "7f039d5860ff90c6"
 }
