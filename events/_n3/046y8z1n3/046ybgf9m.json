@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T07:36:15Z", "commits": ["81f5a4d3305571841355147e6ba88e64f78ad4e4"], "evidence_ref": "046ybgf2y", "results": [{"actual": "Replayed live widening control against the parent release. Zero matched, 13 missed, zero extras.", "check": 1, "outcome": "fail"}], "revision": "046y8z1z7", "type": "observation"}
