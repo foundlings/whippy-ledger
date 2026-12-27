@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8133202714"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect discarded Result errors in map_err wildcard closures",
     "type": ""
   },
-  "synced_at": "2026-12-27T23:28:53Z",
-  "synced_event": "046zo4fi5",
-  "synced_hash": "fa4641a9d4467e0a"
+  "synced_at": "2026-12-27T23:29:12Z",
+  "synced_event": "046zo4zbt",
+  "synced_hash": "1dc8742ee632ecd5"
 }
