@@ -10,11 +10,11 @@
       "8124871694"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Bound unsigned reductions before narrowing casts",
     "type": ""
   },
-  "synced_at": "2026-12-27T16:21:19Z",
-  "synced_event": "046z2mwbw",
-  "synced_hash": "f07496de2d714b9a"
+  "synced_at": "2026-12-27T16:30:26Z",
+  "synced_event": "046z2n3ge",
+  "synced_hash": "2fb6088b56b56989"
 }
