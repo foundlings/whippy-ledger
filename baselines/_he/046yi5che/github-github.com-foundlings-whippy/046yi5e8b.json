@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Identify unnecessary borrows on direct call arguments",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T09:52:44Z",
+  "synced_event": "046yi5cqu",
+  "synced_hash": "c9ad703316bd1490"
+}

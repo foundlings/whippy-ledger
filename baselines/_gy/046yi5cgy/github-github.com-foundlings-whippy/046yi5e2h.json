@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect elidable lifetimes in written function signatures",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T09:52:44Z",
+  "synced_event": "046yi5cp6",
+  "synced_hash": "62e03443d5268b4c"
+}
