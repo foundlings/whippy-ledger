@@ -1,16 +1,19 @@
 {
+  "cmap": {},
   "linked": [],
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Resolve the actual record, require complete field evidence and exclude updates, generated fields and inaccessible definitions. Compare with rustc.",
-    "comments": [],
+    "comments": [
+      "8111941825"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect missing fields in direct record expressions (E0063)",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:21:40Z",
-  "synced_event": "046y1xu0s",
-  "synced_hash": "6ba856484141f909"
+  "synced_at": "2026-12-27T04:32:22Z",
+  "synced_event": "046y2g4kx",
+  "synced_hash": "4322ef6f09b44605"
 }
