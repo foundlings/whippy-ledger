@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8115876116"
+    ],
     "labels": [],
     "open": true,
     "title": "Respect opt-in pedantic truncation diagnostics",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:27:47Z",
-  "synced_event": "046ydzp47",
-  "synced_hash": "aae9687bb65fadb0"
+  "synced_at": "2026-12-27T08:28:08Z",
+  "synced_event": "046ye092z",
+  "synced_hash": "29e69f932c05f820"
 }
