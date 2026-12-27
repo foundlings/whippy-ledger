@@ -10,11 +10,11 @@
       "8121398631"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check into_iter arguments passed to generic IntoIterator parameters",
     "type": ""
   },
-  "synced_at": "2026-12-27T13:26:03Z",
-  "synced_event": "046yv5tbw",
-  "synced_hash": "a8837638abf48aad"
+  "synced_at": "2026-12-27T13:58:21Z",
+  "synced_event": "046yv6d1n",
+  "synced_hash": "3ce1308a9dfd8022"
 }
