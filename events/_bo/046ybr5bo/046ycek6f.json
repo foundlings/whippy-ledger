@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T07:55:35Z", "commits": ["1615b7bd0964afd6aaacf24c8d626cc04ae70749", "89cc59fa7ceebee243e074633b818313f6f9baed"], "evidence_ref": "046ycek45", "results": [{"actual": "Previous release missed all fourteen direct live sites, including the runtime closure.", "check": 1, "outcome": "fail"}], "revision": "046ybr5fg", "type": "observation"}
