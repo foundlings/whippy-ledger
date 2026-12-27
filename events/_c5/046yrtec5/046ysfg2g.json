@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T13:02:21Z", "branch": "main", "commits": ["ed51969f117ec09a36c498b001ee3bb36919eb7b", "85aefc78a561406305e6089e45cd3027fbf5b431", "9367cbeb5393695a8de029a56eab7551becc412b"], "evidence": ["nowmmvnu", "kmnowxsr", "krntqvzp"], "reason": "Public main 9367cbeb5393 contains red, green and paired measurements.", "type": "completed"}
