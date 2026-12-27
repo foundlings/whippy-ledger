@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T22:48:54Z", "commits": ["842cbf1dc1135b5cd5384ba414b8ceca0fb1b84f"], "evidence_ref": "046zm5zat", "results": [{"actual": "Missed both mixed orders and named and opaque channel parameters at 19:41, 20:44, 23:41 and 25:18. No extras.", "check": 1, "outcome": "fail"}], "revision": "046zm4pcv", "type": "observation"}
