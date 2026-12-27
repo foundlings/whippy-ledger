@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T17:11:59Z", "commits": ["370ee59f3b88788b47654a679af1172e844583ef"], "evidence_ref": "046z4oefd", "results": [{"actual": "All three new denied sites were missing at lines 54, 57 and 62. No extras.", "check": 1, "outcome": "fail"}], "revision": "046z4n8df", "type": "observation"}
