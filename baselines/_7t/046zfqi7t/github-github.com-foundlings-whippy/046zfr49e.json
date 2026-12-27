@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8130308924"
+    ],
     "labels": [],
     "open": true,
     "title": "Check lossless widening in invoked macro templates",
     "type": ""
   },
-  "synced_at": "2026-12-27T20:57:50Z",
-  "synced_event": "046zfqi8y",
-  "synced_hash": "d08bfaddb5a7acea"
+  "synced_at": "2026-12-27T20:58:10Z",
+  "synced_event": "046zfr26u",
+  "synced_hash": "dd8ea645b956da3a"
 }
