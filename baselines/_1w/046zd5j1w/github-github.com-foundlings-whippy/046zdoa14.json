@@ -10,11 +10,11 @@
       "8129304841"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove fallback for discarded generic record and tuple constructors",
     "type": ""
   },
-  "synced_at": "2026-12-27T20:05:44Z",
-  "synced_event": "046zdo2b8",
-  "synced_hash": "85c9291342423fc3"
+  "synced_at": "2026-12-27T20:15:43Z",
+  "synced_event": "046zdo9aq",
+  "synced_hash": "4982b1fe60a9bec2"
 }
