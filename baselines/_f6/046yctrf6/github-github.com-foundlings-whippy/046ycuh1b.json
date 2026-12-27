@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8115457679"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect potentially panicking standard sequence indexing and slicing",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:03:54Z",
-  "synced_event": "046yctrrh",
-  "synced_hash": "7baab4641879bdf0"
+  "synced_at": "2026-12-27T08:04:19Z",
+  "synced_event": "046ycuga1",
+  "synced_hash": "d1f2e926dc8f2e72"
 }
