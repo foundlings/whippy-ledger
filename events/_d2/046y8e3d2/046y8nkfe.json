@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T06:38:35Z", "commits": ["db57464c335b34fe703c908d6b49b81ab788dcb1"], "evidence_ref": "046y8nk9p", "results": [{"actual": "Original parser tests failed on the missing nagz_inventory module.", "check": 2, "outcome": "fail"}], "revision": "046y8e3qm", "type": "observation"}
