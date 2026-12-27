@@ -10,11 +10,11 @@
       "8117384270"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect elidable lifetimes in written function signatures",
     "type": ""
   },
-  "synced_at": "2026-12-27T09:53:10Z",
-  "synced_event": "046yjdm92",
-  "synced_hash": "397df756a4b57557"
+  "synced_at": "2026-12-27T10:18:33Z",
+  "synced_event": "046yjej0n",
+  "synced_hash": "48c16aebe083d052"
 }
