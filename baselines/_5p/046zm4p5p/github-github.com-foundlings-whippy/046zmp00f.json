@@ -10,11 +10,11 @@
       "8132428130"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve concrete trait arguments for generic and impl Trait value parameters",
     "type": ""
   },
-  "synced_at": "2026-12-27T22:48:33Z",
-  "synced_event": "046zmosap",
-  "synced_hash": "f525d7219d0a2450"
+  "synced_at": "2026-12-27T22:59:27Z",
+  "synced_event": "046zmozf6",
+  "synced_hash": "aca815fea3e9b101"
 }
