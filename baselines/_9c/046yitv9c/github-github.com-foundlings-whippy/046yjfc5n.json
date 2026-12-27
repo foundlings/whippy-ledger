@@ -10,11 +10,11 @@
       "8117635105"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Reject exchanged and missing pinned primary locations",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:07:02Z",
-  "synced_event": "046yjedhg",
-  "synced_hash": "7e55f05e16c1d810"
+  "synced_at": "2026-12-27T10:18:59Z",
+  "synced_event": "046yjfb3j",
+  "synced_hash": "bee7379a152e3c02"
 }
