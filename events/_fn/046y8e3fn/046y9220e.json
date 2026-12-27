@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T06:47:02Z", "branch": "main", "commits": ["9f3b857d2fa357bcc896f9f91d42935115e9c9aa", "f4ebcd57b7b90e7fe6b9cb97e967ab2d39f3faaf"], "evidence": ["wzvwolwk", "mxmxstms"], "reason": "Direct integer method checks landed with live and pinned evidence.", "type": "completed"}
