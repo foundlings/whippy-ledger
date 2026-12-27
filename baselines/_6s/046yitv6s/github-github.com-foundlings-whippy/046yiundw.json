@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8117632419"
+    ],
     "labels": [],
     "open": true,
     "title": "Recover grouped and debug assertion integer divisions",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:06:28Z",
-  "synced_event": "046yitva4",
-  "synced_hash": "f717e0b778aa7fac"
+  "synced_at": "2026-12-27T10:06:53Z",
+  "synced_event": "046yiuk5g",
+  "synced_hash": "674dcb16a2800aa1"
 }
