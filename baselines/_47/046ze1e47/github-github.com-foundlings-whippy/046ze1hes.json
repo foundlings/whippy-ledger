@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Diagnose integer narrowing in invoked local macro templates",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T20:23:22Z",
+  "synced_event": "046ze1efv",
+  "synced_hash": "86a73131a1b704d7"
+}
