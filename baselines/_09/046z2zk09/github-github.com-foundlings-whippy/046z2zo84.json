@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check narrowing after standard integer min and clamp",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T16:37:43Z",
+  "synced_event": "046z2zk8r",
+  "synced_hash": "a2e571425311d6fc"
+}
