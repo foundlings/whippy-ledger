@@ -10,11 +10,11 @@
       "8131722037"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish copied union fields from mutable ManuallyDrop places",
     "type": ""
   },
-  "synced_at": "2026-12-27T22:11:18Z",
-  "synced_event": "046zjszc6",
-  "synced_hash": "a48206e8c9fef4bf"
+  "synced_at": "2026-12-27T22:21:04Z",
+  "synced_event": "046zjt69x",
+  "synced_hash": "ffca53d517334706"
 }
