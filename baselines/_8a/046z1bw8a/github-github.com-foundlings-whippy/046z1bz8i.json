@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Respect method MSRV when checking explicit receiver lifetimes",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T16:04:04Z",
+  "synced_event": "046z1bwet",
+  "synced_hash": "907f02e718b7a68b"
+}
