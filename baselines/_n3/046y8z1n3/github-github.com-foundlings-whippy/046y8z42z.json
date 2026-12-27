@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 28,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish widening From bounds from custom and opaque calls in arithmetic",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:45:19Z",
+  "synced_event": "046y8z1z7",
+  "synced_hash": "673e3ee62d4b73de"
+}

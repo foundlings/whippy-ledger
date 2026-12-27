@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 28,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve explicit Add, AddAssign and SubAssign arithmetic methods",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:45:19Z",
+  "synced_event": "046y8z1pf",
+  "synced_hash": "ae78eddfa985dccf"
+}

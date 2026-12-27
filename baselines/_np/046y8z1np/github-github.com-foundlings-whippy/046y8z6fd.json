@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 28,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish narrow and wide floating-point arithmetic from f32 and f64",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:45:21Z",
+  "synced_event": "046y8z26i",
+  "synced_hash": "8fe0722bf274ac66"
+}

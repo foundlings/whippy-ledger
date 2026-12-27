@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 28,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report the first unsafe operation in nested integer expressions and boxed negation",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:45:19Z",
+  "synced_event": "046y8z1pm",
+  "synced_hash": "c344ead48dfa718d"
+}
