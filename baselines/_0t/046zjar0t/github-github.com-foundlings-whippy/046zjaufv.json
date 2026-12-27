@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish copied union fields from mutable ManuallyDrop places",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T22:10:54Z",
+  "synced_event": "046zjarat",
+  "synced_hash": "41791e73f2bace10"
+}
