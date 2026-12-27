@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T23:48:45Z", "commits": ["279b2cde1607ce74a5df29a3a79e5fd49cc7f2af"], "evidence_ref": "046zp3kdt", "results": [{"actual": "All three reductions missing at 4:30, 8:27 and 9:27. Live Clippy additionally flags custom consumer outside scope.", "check": 1, "outcome": "fail"}], "revision": "046zp1zg3", "type": "observation"}
