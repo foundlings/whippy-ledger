@@ -9,11 +9,11 @@
       "8111941825"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect missing fields in direct record expressions (E0063)",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:32:22Z",
-  "synced_event": "046y2o0fz",
-  "synced_hash": "4322ef6f09b44605"
+  "synced_at": "2026-12-27T04:36:30Z",
+  "synced_event": "046y2o70c",
+  "synced_hash": "021f03ce5fb0bb34"
 }
