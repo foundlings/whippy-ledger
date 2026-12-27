@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T10:57:03Z", "branch": "main", "commits": ["3bb82911100a4bd1552a1436e8a9178eee0f9f7d", "186191552b5aed8f24d4b7c939db24aefc4f56ef", "7a4fac8abcbd3b7532708f1b60a01f8c7da1dff8"], "evidence": ["qkmylwzn", "tkwmlkuk", "wmquymqx"], "reason": "Reviewed public main 7a4fac8abcbd passed the full gate locally and from a fresh clone.", "type": "completed"}
