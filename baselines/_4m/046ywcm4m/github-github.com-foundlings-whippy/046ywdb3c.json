@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8122512111"
+    ],
     "labels": [],
     "open": true,
     "title": "Match disallowed standard macro re-exports by resolved identity",
     "type": ""
   },
-  "synced_at": "2026-12-27T14:22:23Z",
-  "synced_event": "046ywcm63",
-  "synced_hash": "07637c2d0984ece0"
+  "synced_at": "2026-12-27T14:22:48Z",
+  "synced_event": "046ywd9bc",
+  "synced_hash": "ce3da887393e8cf7"
 }
