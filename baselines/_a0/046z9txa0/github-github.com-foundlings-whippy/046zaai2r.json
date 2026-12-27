@@ -10,11 +10,11 @@
       "8127993225"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve the pinned external macro_rules dependency in UI comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-27T18:57:43Z",
-  "synced_event": "046zaaaix",
-  "synced_hash": "540864e43f8aaf7a"
+  "synced_at": "2026-12-27T19:07:00Z",
+  "synced_event": "046zaah55",
+  "synced_hash": "df25082b077cc724"
 }
