@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T06:30:02Z", "branch": "main", "commits": ["6bd2c1f88264a98eeb73d66c3207dc509425e678"], "evidence": ["zrtxyssv"], "reason": "Both agent entry points and the contributor guide specify the reviewed workflow.", "type": "completed"}
