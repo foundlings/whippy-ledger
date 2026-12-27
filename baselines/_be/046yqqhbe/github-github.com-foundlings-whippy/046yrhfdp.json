@@ -10,11 +10,11 @@
       "8120299313"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect identity conversion function items passed to map operations",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:27:42Z",
-  "synced_event": "046yrgum2",
-  "synced_hash": "e2a843e6dda2ea62"
+  "synced_at": "2026-12-27T12:43:07Z",
+  "synced_event": "046yrhebq",
+  "synced_hash": "c24037cee419be99"
 }
