@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T20:24:05Z", "commits": ["122716ad0cea955dcf2dbf0956dcc9a2c93c15d5"], "evidence_ref": "046ze2qdy", "results": [{"actual": "Six missed integer casts at 20:13 (warn and deny), 71:17 and 72:17 (twice each), no extras.", "check": 1, "outcome": "fail"}], "revision": "046ze1efv", "type": "observation"}
