@@ -1,5 +1,6 @@
+acceptance = "required"
 name = "whippy-ledger"
-schema_version = 9
+schema_version = 10
 
 [id_mode]
 epic = "letters"  # phases: A, B .. Z, AA ..; or "base35-time" / "counter"
