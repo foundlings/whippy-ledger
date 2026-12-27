@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Reuse one loaded source snapshot across normal and test graphs",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T07:13:29Z",
+  "synced_event": "046yacc36",
+  "synced_hash": "fd08d6cf1f70eab4"
+}
