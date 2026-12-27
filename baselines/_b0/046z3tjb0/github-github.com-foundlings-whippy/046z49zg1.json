@@ -10,11 +10,11 @@
       "8125549749"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize needless borrows at typed let and match coercion sites",
     "type": ""
   },
-  "synced_at": "2026-12-27T16:55:01Z",
-  "synced_event": "046z49rin",
-  "synced_hash": "502bd20f957f1ee5"
+  "synced_at": "2026-12-27T17:04:11Z",
+  "synced_event": "046z49x0p",
+  "synced_hash": "de3e3e19c3a0e0ba"
 }
