@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T16:55:19Z", "commits": ["b37fd06a73ffebc8cc93a8a39d302cc76d8e4200"], "evidence_ref": "046z3uu1p", "results": [{"actual": "Live scanner missed three warnings and one deny at four pinned coercions, zero extra.", "check": 1, "outcome": "fail"}], "revision": "046z3tjbz", "type": "observation"}
