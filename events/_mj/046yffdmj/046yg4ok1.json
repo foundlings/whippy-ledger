@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T09:11:28Z", "commits": ["49bb3d827883a80362e6d4b1f65010477f57c068"], "evidence_ref": "046yg4oc5", "results": [{"actual": "Parent binary missed all 12 Clippy map fallback sites with no extras.", "check": 1, "outcome": "fail"}], "revision": "046yffe7v", "type": "observation"}
