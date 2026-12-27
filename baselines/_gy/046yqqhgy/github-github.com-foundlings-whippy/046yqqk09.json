@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize forwarding closures that only call a receiver method",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T12:27:25Z",
+  "synced_event": "046yqqho6",
+  "synced_hash": "0a8371e9f78ca874"
+}
