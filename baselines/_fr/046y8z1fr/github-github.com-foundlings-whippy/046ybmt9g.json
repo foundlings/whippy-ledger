@@ -10,11 +10,11 @@
       "8114826095"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish wrapping division and remainder from exempt wrapper operations",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:26:52Z",
-  "synced_event": "046ybm7dd",
-  "synced_hash": "36f7f67788d18141"
+  "synced_at": "2026-12-27T07:39:25Z",
+  "synced_event": "046ybms0n",
+  "synced_hash": "ac352f950da361e0"
 }
