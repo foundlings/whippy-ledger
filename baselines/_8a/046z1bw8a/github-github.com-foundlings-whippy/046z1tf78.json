@@ -10,11 +10,11 @@
       "8124527267"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Respect method MSRV when checking explicit receiver lifetimes",
     "type": ""
   },
-  "synced_at": "2026-12-27T16:04:21Z",
-  "synced_event": "046z1t6k7",
-  "synced_hash": "0d8ab39c0d3cb207"
+  "synced_at": "2026-12-27T16:13:42Z",
+  "synced_event": "046z1td3i",
+  "synced_hash": "801442065dfc0a16"
 }
