@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T14:58:17Z", "commits": ["c09f72195a8f17e4193a891a98979f5b48a6996a"], "evidence_ref": "046yy477h", "results": [{"actual": "scripts/check-methods.py verified the live CLI definitions then failed with missing target/release/option-unwrap.", "check": 1, "outcome": "fail"}], "revision": "046y8d0ep", "type": "observation"}
