@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8131013206"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify zero-argument mutable callback reborrows at free function consumers",
     "type": ""
   },
-  "synced_at": "2026-12-27T21:33:57Z",
-  "synced_event": "046zhhe70",
-  "synced_hash": "28f4df50cfeefdfa"
+  "synced_at": "2026-12-27T21:34:20Z",
+  "synced_event": "046zhi1ga",
+  "synced_hash": "080c47532155d128"
 }
