@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect potentially panicking standard sequence indexing and slicing",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T08:03:54Z",
+  "synced_event": "046yctrrh",
+  "synced_hash": "7baab4641879bdf0"
+}

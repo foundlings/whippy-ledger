@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Flag truncating direct float casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T08:03:54Z",
+  "synced_event": "046yctrtv",
+  "synced_hash": "959dda05dd9acfc4"
+}

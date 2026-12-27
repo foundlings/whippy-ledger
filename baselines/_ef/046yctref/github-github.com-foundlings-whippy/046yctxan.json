@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 29,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Flag redundant IntoIterator on existing iterators",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T08:03:57Z",
+  "synced_event": "046yctrok",
+  "synced_hash": "24f65d82f3da8193"
+}
