@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T19:38:01Z", "commits": ["9b66933c92fd4ec0c4967e147f5386c2d5dd80cd"], "evidence_ref": "046zbtr3n", "results": [{"actual": "Before excluding early returns, the candidate emitted constrained branch literals at 9:72 and 9:84.", "check": 1, "outcome": "fail"}], "revision": "046zbg76r", "type": "observation"}
