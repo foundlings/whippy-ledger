@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect sign loss in local declarative macro casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T20:40:21Z",
+  "synced_event": "046zevj2i",
+  "synced_hash": "cbafe5564eace412"
+}
