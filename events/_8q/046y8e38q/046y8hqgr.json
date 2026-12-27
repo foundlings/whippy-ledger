@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T06:35:45Z", "commits": ["c44a27da67d5738261009316818e2470e9e7fb82"], "evidence_ref": "046y8hqbj", "results": [{"actual": "The catalog tests failed to import clippy_catalog. No generator or freshness check exists yet.", "check": 2, "outcome": "fail"}], "revision": "046y8e3ks", "type": "observation"}
