@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8114174703"
+    ],
     "labels": [],
     "open": true,
     "title": "Align project direction and handoff with fast compiler-free linting",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:47:32Z",
-  "synced_event": "046y92u4j",
-  "synced_hash": "6d731a397938348c"
+  "synced_at": "2026-12-27T06:47:47Z",
+  "synced_event": "046y939ix",
+  "synced_hash": "026513302b051f01"
 }
