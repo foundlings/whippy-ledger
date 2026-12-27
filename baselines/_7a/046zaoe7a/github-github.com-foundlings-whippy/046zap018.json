@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8128329788"
+    ],
     "labels": [],
     "open": true,
     "title": "Check input lifetime elision for returned callable impl traits",
     "type": ""
   },
-  "synced_at": "2026-12-27T19:14:31Z",
-  "synced_event": "046zaoea0",
-  "synced_hash": "2267953b7fa305e2"
+  "synced_at": "2026-12-27T19:14:52Z",
+  "synced_event": "046zaoy8j",
+  "synced_hash": "2049950cd7be60d4"
 }
