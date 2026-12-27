@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T07:21:49Z", "commits": ["c899255e2719e10084a09f0a5ea645027e656350"], "evidence_ref": "046yarp8x", "results": [{"actual": "Replayed red test. First test-mode query returned After, expected Before, following a dependency edit.", "check": 1, "outcome": "fail"}], "revision": "046yacc36", "type": "observation"}
