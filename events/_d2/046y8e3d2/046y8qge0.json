@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T06:40:16Z", "commits": ["dd17ad85b2b83bba11cceac24e030bb36d069c3c"], "evidence_ref": "046y8qg2h", "results": [{"actual": "A first probe double counted warnings in the selector list and lint list. The disjointness control failed on warnings.", "check": 1, "outcome": "fail"}], "revision": "046y8e3qm", "type": "observation"}
