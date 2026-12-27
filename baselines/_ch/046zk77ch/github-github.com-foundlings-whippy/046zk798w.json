@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check reference blanket implementations for named by-value parameters",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T22:29:14Z",
+  "synced_event": "046zk77kh",
+  "synced_hash": "3fe3e8cabd929d02"
+}
