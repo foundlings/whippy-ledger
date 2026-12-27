@@ -10,11 +10,11 @@
       "8114280649"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Allow concurrent small builds within the host budget",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:54:17Z",
-  "synced_event": "046y9fmn3",
-  "synced_hash": "d1e53b5419774e28"
+  "synced_at": "2026-12-27T06:57:48Z",
+  "synced_event": "046y9kfcp",
+  "synced_hash": "2b048462c79d7f52"
 }
