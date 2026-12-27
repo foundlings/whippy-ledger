@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T15:48:26Z", "commits": ["62c3d3e33c7cea2e5f269c9b70cd5cf78d9f996a"], "evidence_ref": "046z0k6gp", "results": [{"actual": "Live controls missed both borrowed warnings and three denied sites, zero extras.", "check": 1, "outcome": "fail"}], "revision": "046z0infp", "type": "observation"}
