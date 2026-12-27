@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Allow concurrent small builds within the host budget",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:53:55Z",
+  "synced_event": "046y9dsbz",
+  "synced_hash": "b9a8539012c518b7"
+}
