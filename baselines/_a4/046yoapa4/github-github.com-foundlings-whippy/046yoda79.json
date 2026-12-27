@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8119411676"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve clone on Copy through qualified calls and value receivers",
     "type": ""
   },
-  "synced_at": "2026-12-27T11:37:57Z",
-  "synced_event": "046yoapk1",
-  "synced_hash": "84eb51363412898b"
+  "synced_at": "2026-12-27T11:39:27Z",
+  "synced_event": "046yod8nw",
+  "synced_hash": "0cd92bda3b1d8404"
 }
