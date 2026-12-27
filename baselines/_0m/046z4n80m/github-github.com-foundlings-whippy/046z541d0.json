@@ -10,11 +10,11 @@
       "8125884538"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Trace redundant shared references through inferred match arms",
     "type": ""
   },
-  "synced_at": "2026-12-27T17:11:39Z",
-  "synced_event": "046z53tgo",
-  "synced_hash": "3c29aab5506ed448"
+  "synced_at": "2026-12-27T17:21:08Z",
+  "synced_event": "046z5400f",
+  "synced_hash": "5c7104810a276a0c"
 }
