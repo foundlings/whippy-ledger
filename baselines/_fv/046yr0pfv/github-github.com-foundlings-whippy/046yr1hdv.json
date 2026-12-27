@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8120412661"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect identity conversion function items in Option map",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:33:22Z",
-  "synced_event": "046yr0ph4",
-  "synced_hash": "831008f68b22d374"
+  "synced_at": "2026-12-27T12:33:49Z",
+  "synced_event": "046yr1fga",
+  "synced_hash": "5b94e6b133a60bc4"
 }
