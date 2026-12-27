@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 26,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8114007369"
+    ],
     "labels": [],
     "open": true,
     "title": "Pin the published nagz release surface independently",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:33:42Z",
-  "synced_event": "046y8e3qm",
-  "synced_hash": "32f28a4cd6d4bd96"
+  "synced_at": "2026-12-27T06:37:39Z",
+  "synced_event": "046y8kvah",
+  "synced_hash": "e9970e4119907cda"
 }
