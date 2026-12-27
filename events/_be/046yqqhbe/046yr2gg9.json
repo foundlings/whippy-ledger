@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T12:34:21Z", "commits": ["ba13f54d335bcc61eeaa693b855bc5472fc59684"], "evidence_ref": "046yr2gcf", "results": [{"actual": "Parent release missed all nine final Result, Iterator and ControlFlow mapping reports. Zero extras.", "check": 1, "outcome": "fail"}], "revision": "046yqqhkw", "type": "observation"}
