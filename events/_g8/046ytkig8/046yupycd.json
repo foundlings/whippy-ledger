@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T13:48:43Z", "commits": ["491c1e22dc7a6489cb4f1cd001379454e31ccc55"], "evidence_ref": "046yupy6q", "results": [{"actual": "Parent binary missed all nine in-scope borrow receivers in the final fixture, zero extras.", "check": 1, "outcome": "fail"}], "revision": "046ytkiom", "type": "observation"}
