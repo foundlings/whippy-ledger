@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T11:17:49Z", "commits": ["ae703e9b0f349fbca954f6887c611ba7d41bda16"], "evidence_ref": "046ynb9fv", "results": [{"actual": "Parent scanner missed five library and binary warnings for self_named_module_files. Opposite layout matched both positive controls.", "check": 1, "outcome": "fail"}], "revision": "046ymd0jw", "type": "observation"}
