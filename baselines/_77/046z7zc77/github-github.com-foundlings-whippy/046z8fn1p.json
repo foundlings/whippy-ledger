@@ -10,11 +10,11 @@
       "8127251155"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove iterator arguments through receiver adjustments",
     "type": ""
   },
-  "synced_at": "2026-12-27T18:20:03Z",
-  "synced_event": "046z8fe5f",
-  "synced_hash": "a58911d248c9ef32"
+  "synced_at": "2026-12-27T18:29:09Z",
+  "synced_event": "046z8fm4o",
+  "synced_hash": "bf8fbed1edf46bbe"
 }
