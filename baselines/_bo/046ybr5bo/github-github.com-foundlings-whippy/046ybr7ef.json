@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect lossless widening casts on fixed-width integers",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T07:41:57Z",
+  "synced_event": "046ybr5fg",
+  "synced_hash": "47655b60cd691689"
+}
