@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8116049323"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect narrowing integer casts with typed scalar sources",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:37:42Z",
-  "synced_event": "046yegpbn",
-  "synced_hash": "daaa48afd072d7c3"
+  "synced_at": "2026-12-27T08:38:07Z",
+  "synced_event": "046yehd85",
+  "synced_hash": "a18f108346a05d07"
 }
