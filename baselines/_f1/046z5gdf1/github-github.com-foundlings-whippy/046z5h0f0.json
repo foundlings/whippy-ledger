@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8126226311"
+    ],
     "labels": [],
     "open": true,
     "title": "Check redundant shared borrows in tuple elements",
     "type": ""
   },
-  "synced_at": "2026-12-27T17:28:21Z",
-  "synced_event": "046z5gdfc",
-  "synced_hash": "66eac03c7de47103"
+  "synced_at": "2026-12-27T17:28:42Z",
+  "synced_event": "046z5gyfm",
+  "synced_hash": "00e581d8965327f7"
 }
