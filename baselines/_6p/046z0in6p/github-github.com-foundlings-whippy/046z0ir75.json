@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check borrowed local forwarding for immediate standard consumers",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T15:47:36Z",
+  "synced_event": "046z0infp",
+  "synced_hash": "7fb1604dbd878f7e"
+}
