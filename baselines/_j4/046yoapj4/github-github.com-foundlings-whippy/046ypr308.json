@@ -10,11 +10,11 @@
       "8119416482"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect redundant closures forwarding arguments to functions",
     "type": ""
   },
-  "synced_at": "2026-12-27T11:39:44Z",
-  "synced_event": "046ypqgfh",
-  "synced_hash": "fa9c79c50f0be839"
+  "synced_at": "2026-12-27T12:07:20Z",
+  "synced_event": "046ypr1es",
+  "synced_hash": "dbaab0a726ff789f"
 }
