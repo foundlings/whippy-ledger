@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8117635105"
+    ],
     "labels": [],
     "open": true,
     "title": "Reject exchanged and missing pinned primary locations",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:06:28Z",
-  "synced_event": "046yitvcy",
-  "synced_hash": "ac21553ae9717934"
+  "synced_at": "2026-12-27T10:07:02Z",
+  "synced_event": "046yiuu86",
+  "synced_hash": "7e55f05e16c1d810"
 }
