@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T08:28:57Z", "commits": ["d391b1cd1a6918a45df1c1f927997a6315dea395"], "evidence_ref": "046ye1sfa", "results": [{"actual": "Previous release missed all 14 index and slice primary sites.", "check": 1, "outcome": "fail"}], "revision": "046yctrrh", "type": "observation"}
