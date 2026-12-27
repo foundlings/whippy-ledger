@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8116046910"
+    ],
     "labels": [],
     "open": true,
     "title": "Check custom indexing when an inherent get returns Option",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:37:42Z",
-  "synced_event": "046yegpa4",
-  "synced_hash": "e71f9506d4d078d1"
+  "synced_at": "2026-12-27T08:37:59Z",
+  "synced_event": "046yeh5kv",
+  "synced_hash": "6fcb1466239ef2f3"
 }
