@@ -9,11 +9,11 @@
       "8111824845"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check unchanged packages that hold a grown type or call a newly refused path",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:26:48Z",
-  "synced_event": "046y29y9o",
-  "synced_hash": "f98c31b8c15cea6f"
+  "synced_at": "2026-12-27T04:28:52Z",
+  "synced_event": "046y2a431",
+  "synced_hash": "2367c2c00138f567"
 }
