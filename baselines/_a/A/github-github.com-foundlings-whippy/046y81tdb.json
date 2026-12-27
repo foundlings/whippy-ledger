@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Measure each upstream independently across its full catalog for general Rust projects without compiling inspected packages. Require pinned inventories, live controls, full applicable suites, independent projects and zero unexplained discrepancies across levels, diagnostics, fixes, macros and configuration. Preserve bounded cache reuse and verify published evidence.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Demonstrate full lint parity with Clippy and nagz",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:26:28Z",
+  "synced_event": "046y81q8u",
+  "synced_hash": "6c26333fe463499c"
+}
