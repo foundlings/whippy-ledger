@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T13:48:56Z", "commits": ["c2bb12d8e6b1c90ca61ec3c4420f486797812c36"], "evidence_ref": "046yuqbem", "results": [{"actual": "Initial merged rule incorrectly flagged all four ambiguous inputs added at lines 85 through 88.", "check": 1, "outcome": "fail"}], "revision": "046ytkiug", "type": "observation"}
