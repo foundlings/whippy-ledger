@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8115459961"
+    ],
     "labels": [],
     "open": true,
     "title": "Flag truncating direct float casts",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:03:54Z",
-  "synced_event": "046yctrtv",
-  "synced_hash": "959dda05dd9acfc4"
+  "synced_at": "2026-12-27T08:04:28Z",
+  "synced_event": "046ycuoc0",
+  "synced_hash": "b491176e559b87d9"
 }
