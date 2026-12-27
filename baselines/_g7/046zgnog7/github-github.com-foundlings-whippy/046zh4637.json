@@ -10,11 +10,11 @@
       "8130674125"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve borrowed generic callbacks in immediate forwarding closures",
     "type": ""
   },
-  "synced_at": "2026-12-27T21:16:59Z",
-  "synced_event": "046zh3ym8",
-  "synced_hash": "ce2d8544d9e4119a"
+  "synced_at": "2026-12-27T21:26:14Z",
+  "synced_event": "046zh450b",
+  "synced_hash": "1a3a3ad462969785"
 }
