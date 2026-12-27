@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Diagnose constant out-of-bounds array indexing and slicing",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T10:23:35Z",
+  "synced_event": "046yjo7sd",
+  "synced_hash": "126d7f973fabd9b0"
+}

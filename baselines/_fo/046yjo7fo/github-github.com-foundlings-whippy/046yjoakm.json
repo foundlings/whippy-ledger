@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Warn on direct casts that can lose the sign",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T10:23:35Z",
+  "synced_event": "046yjo7oy",
+  "synced_hash": "b8f03a34caef2d1d"
+}
