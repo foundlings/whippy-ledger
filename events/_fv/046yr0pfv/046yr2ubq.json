@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-27T12:34:34Z", "commits": ["b49965071794569c662cf990166111dd4e738a8f"], "evidence_ref": "046yr2u0a", "results": [{"actual": "Combined release matched nine controls and missed both Option identities at 84:27 and 85:27.", "check": 1, "outcome": "fail"}], "revision": "046yr0ph4", "type": "observation"}
