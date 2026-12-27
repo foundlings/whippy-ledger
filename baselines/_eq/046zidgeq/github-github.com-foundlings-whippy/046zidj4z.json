@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Count known payloads inside generic tuple variants",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T21:52:04Z",
+  "synced_event": "046zidgi0",
+  "synced_hash": "a50bcb8c68c2f3c0"
+}
