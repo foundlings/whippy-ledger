@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve borrowed binary callbacks in Iterator::reduce",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T23:47:52Z",
+  "synced_event": "046zp1zg3",
+  "synced_hash": "4035dbb8dcbe5030"
+}
