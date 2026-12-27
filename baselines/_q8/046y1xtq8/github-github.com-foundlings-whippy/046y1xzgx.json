@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Check tool and environment inputs, unsupported globs, implicit targets and invalidation on dependency edits. Preserve fresh-scan equivalence.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Audit incremental cache validity",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T04:21:44Z",
+  "synced_event": "046y1xvh4",
+  "synced_hash": "55ab215b136102be"
+}
