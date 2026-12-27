@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 29,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Diagnose identity conversions through From and Into on direct expressions",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:45:54Z",
+  "synced_event": "046y901g2",
+  "synced_hash": "c6c8d62ee1f06af6"
+}
