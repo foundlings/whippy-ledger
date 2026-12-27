@@ -10,11 +10,11 @@
       "8114386812"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Attribute worker source costs to module lookup and parsing",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:00:53Z",
-  "synced_event": "046ya70n6",
-  "synced_hash": "294c3a0f42cff72a"
+  "synced_at": "2026-12-27T07:10:36Z",
+  "synced_event": "046ya7d9h",
+  "synced_hash": "dacccba8ad035a90"
 }
