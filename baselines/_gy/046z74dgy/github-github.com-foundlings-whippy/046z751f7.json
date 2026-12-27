@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8126899109"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize borrowed parameters in standard debug macro calls",
     "type": ""
   },
-  "synced_at": "2026-12-27T18:02:11Z",
-  "synced_event": "046z74dn2",
-  "synced_hash": "b0fdc3b0001a26f9"
+  "synced_at": "2026-12-27T18:02:33Z",
+  "synced_event": "046z74zhr",
+  "synced_hash": "e70f2543b328844d"
 }
