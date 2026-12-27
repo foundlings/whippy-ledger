@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Track every lint beyond the original workspace registry. Expand pinned UI coverage, positive and negative controls, target models, macros and configuration until all applicable diagnostics match.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Implement remaining Clippy catalog and complete partial semantics",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:27:08Z",
+  "synced_event": "046y82wuj",
+  "synced_hash": "17961f9681fc633d"
+}

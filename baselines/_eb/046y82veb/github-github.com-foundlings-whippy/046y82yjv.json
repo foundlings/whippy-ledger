@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Recover all 99 baseline misses in the pinned UI fixture, guard negative cases, test configuration and exercise macro-generated cases against independent controls.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Match arithmetic side effects across operators, calls and types",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:27:08Z",
+  "synced_event": "046y82w9h",
+  "synced_hash": "8ea004b38433e9be"
+}

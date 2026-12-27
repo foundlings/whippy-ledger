@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Enumerate releases, lint groups, defaults, flags, configuration and fixes separately. Track conflicts by upstream. Use only nagz documentation and black-box behavior on original controls.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Pin complete Clippy and nagz inventories and differential evidence",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:27:08Z",
+  "synced_event": "046y82w4m",
+  "synced_hash": "cfbddd2cfa19d69d"
+}

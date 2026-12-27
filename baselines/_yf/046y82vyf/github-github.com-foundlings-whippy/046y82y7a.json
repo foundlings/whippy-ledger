@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Cover published rules, CLI modes, exit codes, lint levels and cache behavior. Record differences with Clippy and provide compatible modes without using nagz source or fixtures.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify independent nagz behavior on original workspaces",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:27:08Z",
+  "synced_event": "046y82wws",
+  "synced_hash": "aa90b7e3611815a6"
+}

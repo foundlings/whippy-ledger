@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Match spans, multiplicity, severity, suggestions and applicability. Test full and changed runs across independent Rust projects. Require edit invalidation, bounded storage, and cold and warm measurements.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify diagnostic fidelity, fixes and independent workspace replays",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:27:10Z",
+  "synced_event": "046y82x30",
+  "synced_hash": "5088389a9f315419"
+}

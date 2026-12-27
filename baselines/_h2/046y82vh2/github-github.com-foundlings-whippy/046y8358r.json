@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 28,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Compare custom binary, assignment, shift and negation operators plus borrowed integers. Keep primitive shifts, wrapper operations and unrelated bitwise operations quiet.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve overloaded arithmetic operators and reference operands",
+    "type": ""
+  },
+  "synced_at": "2026-12-27T06:27:15Z",
+  "synced_event": "046y82wdx",
+  "synced_hash": "146654b5879b23ff"
+}
