@@ -10,11 +10,11 @@
       "8143435267"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check mixed lifetime inputs in Clippy forwarding closures",
     "type": ""
   },
-  "synced_at": "2026-12-28T07:53:12Z",
-  "synced_event": "0470eem92",
-  "synced_hash": "70268034e00a6f9c"
+  "synced_at": "2026-12-28T08:25:48Z",
+  "synced_event": "0470eetf7",
+  "synced_hash": "63f1094481ee17ee"
 }
