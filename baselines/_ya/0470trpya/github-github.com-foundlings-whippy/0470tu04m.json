@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151594957"
+    ],
     "labels": [],
     "open": true,
     "title": "Check numeric conversions and bit count idioms",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:36Z",
-  "synced_event": "0470trs0c",
-  "synced_hash": "2399caa5d50f53c0"
+  "synced_at": "2026-12-28T13:19:52Z",
+  "synced_event": "0470ttxgk",
+  "synced_hash": "6e10a7c138d0bb89"
 }
