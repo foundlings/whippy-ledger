@@ -10,11 +10,11 @@
       "8144518036"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Separate compiler and Clippy catalog counts from example occurrences",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:38:39Z",
-  "synced_event": "0470hpi7g",
-  "synced_hash": "cd0e52e13a48e865"
+  "synced_at": "2026-12-28T09:32:49Z",
+  "synced_event": "0470hpqau",
+  "synced_hash": "fff4fa4d2e7582b1"
 }
