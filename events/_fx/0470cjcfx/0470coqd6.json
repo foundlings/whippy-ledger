@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T07:50:05Z", "commits": ["21b94e932f5d96a4627c79896976c0f13b1bd0cc"], "evidence_ref": "0470coq0h", "results": [{"actual": "Live Clippy reports five forwarding sites. Clippy mode missed 27:11, 30:11, 39:24 and 48:11 without extras. It kept the direct item at 25:11.", "check": 1, "outcome": "fail"}], "revision": "0470cjchi", "type": "observation"}
