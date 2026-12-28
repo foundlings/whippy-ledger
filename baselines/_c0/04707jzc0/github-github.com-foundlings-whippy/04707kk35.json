@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8141048663"
+    ],
     "labels": [],
     "open": true,
     "title": "Bound semantic answer serialization and reject oversized cache files",
     "type": ""
   },
-  "synced_at": "2026-12-28T06:05:52Z",
-  "synced_event": "04707jzf2",
-  "synced_hash": "5d1d3c29bf4da3c7"
+  "synced_at": "2026-12-28T06:06:12Z",
+  "synced_event": "04707kiay",
+  "synced_hash": "278b0f2f3443e153"
 }
