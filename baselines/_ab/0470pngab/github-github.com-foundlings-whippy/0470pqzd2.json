@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149418988"
+    ],
     "labels": [],
     "open": true,
     "title": "Check public documentation contracts",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:24Z",
-  "synced_event": "0470pnik6",
-  "synced_hash": "bc9c319569485400"
+  "synced_at": "2026-12-28T11:56:26Z",
+  "synced_event": "0470pqx90",
+  "synced_hash": "732550a098d68af7"
 }
