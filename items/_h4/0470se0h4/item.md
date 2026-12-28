@@ -26,13 +26,13 @@ Read the upstream method dispatch and lint decision, link both and add a separat
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 All four Cow sites and the ordinary String control matched through the edit and reversal. A shared worker query preserved all 15 pinned implicit clones plus four Cow sites without cross-reporting when suppressed.
 
-Reviewed jj changes include `nsolvuwv`, `wuuqpzpp`.
+Reviewed jj changes include [`nsolvuwv`](https://github.com/foundlings/whippy/commit/0154d1593d27), [`wuuqpzpp`](https://github.com/foundlings/whippy/commit/43c1ed52232e).
