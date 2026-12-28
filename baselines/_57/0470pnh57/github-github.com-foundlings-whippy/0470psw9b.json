@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149445922"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect iterator step and loop mistakes",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:30Z",
-  "synced_event": "0470pnjny",
-  "synced_hash": "8c985383c5c94ea2"
+  "synced_at": "2026-12-28T11:57:33Z",
+  "synced_event": "0470psth4",
+  "synced_hash": "ddbf05a59063ad59"
 }
