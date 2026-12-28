@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151615596"
+    ],
     "labels": [],
     "open": true,
     "title": "Check manual iteration and updates",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:42Z",
-  "synced_event": "0470trsgz",
-  "synced_hash": "63d9ca535b5cfaf3"
+  "synced_at": "2026-12-28T13:20:36Z",
+  "synced_event": "0470tv6dw",
+  "synced_hash": "1db9107112c29d9a"
 }
