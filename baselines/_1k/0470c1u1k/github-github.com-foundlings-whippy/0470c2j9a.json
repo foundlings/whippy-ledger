@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 134,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8143087836"
+    ],
     "labels": [],
     "open": true,
     "title": "Match Clippy cast heuristics in its profile without changing native precision",
     "type": ""
   },
-  "synced_at": "2026-12-28T07:37:22Z",
-  "synced_event": "0470c1udg",
-  "synced_hash": "913c0a0340ec1294"
+  "synced_at": "2026-12-28T07:37:45Z",
+  "synced_event": "0470c2hav",
+  "synced_hash": "fc484cafd3629f89"
 }
