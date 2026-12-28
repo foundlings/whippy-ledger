@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8152108441"
+    ],
     "labels": [],
     "open": true,
     "title": "Preserve the repaired statement control alongside the never_loop diagnostic",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:38:52Z",
-  "synced_event": "0470urif0",
-  "synced_hash": "bc69ff222b1642c9"
+  "synced_at": "2026-12-28T13:39:20Z",
+  "synced_event": "0470usbnk",
+  "synced_hash": "baa5dd646390f200"
 }
