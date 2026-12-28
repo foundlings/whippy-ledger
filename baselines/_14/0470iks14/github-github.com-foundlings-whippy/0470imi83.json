@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 26,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8146338219"
+    ],
     "labels": [],
     "open": true,
     "title": "Account for the complete Clippy tests tree independently of the scored UI subset",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:50:55Z",
-  "synced_event": "0470iksbs",
-  "synced_hash": "635ff55c2e1559a8"
+  "synced_at": "2026-12-28T09:51:21Z",
+  "synced_event": "0470imgh9",
+  "synced_hash": "0ec57439bdfdfb61"
 }
