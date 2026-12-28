@@ -10,11 +10,11 @@
       "8147292418"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect bad and ineffective integer mask comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:29:51Z",
-  "synced_event": "0470y1z57",
-  "synced_hash": "25ec84a13baa3fa1"
+  "synced_at": "2026-12-28T14:46:23Z",
+  "synced_event": "0470y264g",
+  "synced_hash": "90fa9e4c249944d6"
 }
