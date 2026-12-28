@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T13:12:34Z", "commits": ["f0b4dfc50c81e378fcf0bab0466bd8ab57ca6916"], "evidence_ref": "0470tgjfo", "results": [{"actual": "At the red worker revision the driver comparison reproduced the extra crosspointer_transmute site at line 130 column 13.", "check": 1, "outcome": "fail"}], "revision": "0470pnkhv", "type": "observation"}
