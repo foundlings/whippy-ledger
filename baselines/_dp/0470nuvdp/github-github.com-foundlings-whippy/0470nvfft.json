@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8148481369"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish single remaining variants and suppress false Option and Result wildcard errors",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:17:54Z",
-  "synced_event": "0470nuvje",
-  "synced_hash": "752adf739aa046bb"
+  "synced_at": "2026-12-28T11:18:12Z",
+  "synced_event": "0470nvdh3",
+  "synced_hash": "605209e8f5e9d300"
 }
