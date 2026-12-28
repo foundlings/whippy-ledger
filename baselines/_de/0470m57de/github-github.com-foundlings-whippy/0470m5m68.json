@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize direct literal unwrap and expect calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:16Z",
+  "synced_event": "0470m59cy",
+  "synced_hash": "038caa9f9be42b9a"
+}

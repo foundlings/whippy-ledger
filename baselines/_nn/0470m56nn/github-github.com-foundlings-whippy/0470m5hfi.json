@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize approximate standard numeric constants and float spelling",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:12Z",
+  "synced_event": "0470m58so",
+  "synced_hash": "02b8c7dab70007af"
+}

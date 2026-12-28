@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check directly written nested reference and collection types",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:15Z",
+  "synced_event": "0470m5950",
+  "synced_hash": "e0d0977843aee46f"
+}

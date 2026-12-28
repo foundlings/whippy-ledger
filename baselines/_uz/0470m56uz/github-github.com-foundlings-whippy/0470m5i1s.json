@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check built-in output macro usage and empty formats",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:13Z",
+  "synced_event": "0470m58u9",
+  "synced_hash": "9c912dae37f4e0d7"
+}
