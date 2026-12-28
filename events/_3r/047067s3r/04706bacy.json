@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T05:40:20Z", "commits": ["3b4bab646eeb1d32aa8c0d4b0f698b26fd8a9fc1"], "evidence_ref": "04706ba3v", "results": [{"actual": "Zero hits instead of one on five replays covering local listed paths, unwraps, duplicate name, invocation and template casts.", "check": 1, "outcome": "fail"}], "revision": "047067s4g", "type": "observation"}
