@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 26,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8144518036"
+    ],
     "labels": [],
     "open": true,
     "title": "Separate compiler and Clippy catalog counts from example occurrences",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:37:22Z",
-  "synced_event": "0470ezo3o",
-  "synced_hash": "ccd7502e915b2d58"
+  "synced_at": "2026-12-28T08:38:39Z",
+  "synced_event": "0470f1v86",
+  "synced_hash": "cd0e52e13a48e865"
 }
