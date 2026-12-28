@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8152036094"
+    ],
     "labels": [],
     "open": true,
     "title": "Review the next 20 rule families in separate pull requests",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:36:04Z",
-  "synced_event": "0470umqdy",
-  "synced_hash": "6825d188d5479e29"
+  "synced_at": "2026-12-28T13:36:36Z",
+  "synced_event": "0470unkfn",
+  "synced_hash": "a3e03396124360c2"
 }
