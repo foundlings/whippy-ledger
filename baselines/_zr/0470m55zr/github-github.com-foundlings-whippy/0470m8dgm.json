@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147659132"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect redundant pattern components and match syntax",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:06Z",
-  "synced_event": "0470m57yv",
-  "synced_hash": "82f25ccf81b6e7ea"
+  "synced_at": "2026-12-28T10:44:55Z",
+  "synced_event": "0470m8aia",
+  "synced_hash": "c3920078605bfbaa"
 }
