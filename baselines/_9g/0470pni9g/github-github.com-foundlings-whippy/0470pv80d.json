@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149478642"
+    ],
     "labels": [],
     "open": true,
     "title": "Simplify pattern matching and destructuring",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:39Z",
-  "synced_event": "0470pnkif",
-  "synced_hash": "5e835e3e971e1efd"
+  "synced_at": "2026-12-28T11:58:56Z",
+  "synced_event": "0470pv5o6",
+  "synced_hash": "70f1a92c64010ac8"
 }
