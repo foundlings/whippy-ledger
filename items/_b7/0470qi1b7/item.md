@@ -25,13 +25,13 @@ Retain each contributor red and green change as an ancestor. Check all 159 names
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 All 52 contributor changes retained. The 159 new checks matched 1841 ordinary sites across 20 driver families. With the separate Cow rule, the combined selected profiles matched 4054 and 4063 of 4553 sites, no extras or prior losses. Ordinary replay matched 4076, missed 6360, failed on two sites and found no extras or level differences out of 10438. Source replays matched five and seventeen, the frozen project matched 106 of 205.
 
-Reviewed jj changes include `qvuvuuny`, `wywvkssl`, `rntvvnyw`, `vvpyzkww`, `qlwwxsmo`.
+Reviewed jj changes include [`qvuvuuny`](https://github.com/foundlings/whippy/commit/49ffdf10c62d), [`wywvkssl`](https://github.com/foundlings/whippy/commit/22e0288aca22), [`rntvvnyw`](https://github.com/foundlings/whippy/commit/9ca45d36b499), [`vvpyzkww`](https://github.com/foundlings/whippy/commit/3620e79de466), [`qlwwxsmo`](https://github.com/foundlings/whippy/commit/fe1cb84d2334).
