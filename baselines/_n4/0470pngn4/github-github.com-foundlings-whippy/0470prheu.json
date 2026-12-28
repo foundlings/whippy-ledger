@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149425802"
+    ],
     "labels": [],
     "open": true,
     "title": "Measure nested types and long functions",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:24Z",
-  "synced_event": "0470pniy8",
-  "synced_hash": "045019af4b267949"
+  "synced_at": "2026-12-28T11:56:44Z",
+  "synced_event": "0470prehh",
+  "synced_hash": "1d02b026a99f20a0"
 }
