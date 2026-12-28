@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151590692"
+    ],
     "labels": [],
     "open": true,
     "title": "Check numeric range and saturation idioms",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:36Z",
-  "synced_event": "0470trrvg",
-  "synced_hash": "741346b0bd1957bd"
+  "synced_at": "2026-12-28T13:19:43Z",
+  "synced_event": "0470ttoeo",
+  "synced_hash": "e50dd56f91b1221b"
 }
