@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147689998"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect redundant primitive boolean expressions and comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:15Z",
-  "synced_event": "0470m590j",
-  "synced_hash": "ca376b2fb275634e"
+  "synced_at": "2026-12-28T10:46:10Z",
+  "synced_event": "0470magiw",
+  "synced_hash": "7c432399f37a044f"
 }
