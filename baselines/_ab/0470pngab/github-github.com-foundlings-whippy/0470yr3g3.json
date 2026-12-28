@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470pngab` \u00b7 Reviewed revision `0470pnik6`\n\n## Scope\n\nWhippy has no checks for `missing_errors_doc`, `missing_panics_doc`, `missing_safety_doc`, `unnecessary_safety_doc`, `suspicious_doc_comments`, `tabs_in_doc_comments`. These gaps leave default or explicitly enabled diagnostics unobserved when replacing Clippy.\n\nAdd useful independent checks for `missing_errors_doc`, `missing_panics_doc`, `missing_safety_doc`, `unnecessary_safety_doc`, `suspicious_doc_comments`, `tabs_in_doc_comments` using the pinned Clippy implementations as guidance. Public Result functions, unsafe items, direct panic paths, headings, comments and indented code. Cover directly written Rust with default configuration. Exclude automatic fixes, general macro expansion, project compilation and exact parity. Report unproven behavior.\n\n## Acceptance criteria\n\nInspect and record the upstream decision for each name. For every check compare at least one positive and one negative original case against the pinned driver, with exact lint, primary start, multiplicity and level. Include suppression and escalation, and compare complete served reports with clean through an edit and reversal. Select a pinned UI reference for every name. Preserve all prior selected matches without additional selected extras. Run the local and fresh public clone gates. Every check has a real positive, a quiet negative and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.\n- [ ] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nThe `doc_sections` controls passed with original, edited and reversed scans, including suppression and escalation. All 6 checks have verified upstream decisions. The selected comparison found 63 primary sites with 2 misses. The ordinary replay matched 63 sites across these checks. No selected extras or earlier losses.\n\nReviewed jj changes include `yrktqzxx`, `uoklpnrk`.",
+    "comments": [
+      "8149418988"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check public documentation contracts",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T15:00:13Z",
+  "synced_event": "0470yqzb4",
+  "synced_hash": "531b762be7dcedf4"
+}
