@@ -26,13 +26,13 @@ Pin the observed primary sites and levels for both extraction forms, including z
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 The driver matched 8 initial and 9 edited starts. Native matched 5 and 7 by profile. Each preserved its reversal and all 12 earlier arithmetic locations.
 
-Reviewed jj changes include `rtxytsuq`, `tztwkpom`, `tmuystzk`.
+Reviewed jj changes include [`rtxytsuq`](https://github.com/foundlings/whippy/commit/3efa7cad5d6f), [`tztwkpom`](https://github.com/foundlings/whippy/commit/13b25ef9235b), [`tmuystzk`](https://github.com/foundlings/whippy/commit/bd2f4398c3f5).
