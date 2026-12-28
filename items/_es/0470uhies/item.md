@@ -24,4 +24,8 @@ Check all 78 existing delivery IDs and issue links against Qew. Require no omiss
 ## Progress
 
 - [x] Review the Qew scope and acceptance criteria before starting.
-- [ ] Check all 78 existing delivery IDs and issue links against Qew. Require no omissions, duplicate entries or false completion. Verify rendered GitHub bodies for the epic and each covered delivery, preserve each reviewed revision and distinguish the two integrated sets from the next unimplemented set. Reconcile statuses after gates and check the ledger and public links.
+- [x] Check all 78 existing delivery IDs and issue links against Qew. Require no omissions, duplicate entries or false completion. Verify rendered GitHub bodies for the epic and each covered delivery, preserve each reviewed revision and distinguish the two integrated sets from the next unimplemented set. Reconcile statuses after gates and check the ledger and public links.
+
+## Observations
+
+Verified 81 Qew items and GitHub issue bodies with unchanged reviewed terms. Epic C has one link for each of 78 distinct child issues, with 30 and 28 completed in the first two sets and 20 open for individual reviews. Both completed sets passed the recorded public checks. The current public main contains the review policy change.
