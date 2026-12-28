@@ -10,11 +10,11 @@
       "8147673616"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect needless control transfers and discarded results",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:44:30Z",
-  "synced_event": "0470y7s8p",
-  "synced_hash": "b2d9e61305b4579f"
+  "synced_at": "2026-12-28T14:49:44Z",
+  "synced_event": "0470y7zfi",
+  "synced_hash": "6aec71d8e9257328"
 }
