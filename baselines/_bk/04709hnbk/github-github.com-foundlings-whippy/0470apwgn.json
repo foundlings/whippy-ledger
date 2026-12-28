@@ -10,11 +10,11 @@
       "8141905319"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect sign loss through unchecked Option and Result extraction",
     "type": ""
   },
-  "synced_at": "2026-12-28T06:45:48Z",
-  "synced_event": "0470apmbd",
-  "synced_hash": "b50742ae40532e3e"
+  "synced_at": "2026-12-28T07:09:59Z",
+  "synced_event": "0470apu9e",
+  "synced_hash": "f956325539582513"
 }
