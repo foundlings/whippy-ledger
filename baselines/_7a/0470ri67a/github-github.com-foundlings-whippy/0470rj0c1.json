@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8150349356"
+    ],
     "labels": [],
     "open": true,
     "title": "Retain sign risk for wrapping powers with even exponents",
     "type": ""
   },
-  "synced_at": "2026-12-28T12:32:45Z",
-  "synced_event": "0470ri68d",
-  "synced_hash": "069bfbb9afefe25e"
+  "synced_at": "2026-12-28T12:33:12Z",
+  "synced_event": "0470riwk4",
+  "synced_hash": "fb38509d603c06cc"
 }
