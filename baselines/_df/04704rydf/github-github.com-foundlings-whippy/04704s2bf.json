@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize direct forwarding of independent shared borrows",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T05:08:42Z",
+  "synced_event": "04704ryme",
+  "synced_hash": "6d13a7aa34aa818f"
+}
