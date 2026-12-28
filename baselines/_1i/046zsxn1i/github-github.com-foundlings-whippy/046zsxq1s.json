@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize direct standard panic_any calls and aliases",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T01:07:00Z",
+  "synced_event": "046zsxn3f",
+  "synced_hash": "4006b5081658f0ae"
+}
