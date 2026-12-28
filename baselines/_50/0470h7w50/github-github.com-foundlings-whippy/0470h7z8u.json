@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 29,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect the first Clippy overlap between integer match arms",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T09:22:59Z",
+  "synced_event": "0470h7w9p",
+  "synced_hash": "eceb1eb902594d5c"
+}
