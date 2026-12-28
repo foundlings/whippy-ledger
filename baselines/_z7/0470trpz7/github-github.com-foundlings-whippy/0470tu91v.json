@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151599150"
+    ],
     "labels": [],
     "open": true,
     "title": "Check string pattern and comparison idioms",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:39Z",
-  "synced_event": "0470trs26",
-  "synced_hash": "7b3adcbda7ff0f1e"
+  "synced_at": "2026-12-28T13:20:01Z",
+  "synced_event": "0470tu692",
+  "synced_hash": "fdd1c6c1cb8ab7c4"
 }
