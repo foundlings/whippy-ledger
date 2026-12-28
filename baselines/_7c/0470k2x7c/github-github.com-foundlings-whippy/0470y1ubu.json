@@ -10,11 +10,11 @@
       "8147111022"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check unconditional while loops and redundant statement semicolons against both Rust drivers",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:22:24Z",
-  "synced_event": "0470y1jf0",
-  "synced_hash": "8a5e846930555162"
+  "synced_at": "2026-12-28T14:46:07Z",
+  "synced_event": "0470y1sba",
+  "synced_hash": "ba992602510867d8"
 }
