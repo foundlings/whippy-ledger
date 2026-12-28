@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Scope panic macro test exemptions to written test contexts",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T00:46:27Z",
+  "synced_event": "046zrxede",
+  "synced_hash": "de847df05a000219"
+}
