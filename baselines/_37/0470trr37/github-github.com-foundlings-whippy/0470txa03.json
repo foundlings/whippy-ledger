@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151647723"
+    ],
     "labels": [],
     "open": true,
     "title": "Check reachability and redundant bindings",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:48Z",
-  "synced_event": "0470trt2g",
-  "synced_hash": "127f5cd869ddb943"
+  "synced_at": "2026-12-28T13:21:48Z",
+  "synced_event": "0470tx7aa",
+  "synced_hash": "bed66c2b2b9159b2"
 }
