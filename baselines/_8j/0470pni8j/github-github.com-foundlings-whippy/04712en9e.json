@@ -10,11 +10,11 @@
       "8149475528"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect suspect pointer casts and arithmetic",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:01:55Z",
-  "synced_event": "04712ecao",
-  "synced_hash": "45054188ba6bcc6e"
+  "synced_at": "2026-12-28T16:15:15Z",
+  "synced_event": "04712ekee",
+  "synced_hash": "4bcad06cb0c1ed61"
 }
