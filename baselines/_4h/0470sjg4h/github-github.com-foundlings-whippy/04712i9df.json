@@ -10,11 +10,11 @@
       "8150889025"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep explicit dereferences required by trait method arguments",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:03:23Z",
-  "synced_event": "04712hxd0",
-  "synced_hash": "cf9ddcdbaefd6a08"
+  "synced_at": "2026-12-28T16:17:21Z",
+  "synced_event": "04712i6e2",
+  "synced_hash": "bbde27bedf6b41dc"
 }
