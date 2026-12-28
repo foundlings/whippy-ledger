@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149449177"
+    ],
     "labels": [],
     "open": true,
     "title": "Simplify iterator transformations",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:30Z",
-  "synced_event": "0470pnjs9",
-  "synced_hash": "bed4a94d5acb9bab"
+  "synced_at": "2026-12-28T11:57:41Z",
+  "synced_event": "0470pt2ke",
+  "synced_hash": "82d21961cf8aa7f2"
 }
