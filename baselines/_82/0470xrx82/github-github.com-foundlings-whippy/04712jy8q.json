@@ -10,11 +10,11 @@
       "8153861350"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep the edit gate offline and run compiler checks only on demand",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:41:25Z",
-  "synced_event": "04712jpb3",
-  "synced_hash": "1f3c2ebae99e421c"
+  "synced_at": "2026-12-28T16:18:21Z",
+  "synced_event": "04712jw7h",
+  "synced_hash": "7deaf57b302a3a82"
 }
