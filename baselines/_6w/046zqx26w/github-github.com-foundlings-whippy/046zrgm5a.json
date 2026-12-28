@@ -10,11 +10,11 @@
       "8134292626"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Identify independent numeric fallback in standard vec lists",
     "type": ""
   },
-  "synced_at": "2026-12-28T00:26:11Z",
-  "synced_event": "046zrgcgg",
-  "synced_hash": "848e8e5ce5d2e480"
+  "synced_at": "2026-12-28T00:37:13Z",
+  "synced_event": "046zrgjdo",
+  "synced_hash": "10e115796b67b353"
 }
