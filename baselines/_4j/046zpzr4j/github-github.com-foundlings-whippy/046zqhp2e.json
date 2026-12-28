@@ -10,11 +10,11 @@
       "8133906568"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect sign loss after extracting signed Option and Result bindings",
     "type": ""
   },
-  "synced_at": "2026-12-28T00:07:20Z",
-  "synced_event": "046zqhgco",
-  "synced_hash": "5f4eb8a630ccf7b0"
+  "synced_at": "2026-12-28T00:17:26Z",
+  "synced_event": "046zqhncg",
+  "synced_hash": "40db328ed9903d94"
 }
