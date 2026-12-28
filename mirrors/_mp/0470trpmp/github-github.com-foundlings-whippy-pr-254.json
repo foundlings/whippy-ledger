@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-222-memory-init",
+  "items": [
+    "0470trpmp"
+  ],
+  "kind": "pr",
+  "number": 254,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
