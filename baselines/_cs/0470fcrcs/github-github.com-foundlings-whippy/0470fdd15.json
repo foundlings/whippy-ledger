@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 134,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8144678096"
+    ],
     "labels": [],
     "open": true,
     "title": "Accept ordered command-line lint levels and warnings for workspace scans",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:45:00Z",
-  "synced_event": "0470fcrjz",
-  "synced_hash": "c60df2b51da79669"
+  "synced_at": "2026-12-28T08:45:20Z",
+  "synced_event": "0470fdba4",
+  "synced_hash": "d4197be725b33afb"
 }
