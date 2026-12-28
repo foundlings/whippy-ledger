@@ -26,13 +26,13 @@ Show the old counts reject the expanded capture. Check the exact question kinds,
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 Twenty query transitions compared to clean reports. The ordinary and test requests held 17 and 5 questions. The idle repeat reused all 22 with zero source lookups. All 23 database requests passed, with 19 cold executions, 0 on a full disk hit and 9 on either partial hit.
 
-Reviewed jj changes include `lvmrnypm`, `pymlytpz`.
+Reviewed jj changes include [`lvmrnypm`](https://github.com/foundlings/whippy/commit/3bbfd2c0258f), [`pymlytpz`](https://github.com/foundlings/whippy/commit/74088ffe7dd0).
