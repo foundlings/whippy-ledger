@@ -10,11 +10,11 @@
       "8135926901"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve disallowed derive names without executing procedural macros",
     "type": ""
   },
-  "synced_at": "2026-12-28T01:47:41Z",
-  "synced_event": "046zvjhgt",
-  "synced_hash": "09e040a5d98f92fe"
+  "synced_at": "2026-12-28T02:00:42Z",
+  "synced_event": "046zvjp3o",
+  "synced_hash": "6332cfd8e641fcd4"
 }
