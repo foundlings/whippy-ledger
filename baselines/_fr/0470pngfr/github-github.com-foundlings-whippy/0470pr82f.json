@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149422304"
+    ],
     "labels": [],
     "open": true,
     "title": "Check documentation text and example markup",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:24Z",
-  "synced_event": "0470pnisp",
-  "synced_hash": "40df9f15953f7a04"
+  "synced_at": "2026-12-28T11:56:35Z",
+  "synced_event": "0470pr5bu",
+  "synced_hash": "94d0869d2aeb5bad"
 }
