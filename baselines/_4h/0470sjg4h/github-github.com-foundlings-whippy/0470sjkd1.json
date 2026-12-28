@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Keep explicit dereferences required by trait method arguments",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T12:53:55Z",
+  "synced_event": "0470sjg8x",
+  "synced_hash": "0fc40752dc023d6d"
+}
