@@ -10,11 +10,11 @@
       "8139882953"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize direct forwarding of independent shared borrows",
     "type": ""
   },
-  "synced_at": "2026-12-28T05:09:13Z",
-  "synced_event": "047065fh1",
-  "synced_hash": "1fcd5075958eef31"
+  "synced_at": "2026-12-28T05:37:05Z",
+  "synced_event": "047065n9n",
+  "synced_hash": "41fe69a59427c3be"
 }
