@@ -10,11 +10,11 @@
       "8144678096"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Accept ordered command-line lint levels and warnings for workspace scans",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:45:20Z",
-  "synced_event": "0470hpxgf",
-  "synced_hash": "d4197be725b33afb"
+  "synced_at": "2026-12-28T09:33:05Z",
+  "synced_event": "0470hq579",
+  "synced_hash": "2979c0d442363ac0"
 }
