@@ -23,9 +23,17 @@ Inspect and record each upstream decision. For every check compare independent o
 ## Progress
 
 - [x] Review the Qew scope and acceptance criteria before starting.
-- [ ] Inspect each pinned upstream decision and document exclusions.
-- [ ] Commit the failing driver comparison before the implementation.
-- [ ] Verify levels, primary sites, positive and negative cases, edits and reversal.
-- [ ] Review the individual pull request with its issue, Qew ID and evidence.
+- [x] Inspect each pinned upstream decision and document exclusions.
+- [x] Commit the failing driver comparison before the implementation.
+- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.
+- [x] Review the individual pull request with its issue, Qew ID and evidence.
 - [ ] Land the reviewed changes and pass both local and fresh public gates.
 - [ ] Record the passing evidence and verify Qew completion.
+
+## Verification
+
+[PR #261](https://github.com/foundlings/whippy/pull/261) · `python3 scripts/check-control_paths.py`
+
+The earlier build missed 10 original observations. Red `pupoyllm`. First implementation `kymnmxnk`. Integrated check `nuxtsywp`.
+
+The selected native comparison matched 99 sites and missed 27 across these 8 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).

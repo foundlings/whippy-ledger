@@ -23,9 +23,17 @@ Inspect and record each upstream decision. For every check compare independent o
 ## Progress
 
 - [x] Review the Qew scope and acceptance criteria before starting.
-- [ ] Inspect each pinned upstream decision and document exclusions.
-- [ ] Commit the failing driver comparison before the implementation.
-- [ ] Verify levels, primary sites, positive and negative cases, edits and reversal.
-- [ ] Review the individual pull request with its issue, Qew ID and evidence.
+- [x] Inspect each pinned upstream decision and document exclusions.
+- [x] Commit the failing driver comparison before the implementation.
+- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.
+- [x] Review the individual pull request with its issue, Qew ID and evidence.
 - [ ] Land the reviewed changes and pass both local and fresh public gates.
 - [ ] Record the passing evidence and verify Qew completion.
+
+## Verification
+
+[PR #259](https://github.com/foundlings/whippy/pull/259) · `python3 scripts/check-text_patterns.py`
+
+The earlier build missed 12 original observations. Red `llqmysok`, `ympqtryz`. First implementation `wposnlwt`. Integrated check `kslnzury`.
+
+The selected native comparison matched 101 sites and missed 60 across these 9 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).

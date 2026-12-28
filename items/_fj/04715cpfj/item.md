@@ -23,8 +23,14 @@ Require every registered built-in to have a positive compiler site. Compare exac
 
 ## Progress
 
-- [ ] Claim the reviewed revision in Qew.
-- [ ] Show the failure with a separate control.
-- [ ] Verify the focused changes and previous results.
+- [x] Claim the reviewed revision in Qew.
+- [x] Show the failure with a separate control.
+- [x] Verify the focused changes and previous results.
 - [ ] Verify integration locally and in a fresh public clone.
 - [ ] Confirm landed change IDs and Qew evidence.
+
+## Verification
+
+[PR #272](https://github.com/foundlings/whippy/pull/272) · Red `ouqxpmlr` · Green `ltyxxzqo`
+
+Eight focused tests passed. The two selected profiles retained all earlier matches. The ordinary scan recorded 5,458 matched sites, 4,978 misses and two unobserved expectations in one source.

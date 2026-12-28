@@ -14,7 +14,7 @@ Qew `C` tracks which Clippy jobs can be retired on large Rust projects. Whippy m
 
 A checked delivery has landed, passed the local and fresh public gates and been completed in Qew. Each issue contains its scope, acceptance checks and evidence. A checked delivery can still have documented gaps. Compare the [measured results](https://github.com/foundlings/whippy/blob/main/docs/measurements.md) before changing CI.
 
-The [review workflow](https://github.com/foundlings/whippy/issues/241) uses one pull request per agent for the next set. [Issue #240](https://github.com/foundlings/whippy/issues/240) tracks this checklist.
+The [review workflow](https://github.com/foundlings/whippy/issues/241) uses one pull request per agent for each parallel delivery. [Issue #240](https://github.com/foundlings/whippy/issues/240) tracks this checklist.
 
 ## First delivery verified on main
 
@@ -84,27 +84,33 @@ The [reviewed changes](https://github.com/foundlings/whippy/commit/3a204a17483f6
 - [x] [#218](https://github.com/foundlings/whippy/issues/218) · Qew `0470t1ygj` · Check effective visibility before recommending Default
 - [x] [#219](https://github.com/foundlings/whippy/issues/219) · Qew `0470t55a3` · Retain cache fan-out checks when documentation requires worker evidence
 
-## Next parallel assignments
+## Reviewed parallel assignments
 
-Each assignment has a reviewed scope in Qew. Separate pull requests will carry the per-agent verification checklists.
+Each assignment has a distinct PR with verified controls. [Issue #241](https://github.com/foundlings/whippy/issues/241) tracks the review. [PR #272](https://github.com/foundlings/whippy/pull/272) tracks the combined verification. An unchecked issue still awaits landing or fresh public verification.
 
-- [ ] [#220](https://github.com/foundlings/whippy/issues/220) · Qew `0470trpen` · Check reference, slice and pointer transmutes
-- [ ] [#221](https://github.com/foundlings/whippy/issues/221) · Qew `0470trps9` · Check raw pointers and exposed references
-- [ ] [#222](https://github.com/foundlings/whippy/issues/222) · Qew `0470trpmp` · Check initialization and replacement idioms
-- [ ] [#223](https://github.com/foundlings/whippy/issues/223) · Qew `0470trp17` · Check transmute target and source constraints
-- [ ] [#224](https://github.com/foundlings/whippy/issues/224) · Qew `0470trpth` · Check unit operands, values and calls
-- [ ] [#225](https://github.com/foundlings/whippy/issues/225) · Qew `0470trput` · Check numeric range and saturation idioms
-- [ ] [#226](https://github.com/foundlings/whippy/issues/226) · Qew `0470trpya` · Check numeric conversions and bit count idioms
-- [ ] [#227](https://github.com/foundlings/whippy/issues/227) · Qew `0470trpz7` · Check string pattern and comparison idioms
-- [ ] [#228](https://github.com/foundlings/whippy/issues/228) · Qew `0470trq3e` · Check formatting calls and implementations
-- [ ] [#229](https://github.com/foundlings/whippy/issues/229) · Qew `0470trq6f` · Check loop progress and useless expressions
-- [ ] [#230](https://github.com/foundlings/whippy/issues/230) · Qew `0470trqd7` · Check iterator progress and consumers
-- [ ] [#231](https://github.com/foundlings/whippy/issues/231) · Qew `0470trqic` · Check manual iteration and updates
-- [ ] [#232](https://github.com/foundlings/whippy/issues/232) · Qew `0470trqit` · Check Option and Result control flow
-- [ ] [#233](https://github.com/foundlings/whippy/issues/233) · Qew `0470trqj0` · Check fallback expressions and optional values
-- [ ] [#234](https://github.com/foundlings/whippy/issues/234) · Qew `0470trqqi` · Check bounds, exported results and allocations
-- [ ] [#235](https://github.com/foundlings/whippy/issues/235) · Qew `0470trqs0` · Check collection and field initialization patterns
-- [ ] [#236](https://github.com/foundlings/whippy/issues/236) · Qew `0470trquj` · Check built-in naming conventions
-- [ ] [#237](https://github.com/foundlings/whippy/issues/237) · Qew `0470trqzb` · Check redundant syntax and labels in ordinary Rust
-- [ ] [#238](https://github.com/foundlings/whippy/issues/238) · Qew `0470trr2v` · Check forgotten and discarded Rust values
-- [ ] [#239](https://github.com/foundlings/whippy/issues/239) · Qew `0470trr37` · Check reachability and redundant bindings
+- [ ] [#220](https://github.com/foundlings/whippy/issues/220) · Qew `0470trpen` · Check reference, slice and pointer transmutes · [PR #253](https://github.com/foundlings/whippy/pull/253)
+- [ ] [#221](https://github.com/foundlings/whippy/issues/221) · Qew `0470trps9` · Check raw pointers and exposed references · [PR #255](https://github.com/foundlings/whippy/pull/255)
+- [ ] [#222](https://github.com/foundlings/whippy/issues/222) · Qew `0470trpmp` · Check initialization and replacement idioms · [PR #254](https://github.com/foundlings/whippy/pull/254)
+- [ ] [#223](https://github.com/foundlings/whippy/issues/223) · Qew `0470trp17` · Check transmute target and source constraints · [PR #252](https://github.com/foundlings/whippy/pull/252)
+- [ ] [#224](https://github.com/foundlings/whippy/issues/224) · Qew `0470trpth` · Check unit operands, values and calls · [PR #256](https://github.com/foundlings/whippy/pull/256)
+- [ ] [#225](https://github.com/foundlings/whippy/issues/225) · Qew `0470trput` · Check numeric range and saturation idioms · [PR #257](https://github.com/foundlings/whippy/pull/257)
+- [ ] [#226](https://github.com/foundlings/whippy/issues/226) · Qew `0470trpya` · Check numeric conversions and bit count idioms · [PR #258](https://github.com/foundlings/whippy/pull/258)
+- [ ] [#227](https://github.com/foundlings/whippy/issues/227) · Qew `0470trpz7` · Check string pattern and comparison idioms · [PR #259](https://github.com/foundlings/whippy/pull/259)
+- [ ] [#228](https://github.com/foundlings/whippy/issues/228) · Qew `0470trq3e` · Check formatting calls and implementations · [PR #260](https://github.com/foundlings/whippy/pull/260)
+- [ ] [#229](https://github.com/foundlings/whippy/issues/229) · Qew `0470trq6f` · Check loop progress and useless expressions · [PR #261](https://github.com/foundlings/whippy/pull/261)
+- [ ] [#230](https://github.com/foundlings/whippy/issues/230) · Qew `0470trqd7` · Check iterator progress and consumers · [PR #262](https://github.com/foundlings/whippy/pull/262)
+- [ ] [#231](https://github.com/foundlings/whippy/issues/231) · Qew `0470trqic` · Check manual iteration and updates · [PR #263](https://github.com/foundlings/whippy/pull/263)
+- [ ] [#232](https://github.com/foundlings/whippy/issues/232) · Qew `0470trqit` · Check Option and Result control flow · [PR #264](https://github.com/foundlings/whippy/pull/264)
+- [ ] [#233](https://github.com/foundlings/whippy/issues/233) · Qew `0470trqj0` · Check fallback expressions and optional values · [PR #265](https://github.com/foundlings/whippy/pull/265)
+- [ ] [#234](https://github.com/foundlings/whippy/issues/234) · Qew `0470trqqi` · Check bounds, exported results and allocations · [PR #266](https://github.com/foundlings/whippy/pull/266)
+- [ ] [#235](https://github.com/foundlings/whippy/issues/235) · Qew `0470trqs0` · Check collection and field initialization patterns · [PR #267](https://github.com/foundlings/whippy/pull/267)
+- [ ] [#236](https://github.com/foundlings/whippy/issues/236) · Qew `0470trquj` · Check built-in naming conventions · [PR #268](https://github.com/foundlings/whippy/pull/268)
+- [ ] [#237](https://github.com/foundlings/whippy/issues/237) · Qew `0470trqzb` · Check redundant syntax and labels in ordinary Rust · [PR #269](https://github.com/foundlings/whippy/pull/269)
+- [ ] [#238](https://github.com/foundlings/whippy/issues/238) · Qew `0470trr2v` · Check forgotten and discarded Rust values · [PR #270](https://github.com/foundlings/whippy/pull/270)
+- [ ] [#239](https://github.com/foundlings/whippy/issues/239) · Qew `0470trr37` · Check reachability and redundant bindings · [PR #271](https://github.com/foundlings/whippy/pull/271)
+
+
+## Shared controls and unsupported syntax
+
+- [ ] [#250](https://github.com/foundlings/whippy/issues/250) · Qew `04715cpfj` · Restore the shared compiler and fixture controls for the expanded registry
+- [ ] [#251](https://github.com/foundlings/whippy/issues/251) · Qew `04715cpnj` · Handle ergonomic async closure captures in the ordinary UI replay

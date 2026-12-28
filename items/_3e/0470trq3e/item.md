@@ -23,9 +23,17 @@ Inspect and record each upstream decision. For every check compare independent o
 ## Progress
 
 - [x] Review the Qew scope and acceptance criteria before starting.
-- [ ] Inspect each pinned upstream decision and document exclusions.
-- [ ] Commit the failing driver comparison before the implementation.
-- [ ] Verify levels, primary sites, positive and negative cases, edits and reversal.
-- [ ] Review the individual pull request with its issue, Qew ID and evidence.
+- [x] Inspect each pinned upstream decision and document exclusions.
+- [x] Commit the failing driver comparison before the implementation.
+- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.
+- [x] Review the individual pull request with its issue, Qew ID and evidence.
 - [ ] Land the reviewed changes and pass both local and fresh public gates.
 - [ ] Record the passing evidence and verify Qew completion.
+
+## Verification
+
+[PR #260](https://github.com/foundlings/whippy/pull/260) · `python3 scripts/check-format-impls.py`
+
+The earlier build missed 14 original observations. Red `uqrqxxrk`. First implementation `krzxyrmt`. Integrated check `stmmsutu`.
+
+The selected native comparison matched 151 sites and missed 13 across these 7 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).
