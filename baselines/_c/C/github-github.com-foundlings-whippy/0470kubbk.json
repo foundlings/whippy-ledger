@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover enough active Rust checks to retire expensive Clippy runs on large projects",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:36:41Z",
+  "synced_event": "0470ku8fg",
+  "synced_hash": "d01c50be9752be4b"
+}
