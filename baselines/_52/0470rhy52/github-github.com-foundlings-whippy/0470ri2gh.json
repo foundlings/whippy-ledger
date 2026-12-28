@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Compare integer pattern values before recommending an arm merge",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T12:32:37Z",
+  "synced_event": "0470rhy9t",
+  "synced_hash": "3c39e62bc542adb5"
+}
