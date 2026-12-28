@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470qnzco` \u00b7 Reviewed revision `0470qnzjw`\n\n## Scope\n\nThe first audit covered recent changes. A comparison for the whole prior registry still lacks upstream decision links and scope boundaries for 47 older checks.\n\nCover exactly the remaining 40 Clippy and seven rustc checks from the 186-rule registry at 4b484199. Use pinned Rust implementation files and local sources. Keep later parallel additions separate. No behavior changes, reimplementation, new parsers, extra dependency edges, nagz internals or third-party code copies.\n\n## Acceptance criteria\n\nCompare the registry and links as sets to require one active local check per name and no missing or duplicated row. Validate each upstream file, line and decision expression at the pinned revision and inspect the corresponding local logic. Record a concrete guard or limitation for all 47. Confirm all 186 original links together, and land the reviewed guide with both gates.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [x] Pass the combined local gate with `sh scripts/gate.sh`.\n- [x] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nConfirmed 40 earlier Clippy and seven earlier built-in entries, with 186 distinct registry names mapped in total. Validated all 186 pinned decision anchors against 146 upstream files and the checks in 178 local files.\n\nReviewed jj changes include [`lxospmrq`](https://github.com/foundlings/whippy/commit/a35c248e6513).",
+    "comments": [
+      "8149899158"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Complete the pinned Rust decision map for pre-existing rules",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:49:32Z",
+  "synced_event": "0470v9t8g",
+  "synced_hash": "91ba6ffa7119f53a"
+}
