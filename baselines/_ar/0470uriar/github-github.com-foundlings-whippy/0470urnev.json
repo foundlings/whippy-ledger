@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Preserve the repaired statement control alongside the never_loop diagnostic",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:38:52Z",
+  "synced_event": "0470urif0",
+  "synced_hash": "bc69ff222b1642c9"
+}
