@@ -10,11 +10,11 @@
       "8147696525"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize direct literal unwrap and expect calls",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:45:32Z",
-  "synced_event": "0470yaqh6",
-  "synced_hash": "480787737001b44d"
+  "synced_at": "2026-12-28T14:51:27Z",
+  "synced_event": "0470yaxh2",
+  "synced_hash": "f4e1ef1a700d9d7d"
 }
