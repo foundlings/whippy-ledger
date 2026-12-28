@@ -10,11 +10,11 @@
       "8149458721"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check empty comparisons and collection access",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:01:19Z",
-  "synced_event": "04712ccfj",
-  "synced_hash": "f47dc41b8e2404e8"
+  "synced_at": "2026-12-28T16:14:05Z",
+  "synced_event": "04712ckgi",
+  "synced_hash": "8ebaaf45c66163c8"
 }
