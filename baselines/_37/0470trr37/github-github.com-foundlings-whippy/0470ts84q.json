@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check reachability and redundant bindings",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:18:48Z",
+  "synced_event": "0470trt2g",
+  "synced_hash": "127f5cd869ddb943"
+}
