@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151577888"
+    ],
     "labels": [],
     "open": true,
     "title": "Check initialization and replacement idioms",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:33Z",
-  "synced_event": "0470trrnt",
-  "synced_hash": "8769c16f1815ce52"
+  "synced_at": "2026-12-28T13:19:16Z",
+  "synced_event": "0470tsw7z",
+  "synced_hash": "9ad57ce7cd73b82c"
 }
