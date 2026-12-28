@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 143,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8145975837"
+    ],
     "labels": [],
     "open": true,
     "title": "Keep one supervised semantic worker per served scan stream",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:36:30Z",
-  "synced_event": "0470hw1ga",
-  "synced_hash": "ebbcce75e0787c5a"
+  "synced_at": "2026-12-28T09:37:00Z",
+  "synced_event": "0470hwwk5",
+  "synced_hash": "200769efcb00be25"
 }
