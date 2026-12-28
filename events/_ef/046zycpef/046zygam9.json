@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T02:59:55Z", "commits": ["21fe207d25e007e1d1e28a8c5828e069b45fd3d7"], "evidence_ref": "046zygad0", "results": [{"actual": "Missing warning 18:10 and error 29:12. Original and direct replacements each printed twice. Eager Deref replacement printed only once.", "check": 1, "outcome": "fail"}], "revision": "046zycpgo", "type": "observation"}
