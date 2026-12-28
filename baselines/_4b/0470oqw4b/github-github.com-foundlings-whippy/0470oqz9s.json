@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Integrate twenty parallel rule changes and verify the expanded Clippy corpus",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T11:35:59Z",
+  "synced_event": "0470oqw70",
+  "synced_hash": "6dc44aff3660be3d"
+}
