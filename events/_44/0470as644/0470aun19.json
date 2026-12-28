@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T07:12:42Z", "commits": ["1bc37c11472878065ec72fa1cd97e2eec9c82ed1"], "evidence_ref": "0470aun05", "results": [{"actual": "Verified 88 pinned blobs. Live Clippy found seven warnings and one error. Whippy missed all eight with zero extras.", "check": 1, "outcome": "fail"}], "revision": "0470as6cv", "type": "observation"}
