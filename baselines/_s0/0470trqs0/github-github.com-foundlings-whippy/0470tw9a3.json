@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151631670"
+    ],
     "labels": [],
     "open": true,
     "title": "Check collection and field initialization patterns",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:45Z",
-  "synced_event": "0470trsug",
-  "synced_hash": "7b11254c1f0fcced"
+  "synced_at": "2026-12-28T13:21:12Z",
+  "synced_event": "0470tw7es",
+  "synced_hash": "abb6d6202accb616"
 }
