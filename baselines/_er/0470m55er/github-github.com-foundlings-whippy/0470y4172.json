@@ -10,11 +10,11 @@
       "8147642102"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect misleading string and character literal spellings",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:43:28Z",
-  "synced_event": "0470y3r2n",
-  "synced_hash": "5f6d96dab051d34a"
+  "synced_at": "2026-12-28T14:47:24Z",
+  "synced_event": "0470y3zcw",
+  "synced_hash": "9435fa6912e8e2bd"
 }
