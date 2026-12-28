@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check file handling and I/O usage",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T11:54:36Z",
+  "synced_event": "0470pnkc8",
+  "synced_hash": "d9749e7b3019f06a"
+}

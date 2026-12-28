@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect suspect pointer casts and arithmetic",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T11:54:36Z",
+  "synced_event": "0470pnkhv",
+  "synced_hash": "52771c05b4bb771f"
+}

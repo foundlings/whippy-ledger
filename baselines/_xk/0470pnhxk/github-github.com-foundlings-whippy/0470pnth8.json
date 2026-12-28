@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check redundant string operations",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T11:54:33Z",
+  "synced_event": "0470pnk94",
+  "synced_hash": "4ef2872a047155be"
+}
