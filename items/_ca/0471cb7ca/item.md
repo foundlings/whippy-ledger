@@ -23,8 +23,8 @@ Record failing evidence for direct widening, same-type, reassigned or shadowed b
 
 ## Progress
 
-- [ ] Claim the reviewed Qew revision.
-- [ ] Reproduce the issue in an independent control.
-- [ ] Verify the corrected queries and existing comparisons.
+- [x] Claim the reviewed Qew revision.
+- [x] Reproduce the issue in an independent control.
+- [x] Verify the corrected queries and existing comparisons.
 - [ ] Pass the selected profiles and both gates.
 - [ ] Verify the landed changes, ledger and issue.

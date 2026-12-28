@@ -149,12 +149,12 @@ The pinned catalog still has 121 unregistered default checks before these change
 
 ## Frozen workspace comparison
 
-- [ ] [#243](https://github.com/foundlings/whippy/issues/243) · Qew `0470vi7bj` · Recognize negated predicates and compound Boolean expressions
-- [ ] [#244](https://github.com/foundlings/whippy/issues/244) · Qew `0470vi73v` · Report distinct diagnostic sites alongside strict occurrence counts
-- [ ] [#245](https://github.com/foundlings/whippy/issues/245) · Qew `0470vi7n7` · Detect stable sorting of primitive slices
-- [ ] [#246](https://github.com/foundlings/whippy/issues/246) · Qew `0470vi7ge` · Recognize unnecessary wrappers in success-only functions
-- [ ] [#247](https://github.com/foundlings/whippy/issues/247) · Qew `0470vi7uh` · Check unnecessary Debug formatting at supported value sites
-- [ ] [#248](https://github.com/foundlings/whippy/issues/248) · Qew `0470vi7t2` · Check non-normalized Unicode literals
+- [ ] [#243](https://github.com/foundlings/whippy/issues/243) · Qew `0470vi7bj` · Recognize negated predicates and compound Boolean expressions · [PR #304](https://github.com/foundlings/whippy/pull/304)
+- [ ] [#244](https://github.com/foundlings/whippy/issues/244) · Qew `0470vi73v` · Report distinct diagnostic sites alongside strict occurrence counts · [PR #304](https://github.com/foundlings/whippy/pull/304)
+- [ ] [#245](https://github.com/foundlings/whippy/issues/245) · Qew `0470vi7n7` · Detect stable sorting of primitive slices · [PR #304](https://github.com/foundlings/whippy/pull/304)
+- [ ] [#246](https://github.com/foundlings/whippy/issues/246) · Qew `0470vi7ge` · Recognize unnecessary wrappers in success-only functions · [PR #304](https://github.com/foundlings/whippy/pull/304)
+- [ ] [#247](https://github.com/foundlings/whippy/issues/247) · Qew `0470vi7uh` · Check unnecessary Debug formatting at supported value sites · [PR #304](https://github.com/foundlings/whippy/pull/304)
+- [ ] [#248](https://github.com/foundlings/whippy/issues/248) · Qew `0470vi7t2` · Check non-normalized Unicode literals · [PR #304](https://github.com/foundlings/whippy/pull/304)
 
 ## Worker demand and finding regressions
 
@@ -164,3 +164,9 @@ The pinned catalog still has 121 unregistered default checks before these change
 - [ ] [#296](https://github.com/foundlings/whippy/issues/296) · Qew `04718u0co` · Count map bindings used by macros · [PR #299](https://github.com/foundlings/whippy/pull/299)
 - [ ] [#297](https://github.com/foundlings/whippy/issues/297) · Qew `04718u08y` · Resolve Rust variable names before linting ambiguous patterns · [PR #299](https://github.com/foundlings/whippy/pull/299)
 - [ ] [#298](https://github.com/foundlings/whippy/issues/298) · Qew `04719inbj` · Check borrowed and character retain patterns · [PR #299](https://github.com/foundlings/whippy/pull/299)
+
+## Direct constructors and numeric casts
+
+- [ ] [#300](https://github.com/foundlings/whippy/issues/300) · Qew `0471cb79d` · Avoid worker queries for known unit-struct constructors · [PR #303](https://github.com/foundlings/whippy/pull/303)
+- [ ] [#301](https://github.com/foundlings/whippy/issues/301) · Qew `0471cb7ca` · Keep decidable primitive casts out of the worker · [PR #303](https://github.com/foundlings/whippy/pull/303)
+- [ ] [#302](https://github.com/foundlings/whippy/issues/302) · Qew `0471ciy29` · Report proven same-type casts of direct local values · [PR #303](https://github.com/foundlings/whippy/pull/303)
