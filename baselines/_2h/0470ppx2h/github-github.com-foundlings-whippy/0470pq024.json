@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Correct reproduced default diagnostics exposed by the source review",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T11:55:50Z",
+  "synced_event": "0470ppx2i",
+  "synced_hash": "3f33362091815c56"
+}
