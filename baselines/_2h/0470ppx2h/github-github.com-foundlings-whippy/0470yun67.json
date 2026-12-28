@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470ppx2h` \u00b7 Reviewed revision `0470ppx2i`\n\n## Scope\n\nThe release sweep surfaced extra findings on panic handlers, imported macros and derived declarations. Independent driver inputs also showed a false constant verdict after truncating a shift and a missed line-leading Boolean operator.\n\nCover written panic handlers, direct same-scope macro re-exports, visible outer attributes, local minimum versions on packed representation, comments between a let and its return, one nested explicit static lifetime form, Boolean conjunctions in arrays and fixed-width shifts in primitive mask comparisons. Include originals that trigger each difference and nearby quiet or reporting controls. Exclude project builds, type complexity, generic cfg expansion, lint fixes and complete parity.\n\n## Acceptance criteria\n\nDemonstrate original pinned-driver controls for each affected rule and keep positive and negative sites on each side of the new guard. Preserve the 2207 and 2216 earlier selected matches and zero extras. Remove the four panic handler and two macro re-export extras from the 943-source comparison. Resolve each of the six outer attribute extras or document a live independently reproduced disagreement with the release harness. Keep all 130 pinned mask sites and the full 756-case operator matrix. Verify clean and served after an edit and reversal, and pass both full gates.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [x] Pass the combined local gate with `sh scripts/gate.sh`.\n- [x] Land the reviewed changes on `main`.\n- [x] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [x] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nEight decision boundaries matched 15 original and 18 edited driver findings through reversal. The broad replay removed four panic, two re-export and six attribute extras. Preserved all selected occurrences, 130 pinned mask sites and 756 comparison controls.\n\nReviewed jj changes include [`snlntlmv`](https://github.com/foundlings/whippy/commit/bfcfb192bc02), [`nsmmtuvp`](https://github.com/foundlings/whippy/commit/17c30e206671), [`tslnsqwt`](https://github.com/foundlings/whippy/commit/f2f87a58c7fc).",
+    "comments": [
+      "8149410945"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Correct reproduced default diagnostics exposed by the source review",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T15:02:17Z",
+  "synced_event": "0470yui41",
+  "synced_hash": "c81eb9e90ea11036"
+}
