@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147683392"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize approximate standard numeric constants and float spelling",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:12Z",
-  "synced_event": "0470m58so",
-  "synced_hash": "02b8c7dab70007af"
+  "synced_at": "2026-12-28T10:45:55Z",
+  "synced_event": "0470ma0pp",
+  "synced_hash": "c396850d791ada15"
 }
