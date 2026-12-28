@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Identify independent numeric fallback in standard vec lists",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T00:25:49Z",
+  "synced_event": "046zqx27v",
+  "synced_hash": "a4ed6088f96ef9bd"
+}
