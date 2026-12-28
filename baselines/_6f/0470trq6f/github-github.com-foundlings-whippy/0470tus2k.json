@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151607407"
+    ],
     "labels": [],
     "open": true,
     "title": "Check loop progress and useless expressions",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:39Z",
-  "synced_event": "0470trs85",
-  "synced_hash": "74d89d027317dfbc"
+  "synced_at": "2026-12-28T13:20:19Z",
+  "synced_event": "0470tupce",
+  "synced_hash": "2b754e125e61a698"
 }
