@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prove lifetime elision on simple borrowed trait objects",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T01:27:02Z",
+  "synced_event": "046ztwzaf",
+  "synced_hash": "3eff6430db71b79a"
+}
