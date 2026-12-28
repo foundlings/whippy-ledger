@@ -25,13 +25,13 @@ Inspect and record the upstream decision for each name. For every check compare 
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 The `iterator_steps` controls passed with original, edited and reversed scans, including suppression and escalation. All 9 checks have verified upstream decisions. The selected comparison found 76 primary sites with 2 misses. The ordinary replay matched 76 sites across these checks. No selected extras or earlier losses.
 
-Reviewed jj changes include `sqzpqtwu`, `mxvlwrxt`.
+Reviewed jj changes include [`sqzpqtwu`](https://github.com/foundlings/whippy/commit/b3b09cf11993), [`mxvlwrxt`](https://github.com/foundlings/whippy/commit/7e5475a647ad).
