@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151611554"
+    ],
     "labels": [],
     "open": true,
     "title": "Check iterator progress and consumers",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:41Z",
-  "synced_event": "0470trs9f",
-  "synced_hash": "d6a7755e26688390"
+  "synced_at": "2026-12-28T13:20:27Z",
+  "synced_event": "0470tuyhg",
+  "synced_hash": "57163e6363691e55"
 }
