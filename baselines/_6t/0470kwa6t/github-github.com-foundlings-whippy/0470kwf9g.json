@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover numeric literal spelling and digit grouping",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:37:55Z",
+  "synced_event": "0470kwabw",
+  "synced_hash": "e6efaa172904564f"
+}
