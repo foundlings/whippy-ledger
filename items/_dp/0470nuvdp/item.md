@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2026-12-28T11:17:50Z
 discovered_from: 0470mhb7m
+evidence: pnqvrkop wonktrkt
 ---
 [#160](https://github.com/foundlings/whippy/issues/160) · Qew `C` · Delivery `0470nuvdp` · Reviewed revision `0470nuvje`
 
