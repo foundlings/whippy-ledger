@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8150809872"
+    ],
     "labels": [],
     "open": true,
     "title": "Check suspicious_to_owned and avoid duplicate implicit_clone on Cow",
     "type": ""
   },
-  "synced_at": "2026-12-28T12:50:44Z",
-  "synced_event": "0470se0qn",
-  "synced_hash": "5de65fa3a55a0d3c"
+  "synced_at": "2026-12-28T12:51:09Z",
+  "synced_event": "0470sepft",
+  "synced_hash": "a2339af8457b0321"
 }
