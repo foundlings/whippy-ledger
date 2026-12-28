@@ -10,11 +10,11 @@
       "8136360603"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize redundant empty vector closures",
     "type": ""
   },
-  "synced_at": "2026-12-28T02:09:52Z",
-  "synced_event": "046zwk0iq",
-  "synced_hash": "c7cc714b5f53150a"
+  "synced_at": "2026-12-28T02:21:25Z",
+  "synced_event": "046zwk62j",
+  "synced_hash": "bb87e3cebab4658d"
 }
