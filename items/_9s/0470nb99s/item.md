@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2026-12-28T11:06:59Z
 discovered_from: 0470mhb7m
+evidence: nsssosql kssxvzql uuyotmoy uwpxyupk
 ---
 [#160](https://github.com/foundlings/whippy/issues/160) · Qew `C` · Delivery `0470nb99s` · Reviewed revision `0470nb9cm`
 
