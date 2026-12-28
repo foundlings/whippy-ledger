@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 143,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Retain one bounded rust-analyzer database across validated source edits",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T09:45:27Z",
+  "synced_event": "0470ibd9w",
+  "synced_hash": "eb8390fb845b0679"
+}
