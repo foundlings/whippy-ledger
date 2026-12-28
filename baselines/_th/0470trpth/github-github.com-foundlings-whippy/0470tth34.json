@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151586453"
+    ],
     "labels": [],
     "open": true,
     "title": "Check unit operands, values and calls",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:36Z",
-  "synced_event": "0470trrur",
-  "synced_hash": "a4955ec808412449"
+  "synced_at": "2026-12-28T13:19:34Z",
+  "synced_event": "0470ttedz",
+  "synced_hash": "1e475b4ce0ee42ec"
 }
