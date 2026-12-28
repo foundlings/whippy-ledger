@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470pnhwm` \u00b7 Reviewed revision `0470pnk6s`\n\n## Scope\n\nWhippy has no checks for `len_zero`, `comparison_to_empty`, `assert_is_empty`, `get_first`, `get_last_with_len`, `unnecessary_first_then_check`, `unnecessary_get_then_check`, `unnecessary_min_or_max`. These gaps leave default or explicitly enabled diagnostics unobserved when replacing Clippy.\n\nAdd useful independent checks for `len_zero`, `comparison_to_empty`, `assert_is_empty`, `get_first`, `get_last_with_len`, `unnecessary_first_then_check`, `unnecessary_get_then_check`, `unnecessary_min_or_max` using the pinned Clippy implementations as guidance. Known slices, strings, standard collections, boolean comparisons, indexing methods and written assert macros. Skip custom length and comparison semantics. Cover directly written Rust with default configuration. Exclude automatic fixes, general macro expansion, project compilation and exact parity. Report unproven behavior.\n\n## Acceptance criteria\n\nInspect and record the upstream decision for each name. For every check compare at least one positive and one negative original case against the pinned driver, with exact lint, primary start, multiplicity and level. Include suppression and escalation, and compare complete served reports with clean through an edit and reversal. Select a pinned UI reference for every name. Preserve all prior selected matches without additional selected extras. Run the local and fresh public clone gates. Every check has a real positive, a quiet negative and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.\n- [x] Land the reviewed changes on `main`.\n- [x] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [x] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nThe lengths controls passed with original, edited and reversed scans, including suppression and escalation. All 8 checks have verified upstream decisions. The selected comparison found 88 primary sites with 24 misses. The ordinary replay matched 88 sites across these checks. No selected extras or earlier losses.\n\nReviewed jj changes include [`nspuktpv`](https://github.com/foundlings/whippy/commit/41ddd2484565), [`vukmppqr`](https://github.com/foundlings/whippy/commit/c0515e051ed1).",
+    "comments": [
+      "8149458721"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Check empty comparisons and collection access",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T16:21:18Z",
+  "synced_event": "04712pxdf",
+  "synced_hash": "48835eb72453be40"
+}
