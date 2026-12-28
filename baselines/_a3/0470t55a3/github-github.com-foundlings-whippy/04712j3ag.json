@@ -10,11 +10,11 @@
       "8151197021"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Retain cache fan-out checks when documentation requires worker evidence",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:03:45Z",
-  "synced_event": "04712isds",
-  "synced_hash": "7aa18093738af3de"
+  "synced_at": "2026-12-28T16:17:51Z",
+  "synced_event": "04712j087",
+  "synced_hash": "8b33fbd81d54105a"
 }
