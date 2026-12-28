@@ -26,13 +26,13 @@ Use original signed and unsigned controls including an overflowing i8 square, ex
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 Matched six driver sites then four after edits with the zero exponent distinction in native mode. Reversed reports and selected profiles retained the earlier matches.
 
-Reviewed jj changes include `wwvnprty`, `lnvkuxwp`.
+Reviewed jj changes include [`wwvnprty`](https://github.com/foundlings/whippy/commit/0c351b9f79e8), [`lnvkuxwp`](https://github.com/foundlings/whippy/commit/a1f38d265e1e).
