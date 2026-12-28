@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149482138"
+    ],
     "labels": [],
     "open": true,
     "title": "Check naming, layout and item conventions",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:39Z",
-  "synced_event": "0470pnkip",
-  "synced_hash": "951ad7b4a6f7453b"
+  "synced_at": "2026-12-28T11:59:04Z",
+  "synced_event": "0470pven4",
+  "synced_hash": "000f03c496078ece"
 }
