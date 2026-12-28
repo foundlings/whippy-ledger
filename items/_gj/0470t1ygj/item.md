@@ -26,13 +26,13 @@ Compare independent positive and negative cases against the pinned driver in a p
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 Both alias edits matched two reachable constructors and kept hidden and default-providing cases quiet. The full selected constructor sample retained 16 sites. Cold and warm frozen workspace reports agreed on all previous 106 matches and removed the methods.rs extra.
 
-Reviewed jj changes include `vwqkoyqs`, `tnqoxzuv`.
+Reviewed jj changes include [`vwqkoyqs`](https://github.com/foundlings/whippy/commit/fd6e0baaa58d), [`tnqoxzuv`](https://github.com/foundlings/whippy/commit/313df097996f).
