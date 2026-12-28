@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Reuse semantic answers across mode-local target changes",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T05:38:19Z",
+  "synced_event": "047067s4g",
+  "synced_hash": "40937d2c558264bd"
+}
