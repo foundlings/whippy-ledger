@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147666833"
+    ],
     "labels": [],
     "open": true,
     "title": "Check written function signatures and generic constraints",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:09Z",
-  "synced_event": "0470m58bv",
-  "synced_hash": "9842160b20c0be98"
+  "synced_at": "2026-12-28T10:45:14Z",
+  "synced_event": "0470m8u8w",
+  "synced_hash": "3575b5018071ee46"
 }
