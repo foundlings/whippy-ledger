@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147676765"
+    ],
     "labels": [],
     "open": true,
     "title": "Check documentation comments and literal markup",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:12Z",
-  "synced_event": "0470m58jq",
-  "synced_hash": "cd390a4651c5cf4a"
+  "synced_at": "2026-12-28T10:45:38Z",
+  "synced_event": "0470m9jfv",
+  "synced_hash": "e3f743f1b5fe9097"
 }
