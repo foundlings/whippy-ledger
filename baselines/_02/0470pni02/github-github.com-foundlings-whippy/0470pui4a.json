@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149468844"
+    ],
     "labels": [],
     "open": true,
     "title": "Check vector allocation and mutation",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:36Z",
-  "synced_event": "0470pnkbt",
-  "synced_hash": "3aa6d6b19c8bd454"
+  "synced_at": "2026-12-28T11:58:30Z",
+  "synced_event": "0470pufib",
+  "synced_hash": "f9d3732b876800af"
 }
