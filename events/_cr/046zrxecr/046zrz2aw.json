@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T00:47:22Z", "commits": ["75315ab61c0542ae8c001768b31579e16a36f4b2"], "evidence_ref": "046zrz233", "results": [{"actual": "With exemptions enabled Whippy missed both ordinary sites at 3:5 and 7:25. With exemptions disabled all five sites matched in probe.", "check": 1, "outcome": "fail"}], "revision": "046zrxede", "type": "observation"}
