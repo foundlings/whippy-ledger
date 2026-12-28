@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8150805918"
+    ],
     "labels": [],
     "open": true,
     "title": "Remove branch, Markdown, comparison and indexing false positives",
     "type": ""
   },
-  "synced_at": "2026-12-28T12:50:36Z",
-  "synced_event": "0470sdtc9",
-  "synced_hash": "3cad63cd92443fb4"
+  "synced_at": "2026-12-28T12:51:00Z",
+  "synced_event": "0470seg8h",
+  "synced_hash": "33bcceed446521b5"
 }
