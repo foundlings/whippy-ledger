@@ -10,11 +10,11 @@
       "8143087836"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match Clippy cast heuristics in its profile without changing native precision",
     "type": ""
   },
-  "synced_at": "2026-12-28T07:37:45Z",
-  "synced_event": "0470ed9g8",
-  "synced_hash": "fc484cafd3629f89"
+  "synced_at": "2026-12-28T08:25:02Z",
+  "synced_event": "0470edi9i",
+  "synced_hash": "ce3f29a479b50ae9"
 }
