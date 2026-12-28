@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Retain cache fan-out checks when documentation requires worker evidence",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:05:58Z",
+  "synced_event": "0470t55f3",
+  "synced_hash": "4fb4c93fb4605ee1"
+}
