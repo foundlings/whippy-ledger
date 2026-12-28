@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-225-range-math",
+  "items": [
+    "0470trput"
+  ],
+  "kind": "pr",
+  "number": 257,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
