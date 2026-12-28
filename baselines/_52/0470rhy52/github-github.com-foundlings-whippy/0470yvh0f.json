@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470rhy52` \u00b7 Reviewed revision `0470rhy9t`\n\n## Scope\n\nThe driver keeps two identical bodies apart when an intervening arm overlaps both. Whippy treats 0x1 and 1 as disjoint, producing a recommendation that could change the result.\n\nNormalize signed and unsigned integer literal patterns used in `match_same_arms`, including grouped, radix, suffix and negative forms. Keep unknown literal values conservative. Use the existing typed arm analysis. Exclude generated patterns, floating arithmetic proofs, range exhaustiveness, project compilation and automatic edits.\n\n## Acceptance criteria\n\nPin a same-value overlap control with a genuinely disjoint edit and reversal. Require matching first and companion starts from the driver, exact first starts and levels from Whippy, independent quiet guards for alternate integer spellings, and no lost selected matches in either profile. Run the complete gates.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [x] Pass the combined local gate with `sh scripts/gate.sh`.\n- [x] Land the reviewed changes on `main`.\n- [x] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [x] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nRemoved eight false arm merges for equivalent integer spellings. Both primary and companion spans matched one original and seven edited driver pairs with a verified reversal.\n\nReviewed jj changes include [`rsyprqop`](https://github.com/foundlings/whippy/commit/389223bec21c), [`klsutppp`](https://github.com/foundlings/whippy/commit/733a13162e1b).",
+    "comments": [
+      "8150342404"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Compare integer pattern values before recommending an arm merge",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T15:02:47Z",
+  "synced_event": "0470yve60",
+  "synced_hash": "40500256394b5b99"
+}
