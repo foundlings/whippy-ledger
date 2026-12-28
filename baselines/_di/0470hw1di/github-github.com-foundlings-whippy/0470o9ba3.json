@@ -10,11 +10,11 @@
       "8145975837"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep one supervised semantic worker per served scan stream",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:37:00Z",
-  "synced_event": "0470o93f1",
-  "synced_hash": "200769efcb00be25"
+  "synced_at": "2026-12-28T11:26:19Z",
+  "synced_event": "0470o9a9u",
+  "synced_hash": "371627dca522b5f6"
 }
