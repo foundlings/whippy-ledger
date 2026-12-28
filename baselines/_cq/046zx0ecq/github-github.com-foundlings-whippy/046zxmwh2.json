@@ -10,11 +10,11 @@
       "8136780169"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove static Option fallback forwarding without lifetime erasure",
     "type": ""
   },
-  "synced_at": "2026-12-28T02:30:41Z",
-  "synced_event": "046zxmo9n",
-  "synced_hash": "2be2c1e7d57fb8b5"
+  "synced_at": "2026-12-28T02:42:48Z",
+  "synced_event": "046zxmv7v",
+  "synced_hash": "5727f8eb40619984"
 }
