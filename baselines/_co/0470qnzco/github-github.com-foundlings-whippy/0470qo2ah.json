@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Complete the pinned Rust decision map for pre-existing rules",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T12:15:07Z",
+  "synced_event": "0470qnzjw",
+  "synced_hash": "2d5e4ed422870aa0"
+}
