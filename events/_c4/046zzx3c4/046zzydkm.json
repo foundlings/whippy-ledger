@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T03:30:18Z", "commits": ["50491405089d0b3f54277375170f32d8e38dd5f8"], "evidence_ref": "046zzydg3", "results": [{"actual": "Focused immediate controls missed both live warnings at 8:13 and 9:34 and error 18:10, no extras.", "check": 1, "outcome": "fail"}], "revision": "046zzx3hj", "type": "observation"}
