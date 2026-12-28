@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover redundant branches, boolean results and empty loops",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:38:09Z",
+  "synced_event": "0470kwrg8",
+  "synced_hash": "b8847892aa2156d0"
+}
