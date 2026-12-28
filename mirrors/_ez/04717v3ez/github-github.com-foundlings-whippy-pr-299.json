@@ -12,5 +12,6 @@
   "kind": "pr",
   "number": 299,
   "opener": "887",
+  "pr_title": "Prune unnecessary worker queries and fix pattern and collection diagnostics",
   "url": "https://github.com/foundlings/whippy"
 }
