@@ -10,11 +10,11 @@
       "8145117271"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare reachable cfg attribute names against compiler and Cargo declarations",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:03:40Z",
-  "synced_event": "0470iy684",
-  "synced_hash": "ba45fe7c7054e669"
+  "synced_at": "2026-12-28T09:58:19Z",
+  "synced_event": "0470iye3p",
+  "synced_hash": "3c1abec6036bc2f8"
 }
