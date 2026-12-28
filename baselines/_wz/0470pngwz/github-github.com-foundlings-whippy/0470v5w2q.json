@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470pngwz` \u00b7 Reviewed revision `0470pnjfy`\n\n## Scope\n\nWhippy has no checks for `semicolon_if_nothing_returned`, `if_same_then_else`, `ifs_same_cond`, `never_loop`, `single_match`, `single_match_else`, `collapsible_match`, `needless_match`. These gaps leave default or explicitly enabled diagnostics unobserved when replacing Clippy.\n\nAdd useful independent checks for `semicolon_if_nothing_returned`, `if_same_then_else`, `ifs_same_cond`, `never_loop`, `single_match`, `single_match_else`, `collapsible_match`, `needless_match` using the pinned Clippy implementations as guidance. Straightforward returning blocks, unit-valued tails, repeated conditions, one-use matches and branches with no back edge. Cover directly written Rust with default configuration. Exclude automatic fixes, general macro expansion, project compilation and exact parity. Report unproven behavior.\n\n## Acceptance criteria\n\nInspect and record the upstream decision for each name. For every check compare at least one positive and one negative original case against the pinned driver, with exact lint, primary start, multiplicity and level. Include suppression and escalation, and compare complete served reports with clean through an edit and reversal. Select a pinned UI reference for every name. Preserve all prior selected matches without additional selected extras. Run the local and fresh public clone gates. Every check has a real positive, a quiet negative and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [ ] Pass the combined local gate with `sh scripts/gate.sh`.\n- [ ] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nThe `control_flow` controls passed with original, edited and reversed scans, including suppression and escalation. All 8 checks have verified upstream decisions. The selected comparison found 81 primary sites with 63 misses. The ordinary replay matched 81 sites across these checks. No selected extras or earlier losses.\n\nReviewed jj changes include `ktolxkzt`, `npzysmym`.",
+    "comments": [
+      "8149436062"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check control flow and unit-returning blocks",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:47:11Z",
+  "synced_event": "0470v5r1g",
+  "synced_hash": "a045253e91e727eb"
+}
