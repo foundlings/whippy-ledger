@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151149717"
+    ],
     "labels": [],
     "open": true,
     "title": "Check effective visibility before recommending Default",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:04:06Z",
-  "synced_event": "0470t1yk7",
-  "synced_hash": "51ac5ba2223926da"
+  "synced_at": "2026-12-28T13:04:31Z",
+  "synced_event": "0470t2nmy",
+  "synced_hash": "32694c19e1faf8db"
 }
