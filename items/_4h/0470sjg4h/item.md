@@ -26,13 +26,13 @@ Pin trait forwarding and stable direct coercions against driver locations, edits
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 The coercion control matched three fixed and five inferred arguments including the edited reversal. All five itoa and 17 arrayvec locations matched without extras on cold, warm and served inputs. Preserved 20 `explicit_auto_deref` sites. Ten comparison unit tests passed.
 
-Reviewed jj changes include `kltoulwt`, `zrnpttxn`.
+Reviewed jj changes include [`kltoulwt`](https://github.com/foundlings/whippy/commit/f300dcdc9c55), [`zrnpttxn`](https://github.com/foundlings/whippy/commit/86f85513d111).
