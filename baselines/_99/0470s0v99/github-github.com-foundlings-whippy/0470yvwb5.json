@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470s0v99` \u00b7 Reviewed revision `0470s0vd2`\n\n## Scope\n\nA pinned driver probe reports signed `checked_pow`(2).unwrap() before an unsigned cast, while native Whippy proves the successful result nonnegative. The compatibility profile currently also suppresses this driver finding.\n\nRestrict to resolved signed primitive `checked_pow` extracted by direct standard Option unwrap or expect and converted to an unsigned primitive. Measure the driver for zero, positive even, odd, variable and nonnegative base cases. Keep native even-power reasoning and ordinary powers. Exclude transformations after extraction, procedural macros, custom providers, range analysis and fixes.\n\n## Acceptance criteria\n\nPin the observed primary sites and levels for both extraction forms, including zero, even, odd, runtime and nonnegative base controls plus unsigned and ordinary comparisons. Require clean and served parity after swapping powers and restoring them in both profiles, retain the wrapping and sign-arithmetic controls and every selected site, and pass both full gates.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.\n- [ ] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nThe driver matched 8 initial and 9 edited starts. Native matched 5 and 7 by profile. Each preserved its reversal and all 12 earlier arithmetic locations.\n\nReviewed jj changes include `rtxytsuq`, `tztwkpom`, `tmuystzk`.",
+    "comments": [
+      "8150602495"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Match checked power extraction in the Clippy cast profile",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T15:03:01Z",
+  "synced_event": "0470yvt16",
+  "synced_hash": "d0b05f7b3fb15a54"
+}
