@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 26,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Expose registered coverage counts when the last unsupported entry changes status",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T09:19:08Z",
+  "synced_event": "0470h1a9o",
+  "synced_hash": "22ad7603223563cf"
+}
