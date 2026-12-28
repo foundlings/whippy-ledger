@@ -10,11 +10,11 @@
       "8147507673"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Cover redundant branches, boolean results and empty loops",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:43:13Z",
-  "synced_event": "0470y3aiz",
-  "synced_hash": "214991e6050b1d7e"
+  "synced_at": "2026-12-28T14:47:10Z",
+  "synced_event": "0470y3i32",
+  "synced_hash": "d0ced30bf4280af8"
 }
