@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T00:26:49Z", "commits": ["7560279069cda517b80f1ce4253731e207f623a1"], "evidence_ref": "046zqyu8x", "results": [{"actual": "All three integer and two float sites absent. Clippy also flags five suffixed-sibling, later constrained or shadow sites excluded by contract.", "check": 1, "outcome": "fail"}], "revision": "046zqx27v", "type": "observation"}
