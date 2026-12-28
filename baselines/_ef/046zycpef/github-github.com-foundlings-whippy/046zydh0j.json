@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8137322518"
+    ],
     "labels": [],
     "open": true,
     "title": "Prove nullary forwarding of borrowed function items returning static references",
     "type": ""
   },
-  "synced_at": "2026-12-28T02:57:53Z",
-  "synced_event": "046zycpgo",
-  "synced_hash": "1c652fa3c96f8dd5"
+  "synced_at": "2026-12-28T02:58:19Z",
+  "synced_event": "046zyde8f",
+  "synced_hash": "c2ae71c043a62976"
 }
