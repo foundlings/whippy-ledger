@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149203428"
+    ],
     "labels": [],
     "open": true,
     "title": "Review recently integrated checks against the pinned compiler and Clippy implementations",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:47:14Z",
-  "synced_event": "0470pa4aq",
-  "synced_hash": "ea0fb6c0cbed1760"
+  "synced_at": "2026-12-28T11:47:33Z",
+  "synced_event": "0470pao8o",
+  "synced_hash": "bf5f6f5b4941e8c9"
 }
