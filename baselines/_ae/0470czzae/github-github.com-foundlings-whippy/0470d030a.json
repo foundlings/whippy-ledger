@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 134,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report redundant field names written inside invoked local macro templates",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T07:56:43Z",
+  "synced_event": "0470czzaz",
+  "synced_hash": "e022e018a2b97885"
+}
