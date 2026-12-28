@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 134,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Compare numeric closure result heuristics under the Clippy profile",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T07:44:21Z",
+  "synced_event": "0470cdtf7",
+  "synced_hash": "b073a88fd9a3d73d"
+}
