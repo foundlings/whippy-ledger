@@ -26,13 +26,13 @@ Add original driver controls that previously fail for all four names. Require pr
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 Compared nine original and nine edited sites with the driver through a served reversal. Removed all 21 related extras and retained 102 matched sites across the four checks, including leading item comments.
 
-Reviewed jj changes include `ryypnsur`, `rklwnpuk`, `smmwzomo`, `oyuzqmwo`.
+Reviewed jj changes include [`ryypnsur`](https://github.com/foundlings/whippy/commit/00426a24b745), [`rklwnpuk`](https://github.com/foundlings/whippy/commit/dcc09eb0b119), [`smmwzomo`](https://github.com/foundlings/whippy/commit/ada1f1107e68), [`oyuzqmwo`](https://github.com/foundlings/whippy/commit/3eb679a7784c).
