@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151639742"
+    ],
     "labels": [],
     "open": true,
     "title": "Check redundant syntax and labels in ordinary Rust",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:45Z",
-  "synced_event": "0470trsx0",
-  "synced_hash": "b75240f24aafb830"
+  "synced_at": "2026-12-28T13:21:30Z",
+  "synced_event": "0470twqhu",
+  "synced_hash": "d336862ba9a4db60"
 }
