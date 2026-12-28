@@ -25,13 +25,13 @@ Inspect and record the upstream decision for each name. For every check compare 
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 The matching controls passed with original, edited and reversed scans, including suppression and escalation. All 9 checks have verified upstream decisions. The selected comparison found 253 primary sites with 42 misses. The ordinary replay matched 253 sites across these checks. No selected extras or earlier losses.
 
-Reviewed jj changes include `pksqlolw`, `snpttrtp`, `rlznztyw`.
+Reviewed jj changes include [`pksqlolw`](https://github.com/foundlings/whippy/commit/a36f336ed7be), [`snpttrtp`](https://github.com/foundlings/whippy/commit/93c782d24919), [`rlznztyw`](https://github.com/foundlings/whippy/commit/b7c5da23e987).
