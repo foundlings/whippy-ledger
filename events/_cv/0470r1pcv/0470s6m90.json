@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T12:46:21Z", "commits": ["a066ea20dc1a6d0f0e39594f092f34df452bb38c"], "evidence_ref": "0470s6m33", "results": [{"actual": "The two indexing exemptions produced 16 misses and 15 extras in four configuration pairs on the original normal and test targets.", "check": 1, "outcome": "fail"}], "revision": "0470r1pgd", "type": "observation"}
