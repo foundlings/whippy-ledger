@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149432663"
+    ],
     "labels": [],
     "open": true,
     "title": "Check conventional public constructors and attributes",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:27Z",
-  "synced_event": "0470pnjd4",
-  "synced_hash": "13c7b9bb7d40179d"
+  "synced_at": "2026-12-28T11:57:00Z",
+  "synced_event": "0470prwk3",
+  "synced_hash": "bd47de209379ecb6"
 }
