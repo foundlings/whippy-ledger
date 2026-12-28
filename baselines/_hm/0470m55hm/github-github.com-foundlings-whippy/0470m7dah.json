@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147645529"
+    ],
     "labels": [],
     "open": true,
     "title": "Check explicit lint attributes and test annotations",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:03Z",
-  "synced_event": "0470m57ki",
-  "synced_hash": "31334ede4de5df78"
+  "synced_at": "2026-12-28T10:44:20Z",
+  "synced_event": "0470m7ad2",
+  "synced_hash": "bbf1247b7a03933d"
 }
