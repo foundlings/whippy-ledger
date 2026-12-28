@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147652254"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect redundant visibility, import and module forms",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:03Z",
-  "synced_event": "0470m57qt",
-  "synced_hash": "9aa32208e552864e"
+  "synced_at": "2026-12-28T10:44:38Z",
+  "synced_event": "0470m7sdm",
+  "synced_hash": "ee193458de63b374"
 }
