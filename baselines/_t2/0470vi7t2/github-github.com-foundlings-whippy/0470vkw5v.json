@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Follow-up to `0470qi1b7`\n\n## Scope\n\nWhippy misses a non-NFC string containing a Kelvin sign in the frozen project. It also has no registered unicode_not_nfc check.\n\nUse the pinned literal guard on written Unicode literals with canonical normalization. Inspect existing dependencies before considering a permissive normalization library. Preserve interaction with non_ascii_literal. Exclude manual per-character exceptions, proc macros and fixes.\n\n## Acceptance criteria\n\nMatch independent Kelvin sign and combining-mark positives plus normalized, escaped, ASCII, allowed and competing-lint negatives against the driver. Check fresh, served, edited and reverted results, the single ordinary UI site and the frozen literal. Preserve both profiles and pass the public gates.\n\n## Progress\n\n- [ ] Claim the reviewed revision in Qew.\n- [ ] Reproduce the gap with a separate failing control.\n- [ ] Implement the change and verify the targeted comparisons.\n- [ ] Pass the combined gate and verify the public replay.\n- [ ] Verify the recorded evidence in the ledger.",
-    "comments": [],
+    "comments": [
+      "8152572462"
+    ],
     "labels": [],
     "open": true,
     "title": "Check non-normalized Unicode literals",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:54:30Z",
-  "synced_event": "0470vi8f6",
-  "synced_hash": "f4fcdfcb122dcd1a"
+  "synced_at": "2026-12-28T13:55:59Z",
+  "synced_event": "0470vktfs",
+  "synced_hash": "d3e369ab20f5a081"
 }
