@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize redundant empty vector closures",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T02:09:30Z",
+  "synced_event": "046zvzsbq",
+  "synced_hash": "a68e6dab696a9f08"
+}
