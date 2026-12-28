@@ -114,3 +114,28 @@ Each assignment has a distinct PR with verified controls. [Issue #241](https://g
 
 - [ ] [#250](https://github.com/foundlings/whippy/issues/250) · Qew `04715cpfj` · Restore the shared compiler and fixture controls for the expanded registry
 - [ ] [#251](https://github.com/foundlings/whippy/issues/251) · Qew `04715cpnj` · Handle ergonomic async closure captures in the ordinary UI replay
+
+## Remaining default Clippy checks
+
+The pinned catalog still has 121 unregistered default checks before these changes. The ordinary replay has expected sites for 82 of them. Each delivery needs original compiler controls, a separate review and a clean public replay.
+
+- [ ] [#273](https://github.com/foundlings/whippy/issues/273) · Qew `04716h6ch` · Check iterator ends and avoid redundant cloning
+- [ ] [#274](https://github.com/foundlings/whippy/issues/274) · Qew `04716h6pc` · Check character predicates, slicing and byte traversal
+- [ ] [#275](https://github.com/foundlings/whippy/issues/275) · Qew `04716h6fv` · Check filtered, flattened and discarded iterator results
+- [ ] [#276](https://github.com/foundlings/whippy/issues/276) · Qew `04716h6gc` · Check slice sizing and repeated collection operations
+- [ ] [#277](https://github.com/foundlings/whippy/issues/277) · Qew `04716h6s6` · Check owned comparisons and optional views
+- [ ] [#278](https://github.com/foundlings/whippy/issues/278) · Qew `04716h6ui` · Check redundant borrows and owned parameters
+- [ ] [#279](https://github.com/foundlings/whippy/issues/279) · Qew `04716h6uo` · Check bit rotations, floating classifications and guarded arithmetic
+- [ ] [#280](https://github.com/foundlings/whippy/issues/280) · Qew `04716h71f` · Check operator implementations and method identity
+- [ ] [#281](https://github.com/foundlings/whippy/issues/281) · Qew `04716h72z` · Check derivable implementations, unit values and names
+- [ ] [#282](https://github.com/foundlings/whippy/issues/282) · Qew `04716h768` · Check recursive calls and loop state
+- [ ] [#283](https://github.com/foundlings/whippy/issues/283) · Qew `04716h7dy` · Check redundant branches, blocks and exchanges
+- [ ] [#284](https://github.com/foundlings/whippy/issues/284) · Qew `04716h7jz` · Check nested futures and wake operations
+- [ ] [#285](https://github.com/foundlings/whippy/issues/285) · Qew `04716h7ka` · Check lock guards, shared ownership and suspension points
+- [ ] [#286](https://github.com/foundlings/whippy/issues/286) · Qew `04716h7qa` · Check drop semantics, const values and standard helpers
+- [ ] [#287](https://github.com/foundlings/whippy/issues/287) · Qew `04716h7zo` · Check macro scopes, assembly operands and C strings
+- [ ] [#288](https://github.com/foundlings/whippy/issues/288) · Qew `04716h7rq` · Check unhandled children, input and path operations
+- [ ] [#289](https://github.com/foundlings/whippy/issues/289) · Qew `04716h80f` · Check documentation structure, attributes and module reuse
+- [ ] [#290](https://github.com/foundlings/whippy/issues/290) · Qew `04716h80y` · Check configured renames, fields, guards and nesting
+- [ ] [#291](https://github.com/foundlings/whippy/issues/291) · Qew `04716h84j` · Check lint priorities and minimum supported Rust versions
+- [ ] [#292](https://github.com/foundlings/whippy/issues/292) · Qew `04716h875` · Check invalid patterns and repeated regular expression construction

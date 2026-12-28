@@ -9,7 +9,7 @@ priority: 2
 created: 2026-12-28T17:38:21Z
 discovered_from: 0470trqic
 ---
-[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) · Qew `C`
+[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) · Qew `C` · Delivery `04716h6fv` · Reviewed revision `04716h8hx`
 
 ## Scope
 
