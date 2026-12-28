@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149429453"
+    ],
     "labels": [],
     "open": true,
     "title": "Check standard trait implementation consistency",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:24Z",
-  "synced_event": "0470pnj6g",
-  "synced_hash": "2af705d090493bc5"
+  "synced_at": "2026-12-28T11:56:52Z",
+  "synced_event": "0470prof8",
+  "synced_hash": "17a3cb1073922dd3"
 }
