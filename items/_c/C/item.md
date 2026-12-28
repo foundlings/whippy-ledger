@@ -16,40 +16,40 @@ A checked delivery has landed, passed the local and fresh public gates and been 
 
 The [review workflow](https://github.com/foundlings/whippy/issues/241) uses one pull request per agent for the next set. [Issue #240](https://github.com/foundlings/whippy/issues/240) tracks this checklist.
 
-## First delivery on main
+## First delivery verified on main
 
-The [reviewed changes](https://github.com/foundlings/whippy/commit/d9016a51c0ba) passed the local gate. Fresh-clone verification is in progress.
+The [reviewed changes](https://github.com/foundlings/whippy/commit/d9016a51c0ba) passed the local gate. A fresh public checkout passed the gate in two parts after a replay timeout. The broad UI comparison and the evidence mirror were verified separately.
 
-- [ ] [#161](https://github.com/foundlings/whippy/issues/161) · Qew `0470kwa6t` · Cover numeric literal spelling and digit grouping
-- [ ] [#162](https://github.com/foundlings/whippy/issues/162) · Qew `0470kwj0k` · Cover direct statement layout and suspicious operator spacing
-- [ ] [#163](https://github.com/foundlings/whippy/issues/163) · Qew `0470kwr2w` · Cover redundant branches, boolean results and empty loops
-- [ ] [#164](https://github.com/foundlings/whippy/issues/164) · Qew `0470m55sm` · Detect redundant visibility, import and module forms
-- [ ] [#165](https://github.com/foundlings/whippy/issues/165) · Qew `0470m55er` · Detect misleading string and character literal spellings
-- [ ] [#166](https://github.com/foundlings/whippy/issues/166) · Qew `0470m55hm` · Check explicit lint attributes and test annotations
-- [ ] [#167](https://github.com/foundlings/whippy/issues/167) · Qew `0470m55q6` · Check written configuration and attribute syntax
-- [ ] [#168](https://github.com/foundlings/whippy/issues/168) · Qew `0470m55ts` · Check binding names, parameters and explicit placeholders
-- [ ] [#169](https://github.com/foundlings/whippy/issues/169) · Qew `0470m55zr` · Detect redundant pattern components and match syntax
-- [ ] [#170](https://github.com/foundlings/whippy/issues/170) · Qew `0470m564k` · Detect source-level item placement and declaration issues
-- [ ] [#171](https://github.com/foundlings/whippy/issues/171) · Qew `0470m56ah` · Check written function signatures and generic constraints
-- [ ] [#172](https://github.com/foundlings/whippy/issues/172) · Qew `0470m56bk` · Check signed and unsigned arithmetic with literal operands
-- [ ] [#173](https://github.com/foundlings/whippy/issues/173) · Qew `0470m56cw` · Detect needless control transfers and discarded results
-- [ ] [#174](https://github.com/foundlings/whippy/issues/174) · Qew `0470m56f8` · Check documentation comments and literal markup
-- [ ] [#175](https://github.com/foundlings/whippy/issues/175) · Qew `0470m56jz` · Recognize simple loops and range patterns
-- [ ] [#176](https://github.com/foundlings/whippy/issues/176) · Qew `0470m56nn` · Recognize approximate standard numeric constants and float spelling
-- [ ] [#177](https://github.com/foundlings/whippy/issues/177) · Qew `0470m56uz` · Check built-in output macro usage and empty formats
-- [ ] [#178](https://github.com/foundlings/whippy/issues/178) · Qew `0470m570u` · Detect redundant primitive boolean expressions and comparisons
-- [ ] [#179](https://github.com/foundlings/whippy/issues/179) · Qew `0470m574v` · Check directly written nested reference and collection types
-- [ ] [#180](https://github.com/foundlings/whippy/issues/180) · Qew `0470m57de` · Recognize direct literal unwrap and expect calls
-- [ ] [#182](https://github.com/foundlings/whippy/issues/182) · Qew `0470nb99s` · Check undeclared Cargo feature values in conditional attributes
-- [ ] [#183](https://github.com/foundlings/whippy/issues/183) · Qew `0470nri53` · Respect scoped minimum versions for approximate floating constants
-- [ ] [#184](https://github.com/foundlings/whippy/issues/184) · Qew `0470nuvdp` · Distinguish single remaining variants and suppress false Option and Result wildcard errors
-- [ ] [#185](https://github.com/foundlings/whippy/issues/185) · Qew `0470oqw4b` · Integrate twenty parallel rule changes and verify the expanded Clippy corpus
-- [ ] [#186](https://github.com/foundlings/whippy/issues/186) · Qew `0470pa4ab` · Review recently integrated checks against the pinned compiler and Clippy implementations
-- [ ] [#207](https://github.com/foundlings/whippy/issues/207) · Qew `0470ppx2h` · Correct reproduced default diagnostics exposed by the source review
-- [ ] [#209](https://github.com/foundlings/whippy/issues/209) · Qew `0470qnzco` · Complete the pinned Rust decision map for pre-existing rules
-- [ ] [#210](https://github.com/foundlings/whippy/issues/210) · Qew `0470r1pcv` · Apply the two indexing exemptions only at their intended sites
-- [ ] [#211](https://github.com/foundlings/whippy/issues/211) · Qew `0470rhy52` · Compare integer pattern values before recommending an arm merge
-- [ ] [#217](https://github.com/foundlings/whippy/issues/217) · Qew `0470sok6i` · Verify semantic cache replays by request and retain the new extraction evidence
+- [x] [#161](https://github.com/foundlings/whippy/issues/161) · Qew `0470kwa6t` · Cover numeric literal spelling and digit grouping
+- [x] [#162](https://github.com/foundlings/whippy/issues/162) · Qew `0470kwj0k` · Cover direct statement layout and suspicious operator spacing
+- [x] [#163](https://github.com/foundlings/whippy/issues/163) · Qew `0470kwr2w` · Cover redundant branches, boolean results and empty loops
+- [x] [#164](https://github.com/foundlings/whippy/issues/164) · Qew `0470m55sm` · Detect redundant visibility, import and module forms
+- [x] [#165](https://github.com/foundlings/whippy/issues/165) · Qew `0470m55er` · Detect misleading string and character literal spellings
+- [x] [#166](https://github.com/foundlings/whippy/issues/166) · Qew `0470m55hm` · Check explicit lint attributes and test annotations
+- [x] [#167](https://github.com/foundlings/whippy/issues/167) · Qew `0470m55q6` · Check written configuration and attribute syntax
+- [x] [#168](https://github.com/foundlings/whippy/issues/168) · Qew `0470m55ts` · Check binding names, parameters and explicit placeholders
+- [x] [#169](https://github.com/foundlings/whippy/issues/169) · Qew `0470m55zr` · Detect redundant pattern components and match syntax
+- [x] [#170](https://github.com/foundlings/whippy/issues/170) · Qew `0470m564k` · Detect source-level item placement and declaration issues
+- [x] [#171](https://github.com/foundlings/whippy/issues/171) · Qew `0470m56ah` · Check written function signatures and generic constraints
+- [x] [#172](https://github.com/foundlings/whippy/issues/172) · Qew `0470m56bk` · Check signed and unsigned arithmetic with literal operands
+- [x] [#173](https://github.com/foundlings/whippy/issues/173) · Qew `0470m56cw` · Detect needless control transfers and discarded results
+- [x] [#174](https://github.com/foundlings/whippy/issues/174) · Qew `0470m56f8` · Check documentation comments and literal markup
+- [x] [#175](https://github.com/foundlings/whippy/issues/175) · Qew `0470m56jz` · Recognize simple loops and range patterns
+- [x] [#176](https://github.com/foundlings/whippy/issues/176) · Qew `0470m56nn` · Recognize approximate standard numeric constants and float spelling
+- [x] [#177](https://github.com/foundlings/whippy/issues/177) · Qew `0470m56uz` · Check built-in output macro usage and empty formats
+- [x] [#178](https://github.com/foundlings/whippy/issues/178) · Qew `0470m570u` · Detect redundant primitive boolean expressions and comparisons
+- [x] [#179](https://github.com/foundlings/whippy/issues/179) · Qew `0470m574v` · Check directly written nested reference and collection types
+- [x] [#180](https://github.com/foundlings/whippy/issues/180) · Qew `0470m57de` · Recognize direct literal unwrap and expect calls
+- [x] [#182](https://github.com/foundlings/whippy/issues/182) · Qew `0470nb99s` · Check undeclared Cargo feature values in conditional attributes
+- [x] [#183](https://github.com/foundlings/whippy/issues/183) · Qew `0470nri53` · Respect scoped minimum versions for approximate floating constants
+- [x] [#184](https://github.com/foundlings/whippy/issues/184) · Qew `0470nuvdp` · Distinguish single remaining variants and suppress false Option and Result wildcard errors
+- [x] [#185](https://github.com/foundlings/whippy/issues/185) · Qew `0470oqw4b` · Integrate twenty parallel rule changes and verify the expanded Clippy corpus
+- [x] [#186](https://github.com/foundlings/whippy/issues/186) · Qew `0470pa4ab` · Review recently integrated checks against the pinned compiler and Clippy implementations
+- [x] [#207](https://github.com/foundlings/whippy/issues/207) · Qew `0470ppx2h` · Correct reproduced default diagnostics exposed by the source review
+- [x] [#209](https://github.com/foundlings/whippy/issues/209) · Qew `0470qnzco` · Complete the pinned Rust decision map for pre-existing rules
+- [x] [#210](https://github.com/foundlings/whippy/issues/210) · Qew `0470r1pcv` · Apply the two indexing exemptions only at their intended sites
+- [x] [#211](https://github.com/foundlings/whippy/issues/211) · Qew `0470rhy52` · Compare integer pattern values before recommending an arm merge
+- [x] [#217](https://github.com/foundlings/whippy/issues/217) · Qew `0470sok6i` · Verify semantic cache replays by request and retain the new extraction evidence
 
 ## Expanded checks in integration
 
