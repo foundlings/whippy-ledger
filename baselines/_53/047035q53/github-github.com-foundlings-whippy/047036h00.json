@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8139246572"
+    ],
     "labels": [],
     "open": true,
     "title": "Check unsigned literal reductions and reversed masks for actual truncation",
     "type": ""
   },
-  "synced_at": "2026-12-28T04:35:53Z",
-  "synced_event": "047035qar",
-  "synced_hash": "2a326d6b4318471b"
+  "synced_at": "2026-12-28T04:36:19Z",
+  "synced_event": "047036fb7",
+  "synced_hash": "d9fcbbb3c2691333"
 }
