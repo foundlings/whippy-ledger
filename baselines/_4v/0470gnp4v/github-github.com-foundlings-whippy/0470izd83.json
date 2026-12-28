@@ -12,11 +12,11 @@
       "8145323707"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove unreferenced private functions in self-contained crate roots",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:21:19Z",
-  "synced_event": "0470iz39t",
-  "synced_hash": "91c0a32bba97440f"
+  "synced_at": "2026-12-28T09:58:50Z",
+  "synced_event": "0470iza3u",
+  "synced_hash": "95090aa4e2c2804f"
 }
