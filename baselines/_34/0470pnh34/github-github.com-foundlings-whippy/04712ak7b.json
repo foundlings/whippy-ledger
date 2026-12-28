@@ -10,11 +10,11 @@
       "8149442530"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect arithmetic identities and impossible comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:00:41Z",
-  "synced_event": "04712a9dq",
-  "synced_hash": "6cda6932b1596799"
+  "synced_at": "2026-12-28T16:12:53Z",
+  "synced_event": "04712ah08",
+  "synced_hash": "519b5ec9c3c23311"
 }
