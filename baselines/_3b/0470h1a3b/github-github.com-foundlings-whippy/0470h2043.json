@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 26,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8145526429"
+    ],
     "labels": [],
     "open": true,
     "title": "Expose registered coverage counts when the last unsupported entry changes status",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:19:08Z",
-  "synced_event": "0470h1a9o",
-  "synced_hash": "22ad7603223563cf"
+  "synced_at": "2026-12-28T09:19:32Z",
+  "synced_event": "0470h1xjt",
+  "synced_hash": "6991ab7cb11dd310"
 }
