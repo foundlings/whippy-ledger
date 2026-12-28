@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect sign loss through unchecked Option and Result extraction",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T06:45:20Z",
+  "synced_event": "04709hnbp",
+  "synced_hash": "beebb72fce1b14be"
+}
