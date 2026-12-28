@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T10:19:43Z", "commits": ["c6ee9da0a3b9da63800d497d2f89234af78f44ab"], "evidence_ref": "0470k089r", "results": [{"actual": "Five failed assertions against the draft scanner accepted corrupt status and outcome, negative counts, missing findings or an unvisited input.", "check": 1, "outcome": "fail"}], "revision": "0470jo7gx", "type": "observation"}
