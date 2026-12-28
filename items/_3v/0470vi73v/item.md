@@ -24,7 +24,7 @@ Require independent synthetic controls for repeated and shifted diagnostics, lev
 ## Progress
 
 - [x] Claim the reviewed revision in Qew.
-- [ ] Reproduce the gap with a separate failing control.
-- [ ] Implement the change and verify the targeted comparisons.
+- [x] Reproduce the gap with a separate failing control.
+- [x] Implement the change and verify the targeted comparisons.
 - [ ] Pass the combined gate and verify the public replay.
 - [ ] Verify the recorded evidence in the ledger.

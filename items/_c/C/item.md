@@ -139,3 +139,28 @@ The pinned catalog still has 121 unregistered default checks before these change
 - [ ] [#290](https://github.com/foundlings/whippy/issues/290) · Qew `04716h80y` · Check configured renames, fields, guards and nesting
 - [ ] [#291](https://github.com/foundlings/whippy/issues/291) · Qew `04716h84j` · Check lint priorities and minimum supported Rust versions
 - [ ] [#292](https://github.com/foundlings/whippy/issues/292) · Qew `04716h875` · Check invalid patterns and repeated regular expression construction
+
+## Gate and integration work
+
+- [x] [#240](https://github.com/foundlings/whippy/issues/240) · Qew `0470uhies` · Connect the breadth checklist to issues, reviews and verification
+- [ ] [#241](https://github.com/foundlings/whippy/issues/241) · Qew `0470umq59` · Review the next 20 rule families in separate pull requests
+- [x] [#242](https://github.com/foundlings/whippy/issues/242) · Qew `0470uriar` · Preserve the repaired statement control alongside the never_loop diagnostic
+- [x] [#249](https://github.com/foundlings/whippy/issues/249) · Qew `0470xrx82` · Keep the edit gate offline and run compiler checks only on demand
+
+## Frozen workspace comparison
+
+- [ ] [#243](https://github.com/foundlings/whippy/issues/243) · Qew `0470vi7bj` · Recognize negated predicates and compound Boolean expressions
+- [ ] [#244](https://github.com/foundlings/whippy/issues/244) · Qew `0470vi73v` · Report distinct diagnostic sites alongside strict occurrence counts
+- [ ] [#245](https://github.com/foundlings/whippy/issues/245) · Qew `0470vi7n7` · Detect stable sorting of primitive slices
+- [ ] [#246](https://github.com/foundlings/whippy/issues/246) · Qew `0470vi7ge` · Recognize unnecessary wrappers in success-only functions
+- [ ] [#247](https://github.com/foundlings/whippy/issues/247) · Qew `0470vi7uh` · Check unnecessary Debug formatting at supported value sites
+- [ ] [#248](https://github.com/foundlings/whippy/issues/248) · Qew `0470vi7t2` · Check non-normalized Unicode literals
+
+## Worker demand and finding regressions
+
+- [ ] [#293](https://github.com/foundlings/whippy/issues/293) · Qew `04717v3ez` · Skip mutable key queries on unrelated type paths · [PR #299](https://github.com/foundlings/whippy/pull/299)
+- [ ] [#294](https://github.com/foundlings/whippy/issues/294) · Qew `04718523v` · Avoid unit argument queries when syntax proves a non-unit value · [PR #299](https://github.com/foundlings/whippy/pull/299)
+- [ ] [#295](https://github.com/foundlings/whippy/issues/295) · Qew `04718u0fw` · Match the actual filter in retain assignments · [PR #299](https://github.com/foundlings/whippy/pull/299)
+- [ ] [#296](https://github.com/foundlings/whippy/issues/296) · Qew `04718u0co` · Count map bindings used by macros · [PR #299](https://github.com/foundlings/whippy/pull/299)
+- [ ] [#297](https://github.com/foundlings/whippy/issues/297) · Qew `04718u08y` · Resolve Rust variable names before linting ambiguous patterns · [PR #299](https://github.com/foundlings/whippy/pull/299)
+- [ ] [#298](https://github.com/foundlings/whippy/issues/298) · Qew `04719inbj` · Check borrowed and character retain patterns · [PR #299](https://github.com/foundlings/whippy/pull/299)

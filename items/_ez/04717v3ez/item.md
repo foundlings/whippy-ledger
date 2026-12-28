@@ -25,8 +25,8 @@ Unrelated written shapes cause no mutable key query. True collection keys still 
 
 ## Progress
 
-- [ ] Claim the reviewed Qew revision.
-- [ ] Reproduce the extra questions and commit a failing control.
-- [ ] Verify both cache controls and the rule controls after the change.
+- [x] Claim the reviewed Qew revision.
+- [x] Reproduce the extra questions and commit a failing control.
+- [x] Verify both cache controls and the rule controls after the change.
 - [ ] Verify the selected profiles and run both full gates.
 - [ ] Land the proof and check the ledger and issue.

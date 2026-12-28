@@ -25,8 +25,8 @@ Whippy reports the same proven unit calls with fewer questions. All pre-existing
 
 ## Progress
 
-- [ ] Claim the reviewed revision.
-- [ ] Reproduce the extra queries with a failing control.
-- [ ] Check unit findings and cache reuse.
+- [x] Claim the reviewed revision.
+- [x] Reproduce the extra queries with a failing control.
+- [x] Check unit findings and cache reuse.
 - [ ] Verify both profiles and the full local and public gates.
 - [ ] Confirm the landed changes and ledger.

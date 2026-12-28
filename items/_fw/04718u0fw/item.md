@@ -25,8 +25,8 @@ The committed red control fails before the fix. Afterward the positive and quiet
 
 ## Progress
 
-- [ ] Claim the reviewed Qew revision.
-- [ ] Commit and reproduce the failing control.
-- [ ] Verify the corrected rule and the frozen project.
+- [x] Claim the reviewed Qew revision.
+- [x] Commit and reproduce the failing control.
+- [x] Verify the corrected rule and the frozen project.
 - [ ] Verify selected UI profiles and both gates.
 - [ ] Land the proof and check the ledger and issue.

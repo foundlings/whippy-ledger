@@ -21,7 +21,7 @@ Exercise the shell entry point under recording commands. The default invokes nei
 
 ## Progress
 
-- [ ] Review the scope and record the previous commands.
-- [ ] Demonstrate the current unconditional workload with a failing control.
-- [ ] Check the default, focused and full commands.
-- [ ] Verify the integrated and fresh public runs and record the evidence.
+- [x] Review the scope and record the previous commands.
+- [x] Demonstrate the current unconditional workload with a failing control.
+- [x] Check the default, focused and full commands.
+- [x] Verify the integrated and fresh public runs and record the evidence.
