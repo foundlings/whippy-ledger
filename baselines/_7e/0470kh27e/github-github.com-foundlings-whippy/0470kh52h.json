@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 29,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect bad and ineffective integer mask comparisons",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:29:35Z",
+  "synced_event": "0470kh2b1",
+  "synced_hash": "c2cdd644357451b6"
+}
