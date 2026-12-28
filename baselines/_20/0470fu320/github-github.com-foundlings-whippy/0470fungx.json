@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 29,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8144903996"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect unused simple function parameters and prove direct identity expectations",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:54:34Z",
-  "synced_event": "0470fu32i",
-  "synced_hash": "2fd8b83fe5c17a7e"
+  "synced_at": "2026-12-28T08:54:49Z",
+  "synced_event": "0470fujbo",
+  "synced_hash": "626a107565504fcf"
 }
