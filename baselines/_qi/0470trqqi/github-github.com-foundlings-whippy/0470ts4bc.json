@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check bounds, exported results and allocations",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:18:44Z",
+  "synced_event": "0470trssq",
+  "synced_hash": "b5399d0c60824d9d"
+}
