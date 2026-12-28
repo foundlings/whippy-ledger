@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 143,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8143798259"
+    ],
     "labels": [],
     "open": true,
     "title": "Measure repeated and edited semantic work against independent clean scans",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:08:29Z",
-  "synced_event": "0470dk6mu",
-  "synced_hash": "6605d184bbcee981"
+  "synced_at": "2026-12-28T08:08:54Z",
+  "synced_event": "0470dku7u",
+  "synced_hash": "b7e8fec23b3adeae"
 }
