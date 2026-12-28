@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 29,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Compare reachable cfg attribute names against compiler and Cargo declarations",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T09:03:14Z",
+  "synced_event": "0470g90a0",
+  "synced_hash": "4807bea67471f1f1"
+}
