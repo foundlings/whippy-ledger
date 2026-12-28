@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2026-12-28T12:50:33Z
 discovered_from: 0470qi1b7
+evidence: ryypnsur rklwnpuk smmwzomo oyuzqmwo
 ---
 [#160](https://github.com/foundlings/whippy/issues/160) · Qew `C` · Delivery `0470sdt2r` · Reviewed revision `0470sdtc9`
 
