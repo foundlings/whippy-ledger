@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8135926901"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve disallowed derive names without executing procedural macros",
     "type": ""
   },
-  "synced_at": "2026-12-28T01:47:08Z",
-  "synced_event": "046zuwfjr",
-  "synced_hash": "04c4e519bc4ebb1f"
+  "synced_at": "2026-12-28T01:47:41Z",
+  "synced_event": "046zuxd94",
+  "synced_hash": "09e040a5d98f92fe"
 }
