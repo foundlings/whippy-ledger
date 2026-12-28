@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T06:46:36Z", "commits": ["1c186256a8783fa3f62dbb0993d80f3e566aa671"], "evidence_ref": "04709jw6e", "results": [{"actual": "Original worker missed signed Option, Result success and error warnings at 5:17, 9:26, 11:17 and nested deny at 20:17. No extra findings.", "check": 1, "outcome": "fail"}], "revision": "04709hnbp", "type": "observation"}
