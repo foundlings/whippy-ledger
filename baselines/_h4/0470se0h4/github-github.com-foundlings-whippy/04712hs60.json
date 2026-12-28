@@ -10,11 +10,11 @@
       "8150809872"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check suspicious_to_owned and avoid duplicate implicit_clone on Cow",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:03:16Z",
-  "synced_event": "04712hgh7",
-  "synced_hash": "6bae36e8300aad86"
+  "synced_at": "2026-12-28T16:17:06Z",
+  "synced_event": "04712hpdc",
+  "synced_hash": "fbb387823c890edc"
 }
