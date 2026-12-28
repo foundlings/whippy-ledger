@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 26,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Separate compiler and Clippy catalog counts from example occurrences",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T08:37:22Z",
+  "synced_event": "0470ezo3o",
+  "synced_hash": "ccd7502e915b2d58"
+}
