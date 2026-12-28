@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check unit operands, values and calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:18:36Z",
+  "synced_event": "0470trrur",
+  "synced_hash": "a4955ec808412449"
+}

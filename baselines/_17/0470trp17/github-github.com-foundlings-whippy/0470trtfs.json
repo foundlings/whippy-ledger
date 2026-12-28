@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check transmute target and source constraints",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:18:33Z",
+  "synced_event": "0470trr76",
+  "synced_hash": "6e7e056e637df2f1"
+}

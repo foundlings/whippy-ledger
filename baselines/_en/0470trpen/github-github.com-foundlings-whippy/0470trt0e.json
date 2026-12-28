@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check reference, slice and pointer transmutes",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:18:33Z",
+  "synced_event": "0470trrf7",
+  "synced_hash": "1a2b1e3949369052"
+}

@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check raw pointers and exposed references",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:18:33Z",
+  "synced_event": "0470trrtz",
+  "synced_hash": "b3a48b2c049cfff4"
+}

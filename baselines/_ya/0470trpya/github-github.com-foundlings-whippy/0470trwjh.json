@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check numeric conversions and bit count idioms",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:18:36Z",
+  "synced_event": "0470trs0c",
+  "synced_hash": "2399caa5d50f53c0"
+}
