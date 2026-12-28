@@ -9,7 +9,7 @@ priority: 2
 created: 2026-12-28T13:54:22Z
 discovered_from: 0470qi1b7
 ---
-[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) · Qew `C` · Follow-up to `0470qi1b7`
+[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) · Qew `C` · Delivery `0470vi7ge` · Reviewed revision `0470vi8a2` · Follow-up to `0470qi1b7`
 
 ## Scope
 
@@ -23,7 +23,7 @@ Reproduce the two shapes on independent Rust functions and match the driver, lev
 
 ## Progress
 
-- [ ] Claim the reviewed revision in Qew.
+- [x] Claim the reviewed revision in Qew.
 - [ ] Reproduce the gap with a separate failing control.
 - [ ] Implement the change and verify the targeted comparisons.
 - [ ] Pass the combined gate and verify the public replay.
