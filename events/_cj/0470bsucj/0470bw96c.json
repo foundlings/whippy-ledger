@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T07:34:04Z", "commits": ["94de8bf5e8ee6ccdc02484056b7ee9fb208cc265"], "evidence_ref": "0470bw951", "results": [{"actual": "Both --compat=clippy and --compat=nagz were rejected with exit 2 on their warning controls. Live references returned 0.", "check": 1, "outcome": "fail"}], "revision": "0470bsuk2", "type": "observation"}
