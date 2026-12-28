@@ -28,8 +28,8 @@ Match all three itoa and nine arrayvec feature warnings at pinned primary starts
 - [x] Verify the delivery against the scoped controls or source review.
 - [x] Pass the combined local gate with `sh scripts/gate.sh`.
 - [x] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
