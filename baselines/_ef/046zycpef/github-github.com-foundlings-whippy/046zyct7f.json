@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prove nullary forwarding of borrowed function items returning static references",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T02:57:53Z",
+  "synced_event": "046zycpgo",
+  "synced_hash": "1c652fa3c96f8dd5"
+}
