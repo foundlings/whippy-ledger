@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470t55a3` \u00b7 Reviewed revision `0470t55f3`\n\n## Scope\n\nThe expanded scanner requests public reachability and standard Result checks for written return types in observation mode. A cold two-consumer run has 17 normal and 5 test questions. The existing fan-out and eviction controls model only receiver and extraction requests.\n\nMeasure and verify the expanded documentation and call question sets in the existing synthetic workspace. Preserve a genuine removed-request and byte-identical restoration, add the separate changed-questions case, and account for provider requests through dependency edits. No scheduling or cache format changes, reduced invalidation expectations, compiled project inputs, or speed claims.\n\n## Acceptance criteria\n\nShow the old counts reject the expanded capture. Check the exact question kinds, expected normal and test reuse and worker source visits through removal, same-span edits, dependency edges, macro reach, signatures and corruptions. Check execution counts on full disk hits and partial reuse with both retained and evicted databases. Preserve clean equivalence and run both gates.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [ ] Pass the combined local gate with `sh scripts/gate.sh`.\n- [ ] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nTwenty query transitions compared to clean reports. The ordinary and test requests held 17 and 5 questions. The idle repeat reused all 22 with zero source lookups. All 23 database requests passed, with 19 cold executions, 0 on a full disk hit and 9 on either partial hit.\n\nReviewed jj changes include `lvmrnypm`, `pymlytpz`.",
+    "comments": [
+      "8151197021"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Retain cache fan-out checks when documentation requires worker evidence",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:50:48Z",
+  "synced_event": "0470vbydk",
+  "synced_hash": "138ed33b9d24e59d"
+}
