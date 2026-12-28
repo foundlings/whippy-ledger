@@ -10,11 +10,11 @@
       "8144903996"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect unused simple function parameters and prove direct identity expectations",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:54:49Z",
-  "synced_event": "0470ixrji",
-  "synced_hash": "626a107565504fcf"
+  "synced_at": "2026-12-28T09:58:03Z",
+  "synced_event": "0470ixz7j",
+  "synced_hash": "5ac3b4694dc623a1"
 }
