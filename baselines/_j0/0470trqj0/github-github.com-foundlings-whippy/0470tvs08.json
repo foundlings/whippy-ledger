@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8151623649"
+    ],
     "labels": [],
     "open": true,
     "title": "Check fallback expressions and optional values",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:18:42Z",
-  "synced_event": "0470trsrf",
-  "synced_hash": "81ed1f308247da69"
+  "synced_at": "2026-12-28T13:20:54Z",
+  "synced_event": "0470tvpfx",
+  "synced_hash": "18a21fe8b5f48654"
 }
