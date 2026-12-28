@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470m56jz` \u00b7 Reviewed revision `0470m58mk`\n\n## Scope\n\nWhippy misses 6 related Clippy checks on ordinary projects. `manual_range_patterns`, `single_element_loop`, `almost_complete_range`, `reversed_empty_ranges`, `range_plus_one`, `range_minus_one` are untracked by the current scanner.\n\nImplement partial checks for `manual_range_patterns`, `single_element_loop`, `almost_complete_range`, `reversed_empty_ranges`, `range_plus_one`, `range_minus_one`. Include inclusive and exclusive endpoints, gaps, nested loops and nonliteral bounds. Exclude custom iterator semantics. Use default settings and supported written inputs. Exclude full parity, unproven behavior, generated code and automatic fixes.\n\n## Acceptance criteria\n\nCompare at least one positive and one negative original example per lint with the pinned Clippy driver. Pin code, primary start, multiplicity and severity. Verify suppression, at least one escalated level, and compare complete served reports with clean on an edit and reversal. Include inclusive and exclusive endpoints, gaps, nested loops and nonliteral bounds. Exclude custom iterator semantics. Record explicit coverage gaps and a pinned UI reference per name. Preserve earlier selected matches with no extra selected Clippy findings in either profile. Pass local and fresh clone gates. Every named lint matches its driver controls, suppressed and negative cases are quiet, and complete edited reports agree. Both full gates pass. No prior selected site is lost or extra selected finding added.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [x] Pass the combined local gate with `sh scripts/gate.sh`.\n- [x] Land the reviewed changes on `main`.\n- [x] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [x] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nThe ranges family matched all 6 registered names on pinned inputs, 58 primary matches and 27 misses. No selected extras. Its independent driver controls and full report edits and reversal passed, with every earlier primary match retained in both modes.\n\nReviewed jj changes include [`qpxzktxo`](https://github.com/foundlings/whippy/commit/6a356bf66ce6), [`nzvklyyn`](https://github.com/foundlings/whippy/commit/3f7c6f6c196f).",
+    "comments": [
+      "8147679966"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Recognize simple loops and range patterns",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T14:58:28Z",
+  "synced_event": "0470ynzbe",
+  "synced_hash": "ac070340c3c4fa28"
+}
