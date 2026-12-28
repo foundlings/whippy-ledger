@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 29,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147292418"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect bad and ineffective integer mask comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:29:35Z",
-  "synced_event": "0470kh2b1",
-  "synced_hash": "c2cdd644357451b6"
+  "synced_at": "2026-12-28T10:29:51Z",
+  "synced_event": "0470khhid",
+  "synced_hash": "25ec84a13baa3fa1"
 }
