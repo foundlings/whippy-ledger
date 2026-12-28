@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147679966"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize simple loops and range patterns",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:12Z",
-  "synced_event": "0470m58mk",
-  "synced_hash": "3dccc508f8f96b63"
+  "synced_at": "2026-12-28T10:45:46Z",
+  "synced_event": "0470m9sct",
+  "synced_hash": "3523c9fe401967c7"
 }
