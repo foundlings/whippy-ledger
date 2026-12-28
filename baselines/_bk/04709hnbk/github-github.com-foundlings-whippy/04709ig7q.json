@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8141905319"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect sign loss through unchecked Option and Result extraction",
     "type": ""
   },
-  "synced_at": "2026-12-28T06:45:20Z",
-  "synced_event": "04709hnbp",
-  "synced_hash": "beebb72fce1b14be"
+  "synced_at": "2026-12-28T06:45:48Z",
+  "synced_event": "04709ie3m",
+  "synced_hash": "b50742ae40532e3e"
 }
