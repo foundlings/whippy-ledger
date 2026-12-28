@@ -10,11 +10,11 @@
       "8145526429"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Expose registered coverage counts when the last unsupported entry changes status",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:19:32Z",
-  "synced_event": "0470iyncx",
-  "synced_hash": "6991ab7cb11dd310"
+  "synced_at": "2026-12-28T09:58:34Z",
+  "synced_event": "0470iyv3p",
+  "synced_hash": "09a2e4de2cc977ef"
 }
