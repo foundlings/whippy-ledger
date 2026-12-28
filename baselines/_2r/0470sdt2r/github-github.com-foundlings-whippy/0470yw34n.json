@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470sdt2r` \u00b7 Reviewed revision `0470sdtc9`\n\n## Scope\n\nCombining the new checks yielded 21 unexpected sites outside the Cow overlap. A separate driver probe reproduced divergent comments before statements, list and conditional fences, primitive extrema from methods and immediate indexing of vec literals.\n\nMatch upstream comment checks before and between statements and before the tail expression. Keep differences inside or after tail expressions separate. Respect code fences at list starts and ambiguous conditional docs. Restrict absurd comparisons to proven integer extrema and distinguish a temporary vector indexed immediately from a local indexed later. Exclude expanded macros, full Markdown parsing, range proofs, new dependencies and fixes.\n\n## Acceptance criteria\n\nAdd original driver controls that previously fail for all four names. Require precise sites including same comments, comments after a tail expression, unequal comments, fences, ordinary identifier prose, primitive constants and methods, indexed temporaries and vector iteration. Recheck all four through edits and reversal. Remove all 21 related extras from the 10438-site comparison and retain every prior match, including the earlier native and Clippy selected sites. Pass local and fresh gates.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.\n- [ ] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nCompared nine original and nine edited sites with the driver through a served reversal. Removed all 21 related extras and retained 102 matched sites across the four checks, including leading item comments.\n\nReviewed jj changes include `ryypnsur`, `rklwnpuk`, `smmwzomo`, `oyuzqmwo`.",
+    "comments": [
+      "8150805918"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Remove branch, Markdown, comparison and indexing false positives",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T15:03:08Z",
+  "synced_event": "0470yw0eh",
+  "synced_hash": "9adbe22eb875633b"
+}
