@@ -25,13 +25,13 @@ Inspect and record the upstream decision for each name. For every check compare 
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 The `format_calls` controls passed with original, edited and reversed scans, including suppression and escalation. All 8 checks have verified upstream decisions. The selected comparison found 179 primary sites with 17 misses. The ordinary replay matched 179 sites across these checks. No selected extras or earlier losses.
 
-Reviewed jj changes include `rrwuxlvu`, `xqkyzpzo`.
+Reviewed jj changes include [`rrwuxlvu`](https://github.com/foundlings/whippy/commit/4a09805bfe62), [`xqkyzpzo`](https://github.com/foundlings/whippy/commit/c78b96fa3fe0).
