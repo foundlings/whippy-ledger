@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T09:05:19Z", "commits": ["c264488d014a1ba06f949cdf7fd42c88398977d9"], "evidence_ref": "0470gcp0g", "results": [{"actual": "scripts/check-cfg-names.py verified 12 and 11 cfg sites with both drivers. Whippy missed the initial 12 sites with zero extras.", "check": 1, "outcome": "fail"}], "revision": "0470g90a0", "type": "observation"}
