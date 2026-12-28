@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147662877"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect source-level item placement and declaration issues",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:06Z",
-  "synced_event": "0470m585j",
-  "synced_hash": "de0c0e12187bec04"
+  "synced_at": "2026-12-28T10:45:04Z",
+  "synced_event": "0470m8jh0",
+  "synced_hash": "acdb3145b9504602"
 }
