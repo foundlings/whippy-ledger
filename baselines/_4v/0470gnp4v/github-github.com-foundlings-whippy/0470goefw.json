@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 29,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8145323707"
+    ],
     "labels": [],
     "open": true,
     "title": "Prove unreferenced private functions in self-contained crate roots",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:11:12Z",
-  "synced_event": "0470gnpdf",
-  "synced_hash": "ddc2a5c4afe3f4fb"
+  "synced_at": "2026-12-28T09:11:36Z",
+  "synced_event": "0470gocc8",
+  "synced_hash": "cca6f430546da3e9"
 }
