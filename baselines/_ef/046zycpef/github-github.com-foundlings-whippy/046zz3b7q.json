@@ -10,11 +10,11 @@
       "8137322518"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove nullary forwarding of borrowed function items returning static references",
     "type": ""
   },
-  "synced_at": "2026-12-28T02:58:19Z",
-  "synced_event": "046zz31bq",
-  "synced_hash": "c2ae71c043a62976"
+  "synced_at": "2026-12-28T03:12:48Z",
+  "synced_event": "046zz38df",
+  "synced_hash": "459026d93091cc77"
 }
