@@ -10,11 +10,11 @@
       "8146194528"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Retain one bounded rust-analyzer database across validated source edits",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:45:50Z",
-  "synced_event": "0470o9hgg",
-  "synced_hash": "9f2e6aef00a0646a"
+  "synced_at": "2026-12-28T11:26:33Z",
+  "synced_event": "0470o9p2j",
+  "synced_hash": "ff0dc6352a54360e"
 }
