@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify semantic cache replays by request and retain the new extraction evidence",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T12:56:18Z",
+  "synced_event": "0470sokdb",
+  "synced_hash": "30e4ab3238da9ad6"
+}
