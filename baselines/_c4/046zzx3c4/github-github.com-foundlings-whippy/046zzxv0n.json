@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8137949171"
+    ],
     "labels": [],
     "open": true,
     "title": "Check immediately invoked forwarding closures",
     "type": ""
   },
-  "synced_at": "2026-12-28T03:29:36Z",
-  "synced_event": "046zzx3hj",
-  "synced_hash": "2afd7bf6c260461b"
+  "synced_at": "2026-12-28T03:30:02Z",
+  "synced_event": "046zzxtey",
+  "synced_hash": "02898016e7102851"
 }
