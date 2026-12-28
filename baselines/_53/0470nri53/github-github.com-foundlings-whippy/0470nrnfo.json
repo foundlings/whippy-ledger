@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Respect scoped minimum versions for approximate floating constants",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T11:15:57Z",
+  "synced_event": "0470nri7k",
+  "synced_hash": "0faf1f9ed698e4e2"
+}
