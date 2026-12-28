@@ -10,11 +10,11 @@
       "8149410945"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Correct reproduced default diagnostics exposed by the source review",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:49:16Z",
-  "synced_event": "0470ydida",
-  "synced_hash": "1cab7f5a711d9ee9"
+  "synced_at": "2026-12-28T14:53:07Z",
+  "synced_event": "0470ydq71",
+  "synced_hash": "a737b9d34aff676b"
 }
