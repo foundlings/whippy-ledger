@@ -10,11 +10,11 @@
       "8147689998"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect redundant primitive boolean expressions and comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:45:13Z",
-  "synced_event": "0470y9xbs",
-  "synced_hash": "e0f7cd1020593b1d"
+  "synced_at": "2026-12-28T14:50:58Z",
+  "synced_event": "0470ya4fj",
+  "synced_hash": "073b4e13b09eb6b6"
 }
