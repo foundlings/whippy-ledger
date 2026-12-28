@@ -1,0 +1,13 @@
+{
+  "forge": "github",
+  "head": "whippy-300-302-cast-and-unit-queries",
+  "items": [
+    "0471cb79d",
+    "0471cb7ca",
+    "0471ciy29"
+  ],
+  "kind": "pr",
+  "number": 303,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
