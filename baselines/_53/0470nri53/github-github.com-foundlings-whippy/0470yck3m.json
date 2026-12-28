@@ -10,11 +10,11 @@
       "8148431848"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Respect scoped minimum versions for approximate floating constants",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:45:51Z",
-  "synced_event": "0470ycb89",
-  "synced_hash": "54a9eaa0ddb140ea"
+  "synced_at": "2026-12-28T14:52:23Z",
+  "synced_event": "0470yci51",
+  "synced_hash": "3fd283d223ff8b36"
 }
