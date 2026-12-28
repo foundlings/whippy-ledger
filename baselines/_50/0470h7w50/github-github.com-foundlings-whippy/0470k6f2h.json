@@ -10,11 +10,11 @@
       "8145618944"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect the first Clippy overlap between integer match arms",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:23:13Z",
-  "synced_event": "0470k67eu",
-  "synced_hash": "96b381b9ff2b1c41"
+  "synced_at": "2026-12-28T10:23:23Z",
+  "synced_event": "0470k6e3p",
+  "synced_hash": "12d3fcf20de1db84"
 }
