@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect sign loss after extracting signed Option and Result bindings",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T00:06:59Z",
+  "synced_event": "046zpzrgq",
+  "synced_hash": "32b98d9be108834d"
+}
