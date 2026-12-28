@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T02:31:32Z", "commits": ["1d1cc7a355da8461e52224f0b75dff698151c9f9"], "evidence_ref": "046zx2n9p", "results": [{"actual": "Both static controls missing 7:27 and 12:27. Replacing shorter receiver wrapper caused E0521 and both borrowed cases caused E0597.", "check": 1, "outcome": "fail"}], "revision": "046zx0ej1", "type": "observation"}
