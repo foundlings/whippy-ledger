@@ -10,11 +10,11 @@
       "8143522696"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report redundant field names written inside invoked local macro templates",
     "type": ""
   },
-  "synced_at": "2026-12-28T07:57:06Z",
-  "synced_event": "0470ghp4x",
-  "synced_hash": "2d5d4fbfa08ab89e"
+  "synced_at": "2026-12-28T09:08:25Z",
+  "synced_event": "0470ghw2j",
+  "synced_hash": "54fb577f9f820210"
 }
