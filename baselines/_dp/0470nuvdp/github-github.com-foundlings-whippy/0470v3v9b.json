@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470nuvdp` \u00b7 Reviewed revision `0470nuvje`\n\n## Scope\n\nThe fixed Whippy workspace comparison reports eight extra `wildcard_enum_match_arm` errors on Option and Result. The driver also distinguishes a single uncovered variant from a wildcard covering several. Whippy only records the presence of an uncovered variant.\n\nUse resolved enum definitions in the existing worker and one independent `match_wildcard_for_single_variants` rule. Check direct final catch-alls, references, aliases, bindings, partial tuple payloads, preceding guards and non-exhaustive enums. Exclude full nested exhaustiveness proofs, generated patterns, automatic edits and speculative path spelling. Do not build inspected packages.\n\n## Acceptance criteria\n\nProve the eight extras disappear on the same frozen 22-package source with the original Cargo report. Compare new original controls against the pinned Clippy driver with both rules together and individually, including local types named Option or Result and real standard aliases. Check warning or denial, allow, partial payloads, referenced patterns, changed and reversed served results. Match the ten pinned single-variant sites and preserve all eight pinned wildcard sites with zero extra selected Clippy findings. Refresh status, inventory and retained UI evidence, then pass local and fresh-clone gates.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [x] Pass the combined local gate with `sh scripts/gate.sh`.\n- [x] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\ncheck-wildcards.py matched 11 sites with two independent policies, payload edit and reversal. Eighteen selected sites matched. Eight spurious multi-variant findings disappeared.\n\nReviewed jj changes include [`pnqvrkop`](https://github.com/foundlings/whippy/commit/856986408c3a), [`wonktrkt`](https://github.com/foundlings/whippy/commit/e5d4f405a78a).",
+    "comments": [
+      "8148481369"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish single remaining variants and suppress false Option and Result wildcard errors",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:46:00Z",
+  "synced_event": "0470v3p1c",
+  "synced_hash": "4f58487b5c5feea0"
+}
