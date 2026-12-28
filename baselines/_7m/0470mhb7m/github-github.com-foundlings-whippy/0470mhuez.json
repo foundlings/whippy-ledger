@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 30,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147791924"
+    ],
     "labels": [],
     "open": true,
     "title": "Measure project lint migration gaps from existing Cargo diagnostics",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:50:10Z",
-  "synced_event": "0470mhbe9",
-  "synced_hash": "f5e96ca827753a5b"
+  "synced_at": "2026-12-28T10:50:28Z",
+  "synced_event": "0470mhs5z",
+  "synced_hash": "aef4857cffba6e10"
 }
