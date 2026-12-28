@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149455497"
+    ],
     "labels": [],
     "open": true,
     "title": "Check implicit ownership and reference conversions",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:33Z",
-  "synced_event": "0470pnk5t",
-  "synced_hash": "79e6ceed7feabe9c"
+  "synced_at": "2026-12-28T11:57:57Z",
+  "synced_event": "0470ptiai",
+  "synced_hash": "ecf6f37e093425b6"
 }
