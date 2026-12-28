@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 134,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8143671767"
+    ],
     "labels": [],
     "open": true,
     "title": "Render human warning severity independently of native exit status",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:02:47Z",
-  "synced_event": "0470daeo8",
-  "synced_hash": "52565d82a24aea24"
+  "synced_at": "2026-12-28T08:03:33Z",
+  "synced_event": "0470dbq8v",
+  "synced_hash": "c24cdc279350dda0"
 }
