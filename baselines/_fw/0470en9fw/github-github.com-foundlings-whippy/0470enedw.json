@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 143,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Reuse semantic replies outside an edited crate dependency closure",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T08:30:09Z",
+  "synced_event": "0470en9k4",
+  "synced_hash": "8ba33f62566ab8bf"
+}
