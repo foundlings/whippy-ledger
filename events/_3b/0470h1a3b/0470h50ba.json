@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T09:21:15Z", "commits": ["f46619017ccea2fb22041fd2c70572c30dcaa2f9"], "evidence_ref": "0470h500e", "results": [{"actual": "Three release tests failed before the fix. The parse failure no longer mentioned unsupported status and both new coverage totals were absent.", "check": 1, "outcome": "fail"}], "revision": "0470h1a9o", "type": "observation"}
