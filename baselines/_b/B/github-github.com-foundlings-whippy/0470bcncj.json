@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Demonstrate full lint compatibility independently against Clippy and nagz",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T07:23:12Z",
+  "synced_event": "0470bcjg4",
+  "synced_hash": "4feb59c4c2ea7b13"
+}
