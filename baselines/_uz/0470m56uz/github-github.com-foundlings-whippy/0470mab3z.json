@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8147686793"
+    ],
     "labels": [],
     "open": true,
     "title": "Check built-in output macro usage and empty formats",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:43:13Z",
-  "synced_event": "0470m58u9",
-  "synced_hash": "9c912dae37f4e0d7"
+  "synced_at": "2026-12-28T10:46:02Z",
+  "synced_event": "0470ma8of",
+  "synced_hash": "7704f912b020ec6c"
 }
