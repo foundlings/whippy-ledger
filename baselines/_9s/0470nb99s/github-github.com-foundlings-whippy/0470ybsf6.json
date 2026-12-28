@@ -10,11 +10,11 @@
       "8148205144"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check undeclared Cargo feature values in conditional attributes",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:45:41Z",
-  "synced_event": "0470ybij1",
-  "synced_hash": "8e2979e8ee823910"
+  "synced_at": "2026-12-28T14:51:55Z",
+  "synced_event": "0470ybqbz",
+  "synced_hash": "bebb36f04d03d46f"
 }
