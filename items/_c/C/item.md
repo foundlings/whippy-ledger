@@ -51,38 +51,38 @@ The [reviewed changes](https://github.com/foundlings/whippy/commit/d9016a51c0ba)
 - [x] [#211](https://github.com/foundlings/whippy/issues/211) · Qew `0470rhy52` · Compare integer pattern values before recommending an arm merge
 - [x] [#217](https://github.com/foundlings/whippy/issues/217) · Qew `0470sok6i` · Verify semantic cache replays by request and retain the new extraction evidence
 
-## Expanded checks in integration
+## Expanded checks verified on main
 
-The combined changes are under test. An issue stays open through the public replay.
+The [reviewed changes](https://github.com/foundlings/whippy/commit/3a204a17483f61917034821a79ccf4ef2468fa78) passed `sh scripts/gate.sh --full` locally and from a fresh public clone. The fresh broad comparison reproduced 4,076 matches, 6,360 misses, two parse failures and no extras or severity differences. The Qew evidence was read back from the public ledger.
 
-- [ ] [#187](https://github.com/foundlings/whippy/issues/187) · Qew `0470pngfr` · Check documentation text and example markup
-- [ ] [#188](https://github.com/foundlings/whippy/issues/188) · Qew `0470pngqd` · Check standard trait implementation consistency
-- [ ] [#189](https://github.com/foundlings/whippy/issues/189) · Qew `0470pngn4` · Measure nested types and long functions
-- [ ] [#190](https://github.com/foundlings/whippy/issues/190) · Qew `0470pngab` · Check public documentation contracts
-- [ ] [#191](https://github.com/foundlings/whippy/issues/191) · Qew `0470pngsk` · Check conventional public constructors and attributes
-- [ ] [#192](https://github.com/foundlings/whippy/issues/192) · Qew `0470pngwz` · Check control flow and unit-returning blocks
-- [ ] [#193](https://github.com/foundlings/whippy/issues/193) · Qew `0470pnh2g` · Check repeated and redundant assignments
-- [ ] [#194](https://github.com/foundlings/whippy/issues/194) · Qew `0470pnh34` · Detect arithmetic identities and impossible comparisons
-- [ ] [#195](https://github.com/foundlings/whippy/issues/195) · Qew `0470pnh57` · Detect iterator step and loop mistakes
-- [ ] [#196](https://github.com/foundlings/whippy/issues/196) · Qew `0470pnhc3` · Simplify iterator transformations
-- [ ] [#197](https://github.com/foundlings/whippy/issues/197) · Qew `0470pnhg8` · Check standard Option and Result transformations
-- [ ] [#198](https://github.com/foundlings/whippy/issues/198) · Qew `0470pnhpd` · Check implicit ownership and reference conversions
-- [ ] [#199](https://github.com/foundlings/whippy/issues/199) · Qew `0470pnhwm` · Check empty comparisons and collection access
-- [ ] [#200](https://github.com/foundlings/whippy/issues/200) · Qew `0470pnhxk` · Check redundant string operations
-- [ ] [#201](https://github.com/foundlings/whippy/issues/201) · Qew `0470pnhza` · Check literal formatting and assertions
-- [ ] [#202](https://github.com/foundlings/whippy/issues/202) · Qew `0470pni02` · Check vector allocation and mutation
-- [ ] [#203](https://github.com/foundlings/whippy/issues/203) · Qew `0470pni0p` · Check file handling and I/O usage
-- [ ] [#204](https://github.com/foundlings/whippy/issues/204) · Qew `0470pni8j` · Detect suspect pointer casts and arithmetic
-- [ ] [#205](https://github.com/foundlings/whippy/issues/205) · Qew `0470pni9g` · Simplify pattern matching and destructuring
-- [ ] [#206](https://github.com/foundlings/whippy/issues/206) · Qew `0470pnifk` · Check naming, layout and item conventions
-- [ ] [#208](https://github.com/foundlings/whippy/issues/208) · Qew `0470qi1b7` · Combine 159 Clippy checks and measure their coverage across fixtures and projects
-- [ ] [#212](https://github.com/foundlings/whippy/issues/212) · Qew `0470ri67a` · Retain sign risk for wrapping powers with even exponents
-- [ ] [#213](https://github.com/foundlings/whippy/issues/213) · Qew `0470s0v99` · Match checked power extraction in the Clippy cast profile
-- [ ] [#214](https://github.com/foundlings/whippy/issues/214) · Qew `0470sdt2r` · Remove branch, Markdown, comparison and indexing false positives
-- [ ] [#215](https://github.com/foundlings/whippy/issues/215) · Qew `0470se0h4` · Check `suspicious_to_owned` and avoid duplicate `implicit_clone` on Cow
-- [ ] [#216](https://github.com/foundlings/whippy/issues/216) · Qew `0470sjg4h` · Keep explicit dereferences required by trait method arguments
-- [ ] [#218](https://github.com/foundlings/whippy/issues/218) · Qew `0470t1ygj` · Check effective visibility before recommending Default
-- [ ] [#219](https://github.com/foundlings/whippy/issues/219) · Qew `0470t55a3` · Retain cache fan-out checks when documentation requires worker evidence
+- [x] [#187](https://github.com/foundlings/whippy/issues/187) · Qew `0470pngfr` · Check documentation text and example markup
+- [x] [#188](https://github.com/foundlings/whippy/issues/188) · Qew `0470pngqd` · Check standard trait implementation consistency
+- [x] [#189](https://github.com/foundlings/whippy/issues/189) · Qew `0470pngn4` · Measure nested types and long functions
+- [x] [#190](https://github.com/foundlings/whippy/issues/190) · Qew `0470pngab` · Check public documentation contracts
+- [x] [#191](https://github.com/foundlings/whippy/issues/191) · Qew `0470pngsk` · Check conventional public constructors and attributes
+- [x] [#192](https://github.com/foundlings/whippy/issues/192) · Qew `0470pngwz` · Check control flow and unit-returning blocks
+- [x] [#193](https://github.com/foundlings/whippy/issues/193) · Qew `0470pnh2g` · Check repeated and redundant assignments
+- [x] [#194](https://github.com/foundlings/whippy/issues/194) · Qew `0470pnh34` · Detect arithmetic identities and impossible comparisons
+- [x] [#195](https://github.com/foundlings/whippy/issues/195) · Qew `0470pnh57` · Detect iterator step and loop mistakes
+- [x] [#196](https://github.com/foundlings/whippy/issues/196) · Qew `0470pnhc3` · Simplify iterator transformations
+- [x] [#197](https://github.com/foundlings/whippy/issues/197) · Qew `0470pnhg8` · Check standard Option and Result transformations
+- [x] [#198](https://github.com/foundlings/whippy/issues/198) · Qew `0470pnhpd` · Check implicit ownership and reference conversions
+- [x] [#199](https://github.com/foundlings/whippy/issues/199) · Qew `0470pnhwm` · Check empty comparisons and collection access
+- [x] [#200](https://github.com/foundlings/whippy/issues/200) · Qew `0470pnhxk` · Check redundant string operations
+- [x] [#201](https://github.com/foundlings/whippy/issues/201) · Qew `0470pnhza` · Check literal formatting and assertions
+- [x] [#202](https://github.com/foundlings/whippy/issues/202) · Qew `0470pni02` · Check vector allocation and mutation
+- [x] [#203](https://github.com/foundlings/whippy/issues/203) · Qew `0470pni0p` · Check file handling and I/O usage
+- [x] [#204](https://github.com/foundlings/whippy/issues/204) · Qew `0470pni8j` · Detect suspect pointer casts and arithmetic
+- [x] [#205](https://github.com/foundlings/whippy/issues/205) · Qew `0470pni9g` · Simplify pattern matching and destructuring
+- [x] [#206](https://github.com/foundlings/whippy/issues/206) · Qew `0470pnifk` · Check naming, layout and item conventions
+- [x] [#208](https://github.com/foundlings/whippy/issues/208) · Qew `0470qi1b7` · Combine 159 Clippy checks and measure their coverage across fixtures and projects
+- [x] [#212](https://github.com/foundlings/whippy/issues/212) · Qew `0470ri67a` · Retain sign risk for wrapping powers with even exponents
+- [x] [#213](https://github.com/foundlings/whippy/issues/213) · Qew `0470s0v99` · Match checked power extraction in the Clippy cast profile
+- [x] [#214](https://github.com/foundlings/whippy/issues/214) · Qew `0470sdt2r` · Remove branch, Markdown, comparison and indexing false positives
+- [x] [#215](https://github.com/foundlings/whippy/issues/215) · Qew `0470se0h4` · Check `suspicious_to_owned` and avoid duplicate `implicit_clone` on Cow
+- [x] [#216](https://github.com/foundlings/whippy/issues/216) · Qew `0470sjg4h` · Keep explicit dereferences required by trait method arguments
+- [x] [#218](https://github.com/foundlings/whippy/issues/218) · Qew `0470t1ygj` · Check effective visibility before recommending Default
+- [x] [#219](https://github.com/foundlings/whippy/issues/219) · Qew `0470t55a3` · Retain cache fan-out checks when documentation requires worker evidence
 
 ## Next parallel assignments
 
