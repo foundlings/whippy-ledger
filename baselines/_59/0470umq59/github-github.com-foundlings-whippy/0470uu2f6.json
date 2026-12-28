@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470umq59` \u00b7 Reviewed revision `0470umqdy`\n\n## Scope\n\nParallel rule authors need separate reviews with identifiable issues, implementation decisions and live test evidence. The previous instructions only described a main-branch push.\n\nUse one reviewed jj branch and one Qew-managed GitHub PR for each of issues 220 through 239. Link the exact issue and Qew ID, show a verification checklist and record red and green changes. Keep rule, group, test and delivery links many-to-many. Update the contributor instructions. Exclude previous batches, unrelated work, releases, squash merges and changing the goal of existing issues.\n\n## Acceptance criteria\n\nRequire exactly 20 distinct agent PRs with 20 distinct issue and Qew pairs. Read each description back, confirm individual checks and evidence, and verify the separate red and green jj changes in reviewed public main. Retain prior results, run the combined local and public fresh-clone gates, and verify Qew completion and public checklist states.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [ ] Require exactly 20 distinct agent PRs with 20 distinct issue and Qew pairs. Read each description back, confirm individual checks and evidence, and verify the separate red and green jj changes in reviewed public main. Retain prior results, run the combined local and public fresh-clone gates, and verify Qew completion and public checklist states.",
+    "comments": [
+      "8152036094"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Review the next 20 rule families in separate pull requests",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:40:17Z",
+  "synced_event": "0470utyda",
+  "synced_hash": "4e66834d03694eb8"
+}
