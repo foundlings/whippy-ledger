@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T04:36:55Z", "commits": ["15c2f96230811ad32a5cea1731c046c01a7cf339"], "evidence_ref": "047037k2o", "results": [{"actual": "Live comparison missed five warnings and one error out of seven genuine risks, no extras.", "check": 1, "outcome": "fail"}], "revision": "047035qar", "type": "observation"}
