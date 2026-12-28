@@ -25,13 +25,13 @@ Inspect and record the upstream decision for each name. For every check compare 
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
-- [ ] Land the reviewed changes on `main`.
-- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
-- [ ] Record the passing evidence and verify Qew completion.
+- [x] Pass the combined integration checks with `sh scripts/gate.sh --full`.
+- [x] Land the reviewed changes on `main`.
+- [x] Repeat the gate and the broad UI comparison on a fresh public clone.
+- [x] Record the passing evidence and verify Qew completion.
 
 ## Observations
 
 The complexity controls passed with original, edited and reversed scans, including suppression and escalation. All 4 checks have verified upstream decisions. The selected comparison found 53 primary sites with 2 misses. The ordinary replay matched 53 sites across these checks. No selected extras or earlier losses.
 
-Reviewed jj changes include `kovztlrw`, `vomrusrs`, `sokunsvk`.
+Reviewed jj changes include [`kovztlrw`](https://github.com/foundlings/whippy/commit/b81514383a31), [`vomrusrs`](https://github.com/foundlings/whippy/commit/5448d7c36987), [`sokunsvk`](https://github.com/foundlings/whippy/commit/90f6c9fc7afc).
