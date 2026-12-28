@@ -10,11 +10,11 @@
       "8141048663"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Bound semantic answer serialization and reject oversized cache files",
     "type": ""
   },
-  "synced_at": "2026-12-28T06:06:12Z",
-  "synced_event": "04709g0fo",
-  "synced_hash": "278b0f2f3443e153"
+  "synced_at": "2026-12-28T06:44:30Z",
+  "synced_event": "04709g688",
+  "synced_hash": "428dee6d2f2eb4e2"
 }
