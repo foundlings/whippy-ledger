@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T12:46:07Z", "commits": ["a5c714b3a14849c806ca4ca773ef46cfb8e9a686"], "evidence_ref": "0470s677t", "results": [{"actual": "The floating-point MSRV controls initially reproduced four extra diagnostics on the pinned source.", "check": 1, "outcome": "fail"}], "revision": "0470nri7k", "type": "observation"}
