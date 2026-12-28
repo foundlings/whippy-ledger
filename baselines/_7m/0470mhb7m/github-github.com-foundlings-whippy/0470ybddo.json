@@ -10,11 +10,11 @@
       "8147791924"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Measure project lint migration gaps from existing Cargo diagnostics",
     "type": ""
   },
-  "synced_at": "2026-12-28T10:50:28Z",
-  "synced_event": "0470yb4k1",
-  "synced_hash": "aef4857cffba6e10"
+  "synced_at": "2026-12-28T14:51:41Z",
+  "synced_event": "0470ybb3o",
+  "synced_hash": "3d290dc4bc5f20bb"
 }
