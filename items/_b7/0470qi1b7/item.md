@@ -24,7 +24,7 @@ Retain each contributor red and green change as an ancestor. Check all 159 names
 
 - [x] Review the Qew scope and acceptance criteria before starting.
 - [x] Verify the delivery against the scoped controls or source review.
-- [ ] Pass the combined local gate with `sh scripts/gate.sh`.
+- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.
 - [ ] Land the reviewed changes on `main`.
 - [ ] Repeat the gate and the broad UI comparison on a fresh public clone.
 - [ ] Record the passing evidence and verify Qew completion.
