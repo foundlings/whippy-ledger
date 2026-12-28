@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8149465474"
+    ],
     "labels": [],
     "open": true,
     "title": "Check literal formatting and assertions",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:54:35Z",
-  "synced_event": "0470pnk9d",
-  "synced_hash": "dae6f6ec0e97b73d"
+  "synced_at": "2026-12-28T11:58:21Z",
+  "synced_event": "0470pu7dc",
+  "synced_hash": "d0ea4d29c2f58466"
 }
