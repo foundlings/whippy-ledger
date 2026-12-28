@@ -10,11 +10,11 @@
       "8135118827"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize direct standard panic_any calls and aliases",
     "type": ""
   },
-  "synced_at": "2026-12-28T01:07:21Z",
-  "synced_event": "046ztgsd3",
-  "synced_hash": "b3c6007192a74ad3"
+  "synced_at": "2026-12-28T01:18:17Z",
+  "synced_event": "046ztgy3k",
+  "synced_hash": "72f3b1d2991ff35e"
 }
