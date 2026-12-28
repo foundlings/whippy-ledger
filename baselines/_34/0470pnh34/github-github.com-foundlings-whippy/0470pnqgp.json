@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect arithmetic identities and impossible comparisons",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T11:54:30Z",
+  "synced_event": "0470pnjmr",
+  "synced_hash": "39a77d3562a86f32"
+}
