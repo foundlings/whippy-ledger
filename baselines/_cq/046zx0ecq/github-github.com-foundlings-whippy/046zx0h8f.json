@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 25,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prove static Option fallback forwarding without lifetime erasure",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T02:30:17Z",
+  "synced_event": "046zx0ej1",
+  "synced_hash": "0427e296d16183b6"
+}
