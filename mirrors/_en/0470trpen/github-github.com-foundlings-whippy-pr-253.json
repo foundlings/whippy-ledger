@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-220-transmute-refs",
+  "items": [
+    "0470trpen"
+  ],
+  "kind": "pr",
+  "number": 253,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
