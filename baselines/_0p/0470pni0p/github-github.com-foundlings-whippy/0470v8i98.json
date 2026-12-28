@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470pni0p` \u00b7 Reviewed revision `0470pnkc8`\n\n## Scope\n\nWhippy has no checks for `nonsensical_open_options`, `ineffective_open_options`, `suspicious_open_options`, `non_octal_unix_permissions`, `permissions_set_readonly_false`, `unused_io_amount`, `seek_from_current`, `seek_to_start_instead_of_rewind`, `unbuffered_bytes`. These gaps leave default or explicitly enabled diagnostics unobserved when replacing Clippy.\n\nAdd useful independent checks for `nonsensical_open_options`, `ineffective_open_options`, `suspicious_open_options`, `non_octal_unix_permissions`, `permissions_set_readonly_false`, `unused_io_amount`, `seek_from_current`, `seek_to_start_instead_of_rewind`, `unbuffered_bytes` using the pinned Clippy implementations as guidance. Standard filesystem and I/O methods, direct builder chains and known integer mode arguments. Include custom builders and ignored or consumed byte counts. Cover directly written Rust with default configuration. Exclude automatic fixes, general macro expansion, project compilation and exact parity. Report unproven behavior.\n\n## Acceptance criteria\n\nInspect and record the upstream decision for each name. For every check compare at least one positive and one negative original case against the pinned driver, with exact lint, primary start, multiplicity and level. Include suppression and escalation, and compare complete served reports with clean through an edit and reversal. Select a pinned UI reference for every name. Preserve all prior selected matches without additional selected extras. Run the local and fresh public clone gates. Every check has a real positive, a quiet negative and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [ ] Pass the combined local gate with `sh scripts/gate.sh`.\n- [ ] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nThe `file_options` controls passed with original, edited and reversed scans, including suppression and escalation. All 9 checks have verified upstream decisions. The selected comparison found 45 primary sites with 7 misses. The ordinary replay matched 45 sites across these checks. No selected extras or earlier losses.\n\nReviewed jj changes include `lmqypotr`, `smlmwqxx`.",
+    "comments": [
+      "8149472298"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check file handling and I/O usage",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:48:43Z",
+  "synced_event": "0470v8da3",
+  "synced_hash": "a54251ae9696cc03"
+}
