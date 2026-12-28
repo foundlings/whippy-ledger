@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Follow-up to `0470qi1b7`\n\n## Scope\n\nThe frozen workspace still misses two unnecessary_wraps locations. One is a test helper returning Result and one is a method on a non-exported type.\n\nRead the pinned return and visibility decisions and correct written success-only return cases with proven reachability. Preserve negative controls for error paths, question-mark propagation, external APIs under the configured policy and incompatible closures. Exclude macro-body execution, general control flow reconstruction and fixes.\n\n## Acceptance criteria\n\nReproduce the two shapes on independent Rust functions and match the driver, levels and edited reversal. Verify the two distinct frozen locations, keep the existing three ordinary UI results and no added selected extras in either profile, and pass local and fresh gates.\n\n## Progress\n\n- [ ] Claim the reviewed revision in Qew.\n- [ ] Reproduce the gap with a separate failing control.\n- [ ] Implement the change and verify the targeted comparisons.\n- [ ] Pass the combined gate and verify the public replay.\n- [ ] Verify the recorded evidence in the ledger.",
-    "comments": [],
+    "comments": [
+      "8152555840"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize unnecessary wrappers in success-only functions",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:54:27Z",
-  "synced_event": "0470vi8a2",
-  "synced_hash": "b8b0ef332dfa5c60"
+  "synced_at": "2026-12-28T13:55:26Z",
+  "synced_event": "0470vjvda",
+  "synced_hash": "a6da4de0d234c90c"
 }
