@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8148431848"
+    ],
     "labels": [],
     "open": true,
     "title": "Respect scoped minimum versions for approximate floating constants",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:15:57Z",
-  "synced_event": "0470nri7k",
-  "synced_hash": "0faf1f9ed698e4e2"
+  "synced_at": "2026-12-28T11:16:21Z",
+  "synced_event": "0470ns64p",
+  "synced_hash": "9c031fcc73017cd4"
 }
