@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check explicit lint attributes and test annotations",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:03Z",
+  "synced_event": "0470m57ki",
+  "synced_hash": "31334ede4de5df78"
+}

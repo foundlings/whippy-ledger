@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect needless control transfers and discarded results",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:09Z",
+  "synced_event": "0470m58gt",
+  "synced_hash": "c72b02473e88a308"
+}

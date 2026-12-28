@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check signed and unsigned arithmetic with literal operands",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:09Z",
+  "synced_event": "0470m58g5",
+  "synced_hash": "4e0fd326a2703ca4"
+}

@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect misleading string and character literal spellings",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:03Z",
+  "synced_event": "0470m57ef",
+  "synced_hash": "40ff466640040a93"
+}

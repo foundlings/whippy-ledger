@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check binding names, parameters and explicit placeholders",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T10:43:06Z",
+  "synced_event": "0470m57xm",
+  "synced_hash": "8e8da63abcc81a7b"
+}
