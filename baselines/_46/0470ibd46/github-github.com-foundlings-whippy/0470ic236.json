@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 143,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8146194528"
+    ],
     "labels": [],
     "open": true,
     "title": "Retain one bounded rust-analyzer database across validated source edits",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:45:27Z",
-  "synced_event": "0470ibd9w",
-  "synced_hash": "eb8390fb845b0679"
+  "synced_at": "2026-12-28T09:45:50Z",
+  "synced_event": "0470ibzm6",
+  "synced_hash": "9f2e6aef00a0646a"
 }
