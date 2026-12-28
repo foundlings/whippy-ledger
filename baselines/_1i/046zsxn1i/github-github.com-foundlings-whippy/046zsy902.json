@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8135118827"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize direct standard panic_any calls and aliases",
     "type": ""
   },
-  "synced_at": "2026-12-28T01:07:00Z",
-  "synced_event": "046zsxn3f",
-  "synced_hash": "4006b5081658f0ae"
+  "synced_at": "2026-12-28T01:07:21Z",
+  "synced_event": "046zsy7eq",
+  "synced_hash": "b3c6007192a74ad3"
 }
