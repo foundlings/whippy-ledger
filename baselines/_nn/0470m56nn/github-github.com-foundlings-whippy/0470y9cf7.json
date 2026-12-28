@@ -10,11 +10,11 @@
       "8147683392"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize approximate standard numeric constants and float spelling",
     "type": ""
   },
-  "synced_at": "2026-12-28T13:44:55Z",
-  "synced_event": "0470y9279",
-  "synced_hash": "7f9e1daa64307ac8"
+  "synced_at": "2026-12-28T14:50:30Z",
+  "synced_event": "0470y990q",
+  "synced_hash": "0cef4f79b01b4193"
 }
