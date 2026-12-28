@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_number": 25,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8133906568"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect sign loss after extracting signed Option and Result bindings",
     "type": ""
   },
-  "synced_at": "2026-12-28T00:06:59Z",
-  "synced_event": "046zpzrgq",
-  "synced_hash": "32b98d9be108834d"
+  "synced_at": "2026-12-28T00:07:20Z",
+  "synced_event": "046zq0cg0",
+  "synced_hash": "5f4eb8a630ccf7b0"
 }
