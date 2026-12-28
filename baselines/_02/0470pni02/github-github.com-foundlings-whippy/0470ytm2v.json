@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470pni02` \u00b7 Reviewed revision `0470pnkbt`\n\n## Scope\n\nWhippy has no checks for `vec_init_then_push`, `reserve_after_initialization`, `vec_resize_to_zero`, `slow_vector_initialization`, `repeat_vec_with_capacity`, `rc_clone_in_vec_init`, `useless_vec`, `extend_with_drain`, `drain_collect`. These gaps leave default or explicitly enabled diagnostics unobserved when replacing Clippy.\n\nAdd useful independent checks for `vec_init_then_push`, `reserve_after_initialization`, `vec_resize_to_zero`, `slow_vector_initialization`, `repeat_vec_with_capacity`, `rc_clone_in_vec_init`, `useless_vec`, `extend_with_drain`, `drain_collect` using the pinned Clippy implementations as guidance. Standard vector constructors, nearby mutations, literal repetition, slice contexts and clear drains. Include same-spelling negative examples. Cover directly written Rust with default configuration. Exclude automatic fixes, general macro expansion, project compilation and exact parity. Report unproven behavior.\n\n## Acceptance criteria\n\nInspect and record the upstream decision for each name. For every check compare at least one positive and one negative original case against the pinned driver, with exact lint, primary start, multiplicity and level. Include suppression and escalation, and compare complete served reports with clean through an edit and reversal. Select a pinned UI reference for every name. Preserve all prior selected matches without additional selected extras. Run the local and fresh public clone gates. Every check has a real positive, a quiet negative and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [ ] Pass the combined integration checks with `sh scripts/gate.sh --full`.\n- [ ] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nThe vectors controls passed with original, edited and reversed scans, including suppression and escalation. All 9 checks have verified upstream decisions. The selected comparison found 78 primary sites with 3 misses. The ordinary replay matched 78 sites across these checks. No selected extras or earlier losses.\n\nReviewed jj changes include `txupomtm`, `snkuqzpl`, `yxzpvsvs`, `pmqyrmwq`.",
+    "comments": [
+      "8149468844"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check vector allocation and mutation",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T15:01:41Z",
+  "synced_event": "0470ythcg",
+  "synced_hash": "c4b277865cb47f7d"
+}
