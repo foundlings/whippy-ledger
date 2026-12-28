@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T00:07:41Z", "commits": ["71ae0d105f1b4507885f0275b6747eeb1b9f00ef"], "evidence_ref": "046zq119o", "results": [{"actual": "Missing all four signed casts after extraction. Existing 11 live casts matched, zero extras.", "check": 1, "outcome": "fail"}], "revision": "046zpzrgq", "type": "observation"}
