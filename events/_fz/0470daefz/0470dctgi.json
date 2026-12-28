@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-28T08:04:08Z", "commits": ["f781743fb8befcd149ce5437af589d47e8fe8fe7"], "evidence_ref": "0470dctdq", "results": [{"actual": "The native warn control in check-profiles.py returned status 1 as required but printed error[clippy::too_many_arguments]. JSON said warning.", "check": 1, "outcome": "fail"}], "revision": "0470daeo8", "type": "observation"}
