@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check suspicious_to_owned and avoid duplicate implicit_clone on Cow",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T12:50:44Z",
+  "synced_event": "0470se0qn",
+  "synced_hash": "5de65fa3a55a0d3c"
+}
