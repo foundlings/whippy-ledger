@@ -10,11 +10,11 @@
       "8143671767"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Render human warning severity independently of native exit status",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:03:33Z",
-  "synced_event": "0470gi39c",
-  "synced_hash": "c24cdc279350dda0"
+  "synced_at": "2026-12-28T09:08:39Z",
+  "synced_event": "0470gia19",
+  "synced_hash": "62c8e41b8de939ba"
 }
