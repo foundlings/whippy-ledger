@@ -1,0 +1,20 @@
+{
+  "cmap": {},
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470nri53` \u00b7 Reviewed revision `0470nri7k`\n\n## Scope\n\nFour extra default-deny findings in ui/`min_rust_version_attr`.rs suggest constants that do not exist on the declared minimum Rust version. Missing scope boundaries can also hide warnings in sibling functions.\n\nHandle direct local clippy::msrv attributes that gate availability of constants in `approx_constant`. Cover LOG2_10 at Rust 1.43 in two- and three-component versions and nested overrides. Reuse existing syntax and version handling with no new dependency or duplicate parser. Exclude full package version policy, generated attributes, automatic edits and changing unrelated lint semantics.\n\n## Acceptance criteria\n\nKeep separate red and green jj evidence. Match the six pinned starts and severity in ui/`min_rust_version_attr`.rs without the four extra findings and all 31 in ui/`approx_const`.rs. Compare original under, equal and above threshold controls with the pinned driver, including a scoped override and sibling. Verify changed and reverted scope against fresh Whippy. Require targeted lint and unit checks, both UI profiles, local and fresh-clone gates.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Verify the delivery against the scoped controls or source review.\n- [x] Pass the combined local gate with `sh scripts/gate.sh`.\n- [x] Land the reviewed changes on `main`.\n- [ ] Repeat the gate and the broad UI comparison on a fresh public clone.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Observations\n\nVerified 6 minimum-version and 31 approximate-constant primary sites with all four spurious findings removed. check-floating-msrv.py matched 8 original and 11 edited sites, including nested and sibling scopes and reversal.\n\nReviewed jj changes include [`qywxlxqw`](https://github.com/foundlings/whippy/commit/a5c714b3a148), [`xvovlvyp`](https://github.com/foundlings/whippy/commit/9374f5123737).",
+    "comments": [
+      "8148431848"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Respect scoped minimum versions for approximate floating constants",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T13:45:51Z",
+  "synced_event": "0470v3e8k",
+  "synced_hash": "54a9eaa0ddb140ea"
+}
