@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_number": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish single remaining variants and suppress false Option and Result wildcard errors",
+    "type": ""
+  },
+  "synced_at": "2026-12-28T11:17:54Z",
+  "synced_event": "0470nuvje",
+  "synced_hash": "752adf739aa046bb"
+}
