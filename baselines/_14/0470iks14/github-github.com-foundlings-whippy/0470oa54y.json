@@ -10,11 +10,11 @@
       "8146338219"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Account for the complete Clippy tests tree independently of the scored UI subset",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:51:21Z",
-  "synced_event": "0470o9w82",
-  "synced_hash": "0ec57439bdfdfb61"
+  "synced_at": "2026-12-28T11:26:47Z",
+  "synced_event": "0470oa3dx",
+  "synced_hash": "fcda97af6f589d8a"
 }
