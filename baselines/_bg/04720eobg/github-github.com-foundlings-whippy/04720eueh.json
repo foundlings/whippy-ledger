@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect standard ownership copies before split",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T03:29:04Z",
+  "synced_event": "04720eocz",
+  "synced_hash": "e8c4ee1bbb95406f"
+}
