@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8169236040": {
+      "ledger": "0471rocy4",
+      "sha": "550641b6a655e9a5"
+    }
+  },
   "linked": [],
   "parent_capped": 160,
   "seen": {
@@ -15,6 +20,6 @@
     "type": ""
   },
   "synced_at": "2026-12-28T20:16:36Z",
-  "synced_event": "0471e8bom",
+  "synced_event": "0471rocy4",
   "synced_hash": "415571767a5a5b4e"
 }
