@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Reuse one loaded source snapshot across normal and test graphs",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:24:29Z",
+  "synced_at": "2026-12-29T06:54:25Z",
   "synced_event": "046yaw61g",
-  "synced_hash": "959c85a9ad34acc3"
+  "synced_hash": "22095e8d4deedb8d"
 }

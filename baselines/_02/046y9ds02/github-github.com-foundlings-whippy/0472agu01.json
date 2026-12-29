@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Allow concurrent small builds within the host budget",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:57:48Z",
+  "synced_at": "2026-12-29T06:54:23Z",
   "synced_event": "046y9kfcp",
-  "synced_hash": "2b048462c79d7f52"
+  "synced_hash": "dc485cd0183ea18d"
 }

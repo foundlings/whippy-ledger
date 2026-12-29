@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Align project direction and handoff with fast compiler-free linting",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:49:05Z",
+  "synced_at": "2026-12-29T06:54:23Z",
   "synced_event": "046y95g0d",
-  "synced_hash": "d55c0dae267e44f1"
+  "synced_hash": "6e571604cf11f79b"
 }

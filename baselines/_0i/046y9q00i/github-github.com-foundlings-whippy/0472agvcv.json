@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Attribute worker source costs to module lookup and parsing",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:10:36Z",
+  "synced_at": "2026-12-29T06:54:25Z",
   "synced_event": "046ya7d9h",
-  "synced_hash": "dacccba8ad035a90"
+  "synced_hash": "d03e7d94c4d1907a"
 }

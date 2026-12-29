@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Avoid repeated whole-graph scans during changed-type propagation",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:57:55Z",
+  "synced_at": "2026-12-29T06:54:23Z",
   "synced_event": "046y9kn5p",
-  "synced_hash": "f96848b1be0eaa4c"
+  "synced_hash": "a4b8f3967ee59389"
 }
