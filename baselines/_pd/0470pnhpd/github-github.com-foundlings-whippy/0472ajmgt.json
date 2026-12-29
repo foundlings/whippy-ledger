@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check implicit ownership and reference conversions",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:21:09Z",
+  "synced_at": "2026-12-29T06:56:01Z",
   "synced_event": "04712pp3w",
-  "synced_hash": "10e98a9302b46cac"
+  "synced_hash": "af48a8cf46de0371"
 }

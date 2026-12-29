@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check standard Option and Result transformations",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:21:01Z",
+  "synced_at": "2026-12-29T06:55:59Z",
   "synced_event": "04712pg83",
-  "synced_hash": "3fecb83722013d16"
+  "synced_hash": "89cd9dbdc4136ddd"
 }

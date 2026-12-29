@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Simplify iterator transformations",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:20:52Z",
+  "synced_at": "2026-12-29T06:55:58Z",
   "synced_event": "04712p77c",
-  "synced_hash": "1f47547801c063bb"
+  "synced_hash": "e0c0f375a39b90b0"
 }

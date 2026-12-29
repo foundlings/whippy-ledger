@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect arithmetic identities and impossible comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:20:36Z",
+  "synced_at": "2026-12-29T06:55:58Z",
   "synced_event": "04712or0u",
-  "synced_hash": "833bc5018fc24fd4"
+  "synced_hash": "af67f9ecc54b445f"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check literal formatting and assertions",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:21:35Z",
+  "synced_at": "2026-12-29T06:56:02Z",
   "synced_event": "04712qf76",
-  "synced_hash": "0bb717ac20845f0a"
+  "synced_hash": "840d88ea3c1dfd49"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect iterator step and loop mistakes",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:20:44Z",
+  "synced_at": "2026-12-29T06:55:58Z",
   "synced_event": "04712oz1f",
-  "synced_hash": "a353481ffc19596d"
+  "synced_hash": "b18dc74b6d4a0fd5"
 }
