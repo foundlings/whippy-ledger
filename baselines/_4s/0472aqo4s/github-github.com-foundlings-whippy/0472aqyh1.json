@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize standard collection conditional pops",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:59:43Z",
+  "synced_event": "0472aqo7x",
+  "synced_hash": "aca3d0465133a774"
+}
