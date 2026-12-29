@@ -3,6 +3,10 @@
     "8203560249": {
       "ledger": "0473pk6oe",
       "sha": "cabddf1f26da78c5"
+    },
+    "8203609044": {
+      "ledger": "0473pot3p",
+      "sha": "4f1796ac7068d85c"
     }
   },
   "column": "In review",
@@ -22,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T11:08:07Z",
-  "synced_event": "0473pk6oe",
+  "synced_event": "0473pot3p",
   "synced_hash": "0618d1afd8534ba0"
 }
