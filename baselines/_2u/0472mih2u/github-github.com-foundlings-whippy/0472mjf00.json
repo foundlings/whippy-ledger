@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8182748574"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect numeric fallback in isolated floating matches",
     "type": ""
   },
-  "synced_at": "2026-12-29T10:40:04Z",
-  "synced_event": "0472miha4",
-  "synced_hash": "274961d4a648caba"
+  "synced_at": "2026-12-29T10:40:33Z",
+  "synced_event": "0472mjact",
+  "synced_hash": "089157332d4e6c96"
 }
