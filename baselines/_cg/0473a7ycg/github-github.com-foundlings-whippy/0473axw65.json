@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize integer clamps built from standard free min and max",
     "type": ""
   },
-  "synced_at": "2026-12-29T18:50:18Z",
+  "synced_at": "2026-12-29T18:58:23Z",
   "synced_event": "0473ar45b",
-  "synced_hash": "e907782a56d6ef0c"
+  "synced_hash": "c72b744a51e9b09e"
 }
