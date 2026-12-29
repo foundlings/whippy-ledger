@@ -3,6 +3,10 @@
     "8192124765": {
       "ledger": "04733dy8v",
       "sha": "fdc463090452aada"
+    },
+    "8192145336": {
+      "ledger": "04733f44d",
+      "sha": "e29fbe6d6d52d0c1"
     }
   },
   "column": "In review",
@@ -13,7 +17,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8191886782"
+      "8191886782",
+      "8192124765"
     ],
     "labels": [],
     "open": true,
@@ -21,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T16:22:24Z",
-  "synced_event": "04733dy8v",
+  "synced_event": "04733f44d",
   "synced_hash": "bd7efdf25070f7ca"
 }
