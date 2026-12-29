@@ -9,7 +9,7 @@
       "sha": "04bdc25f4d67ad07"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -22,11 +22,11 @@
       "8195967873"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize signed ceil division with negative literal divisors",
     "type": ""
   },
-  "synced_at": "2026-12-29T17:57:54Z",
-  "synced_event": "0473a1vae",
-  "synced_hash": "e8a882d6ac38409d"
+  "synced_at": "2026-12-29T18:41:39Z",
+  "synced_event": "0473a2317",
+  "synced_hash": "25a786a1df7c0e72"
 }

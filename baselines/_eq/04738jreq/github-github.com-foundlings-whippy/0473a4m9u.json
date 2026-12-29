@@ -3,6 +3,10 @@
     "8195303803": {
       "ledger": "04738v8as",
       "sha": "8b6a2ec7e9b89831"
+    },
+    "8196009230": {
+      "ledger": "0473a48b3",
+      "sha": "a0ee319d56e42ccd"
     }
   },
   "column": "In review",
@@ -22,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T18:17:47Z",
-  "synced_event": "04738v8as",
+  "synced_event": "0473a48b3",
   "synced_hash": "733141dedf670777"
 }
