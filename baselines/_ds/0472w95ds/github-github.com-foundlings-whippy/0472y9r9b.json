@@ -3,6 +3,10 @@
     "8188971575": {
       "ledger": "0472y2m2d",
       "sha": "0fd95471e81389b5"
+    },
+    "8189085749": {
+      "ledger": "0472y9iem",
+      "sha": "722b5eb183cdca63"
     }
   },
   "column": "In progress",
@@ -14,7 +18,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8187923573"
+      "8187923573",
+      "8188971575"
     ],
     "labels": [],
     "open": true,
@@ -22,6 +27,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T13:59:15Z",
-  "synced_event": "0472y2m2d",
+  "synced_event": "0472y9iem",
   "synced_hash": "7d0d84cc3cf0ec73"
 }
