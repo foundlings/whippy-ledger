@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8176854726"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize written primitive endian conversions",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:33:31Z",
-  "synced_event": "04729fwec",
-  "synced_hash": "a1a122b272637cf6"
+  "synced_at": "2026-12-29T06:33:47Z",
+  "synced_event": "04729gben",
+  "synced_hash": "af515941643412f0"
 }
