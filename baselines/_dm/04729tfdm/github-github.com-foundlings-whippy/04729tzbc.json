@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8177012420"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify combined ownership cast and Result coverage checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:40:50Z",
-  "synced_event": "04729tg52",
-  "synced_hash": "196feb6400f46528"
+  "synced_at": "2026-12-29T06:41:06Z",
+  "synced_event": "04729tv3n",
+  "synced_hash": "bf103bf15e2ed14e"
 }
