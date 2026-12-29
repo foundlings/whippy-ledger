@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Retain all single-character binding primary spans",
     "type": ""
   },
-  "synced_at": "2026-12-29T11:49:15Z",
+  "synced_at": "2026-12-29T12:03:28Z",
   "synced_event": "0472px3ni",
-  "synced_hash": "5291e1211e2f69c1"
+  "synced_hash": "72719da4a9b67cce"
 }
