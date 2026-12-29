@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8177229391"
+    ],
     "labels": [],
     "open": true,
     "title": "Correct README description of the nagz comparison",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:49:54Z",
-  "synced_event": "0472aac2n",
-  "synced_hash": "08d82845c2dd33c8"
+  "synced_at": "2026-12-29T06:51:02Z",
+  "synced_event": "0472aawbv",
+  "synced_hash": "a39289294385def5"
 }
