@@ -11,6 +11,10 @@
     "8190137969": {
       "ledger": "047302642",
       "sha": "b9f5c9fc61b7e15d"
+    },
+    "8190481610": {
+      "ledger": "04730nadv",
+      "sha": "c60587e80aff817c"
     }
   },
   "column": "In review",
@@ -32,6 +36,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T15:12:51Z",
-  "synced_event": "047302642",
+  "synced_event": "04730nadv",
   "synced_hash": "5e48f830ad3c6712"
 }
