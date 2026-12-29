@@ -1,8 +1,8 @@
 {
-  "base": "main",
+  "base": "whippy-equal-clamp-bounds",
   "draft": true,
   "pr_url": "https://github.com/foundlings/whippy/pull/405",
-  "reviews_seen": "2026-12-29T15:59:59Z",
+  "reviews_seen": "2026-12-29T17:03:39Z",
   "state": "open",
   "synced_at": "2026-12-29T12:29:31Z"
 }
