@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8171791693"
+    ],
     "labels": [],
     "open": true,
     "title": "Diagnose Iterator find followed by is_none",
     "type": ""
   },
-  "synced_at": "2026-12-29T02:13:18Z",
-  "synced_event": "0471wpsmg",
-  "synced_hash": "42d0442acca72cb2"
+  "synced_at": "2026-12-29T02:31:02Z",
+  "synced_event": "0471xk3h3",
+  "synced_hash": "3b1f082e62f71bec"
 }
