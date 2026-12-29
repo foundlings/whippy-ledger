@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +11,11 @@
       "8200891497"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Attribute library artifacts during the public ArrayVec scan",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:46:03Z",
-  "synced_event": "0473j716i",
-  "synced_hash": "c149a1d3d19c18b2"
+  "synced_at": "2026-12-29T23:47:19Z",
+  "synced_event": "0473q3538",
+  "synced_hash": "60a4f9ce1857fad5"
 }
