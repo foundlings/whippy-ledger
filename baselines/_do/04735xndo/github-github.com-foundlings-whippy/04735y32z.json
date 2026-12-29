@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Keep evidence fixtures exhaustive for Question Mark queries",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T17:16:23Z",
+  "synced_event": "04735xniy",
+  "synced_hash": "db28253e93c50319"
+}
