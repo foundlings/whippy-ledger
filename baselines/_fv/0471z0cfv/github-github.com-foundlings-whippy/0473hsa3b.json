@@ -5,7 +5,7 @@
       "sha": "6d4a8c44bb405459"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8180113553"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose string find predicate checks",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:57:03Z",
-  "synced_event": "0473hrugz",
-  "synced_hash": "b8eccd8666d4dccb"
+  "synced_at": "2026-12-29T21:18:00Z",
+  "synced_event": "0473hs22w",
+  "synced_hash": "daac0070040fc325"
 }
