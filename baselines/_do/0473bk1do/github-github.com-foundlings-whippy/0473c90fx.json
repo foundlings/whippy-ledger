@@ -5,7 +5,7 @@
       "sha": "9bbcf400fe81cb5b"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8196876414"
+      "8196876414",
+      "8197198539"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep reusable semantic answers when one cache batch exceeds its budget",
     "type": ""
   },
-  "synced_at": "2026-12-29T19:24:04Z",
-  "synced_event": "0473c8r2a",
-  "synced_hash": "16a3d2478b8e7efb"
+  "synced_at": "2026-12-29T19:25:17Z",
+  "synced_event": "0473c8y60",
+  "synced_hash": "33df0b75ba7ebe9c"
 }
