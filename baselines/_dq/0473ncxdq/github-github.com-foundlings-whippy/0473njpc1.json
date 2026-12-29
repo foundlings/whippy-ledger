@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8202588286"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize resolved standard todo macro invocations",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:51:46Z",
-  "synced_event": "0473ncykh",
-  "synced_hash": "07dba5dfd41aabe8"
+  "synced_at": "2026-12-29T22:55:42Z",
+  "synced_event": "0473njcaq",
+  "synced_hash": "eba403b40e69e8a3"
 }
