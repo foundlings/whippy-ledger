@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8176362707"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize redundant patterns in standard matches macros",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:10:50Z",
-  "synced_event": "04728bwp8",
-  "synced_hash": "594805de3323096b"
+  "synced_at": "2026-12-29T06:11:11Z",
+  "synced_event": "04728cej0",
+  "synced_hash": "80f5b8e63547bcb7"
 }
