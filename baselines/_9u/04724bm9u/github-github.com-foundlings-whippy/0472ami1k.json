@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize ownership copies passed to independent generic arguments",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:26:56Z",
+  "synced_at": "2026-12-29T06:57:08Z",
   "synced_event": "04728ec5u",
-  "synced_hash": "528d5bfdd43e2eef"
+  "synced_hash": "312a55e603167be2"
 }

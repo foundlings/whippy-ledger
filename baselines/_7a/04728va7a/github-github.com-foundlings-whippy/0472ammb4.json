@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check duplicate-module diagnostics in the source-policy matrix",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:21:50Z",
+  "synced_at": "2026-12-29T06:57:11Z",
   "synced_event": "0472997bz",
-  "synced_hash": "cb90e3f1a1b14ff7"
+  "synced_hash": "59bf0f29ffd41e8b"
 }

@@ -7,14 +7,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8176254211"
+      "8177012420"
     ],
     "labels": [],
     "open": true,
-    "title": "Recognize Boolean Result variant queries",
+    "title": "Verify combined ownership cast and Result coverage checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:39:08Z",
-  "synced_event": "04729jdgz",
-  "synced_hash": "1073a5925ed911f4"
+  "synced_at": "2026-12-29T06:57:13Z",
+  "synced_event": "04729tv3n",
+  "synced_hash": "000af1d309ca055b"
 }

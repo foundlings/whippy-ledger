@@ -1,0 +1,22 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8176254211"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Recognize Boolean Result variant queries",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:57:09Z",
+  "synced_event": "04729jdgz",
+  "synced_hash": "36daa2a4e5a02efb"
+}

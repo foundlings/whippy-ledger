@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Verify standalone module naming and worker gap together",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:17:57Z",
+  "synced_at": "2026-12-29T06:57:11Z",
   "synced_event": "04729903y",
-  "synced_hash": "84ea3305de18f586"
+  "synced_hash": "9cc1bf90415ed834"
 }

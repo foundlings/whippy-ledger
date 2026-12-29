@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Cover eager values in additional Option and Result fallback methods",
     "type": ""
   },
-  "synced_at": "2026-12-29T05:52:59Z",
+  "synced_at": "2026-12-29T06:57:08Z",
   "synced_event": "04726zx5p",
-  "synced_hash": "c10ab18492b9fe68"
+  "synced_hash": "9bc0613d33bce8ea"
 }
