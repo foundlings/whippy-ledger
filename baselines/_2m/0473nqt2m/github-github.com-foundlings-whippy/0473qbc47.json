@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +11,11 @@
       "8203343763"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Honor the pinned Nagz default diagnostic surface",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:31:42Z",
-  "synced_event": "0473pbyao",
-  "synced_hash": "106f5bc8de7da88c"
+  "synced_at": "2026-12-29T23:52:02Z",
+  "synced_event": "0473qa4dt",
+  "synced_hash": "2a9a8af069988318"
 }

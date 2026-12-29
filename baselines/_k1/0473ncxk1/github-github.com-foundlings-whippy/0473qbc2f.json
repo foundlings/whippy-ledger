@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +11,11 @@
       "8203218208"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check excessive Boolean parameters in direct free functions",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:30:28Z",
-  "synced_event": "0473pa3bi",
-  "synced_hash": "6ec8fa324513faf5"
+  "synced_at": "2026-12-29T23:52:02Z",
+  "synced_event": "0473q9pg8",
+  "synced_hash": "497c9af3295cfaec"
 }
