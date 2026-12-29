@@ -25,7 +25,7 @@
       "sha": "7a9f32c8ded538d5"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -38,14 +38,15 @@
       "8192145336",
       "8192308124",
       "8192311696",
-      "8195675744"
+      "8195675744",
+      "8195689820"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect Option if-let extraction with an early None return",
     "type": ""
   },
-  "synced_at": "2026-12-29T16:22:24Z",
-  "synced_event": "04739jfeu",
-  "synced_hash": "bd7efdf25070f7ca"
+  "synced_at": "2026-12-29T18:30:17Z",
+  "synced_event": "04739jn7s",
+  "synced_hash": "0aae907e9668a295"
 }
