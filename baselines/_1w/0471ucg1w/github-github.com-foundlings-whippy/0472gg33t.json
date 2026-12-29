@@ -5,7 +5,7 @@
       "sha": "690d11fa54ab0b03"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8180112657"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Clear the combined Clippy gate for the breadth stack",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:57:02Z",
-  "synced_event": "0472gfxgh",
-  "synced_hash": "4fb86f08d4ec9a8e"
+  "synced_at": "2026-12-29T08:57:26Z",
+  "synced_event": "0472gg45e",
+  "synced_hash": "da529ec665e4b57a"
 }
