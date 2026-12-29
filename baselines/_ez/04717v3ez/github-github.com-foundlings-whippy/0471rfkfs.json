@@ -3,6 +3,10 @@
     "8160750905": {
       "ledger": "04719za2g",
       "sha": "41ece0458c4bef0e"
+    },
+    "8169101704": {
+      "ledger": "0471rfgb0",
+      "sha": "bde9c78dd8df7e0e"
     }
   },
   "linked": [],
@@ -21,6 +25,6 @@
     "type": ""
   },
   "synced_at": "2026-12-28T19:28:57Z",
-  "synced_event": "0471bwf14",
+  "synced_event": "0471rfgb0",
   "synced_hash": "44ceb5b1e9b98b2e"
 }
