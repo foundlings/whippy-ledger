@@ -1,5 +1,5 @@
 {
-  "base": "whippy-scalar-eq-operands",
+  "base": "main",
   "draft": true,
   "pr_url": "https://github.com/foundlings/whippy/pull/421",
   "reviews_seen": "2026-12-29T16:14:13Z",
