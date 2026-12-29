@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect repeated names and common affixes on private written struct fields",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T20:12:41Z",
+  "synced_event": "0473ek2n0",
+  "synced_hash": "0f6c403396fa12da"
+}
