@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8191886782"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect Option if-let extraction with an early None return",
     "type": ""
   },
-  "synced_at": "2026-12-29T16:15:55Z",
-  "synced_event": "04732zcha",
-  "synced_hash": "3b7c3c800ab86cfb"
+  "synced_at": "2026-12-29T16:16:17Z",
+  "synced_event": "04732zxbo",
+  "synced_hash": "1e1ec2b4b949fae1"
 }
