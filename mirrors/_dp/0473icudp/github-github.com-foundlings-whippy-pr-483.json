@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-ptr-as-ptr-inferred",
+  "items": [
+    "0473icudp"
+  ],
+  "kind": "pr",
+  "number": 483,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
