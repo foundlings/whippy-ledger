@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-29T02:32:35Z", "commits": ["6c255f7b614c15c0f3553d2a5e800069d9bb73c8"], "evidence_ref": "0471xo0gc", "results": [{"actual": "Pinned Clippy reported both original predicates. Baseline Whippy missed only the is_none warning at 5:19 and recorded no extras.", "check": 1, "outcome": "fail"}], "revision": "0471wpsmg", "type": "observation"}
