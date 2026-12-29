@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Measure cold warm and edited scans on the large Rust workspace",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T08:57:45Z",
+  "synced_event": "0472ghyd4",
+  "synced_hash": "0db2819f228b120d"
+}
