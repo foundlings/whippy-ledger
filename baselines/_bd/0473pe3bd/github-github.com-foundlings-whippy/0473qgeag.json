@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose written shared and mutable reference casts",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:48:58Z",
+  "synced_at": "2026-12-29T23:55:01Z",
   "synced_event": "0473q7j6e",
-  "synced_hash": "199deb2fba9151fc"
+  "synced_hash": "bd64b3498a8c7719"
 }
