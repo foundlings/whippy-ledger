@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Match grouped pointer-cast primary locations",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:48:10Z",
+  "synced_at": "2026-12-29T21:52:05Z",
   "synced_event": "0473jbggs",
-  "synced_hash": "11dd2916b7e7ac2a"
+  "synced_hash": "47844f45fa0316de"
 }
