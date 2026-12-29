@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Verify four additional written syntax diagnostics against pinned nagz",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:24:44Z",
+  "synced_at": "2026-12-29T20:28:00Z",
   "synced_event": "0473f5t4p",
-  "synced_hash": "79b458c5b8d97f03"
+  "synced_hash": "b2e36dec0aedb44c"
 }
