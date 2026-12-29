@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8174606511"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize redundant primitive casts of call-initialized locals",
     "type": ""
   },
-  "synced_at": "2026-12-29T04:46:35Z",
-  "synced_event": "047247icq",
-  "synced_hash": "e2b4a74b9771acc6"
+  "synced_at": "2026-12-29T04:46:55Z",
+  "synced_event": "0472480ae",
+  "synced_hash": "7f75456149c61087"
 }
