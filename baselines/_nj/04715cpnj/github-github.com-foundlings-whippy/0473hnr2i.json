@@ -5,7 +5,7 @@
       "sha": "ad46cbebb0a51657"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8180112670"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Handle ergonomic async closure captures in the ordinary UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:56:39Z",
-  "synced_event": "0473hnaav",
-  "synced_hash": "7c7b1e4c6b86b294"
+  "synced_at": "2026-12-29T21:15:21Z",
+  "synced_event": "0473hnh1e",
+  "synced_hash": "ad6d31f9a5673882"
 }
