@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8176254211"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize Boolean Result variant queries",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:05:47Z",
-  "synced_event": "04728386f",
-  "synced_hash": "b90ca1fc9353d5c8"
+  "synced_at": "2026-12-29T06:06:08Z",
+  "synced_event": "047283t9u",
+  "synced_hash": "3f00a3b4a33604ed"
 }
