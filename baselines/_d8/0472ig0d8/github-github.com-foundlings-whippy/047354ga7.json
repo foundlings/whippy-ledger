@@ -3,6 +3,10 @@
     "8186346751": {
       "ledger": "0472tgv6k",
       "sha": "9e39c03b1fd7fa6b"
+    },
+    "8193139362": {
+      "ledger": "047354cip",
+      "sha": "f94c3e1d2d272172"
     }
   },
   "column": "Done",
@@ -22,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T13:02:28Z",
-  "synced_event": "0472thn5n",
+  "synced_event": "047354cip",
   "synced_hash": "b69ab2f044477f8d"
 }
