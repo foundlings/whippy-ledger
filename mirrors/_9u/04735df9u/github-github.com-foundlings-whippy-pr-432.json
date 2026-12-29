@@ -1,0 +1,12 @@
+{
+  "forge": "github",
+  "head": "whippy-restore-strict-checks",
+  "items": [
+    "04735df9u",
+    "04735fz80"
+  ],
+  "kind": "pr",
+  "number": 432,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
