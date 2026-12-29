@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8177179824"
+    ],
     "labels": [],
     "open": true,
     "title": "Reuse selected UI preparation across verification profiles",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:48:13Z",
-  "synced_event": "0472a63ct",
-  "synced_hash": "4d0e89de0514893a"
+  "synced_at": "2026-12-29T06:48:44Z",
+  "synced_event": "0472a6yda",
+  "synced_hash": "ac03c2d43e850575"
 }
