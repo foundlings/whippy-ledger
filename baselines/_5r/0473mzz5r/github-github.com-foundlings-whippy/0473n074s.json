@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify four value and pattern diagnostics against pinned nagz",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T22:44:17Z",
+  "synced_event": "0473mzzid",
+  "synced_hash": "568e48425f692ea0"
+}
