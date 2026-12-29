@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 143,
   "priority": "P1",
@@ -16,7 +16,7 @@
     "title": "Attribute scanner fact extraction on an independent locked workspace",
     "type": ""
   },
-  "synced_at": "2026-12-29T19:54:52Z",
+  "synced_at": "2026-12-29T20:21:36Z",
   "synced_event": "0473dpmbw",
-  "synced_hash": "85532eba00eb35db"
+  "synced_hash": "19c4910e0fb2e185"
 }
