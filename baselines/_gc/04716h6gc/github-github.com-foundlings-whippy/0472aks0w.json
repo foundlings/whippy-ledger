@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check slice sizing and repeated collection operations",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:47:25Z",
+  "synced_at": "2026-12-29T06:56:42Z",
   "synced_event": "0471r5pce",
-  "synced_hash": "bfee43bcda2d999b"
+  "synced_hash": "9e7553e4d968c5d2"
 }

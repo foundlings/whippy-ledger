@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check owned comparisons and optional views",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:47:48Z",
+  "synced_at": "2026-12-29T06:56:42Z",
   "synced_event": "0471et9hu",
-  "synced_hash": "873a4a6c14baf02c"
+  "synced_hash": "417f81fd747c924d"
 }

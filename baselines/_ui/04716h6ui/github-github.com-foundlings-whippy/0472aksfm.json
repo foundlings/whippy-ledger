@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check redundant borrows and owned parameters",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:47:59Z",
+  "synced_at": "2026-12-29T06:56:42Z",
   "synced_event": "0471etikc",
-  "synced_hash": "21a0bd121ec367bd"
+  "synced_hash": "c74049fc5555f582"
 }

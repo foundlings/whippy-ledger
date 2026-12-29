@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check bit rotations, floating classifications and guarded arithmetic",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:48:10Z",
+  "synced_at": "2026-12-29T06:56:44Z",
   "synced_event": "0471etr7m",
-  "synced_hash": "abc0d84e4f9b6c58"
+  "synced_hash": "951288781a638c8e"
 }

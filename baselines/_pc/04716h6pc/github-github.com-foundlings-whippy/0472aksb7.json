@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check character predicates, slicing and byte traversal",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:47:37Z",
+  "synced_at": "2026-12-29T06:56:42Z",
   "synced_event": "0471scphf",
-  "synced_hash": "cae0875aca180d72"
+  "synced_hash": "67039e2bab09f6e3"
 }

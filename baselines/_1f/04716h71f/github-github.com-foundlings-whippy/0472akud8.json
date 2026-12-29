@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check operator implementations and method identity",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:48:21Z",
+  "synced_at": "2026-12-29T06:56:44Z",
   "synced_event": "0471etz67",
-  "synced_hash": "a6efc1ce05a4c6f2"
+  "synced_hash": "07637776ba5c08c0"
 }
