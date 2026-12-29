@@ -23,6 +23,10 @@
     "8195647518": {
       "ledger": "04739gski",
       "sha": "89ff44b0ad37c068"
+    },
+    "8195661076": {
+      "ledger": "04739hn6a",
+      "sha": "841ebbb0b4e6026d"
     }
   },
   "column": "In review",
@@ -47,6 +51,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T16:06:23Z",
-  "synced_event": "04739hc8m",
+  "synced_event": "04739hn6a",
   "synced_hash": "f5ea0b0f45f66936"
 }
