@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8179409824"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify the next combined breadth checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T08:25:29Z",
-  "synced_event": "0472exrnn",
-  "synced_hash": "20d4fddd15941a26"
+  "synced_at": "2026-12-29T08:25:56Z",
+  "synced_event": "0472eygav",
+  "synced_hash": "df9f3ff5d4af6db9"
 }
