@@ -5,7 +5,7 @@
       "sha": "9e39c03b1fd7fa6b"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8186346751"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect redundant prefixes on Rust test functions",
     "type": ""
   },
-  "synced_at": "2026-12-29T10:04:28Z",
-  "synced_event": "0472thf95",
-  "synced_hash": "e37cc89a5e2d7dd2"
+  "synced_at": "2026-12-29T13:02:28Z",
+  "synced_event": "0472thn5n",
+  "synced_hash": "b69ab2f044477f8d"
 }
