@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-lazy-deref",
+  "items": [
+    "04738jreq"
+  ],
+  "kind": "pr",
+  "number": 447,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
