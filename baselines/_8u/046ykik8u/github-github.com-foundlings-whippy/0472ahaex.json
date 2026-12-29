@@ -7,14 +7,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8117632419"
+      "8118313632"
     ],
     "labels": [],
     "open": false,
-    "title": "Recover grouped and debug assertion integer divisions",
+    "title": "Expose effective lint severity in diagnostic JSON",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:18:52Z",
-  "synced_event": "046yjf4ao",
-  "synced_hash": "5763232031a483d3"
+  "synced_at": "2026-12-29T06:54:40Z",
+  "synced_event": "046ymb8ba",
+  "synced_hash": "c4a6645b71319783"
 }

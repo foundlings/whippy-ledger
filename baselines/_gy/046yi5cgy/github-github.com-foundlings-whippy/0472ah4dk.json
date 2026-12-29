@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect elidable lifetimes in written function signatures",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:18:33Z",
+  "synced_at": "2026-12-29T06:54:34Z",
   "synced_event": "046yjej0n",
-  "synced_hash": "48c16aebe083d052"
+  "synced_hash": "ab41fd1c3ab2dffe"
 }

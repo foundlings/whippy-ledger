@@ -1,0 +1,22 @@
+{
+  "cmap": {},
+  "column": "Done",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8117937859"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Detect wrapping and precision loss across primitive casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:54:37Z",
+  "synced_event": "046ymao80",
+  "synced_hash": "3e23cb024c1a2ea2"
+}

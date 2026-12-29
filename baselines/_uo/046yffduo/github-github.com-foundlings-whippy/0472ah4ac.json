@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Warn about byte slicing of UTF-8 strings",
     "type": ""
   },
-  "synced_at": "2026-12-27T09:16:41Z",
+  "synced_at": "2026-12-29T06:54:34Z",
   "synced_event": "046ygdi4d",
-  "synced_hash": "dad12a9f2fff823b"
+  "synced_hash": "959b3938f9f9ca96"
 }

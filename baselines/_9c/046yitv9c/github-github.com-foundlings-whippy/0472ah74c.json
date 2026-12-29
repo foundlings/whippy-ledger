@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Reject exchanged and missing pinned primary locations",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:18:59Z",
+  "synced_at": "2026-12-29T06:54:37Z",
   "synced_event": "046yjfb3j",
-  "synced_hash": "bee7379a152e3c02"
+  "synced_hash": "e22b25f5215fe301"
 }

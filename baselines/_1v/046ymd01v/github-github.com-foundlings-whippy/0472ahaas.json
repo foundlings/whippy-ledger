@@ -7,14 +7,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8118656035"
+      "8118652580"
     ],
     "labels": [],
     "open": false,
-    "title": "Report repeated operands in written expressions",
+    "title": "Distinguish certain and possible fieldless enum truncation",
     "type": ""
   },
-  "synced_at": "2026-12-27T11:32:04Z",
-  "synced_event": "046yo0m4r",
-  "synced_hash": "885cb1ca39667ef0"
+  "synced_at": "2026-12-29T06:54:40Z",
+  "synced_event": "046yo0e5k",
+  "synced_hash": "c7521c89a4629a91"
 }
