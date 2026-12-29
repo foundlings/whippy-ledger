@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect ASCII string case conversions compared to written literals",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T12:13:03Z",
+  "synced_event": "0472r2wde",
+  "synced_hash": "a8a46add20791adb"
+}
