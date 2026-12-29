@@ -3,9 +3,13 @@
     "8201674358": {
       "ledger": "0473koefq",
       "sha": "d63983fda23d6a41"
+    },
+    "8201733002": {
+      "ledger": "0473kq27b",
+      "sha": "c06c3e6597f247c8"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -14,14 +18,15 @@
     "body": "",
     "comments": [
       "8182748574",
-      "8201674358"
+      "8201674358",
+      "8201733002"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect numeric fallback in isolated floating matches",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:17:37Z",
-  "synced_event": "0473koefq",
-  "synced_hash": "089157332d4e6c96"
+  "synced_at": "2026-12-29T22:19:32Z",
+  "synced_event": "0473kqv7o",
+  "synced_hash": "52ecf2780c0aafd6"
 }
