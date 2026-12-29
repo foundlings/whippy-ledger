@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-needless-collect-coverage",
+  "items": [
+    "0472c0y8i"
+  ],
+  "kind": "pr",
+  "number": 375,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
