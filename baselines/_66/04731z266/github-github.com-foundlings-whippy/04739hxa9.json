@@ -29,7 +29,7 @@
       "sha": "841ebbb0b4e6026d"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -43,14 +43,15 @@
       "8191834722",
       "8191837840",
       "8191843795",
-      "8195647518"
+      "8195647518",
+      "8195661076"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect Option let-else question-mark rewrites with tail returns",
     "type": ""
   },
-  "synced_at": "2026-12-29T16:06:23Z",
-  "synced_event": "04739hn6a",
-  "synced_hash": "f5ea0b0f45f66936"
+  "synced_at": "2026-12-29T18:29:14Z",
+  "synced_event": "04739hu6o",
+  "synced_hash": "44bb6f5343cbf40c"
 }
