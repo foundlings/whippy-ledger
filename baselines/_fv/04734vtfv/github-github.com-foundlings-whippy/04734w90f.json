@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8193000921"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize plain Option matches with early None returns",
     "type": ""
   },
-  "synced_at": "2026-12-29T16:54:42Z",
-  "synced_event": "04734vtkw",
-  "synced_hash": "d24c30f83621bd16"
+  "synced_at": "2026-12-29T16:54:56Z",
+  "synced_event": "04734w6bh",
+  "synced_hash": "1d75f8b92d9df600"
 }
