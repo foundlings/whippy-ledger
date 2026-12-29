@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8202991597"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify the queued breadth changes together for public main",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:12:14Z",
-  "synced_event": "0473od0bg",
-  "synced_hash": "6b15277920662921"
+  "synced_at": "2026-12-29T23:12:41Z",
+  "synced_event": "0473odrkd",
+  "synced_hash": "5659cfb731f0d057"
 }
