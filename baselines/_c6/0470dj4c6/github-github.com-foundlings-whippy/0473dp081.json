@@ -1,5 +1,5 @@
 {
-  "column": "Backlog",
+  "column": "In progress",
   "linked": [],
   "parent_number": 25,
   "priority": "P2",
@@ -13,7 +13,7 @@
     "title": "Scale warm and edited lint runs with the affected definitions",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:55:33Z",
+  "synced_at": "2026-12-29T19:54:27Z",
   "synced_event": "0470dj4dg",
-  "synced_hash": ""
+  "synced_hash": "55b1772a8516a537"
 }
