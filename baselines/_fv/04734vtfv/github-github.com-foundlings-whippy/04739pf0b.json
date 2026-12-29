@@ -7,6 +7,10 @@
     "8195755938": {
       "ledger": "04739ojoc",
       "sha": "1261c465bf7c4f96"
+    },
+    "8195768481": {
+      "ledger": "04739pc0g",
+      "sha": "16d9ef5c1d08df95"
     }
   },
   "column": "In review",
@@ -27,6 +31,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T17:01:01Z",
-  "synced_event": "04739p2bt",
+  "synced_event": "04739pc0g",
   "synced_hash": "f6cc046b71cf451c"
 }
