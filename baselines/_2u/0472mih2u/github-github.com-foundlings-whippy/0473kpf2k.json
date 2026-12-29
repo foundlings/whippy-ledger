@@ -5,7 +5,7 @@
       "sha": "d63983fda23d6a41"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -21,7 +21,7 @@
     "title": "Detect numeric fallback in isolated floating matches",
     "type": ""
   },
-  "synced_at": "2026-12-29T10:50:41Z",
+  "synced_at": "2026-12-29T22:17:37Z",
   "synced_event": "0473koefq",
-  "synced_hash": "c8d0c160a5f94170"
+  "synced_hash": "089157332d4e6c96"
 }
