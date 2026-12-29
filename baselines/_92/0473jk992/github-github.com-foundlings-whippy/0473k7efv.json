@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8201439243"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize default-equivalent constructors in mem::replace",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:54:47Z",
-  "synced_event": "0473jk9ut",
-  "synced_hash": "f54338b152bdac71"
+  "synced_at": "2026-12-29T22:07:41Z",
+  "synced_event": "0473k7b4u",
+  "synced_hash": "4f4d303b603e66a2"
 }
