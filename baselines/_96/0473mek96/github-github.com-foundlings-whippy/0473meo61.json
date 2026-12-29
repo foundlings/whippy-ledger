@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize standard empty vectors and default-valued tuples in mem::replace",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T22:32:18Z",
+  "synced_event": "0473mekcf",
+  "synced_hash": "83bd501e92b22649"
+}
