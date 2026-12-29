@@ -41,7 +41,7 @@
       "sha": "d61a99d9fbfbfbcd"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -58,14 +58,15 @@
       "8191607446",
       "8191651351",
       "8193666591",
-      "8195611441"
+      "8195611441",
+      "8195625925"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect equal written scalar literals in useless binary operations",
     "type": ""
   },
-  "synced_at": "2026-12-29T15:50:15Z",
-  "synced_event": "04739fe3t",
-  "synced_hash": "88eff4b060fc7ac3"
+  "synced_at": "2026-12-29T18:27:57Z",
+  "synced_event": "04739fm3j",
+  "synced_hash": "f3e03f70dc38fced"
 }
