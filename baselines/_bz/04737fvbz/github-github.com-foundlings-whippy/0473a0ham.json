@@ -7,9 +7,13 @@
     "8195906919": {
       "ledger": "04739xw2q",
       "sha": "edbb1593a3ff8f42"
+    },
+    "8195943403": {
+      "ledger": "04739z3c4",
+      "sha": "4b8a0ce177f44067"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
