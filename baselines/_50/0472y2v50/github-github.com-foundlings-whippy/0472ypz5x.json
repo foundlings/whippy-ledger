@@ -5,7 +5,7 @@
       "sha": "4c06e01f98fad1b7"
     }
   },
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8188987332"
+      "8188987332",
+      "8189257313"
     ],
     "labels": [],
     "open": true,
     "title": "Detect lower-bound-first integer clamp branches",
     "type": ""
   },
-  "synced_at": "2026-12-29T14:36:36Z",
+  "synced_at": "2026-12-29T14:48:47Z",
   "synced_event": "0472yjw97",
-  "synced_hash": "d72268e5b70e1612"
+  "synced_hash": "86097df6dd653ef0"
 }
