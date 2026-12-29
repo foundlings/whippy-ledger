@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-generic-borrow-demand",
+  "items": [
+    "0473duk1m"
+  ],
+  "kind": "pr",
+  "number": 464,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
