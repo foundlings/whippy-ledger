@@ -7,14 +7,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8131722037"
+      "8132797470"
     ],
     "labels": [],
     "open": false,
-    "title": "Distinguish copied union fields from mutable ManuallyDrop places",
+    "title": "Implement needless_update for complete written struct literals",
     "type": ""
   },
-  "synced_at": "2026-12-27T22:21:04Z",
-  "synced_event": "046zjt69x",
-  "synced_hash": "ffca53d517334706"
+  "synced_at": "2026-12-29T06:55:13Z",
+  "synced_event": "046znpi26",
+  "synced_hash": "a655155453a8166a"
 }

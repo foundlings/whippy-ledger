@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Resolve borrowed generic callbacks in immediate forwarding closures",
     "type": ""
   },
-  "synced_at": "2026-12-27T21:26:14Z",
+  "synced_at": "2026-12-29T06:55:09Z",
   "synced_event": "046zh450b",
-  "synced_hash": "1a3a3ad462969785"
+  "synced_hash": "a3f14ab7c1aed3f7"
 }

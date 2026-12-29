@@ -1,0 +1,22 @@
+{
+  "cmap": {},
+  "column": "Done",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8131722037"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Distinguish copied union fields from mutable ManuallyDrop places",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:55:11Z",
+  "synced_event": "046zjt69x",
+  "synced_hash": "9deb97c87061f7cd"
+}

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Count known payloads inside generic tuple variants",
     "type": ""
   },
-  "synced_at": "2026-12-27T22:02:53Z",
+  "synced_at": "2026-12-29T06:55:10Z",
   "synced_event": "046zix01a",
-  "synced_hash": "7a5610b218df824d"
+  "synced_hash": "30c35dc52673f8cd"
 }
