@@ -48,14 +48,15 @@
       "8190481610",
       "8191107885",
       "8191152644",
-      "8193236833"
+      "8193236833",
+      "8193265131"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Accept equal integer clamp bounds in the Clippy profile",
     "type": ""
   },
-  "synced_at": "2026-12-29T15:12:51Z",
-  "synced_event": "04735a67h",
-  "synced_hash": "5e48f830ad3c6712"
+  "synced_at": "2026-12-29T17:04:17Z",
+  "synced_event": "04735bqej",
+  "synced_hash": "bdec47f91b08202f"
 }
