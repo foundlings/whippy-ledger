@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Preserve changed-mode scope after restriction configuration edits",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T03:07:23Z",
+  "synced_event": "0471zcif9",
+  "synced_hash": "bb3b895e4ec02147"
+}
