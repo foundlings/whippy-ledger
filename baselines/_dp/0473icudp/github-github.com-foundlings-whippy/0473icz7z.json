@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover same-type and inferred target pointer casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T21:30:04Z",
+  "synced_event": "0473icuej",
+  "synced_hash": "13fc8ed4e3c1ed07"
+}
