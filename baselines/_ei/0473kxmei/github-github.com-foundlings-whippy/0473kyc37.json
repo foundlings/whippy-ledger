@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8201813081"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize standard empty collection constructors in mem::replace",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:22:25Z",
-  "synced_event": "0473kxmpi",
-  "synced_hash": "7f3edb356b0a043f"
+  "synced_at": "2026-12-29T22:22:49Z",
+  "synced_event": "0473ky9fa",
+  "synced_hash": "9ddfa434b0229eae"
 }
