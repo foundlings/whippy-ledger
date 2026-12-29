@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Reuse selected UI preparation across verification profiles",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:57:14Z",
+  "synced_at": "2026-12-29T09:17:08Z",
   "synced_event": "0472a6yda",
-  "synced_hash": "323dfa1840ef77f6"
+  "synced_hash": "a1503db278e855fa"
 }
