@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect source-level item placement and declaration issues",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:57:52Z",
+  "synced_at": "2026-12-29T06:55:40Z",
   "synced_event": "0470ymy4i",
-  "synced_hash": "4cc05f44c8f6e5ad"
+  "synced_hash": "98f746ff53c5ae98"
 }

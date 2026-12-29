@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect needless control transfers and discarded results",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:58:14Z",
+  "synced_at": "2026-12-29T06:55:44Z",
   "synced_event": "0470ynkai",
-  "synced_hash": "e91226d4d3f6c7bf"
+  "synced_hash": "3517bc9151c5043a"
 }

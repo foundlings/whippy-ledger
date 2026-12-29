@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check signed and unsigned arithmetic with literal operands",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:58:06Z",
+  "synced_at": "2026-12-29T06:55:42Z",
   "synced_event": "0470ync0g",
-  "synced_hash": "d0dab2a5ff299f5a"
+  "synced_hash": "479ed82e5eabc186"
 }

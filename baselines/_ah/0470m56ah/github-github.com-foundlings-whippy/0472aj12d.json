@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check written function signatures and generic constraints",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:57:59Z",
+  "synced_at": "2026-12-29T06:55:41Z",
   "synced_event": "0470yn5d5",
-  "synced_hash": "99b24a49bbbda968"
+  "synced_hash": "9b4738daa6fa7382"
 }

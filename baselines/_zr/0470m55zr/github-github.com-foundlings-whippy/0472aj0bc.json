@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect redundant pattern components and match syntax",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:57:44Z",
+  "synced_at": "2026-12-29T06:55:40Z",
   "synced_event": "0470ymrdb",
-  "synced_hash": "6eb14cf674940bfa"
+  "synced_hash": "e076e66a342c1507"
 }

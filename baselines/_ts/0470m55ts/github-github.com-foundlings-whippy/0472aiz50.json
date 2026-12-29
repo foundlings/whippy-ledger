@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check binding names, parameters and explicit placeholders",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:57:37Z",
+  "synced_at": "2026-12-29T06:55:39Z",
   "synced_event": "0470ymjg6",
-  "synced_hash": "8d325db1e6f80f1e"
+  "synced_hash": "a42333f429e99019"
 }
