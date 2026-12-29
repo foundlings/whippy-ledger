@@ -1,4 +1,10 @@
 {
+  "cmap": {
+    "8186346738": {
+      "ledger": "0472tgvbo",
+      "sha": "24ec4f6982af302a"
+    }
+  },
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -13,6 +19,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T09:52:09Z",
-  "synced_event": "0472j6d7t",
+  "synced_event": "0472tgvbo",
   "synced_hash": "5a31915d3ffd4bc8"
 }
