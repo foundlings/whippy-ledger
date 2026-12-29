@@ -9,8 +9,10 @@
       "sha": "3790cca58b3892ea"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
