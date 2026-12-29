@@ -5,7 +5,7 @@
       "sha": "1cc6c19e38de2764"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8196376973"
+      "8196376973",
+      "8196560658"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report semantic cache write admission per mode",
     "type": ""
   },
-  "synced_at": "2026-12-29T19:01:20Z",
-  "synced_event": "0473b4815",
-  "synced_hash": "2530ec06847b37b9"
+  "synced_at": "2026-12-29T19:02:15Z",
+  "synced_event": "0473b4fgp",
+  "synced_hash": "561925ee4c3e6e70"
 }
