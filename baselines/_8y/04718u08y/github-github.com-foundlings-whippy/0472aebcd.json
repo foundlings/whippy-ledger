@@ -5,8 +5,10 @@
       "sha": "5d09861d5b22aec8"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -20,7 +22,7 @@
     "title": "Resolve Rust variable names before linting ambiguous patterns",
     "type": ""
   },
-  "synced_at": "2026-12-28T19:28:54Z",
+  "synced_at": "2026-12-29T06:56:56Z",
   "synced_event": "0471rodia",
-  "synced_hash": "72ffc93a1be0aa27"
+  "synced_hash": "e0c909d19e855806"
 }

@@ -5,8 +5,10 @@
       "sha": "60d2a3b9ef7406ae"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -20,7 +22,7 @@
     "title": "Count map bindings used by macros",
     "type": ""
   },
-  "synced_at": "2026-12-28T19:28:56Z",
+  "synced_at": "2026-12-29T06:56:56Z",
   "synced_event": "0471rodib",
-  "synced_hash": "bfac39ed2b581ec4"
+  "synced_hash": "b742714e58eaf10e"
 }

@@ -5,8 +5,10 @@
       "sha": "550641b6a655e9a5"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -20,7 +22,7 @@
     "title": "Keep decidable primitive casts out of the worker",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:16:36Z",
+  "synced_at": "2026-12-29T06:56:59Z",
   "synced_event": "0471rocy4",
-  "synced_hash": "415571767a5a5b4e"
+  "synced_hash": "9020b60811a67aa6"
 }

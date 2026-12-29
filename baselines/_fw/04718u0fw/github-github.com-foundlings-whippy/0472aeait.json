@@ -5,8 +5,10 @@
       "sha": "77e2543ca66c6e1b"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -20,7 +22,7 @@
     "title": "Match the actual filter in retain assignments",
     "type": ""
   },
-  "synced_at": "2026-12-28T19:28:54Z",
+  "synced_at": "2026-12-29T06:56:57Z",
   "synced_event": "0471rodos",
-  "synced_hash": "c29118f06acbac52"
+  "synced_hash": "ee9a716ff09d7bc4"
 }

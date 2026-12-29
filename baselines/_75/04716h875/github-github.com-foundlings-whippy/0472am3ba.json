@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check invalid patterns and repeated regular expression construction",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:50:34Z",
+  "synced_at": "2026-12-29T06:56:53Z",
   "synced_event": "0471ewu9q",
-  "synced_hash": "9ee4666c4e0098d7"
+  "synced_hash": "a058d9caf981564c"
 }
