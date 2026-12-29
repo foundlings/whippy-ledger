@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8184020937": {
+      "ledger": "0472p0aam",
+      "sha": "d203f4cff7d1a0ab"
+    }
+  },
   "column": "In review",
   "linked": [],
   "parent_capped": 160,
@@ -9,7 +14,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8177012420"
+      "8177012420",
+      "8184020937"
     ],
     "labels": [],
     "open": true,
@@ -17,6 +23,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:58:47Z",
-  "synced_event": "0472p0aam",
+  "synced_event": "0472p0j7h",
   "synced_hash": "f6620c6429b7f646"
 }
