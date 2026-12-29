@@ -21,7 +21,7 @@
       "sha": "1ebe27990a38a231"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -34,14 +34,15 @@
       "8191421343",
       "8191481183",
       "8193266945",
-      "8193453746"
+      "8193453746",
+      "8195597930"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect ASCII string case conversions compared to written literals",
     "type": ""
   },
-  "synced_at": "2026-12-29T12:29:38Z",
-  "synced_event": "04739dm7v",
-  "synced_hash": "e1408a26dc19ca71"
+  "synced_at": "2026-12-29T18:26:55Z",
+  "synced_event": "04739dtd7",
+  "synced_hash": "1f4f7f03ae118d5e"
 }
