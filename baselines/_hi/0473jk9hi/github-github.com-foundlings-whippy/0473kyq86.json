@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Keep generated lint coverage readable as text",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:14:33Z",
+  "synced_at": "2026-12-29T22:23:02Z",
   "synced_event": "0473kvmeb",
-  "synced_hash": "590e51a34526206b"
+  "synced_hash": "a5ba96064b3d15c2"
 }
