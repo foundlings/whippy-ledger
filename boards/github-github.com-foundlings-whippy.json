@@ -1,0 +1,15 @@
+{
+  "columns": [
+    "Draft",
+    "Backlog",
+    "Ready",
+    "Needs approval",
+    "Gated",
+    "In progress",
+    "In review",
+    "Done",
+    "Closed"
+  ],
+  "id": "4",
+  "url": "https://github.com/orgs/foundlings/projects/4"
+}
