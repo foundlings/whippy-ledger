@@ -8,14 +8,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8200502166"
+      "8200502166",
+      "8200622834"
     ],
     "labels": [],
     "open": true,
     "title": "Cover same-type and inferred target pointer casts",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:30:38Z",
-  "synced_event": "0473ig25v",
-  "synced_hash": "9f2e7f8693c380b4"
+  "synced_at": "2026-12-29T21:35:24Z",
+  "synced_event": "0473imy53",
+  "synced_hash": "13fc8ed4e3c1ed07"
 }
