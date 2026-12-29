@@ -9,8 +9,10 @@
       "sha": "7fe6be6a6f416bc7"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -25,7 +27,7 @@
     "title": "Check reference, slice and pointer transmutes",
     "type": ""
   },
-  "synced_at": "2026-12-29T00:31:37Z",
+  "synced_at": "2026-12-29T06:56:16Z",
   "synced_event": "0471rof4f",
-  "synced_hash": "ec2143a1007958e7"
+  "synced_hash": "2f3facec57b6c783"
 }

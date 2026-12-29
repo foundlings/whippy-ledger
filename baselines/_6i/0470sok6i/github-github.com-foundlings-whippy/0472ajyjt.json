@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Verify semantic cache replays by request and retain the new extraction evidence",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:03:31Z",
+  "synced_at": "2026-12-29T06:56:13Z",
   "synced_event": "0470ywne7",
-  "synced_hash": "a15f7d5ab7cb478f"
+  "synced_hash": "2f851226df9eba63"
 }

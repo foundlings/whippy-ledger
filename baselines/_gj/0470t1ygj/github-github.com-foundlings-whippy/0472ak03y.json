@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check effective visibility before recommending Default",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:23:17Z",
+  "synced_at": "2026-12-29T06:56:15Z",
   "synced_event": "04712tb2a",
-  "synced_hash": "2a03998dc422ce51"
+  "synced_hash": "568281b36bd714e2"
 }

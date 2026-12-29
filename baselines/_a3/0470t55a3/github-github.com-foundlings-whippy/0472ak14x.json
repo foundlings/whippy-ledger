@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Retain cache fan-out checks when documentation requires worker evidence",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:23:25Z",
+  "synced_at": "2026-12-29T06:56:16Z",
   "synced_event": "04712tkgm",
-  "synced_hash": "bc26302a203c6dbf"
+  "synced_hash": "2c707d6331d2f5b0"
 }

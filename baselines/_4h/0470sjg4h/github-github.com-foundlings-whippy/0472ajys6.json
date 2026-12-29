@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Keep explicit dereferences required by trait method arguments",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:23:08Z",
+  "synced_at": "2026-12-29T06:56:13Z",
   "synced_event": "04712t36a",
-  "synced_hash": "2764a0edbc4b961e"
+  "synced_hash": "10f4fd0d87d17c50"
 }

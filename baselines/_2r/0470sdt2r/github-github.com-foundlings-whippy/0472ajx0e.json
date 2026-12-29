@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Remove branch, Markdown, comparison and indexing false positives",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:22:51Z",
+  "synced_at": "2026-12-29T06:56:12Z",
   "synced_event": "04712sm1x",
-  "synced_hash": "041dc3cda69bdccc"
+  "synced_hash": "ec920b09ecf4eb82"
 }
