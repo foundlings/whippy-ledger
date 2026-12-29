@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Verify target modes spans and edits together on the frozen workspace",
     "type": ""
   },
-  "synced_at": "2026-12-29T12:04:52Z",
+  "synced_at": "2026-12-29T12:08:53Z",
   "synced_event": "0472qosh0",
-  "synced_hash": "3104072272e08545"
+  "synced_hash": "32874a3a70662dbd"
 }
