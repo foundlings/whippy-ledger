@@ -5,7 +5,7 @@
       "sha": "24ec4f6982af302a"
     }
   },
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -21,7 +21,7 @@
     "title": "Compare test-prefix rename suggestions with Clippy",
     "type": ""
   },
-  "synced_at": "2026-12-29T19:27:08Z",
+  "synced_at": "2026-12-29T19:31:14Z",
   "synced_event": "0473cdumb",
-  "synced_hash": "1b83cc7d2648facf"
+  "synced_hash": "fbb7baa251cbc48b"
 }
