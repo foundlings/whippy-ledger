@@ -95,6 +95,10 @@
     "8169215893": {
       "ledger": "0471rone0",
       "sha": "b7aa6c2eeac965ea"
+    },
+    "8180111741": {
+      "ledger": "0472gdrs1",
+      "sha": "a8ad220a81de11d0"
     }
   },
   "column": "In progress",
@@ -136,6 +140,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:52:44Z",
-  "synced_event": "0471rone0",
+  "synced_event": "0472gdrs1",
   "synced_hash": "da5807ea192584ff"
 }

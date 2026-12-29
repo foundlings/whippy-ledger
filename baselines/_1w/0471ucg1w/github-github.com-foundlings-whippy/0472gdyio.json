@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8180112657": {
+      "ledger": "0472gdrc6",
+      "sha": "690d11fa54ab0b03"
+    }
+  },
   "column": "In review",
   "linked": [],
   "parent_capped": 160,
@@ -9,14 +14,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8171257628"
+      "8170412397"
     ],
     "labels": [],
     "open": true,
-    "title": "Recognize Iterator position checks in search_is_some",
+    "title": "Clear the combined Clippy gate for the breadth stack",
     "type": ""
   },
   "synced_at": "2026-12-29T06:57:02Z",
-  "synced_event": "0471x229h",
-  "synced_hash": "b0400e88a946ec10"
+  "synced_event": "0472gdrc6",
+  "synced_hash": "4fb86f08d4ec9a8e"
 }
