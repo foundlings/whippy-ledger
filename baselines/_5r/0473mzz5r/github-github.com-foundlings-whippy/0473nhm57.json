@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Verify four value and pattern diagnostics against pinned nagz",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:52:30Z",
+  "synced_at": "2026-12-29T22:54:29Z",
   "synced_event": "0473nfggj",
-  "synced_hash": "1b0fcaf7fc4b0ca7"
+  "synced_hash": "971d24405125951a"
 }
