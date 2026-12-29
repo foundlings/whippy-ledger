@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8202135299"
+    ],
     "labels": [],
     "open": true,
     "title": "Attribute newly timestamped library files in selected UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:35:39Z",
-  "synced_event": "0473mkan1",
-  "synced_hash": "f35be42c9d3da17a"
+  "synced_at": "2026-12-29T22:36:16Z",
+  "synced_event": "0473mm9jt",
+  "synced_hash": "8e90ed30727de01d"
 }
