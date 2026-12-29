@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Correct README description of the nagz comparison",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:51:25Z",
-  "synced_event": "0472aawbv",
-  "synced_hash": "203e925bf191a5bb"
+  "synced_at": "2026-12-29T06:52:48Z",
+  "synced_event": "0472adu4y",
+  "synced_hash": "59d02c32fb4762b4"
 }

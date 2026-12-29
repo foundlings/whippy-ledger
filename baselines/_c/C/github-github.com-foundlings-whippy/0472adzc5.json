@@ -97,7 +97,9 @@
       "sha": "b7aa6c2eeac965ea"
     }
   },
+  "column": "In progress",
   "linked": [],
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -133,7 +135,7 @@
     "title": "Cover enough active Rust checks to retire expensive Clippy runs on large projects",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:16:35Z",
+  "synced_at": "2026-12-29T06:52:44Z",
   "synced_event": "0471rone0",
-  "synced_hash": "af1316c0a7d0ae02"
+  "synced_hash": "da5807ea192584ff"
 }
