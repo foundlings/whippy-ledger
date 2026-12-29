@@ -11,6 +11,10 @@
     "8189420219": {
       "ledger": "0472yuqdb",
       "sha": "aeb34ee02c32aca3"
+    },
+    "8189459202": {
+      "ledger": "0472ywzgf",
+      "sha": "f86fded9f0b04f22"
     }
   },
   "column": "In review",
@@ -24,7 +28,8 @@
     "comments": [
       "8187923573",
       "8188971575",
-      "8189085749"
+      "8189085749",
+      "8189420219"
     ],
     "labels": [],
     "open": true,
@@ -32,6 +37,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T14:47:57Z",
-  "synced_event": "0472yuqdb",
+  "synced_event": "0472ywzgf",
   "synced_hash": "8f01380a2ef6747d"
 }
