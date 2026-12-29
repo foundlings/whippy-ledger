@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize accessible underscore-prefixed public fields",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:07:31Z",
+  "synced_at": "2026-12-29T23:26:18Z",
   "synced_event": "0473otngt",
-  "synced_hash": "296157e66f63919c"
+  "synced_hash": "c5a8698b0cfaddce"
 }
