@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Attribute repeated Clippy workspace diagnostics to scan modes",
     "type": ""
   },
-  "synced_at": "2026-12-29T11:15:28Z",
+  "synced_at": "2026-12-29T11:20:38Z",
   "synced_event": "0472o95bo",
-  "synced_hash": "5159eba9605db4df"
+  "synced_hash": "f4acabff023a568b"
 }
