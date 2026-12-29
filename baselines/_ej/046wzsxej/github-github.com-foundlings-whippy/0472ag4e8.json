@@ -1,6 +1,8 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -13,7 +15,7 @@
     "title": "Repair compare-ui.py: no upstream case for collapsible_if",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:26:26Z",
+  "synced_at": "2026-12-29T06:53:59Z",
   "synced_event": "046y25y0v",
-  "synced_hash": "bcc2974eca214965"
+  "synced_hash": "8614c8661caaf821"
 }

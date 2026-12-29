@@ -1,6 +1,8 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -15,7 +17,7 @@
     "title": "Bound disk reuse and measure cold and warm semantic scans",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:46:40Z",
+  "synced_at": "2026-12-29T06:53:58Z",
   "synced_event": "046y35ofq",
-  "synced_hash": "f75e66ea3c5c3f07"
+  "synced_hash": "176e352ed8e9a262"
 }

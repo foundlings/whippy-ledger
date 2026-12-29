@@ -1,6 +1,8 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -13,7 +15,7 @@
     "title": "Check unchanged packages that hold a grown type or call a newly refused path",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:28:52Z",
+  "synced_at": "2026-12-29T06:53:58Z",
   "synced_event": "046y2a431",
-  "synced_hash": "2367c2c00138f567"
+  "synced_hash": "8f05a1772d95c9d6"
 }
