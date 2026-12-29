@@ -7,6 +7,10 @@
     "8189085749": {
       "ledger": "0472y9iem",
       "sha": "722b5eb183cdca63"
+    },
+    "8189420219": {
+      "ledger": "0472yuqdb",
+      "sha": "aeb34ee02c32aca3"
     }
   },
   "column": "In review",
@@ -28,6 +32,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T14:47:57Z",
-  "synced_event": "0472y9iem",
+  "synced_event": "0472yuqdb",
   "synced_hash": "8f01380a2ef6747d"
 }
