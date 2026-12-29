@@ -3,6 +3,10 @@
     "8191421343": {
       "ledger": "047327ahr",
       "sha": "197707830020c5b1"
+    },
+    "8191481183": {
+      "ledger": "04732arb1",
+      "sha": "2bf61d054705fdd1"
     }
   },
   "column": "In review",
@@ -14,7 +18,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8185094844"
+      "8185094844",
+      "8191421343"
     ],
     "labels": [],
     "open": true,
@@ -22,6 +27,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T12:29:38Z",
-  "synced_event": "047327ahr",
+  "synced_event": "04732arb1",
   "synced_hash": "e1408a26dc19ca71"
 }
