@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8185708213"
+    ],
     "labels": [],
     "open": true,
     "title": "Match pinned lint levels for written standard matches invocations",
     "type": ""
   },
-  "synced_at": "2026-12-29T12:36:48Z",
-  "synced_event": "0472s8k3g",
-  "synced_hash": "1e764f33e044f91b"
+  "synced_at": "2026-12-29T12:37:39Z",
+  "synced_event": "0472s9y5w",
+  "synced_hash": "ae9e04c35452d3d7"
 }
