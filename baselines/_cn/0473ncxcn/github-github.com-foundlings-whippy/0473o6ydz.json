@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Verify seven attribute, type and output diagnostics against pinned nagz",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:07:06Z",
+  "synced_at": "2026-12-29T23:08:41Z",
   "synced_event": "0473o5epo",
-  "synced_hash": "4a70abb9b7300e1a"
+  "synced_hash": "68f8a0000c2f6f7e"
 }
