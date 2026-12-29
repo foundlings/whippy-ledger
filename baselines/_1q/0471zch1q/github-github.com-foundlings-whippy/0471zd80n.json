@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8172567080"
+    ],
     "labels": [],
     "open": true,
     "title": "Preserve changed-mode scope after restriction configuration edits",
     "type": ""
   },
-  "synced_at": "2026-12-29T03:07:23Z",
-  "synced_event": "0471zcif9",
-  "synced_hash": "bb3b895e4ec02147"
+  "synced_at": "2026-12-29T03:07:46Z",
+  "synced_event": "0471zd4eo",
+  "synced_hash": "f3c19b6bc01b66d5"
 }
