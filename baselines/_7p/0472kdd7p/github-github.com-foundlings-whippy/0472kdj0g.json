@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect written map chains with a default fallback",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T10:16:39Z",
+  "synced_event": "0472kddb6",
+  "synced_hash": "ac341cfa0398757d"
+}
