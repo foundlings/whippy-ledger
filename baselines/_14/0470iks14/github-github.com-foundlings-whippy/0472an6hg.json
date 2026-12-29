@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 26,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Account for the complete Clippy tests tree independently of the scored UI subset",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:26:47Z",
+  "synced_at": "2026-12-29T06:57:31Z",
   "synced_event": "0470oa3dx",
-  "synced_hash": "fcda97af6f589d8a"
+  "synced_hash": "5890ac3be62de983"
 }

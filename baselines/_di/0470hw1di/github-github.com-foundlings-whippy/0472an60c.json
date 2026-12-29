@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 143,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Keep one supervised semantic worker per served scan stream",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:26:19Z",
+  "synced_at": "2026-12-29T06:57:31Z",
   "synced_event": "0470o9a9u",
-  "synced_hash": "371627dca522b5f6"
+  "synced_hash": "35b3e086b9bfe122"
 }

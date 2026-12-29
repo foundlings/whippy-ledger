@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 26,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Index attributable Clippy UI reference locations and keep all ambiguous files visible",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:55:08Z",
+  "synced_at": "2026-12-29T06:57:32Z",
   "synced_event": "0470poo8k",
-  "synced_hash": "17f35178eaa40508"
+  "synced_hash": "1d24806697d1ecb2"
 }

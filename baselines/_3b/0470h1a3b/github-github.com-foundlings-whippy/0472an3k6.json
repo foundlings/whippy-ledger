@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 26,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Expose registered coverage counts when the last unsupported entry changes status",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:58:34Z",
+  "synced_at": "2026-12-29T06:57:28Z",
   "synced_event": "0470iyv3p",
-  "synced_hash": "09a2e4de2cc977ef"
+  "synced_hash": "44add712102eaa8e"
 }

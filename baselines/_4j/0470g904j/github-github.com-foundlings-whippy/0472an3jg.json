@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 29,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Compare reachable cfg attribute names against compiler and Cargo declarations",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:58:19Z",
+  "synced_at": "2026-12-29T06:57:28Z",
   "synced_event": "0470iye3p",
-  "synced_hash": "3c1abec6036bc2f8"
+  "synced_hash": "5cd097f42fd1f445"
 }

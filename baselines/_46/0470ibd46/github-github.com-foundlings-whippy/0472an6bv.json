@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 143,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Retain one bounded rust-analyzer database across validated source edits",
     "type": ""
   },
-  "synced_at": "2026-12-28T11:26:33Z",
+  "synced_at": "2026-12-29T06:57:31Z",
   "synced_event": "0470o9p2j",
-  "synced_hash": "ff0dc6352a54360e"
+  "synced_hash": "a788498401e086c1"
 }
