@@ -27,6 +27,10 @@
     "8191651351": {
       "ledger": "04732ks0b",
       "sha": "cb03d8c5be63c8a4"
+    },
+    "8193666591": {
+      "ledger": "047360t9t",
+      "sha": "1b9736400a6c75f1"
     }
   },
   "column": "In review",
@@ -52,6 +56,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T15:50:15Z",
-  "synced_event": "04732ks0b",
+  "synced_event": "047360t9t",
   "synced_hash": "88eff4b060fc7ac3"
 }
