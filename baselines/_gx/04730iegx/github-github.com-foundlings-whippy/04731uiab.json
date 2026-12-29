@@ -3,6 +3,10 @@
     "8191162881": {
       "ledger": "04731rs8f",
       "sha": "6aca46ce396ac9e9"
+    },
+    "8191206719": {
+      "ledger": "04731ub23",
+      "sha": "0cd08742de1362bd"
     }
   },
   "column": "In review",
@@ -13,7 +17,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8190423769"
+      "8190423769",
+      "8191162881"
     ],
     "labels": [],
     "open": true,
@@ -21,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T15:50:15Z",
-  "synced_event": "04731rs8f",
+  "synced_event": "04731ub23",
   "synced_hash": "88eff4b060fc7ac3"
 }
