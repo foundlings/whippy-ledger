@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve map fallback calls in supported macro expansions",
     "type": ""
   },
-  "synced_at": "2026-12-29T10:53:07Z",
+  "synced_at": "2026-12-29T11:08:07Z",
   "synced_event": "0472n5v8z",
-  "synced_hash": "87bc0ac27e90635e"
+  "synced_hash": "0618d1afd8534ba0"
 }
