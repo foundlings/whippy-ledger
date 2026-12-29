@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize ownership copies passed to independent generic arguments",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T04:48:58Z",
+  "synced_event": "04724bmek",
+  "synced_hash": "419269c522e94980"
+}
