@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8184140859"
+    ],
     "labels": [],
     "open": true,
     "title": "Report machine-applicable raw string hash edits",
     "type": ""
   },
-  "synced_at": "2026-12-29T11:34:58Z",
-  "synced_event": "0472p7jfn",
-  "synced_hash": "c331c11f4dd58bfe"
+  "synced_at": "2026-12-29T11:35:43Z",
+  "synced_event": "0472p8vg7",
+  "synced_hash": "824dd1ee13f1ebbe"
 }
