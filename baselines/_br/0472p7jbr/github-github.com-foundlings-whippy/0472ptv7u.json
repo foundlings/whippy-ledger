@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Report machine-applicable raw string hash edits",
     "type": ""
   },
-  "synced_at": "2026-12-29T11:35:43Z",
+  "synced_at": "2026-12-29T11:47:19Z",
   "synced_event": "0472p8vg7",
-  "synced_hash": "824dd1ee13f1ebbe"
+  "synced_hash": "adf785593f61b593"
 }
