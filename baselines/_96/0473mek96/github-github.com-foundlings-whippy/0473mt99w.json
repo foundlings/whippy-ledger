@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize standard empty vectors and default-valued tuples in mem::replace",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:32:40Z",
+  "synced_at": "2026-12-29T22:40:16Z",
   "synced_event": "0473mo13j",
-  "synced_hash": ""
+  "synced_hash": "791ef12fd690df95"
 }

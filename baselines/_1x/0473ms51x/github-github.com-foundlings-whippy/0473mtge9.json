@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8202231726"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify four branching diagnostics against pinned nagz",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:39:44Z",
-  "synced_event": "0473ms6ap",
-  "synced_hash": "8314d8f078f7af9b"
+  "synced_at": "2026-12-29T22:40:24Z",
+  "synced_event": "0473mt9as",
+  "synced_hash": "5dc24f2651a09cf1"
 }
