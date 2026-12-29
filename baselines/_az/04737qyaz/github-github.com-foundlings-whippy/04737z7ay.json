@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize signed ceil division with negative literal divisors",
     "type": ""
   },
-  "synced_at": "2026-12-29T17:53:50Z",
+  "synced_at": "2026-12-29T17:57:54Z",
   "synced_event": "04737wdfv",
-  "synced_hash": "ebc58e28d30254ac"
+  "synced_hash": "e8a882d6ac38409d"
 }
