@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 143,
   "priority": "P1",
@@ -16,7 +16,7 @@
     "title": "Verify retained identical requests across compatible diagnostic profiles",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:29:51Z",
+  "synced_at": "2026-12-29T20:36:02Z",
   "synced_event": "0473fh3a5",
-  "synced_hash": "b3931834cfa8483f"
+  "synced_hash": "fb1e96f0880ea730"
 }
