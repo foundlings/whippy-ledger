@@ -11,11 +11,11 @@
       "8201439243"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize default-equivalent constructors in mem::replace",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:13:53Z",
-  "synced_event": "0473kujg5",
-  "synced_hash": "02ee3734c9ba612e"
+  "synced_at": "2026-12-29T23:46:36Z",
+  "synced_event": "0473q1wep",
+  "synced_hash": "eafdd1ca5b958449"
 }
