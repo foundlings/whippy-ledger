@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect non-snake-case written lifetime declarations",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T20:53:54Z",
+  "synced_event": "0473gkui8",
+  "synced_hash": "979610c964317b64"
+}
