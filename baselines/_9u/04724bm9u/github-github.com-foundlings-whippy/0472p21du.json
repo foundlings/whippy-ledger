@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -12,11 +12,11 @@
       "8174654434"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize ownership copies passed to independent generic arguments",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:57:08Z",
-  "synced_event": "04728ec5u",
-  "synced_hash": "312a55e603167be2"
+  "synced_at": "2026-12-29T11:31:36Z",
+  "synced_event": "0472p1qdh",
+  "synced_hash": "bcefee5278d0ddf0"
 }
