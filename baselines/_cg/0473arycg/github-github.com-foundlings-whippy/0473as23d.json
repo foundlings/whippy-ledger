@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report semantic cache write admission per mode",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T18:54:57Z",
+  "synced_event": "0473aryf0",
+  "synced_hash": "8c32e756e180a096"
+}
