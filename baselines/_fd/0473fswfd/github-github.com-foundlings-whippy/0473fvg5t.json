@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8199170860"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify shard reuse after semantic database eviction and source reversal",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:37:34Z",
-  "synced_event": "0473fv03d",
-  "synced_hash": "b2d701fc2f7a7bbe"
+  "synced_at": "2026-12-29T20:39:04Z",
+  "synced_event": "0473fvdga",
+  "synced_hash": "d37646a34ec1b6b8"
 }
