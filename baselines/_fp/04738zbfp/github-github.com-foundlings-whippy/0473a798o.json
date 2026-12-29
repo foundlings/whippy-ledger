@@ -1,6 +1,15 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8196051741": {
+      "ledger": "0473a5zba",
+      "sha": "0ea35b664da8ea69"
+    },
+    "8196052168": {
+      "ledger": "0473a71b7",
+      "sha": "81491dc529362056"
+    }
+  },
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,14 +17,16 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8195380245"
+      "8195380245",
+      "8196051741",
+      "8196052168"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize aggregate literals in eager-safe Option fallbacks",
     "type": ""
   },
-  "synced_at": "2026-12-29T18:28:13Z",
-  "synced_event": "0473a71b7",
-  "synced_hash": "a454ab95f3578796"
+  "synced_at": "2026-12-29T18:43:37Z",
+  "synced_event": "0473a7a9w",
+  "synced_hash": "98386c95e4f2419f"
 }
