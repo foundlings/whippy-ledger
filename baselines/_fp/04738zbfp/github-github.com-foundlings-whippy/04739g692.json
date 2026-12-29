@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize aggregate literals in eager-safe Option fallbacks",
     "type": ""
   },
-  "synced_at": "2026-12-29T18:18:58Z",
+  "synced_at": "2026-12-29T18:28:13Z",
   "synced_event": "047397gd4",
-  "synced_hash": "6d40ed06988a85f4"
+  "synced_hash": "a454ab95f3578796"
 }
