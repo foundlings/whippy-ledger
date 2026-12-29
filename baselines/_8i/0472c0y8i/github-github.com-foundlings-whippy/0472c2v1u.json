@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8178040557"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize immediately consumed standard iterator collections",
     "type": ""
   },
-  "synced_at": "2026-12-29T07:26:06Z",
-  "synced_event": "0472c0y98",
-  "synced_hash": "2d0b63c8a1ac1ba4"
+  "synced_at": "2026-12-29T07:27:08Z",
+  "synced_event": "0472c2nc7",
+  "synced_hash": "186ace0683bdf15b"
 }
