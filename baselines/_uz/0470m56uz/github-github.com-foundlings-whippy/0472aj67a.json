@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check built-in output macro usage and empty formats",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:58:42Z",
+  "synced_at": "2026-12-29T06:55:46Z",
   "synced_event": "0470yoeam",
-  "synced_hash": "c2edff3e8fafcaf6"
+  "synced_hash": "1b09d1d1d65ca1a0"
 }

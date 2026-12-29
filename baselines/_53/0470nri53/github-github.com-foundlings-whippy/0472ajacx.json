@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Respect scoped minimum versions for approximate floating constants",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:59:20Z",
+  "synced_at": "2026-12-29T06:55:50Z",
   "synced_event": "0470yph4r",
-  "synced_hash": "eb3d095b4a6c1ce3"
+  "synced_hash": "5ff77d3b97955686"
 }

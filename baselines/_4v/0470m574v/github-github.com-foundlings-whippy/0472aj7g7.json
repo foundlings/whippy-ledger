@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check directly written nested reference and collection types",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:58:58Z",
+  "synced_at": "2026-12-29T06:55:47Z",
   "synced_event": "0470you5d",
-  "synced_hash": "b492bb11ef6a5df6"
+  "synced_hash": "495ad668dd8cdf6b"
 }

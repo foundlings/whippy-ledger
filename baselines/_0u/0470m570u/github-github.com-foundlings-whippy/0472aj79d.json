@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect redundant primitive boolean expressions and comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:58:49Z",
+  "synced_at": "2026-12-29T06:55:47Z",
   "synced_event": "0470yom01",
-  "synced_hash": "319120e2db0081fc"
+  "synced_hash": "1a75c47b65a926d5"
 }
