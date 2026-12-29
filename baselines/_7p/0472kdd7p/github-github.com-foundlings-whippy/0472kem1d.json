@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8182164194"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect written map chains with a default fallback",
     "type": ""
   },
-  "synced_at": "2026-12-29T10:16:39Z",
-  "synced_event": "0472kddb6",
-  "synced_hash": "ac341cfa0398757d"
+  "synced_at": "2026-12-29T10:17:18Z",
+  "synced_event": "0472kegb1",
+  "synced_hash": "457f4acf08f2cab4"
 }
