@@ -5,7 +5,7 @@
       "sha": "24ec4f6982af302a"
     }
   },
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8186346738"
+      "8186346738",
+      "8197254826"
     ],
     "labels": [],
     "open": true,
     "title": "Compare test-prefix rename suggestions with Clippy",
     "type": ""
   },
-  "synced_at": "2026-12-29T09:52:09Z",
-  "synced_event": "0472tgvbo",
-  "synced_hash": "5a31915d3ffd4bc8"
+  "synced_at": "2026-12-29T19:27:08Z",
+  "synced_event": "0473cc3js",
+  "synced_hash": "1b83cc7d2648facf"
 }
