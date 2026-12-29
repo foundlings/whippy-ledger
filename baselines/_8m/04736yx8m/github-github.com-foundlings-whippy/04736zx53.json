@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8194241488"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize repeated bound divisors in manual div ceil",
     "type": ""
   },
-  "synced_at": "2026-12-29T17:37:20Z",
-  "synced_event": "04736yxey",
-  "synced_hash": "fc1e75bffbceb16b"
+  "synced_at": "2026-12-29T17:37:54Z",
+  "synced_event": "04736zu05",
+  "synced_hash": "2250d35781c37aad"
 }
