@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Prove nullary forwarding of borrowed function items returning static references",
     "type": ""
   },
-  "synced_at": "2026-12-28T03:12:48Z",
+  "synced_at": "2026-12-29T06:55:21Z",
   "synced_event": "046zz38df",
-  "synced_hash": "459026d93091cc77"
+  "synced_hash": "e38e8a9c24590e1c"
 }

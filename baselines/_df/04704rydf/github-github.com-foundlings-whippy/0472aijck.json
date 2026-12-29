@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize direct forwarding of independent shared borrows",
     "type": ""
   },
-  "synced_at": "2026-12-28T05:37:05Z",
+  "synced_at": "2026-12-29T06:55:24Z",
   "synced_event": "047065n9n",
-  "synced_hash": "41fe69a59427c3be"
+  "synced_hash": "ca43d2b6c10b5bf8"
 }

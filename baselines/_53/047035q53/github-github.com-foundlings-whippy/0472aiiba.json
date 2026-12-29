@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check unsigned literal reductions and reversed masks for actual truncation",
     "type": ""
   },
-  "synced_at": "2026-12-28T05:07:43Z",
+  "synced_at": "2026-12-29T06:55:23Z",
   "synced_event": "04704q865",
-  "synced_hash": "03a6bdff3c180bae"
+  "synced_hash": "163fefacbf724bfb"
 }

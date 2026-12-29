@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize redundant empty vector closures",
     "type": ""
   },
-  "synced_at": "2026-12-28T02:21:25Z",
+  "synced_at": "2026-12-29T06:55:19Z",
   "synced_event": "046zwk62j",
-  "synced_hash": "bb87e3cebab4658d"
+  "synced_hash": "54e7ea08587186db"
 }

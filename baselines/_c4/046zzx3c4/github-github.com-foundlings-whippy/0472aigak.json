@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check immediately invoked forwarding closures",
     "type": ""
   },
-  "synced_at": "2026-12-28T03:42:28Z",
+  "synced_at": "2026-12-29T06:55:21Z",
   "synced_event": "04700j58b",
-  "synced_hash": "c1f19a943278c124"
+  "synced_hash": "5ce7bc88aae0a586"
 }

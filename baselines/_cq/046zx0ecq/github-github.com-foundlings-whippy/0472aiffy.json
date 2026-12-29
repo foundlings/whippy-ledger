@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Prove static Option fallback forwarding without lifetime erasure",
     "type": ""
   },
-  "synced_at": "2026-12-28T02:42:48Z",
+  "synced_at": "2026-12-29T06:55:20Z",
   "synced_event": "046zxmv7v",
-  "synced_hash": "5727f8eb40619984"
+  "synced_hash": "48e41f01f3a65525"
 }
