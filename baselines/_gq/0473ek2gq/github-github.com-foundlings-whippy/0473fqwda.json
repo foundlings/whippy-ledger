@@ -5,7 +5,7 @@
       "sha": "44c0c80b5d6b8fcf"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_number": 134,
   "priority": "P1",
@@ -18,11 +18,11 @@
       "8199087746"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect repeated names and common affixes on private written struct fields",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:19:53Z",
-  "synced_event": "0473fqf5i",
-  "synced_hash": "5506440d12030566"
+  "synced_at": "2026-12-29T20:36:21Z",
+  "synced_event": "0473fqn6o",
+  "synced_hash": "cd7fad271b908221"
 }
