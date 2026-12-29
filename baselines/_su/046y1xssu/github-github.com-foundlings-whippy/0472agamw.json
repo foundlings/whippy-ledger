@@ -1,5 +1,7 @@
 {
+  "column": "Backlog",
   "linked": [],
+  "priority": "P3",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -10,7 +12,7 @@
     "title": "Resolve target and feature ambiguity",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:31:37Z",
+  "synced_at": "2026-12-29T06:54:05Z",
   "synced_event": "046y8aj59",
-  "synced_hash": "c86697149fc20c26"
+  "synced_hash": "932fe16264178534"
 }

@@ -1,6 +1,8 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -13,7 +15,7 @@
     "title": "Reduce UI misses while rejecting every extra site",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:37:15Z",
+  "synced_at": "2026-12-29T06:54:05Z",
   "synced_event": "046y2phai",
-  "synced_hash": "69dd87bc96e50f8e"
+  "synced_hash": "32946ef68b62d4b0"
 }

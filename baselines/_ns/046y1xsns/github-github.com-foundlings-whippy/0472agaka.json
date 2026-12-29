@@ -1,5 +1,7 @@
 {
+  "column": "Backlog",
   "linked": [],
+  "priority": "P3",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -10,7 +12,7 @@
     "title": "Support macro-generated arithmetic and casts",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:31:23Z",
+  "synced_at": "2026-12-29T06:54:05Z",
   "synced_event": "046y8a6f5",
-  "synced_hash": "bbd6ee1e0ee621e7"
+  "synced_hash": "2858fb2fbefb3ffc"
 }

@@ -1,5 +1,7 @@
 {
+  "column": "Backlog",
   "linked": [],
+  "priority": "P3",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -10,7 +12,7 @@
     "title": "Supply trusted prebuilt proc macros and generated inputs",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:31:30Z",
+  "synced_at": "2026-12-29T06:54:05Z",
   "synced_event": "046y8ac1j",
-  "synced_hash": "4af40abb4b01f080"
+  "synced_hash": "5c6d323aa3656f90"
 }

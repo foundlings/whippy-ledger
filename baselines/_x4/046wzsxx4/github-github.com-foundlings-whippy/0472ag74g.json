@@ -1,6 +1,8 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -13,7 +15,7 @@
     "title": "Decide how to push the code without Foundlings material in its history",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:26:13Z",
+  "synced_at": "2026-12-29T06:54:02Z",
   "synced_event": "046y25kc3",
-  "synced_hash": "599298cbfe780659"
+  "synced_hash": "c7df05d8c7ec089c"
 }
