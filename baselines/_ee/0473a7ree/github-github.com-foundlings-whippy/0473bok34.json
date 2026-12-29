@@ -5,7 +5,7 @@
       "sha": "318e1f788c63dea2"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8196070882"
+      "8196070882",
+      "8196866730"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Measure scanner-side source traversal and extraction",
     "type": ""
   },
-  "synced_at": "2026-12-29T18:49:49Z",
-  "synced_event": "0473boa0h",
-  "synced_hash": "b98c3b73bb003eb4"
+  "synced_at": "2026-12-29T19:13:22Z",
+  "synced_event": "0473boh3f",
+  "synced_hash": "001b808893e62005"
 }
