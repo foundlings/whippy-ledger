@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-29T17:50:28Z", "author": "887", "key": "next-multiple-selected", "text": "Both raw selected reports add only the six reviewed next-multiple warnings, preserving every previous location, severity and multiplicity. Native matched 5,848 and Clippy mode matched 5,857 with zero extras. The verified baseline is installed.", "type": "commented"}
