@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8195951389": {
+      "ledger": "0473a0pj7",
+      "sha": "6f8b557e2cdb35af"
+    }
+  },
   "column": "In review",
   "linked": [],
   "priority": "P2",
@@ -16,6 +21,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T17:57:54Z",
-  "synced_event": "04737wdfv",
+  "synced_event": "0473a0pj7",
   "synced_hash": "e8a882d6ac38409d"
 }

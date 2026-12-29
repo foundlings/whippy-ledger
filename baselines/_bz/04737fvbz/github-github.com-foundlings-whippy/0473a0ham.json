@@ -23,14 +23,15 @@
     "comments": [
       "8194517801",
       "8194597479",
-      "8195906919"
+      "8195906919",
+      "8195943403"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize integer next multiple divided by its factor",
     "type": ""
   },
-  "synced_at": "2026-12-29T17:52:29Z",
-  "synced_event": "04739yqgd",
-  "synced_hash": "774fb6f87aebd7ca"
+  "synced_at": "2026-12-29T18:39:38Z",
+  "synced_event": "04739zc2k",
+  "synced_hash": "9ea79c799d79e1f8"
 }
