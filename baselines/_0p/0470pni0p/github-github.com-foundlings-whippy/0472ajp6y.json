@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check file handling and I/O usage",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:21:52Z",
+  "synced_at": "2026-12-29T06:56:04Z",
   "synced_event": "04712qx4y",
-  "synced_hash": "2c2206a18099cfa8"
+  "synced_hash": "dde4b94f1e8ec836"
 }

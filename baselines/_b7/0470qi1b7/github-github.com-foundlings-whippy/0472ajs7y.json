@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Combine 159 Clippy checks and measure their coverage across fixtures and projects",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:22:26Z",
+  "synced_at": "2026-12-29T06:56:07Z",
   "synced_event": "04712rwgb",
-  "synced_hash": "9880cf67a0079d04"
+  "synced_hash": "b56ed61578186bd2"
 }

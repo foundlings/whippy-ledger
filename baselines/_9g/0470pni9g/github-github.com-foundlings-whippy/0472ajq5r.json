@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Simplify pattern matching and destructuring",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:22:09Z",
+  "synced_at": "2026-12-29T06:56:05Z",
   "synced_event": "04712refz",
-  "synced_hash": "1b14879801d19f43"
+  "synced_hash": "088980736f29e7db"
 }

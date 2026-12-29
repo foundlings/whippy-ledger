@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Match checked power extraction in the Clippy cast profile",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:22:42Z",
+  "synced_at": "2026-12-29T06:56:10Z",
   "synced_event": "04712scf9",
-  "synced_hash": "55f7dd67cdce5262"
+  "synced_hash": "26642e86015919e5"
 }

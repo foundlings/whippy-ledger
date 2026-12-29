@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check naming, layout and item conventions",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:22:18Z",
+  "synced_at": "2026-12-29T06:56:07Z",
   "synced_event": "04712rn2k",
-  "synced_hash": "b7ef0dac37bec606"
+  "synced_hash": "e1e849d84220804d"
 }

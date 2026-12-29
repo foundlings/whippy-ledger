@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Correct reproduced default diagnostics exposed by the source review",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:02:17Z",
+  "synced_at": "2026-12-29T06:56:07Z",
   "synced_event": "0470yui41",
-  "synced_hash": "c81eb9e90ea11036"
+  "synced_hash": "66156ebafa0b5a71"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect suspect pointer casts and arithmetic",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:22:00Z",
+  "synced_at": "2026-12-29T06:56:04Z",
   "synced_event": "04712r53b",
-  "synced_hash": "cda52516e161c2f3"
+  "synced_hash": "e340a6f2c6e609f8"
 }

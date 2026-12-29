@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Apply the two indexing exemptions only at their intended sites",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:02:40Z",
+  "synced_at": "2026-12-29T06:56:09Z",
   "synced_event": "0470yv6fa",
-  "synced_hash": "3b7235b8ec211faa"
+  "synced_hash": "d1d3be76e9c4b9f0"
 }

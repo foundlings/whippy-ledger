@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Complete the pinned Rust decision map for pre-existing rules",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:02:32Z",
+  "synced_at": "2026-12-29T06:56:07Z",
   "synced_event": "0470yuzf2",
-  "synced_hash": "886b89b4f98a8f09"
+  "synced_hash": "0a935226331f9b89"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Compare integer pattern values before recommending an arm merge",
     "type": ""
   },
-  "synced_at": "2026-12-28T15:02:47Z",
+  "synced_at": "2026-12-29T06:56:10Z",
   "synced_event": "0470yve60",
-  "synced_hash": "40500256394b5b99"
+  "synced_hash": "dff9bb4b0110bfff"
 }
