@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8169217338": {
+      "ledger": "0471roero",
+      "sha": "c374fc2b81ed48bf"
+    }
+  },
   "linked": [],
   "parent_number": 160,
   "seen": {
