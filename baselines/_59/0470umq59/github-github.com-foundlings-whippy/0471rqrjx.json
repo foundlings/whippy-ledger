@@ -1,5 +1,102 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8169233762": {
+      "ledger": "0471rocnr",
+      "sha": "31a5e919604cb929"
+    },
+    "8169234104": {
+      "ledger": "0471rod9s",
+      "sha": "49ddffdf93c73b72"
+    },
+    "8169234472": {
+      "ledger": "0471rodvr",
+      "sha": "73a42ccddc34cec2"
+    },
+    "8169234807": {
+      "ledger": "0471roej0",
+      "sha": "fae47b8343ff41f3"
+    },
+    "8169235158": {
+      "ledger": "0471roesr",
+      "sha": "ecac86121f2bc563"
+    },
+    "8169235522": {
+      "ledger": "0471rof7h",
+      "sha": "4a1f68b430812ca5"
+    },
+    "8169235896": {
+      "ledger": "0471rofqb",
+      "sha": "0b27e0e6c9e9fba7"
+    },
+    "8169236218": {
+      "ledger": "0471rog0g",
+      "sha": "0f3fcc0382b203aa"
+    },
+    "8169236597": {
+      "ledger": "0471rogb4",
+      "sha": "d99399731957ba03"
+    },
+    "8169236941": {
+      "ledger": "0471rogvh",
+      "sha": "a4e24b9469ef5d94"
+    },
+    "8169237300": {
+      "ledger": "0471roh8s",
+      "sha": "d5f25a8ae4369b12"
+    },
+    "8169237644": {
+      "ledger": "0471rohkm",
+      "sha": "3df8798c164b4d0e"
+    },
+    "8169238033": {
+      "ledger": "0471roi68",
+      "sha": "398c4fc234b8b25e"
+    },
+    "8169238420": {
+      "ledger": "0471roiq1",
+      "sha": "4f625db6a11738c9"
+    },
+    "8169238799": {
+      "ledger": "0471roj8r",
+      "sha": "e9d49a61ea4924e7"
+    },
+    "8169239173": {
+      "ledger": "0471rojn8",
+      "sha": "54a29aa811333d7d"
+    },
+    "8169239525": {
+      "ledger": "0471rok96",
+      "sha": "cdcffc2746be9366"
+    },
+    "8169239919": {
+      "ledger": "0471rokj3",
+      "sha": "b7bbc9bc59a73b36"
+    },
+    "8169240299": {
+      "ledger": "0471rokus",
+      "sha": "5372bae17439cccf"
+    },
+    "8169240685": {
+      "ledger": "0471rom35",
+      "sha": "8ba1514bba64af84"
+    },
+    "8169240974": {
+      "ledger": "0471romfd",
+      "sha": "0ff667828161d80b"
+    },
+    "8169241402": {
+      "ledger": "0471romr2",
+      "sha": "a1b186ba757e3f77"
+    },
+    "8169241873": {
+      "ledger": "0471ron9o",
+      "sha": "bccd2fd8bc4cf54e"
+    },
+    "8169242244": {
+      "ledger": "0471rondh",
+      "sha": "fd02383d609df8a7"
+    }
+  },
   "linked": [],
   "parent_number": 160,
   "seen": {
