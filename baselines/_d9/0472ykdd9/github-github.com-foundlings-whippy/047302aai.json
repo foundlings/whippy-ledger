@@ -7,6 +7,10 @@
     "8190062503": {
       "ledger": "0472zxt43",
       "sha": "1f589bb03a96a5b5"
+    },
+    "8190137969": {
+      "ledger": "047302642",
+      "sha": "b9f5c9fc61b7e15d"
     }
   },
   "column": "In review",
@@ -18,7 +22,8 @@
     "body": "",
     "comments": [
       "8189699979",
-      "8190014523"
+      "8190014523",
+      "8190062503"
     ],
     "labels": [],
     "open": true,
@@ -26,6 +31,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T15:12:51Z",
-  "synced_event": "0472zxt43",
+  "synced_event": "047302642",
   "synced_hash": "5e48f830ad3c6712"
 }
