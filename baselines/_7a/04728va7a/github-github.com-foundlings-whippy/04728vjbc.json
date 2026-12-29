@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check duplicate-module diagnostics in the source-policy matrix",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:21:34Z",
+  "synced_event": "04728vadq",
+  "synced_hash": "13ea6203ee6999c6"
+}
