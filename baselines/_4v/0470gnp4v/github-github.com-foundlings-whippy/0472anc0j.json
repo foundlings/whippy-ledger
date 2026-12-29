@@ -1,9 +1,11 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [
     "0470h1a3b"
   ],
   "parent_number": 29,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -16,7 +18,7 @@
     "title": "Prove unreferenced private functions in self-contained crate roots",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:58:50Z",
+  "synced_at": "2026-12-29T06:57:37Z",
   "synced_event": "0470iza3u",
-  "synced_hash": "95090aa4e2c2804f"
+  "synced_hash": "5abc085eb5c49eea"
 }
