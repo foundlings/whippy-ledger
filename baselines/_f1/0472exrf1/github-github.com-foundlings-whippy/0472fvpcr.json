@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Verify the next combined breadth checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T08:25:56Z",
+  "synced_at": "2026-12-29T08:44:38Z",
   "synced_event": "0472eygav",
-  "synced_hash": "df9f3ff5d4af6db9"
+  "synced_hash": "8d041b68d8eb5feb"
 }
