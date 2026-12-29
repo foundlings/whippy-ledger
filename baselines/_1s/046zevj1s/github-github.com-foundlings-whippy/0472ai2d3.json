@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect sign loss in local declarative macro casts",
     "type": ""
   },
-  "synced_at": "2026-12-27T20:50:15Z",
+  "synced_at": "2026-12-29T06:55:07Z",
   "synced_event": "046zfchg2",
-  "synced_hash": "7f039d5860ff90c6"
+  "synced_hash": "7585a97d58c71faf"
 }
