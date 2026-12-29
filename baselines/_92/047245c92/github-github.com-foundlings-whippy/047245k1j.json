@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize eager-safe fallback paths and fields",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T04:45:20Z",
+  "synced_event": "047245cbs",
+  "synced_hash": "21f2a91df72acded"
+}
