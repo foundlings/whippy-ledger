@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Cover direct statement layout and suspicious operator spacing",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:56:53Z",
+  "synced_at": "2026-12-29T06:55:35Z",
   "synced_event": "0470yk92e",
-  "synced_hash": "c6569371d657b530"
+  "synced_hash": "599cbe16b41af3cf"
 }

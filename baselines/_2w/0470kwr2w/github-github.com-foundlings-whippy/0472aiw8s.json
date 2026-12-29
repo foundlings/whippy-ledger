@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Cover redundant branches, boolean results and empty loops",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:57:00Z",
+  "synced_at": "2026-12-29T06:55:36Z",
   "synced_event": "0470ykh83",
-  "synced_hash": "a685cea52be5b8d4"
+  "synced_hash": "fa286a543f8fc62b"
 }

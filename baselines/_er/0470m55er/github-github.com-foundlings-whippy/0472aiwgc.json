@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect misleading string and character literal spellings",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:57:15Z",
+  "synced_at": "2026-12-29T06:55:36Z",
   "synced_event": "0470ykw14",
-  "synced_hash": "96a00a5f1499d9b9"
+  "synced_hash": "47fc082cc97c1894"
 }
