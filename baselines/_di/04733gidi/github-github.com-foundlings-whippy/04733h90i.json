@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8192176862"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect direct Result error propagation from if-let",
     "type": ""
   },
-  "synced_at": "2026-12-29T16:25:57Z",
-  "synced_event": "04733gifd",
-  "synced_hash": "9d1a95adddfb17fe"
+  "synced_at": "2026-12-29T16:26:22Z",
+  "synced_event": "04733h6f8",
+  "synced_hash": "52893d99406af039"
 }
