@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8203343763"
+    ],
     "labels": [],
     "open": true,
     "title": "Honor the pinned Nagz default diagnostic surface",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:59:18Z",
-  "synced_event": "0473nqte9",
-  "synced_hash": "0564ab814a7c6d75"
+  "synced_at": "2026-12-29T23:27:42Z",
+  "synced_event": "0473p4hgi",
+  "synced_hash": "bfcf39a9f1ec31f0"
 }
