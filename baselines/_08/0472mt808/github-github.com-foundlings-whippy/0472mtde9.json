@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify the combined test-prefix and fallback coverage checkpoint",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T10:45:43Z",
+  "synced_event": "0472mt8fj",
+  "synced_hash": "16a81f43d8157c65"
+}
