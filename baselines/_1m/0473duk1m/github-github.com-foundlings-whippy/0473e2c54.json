@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 143,
   "priority": "P1",
@@ -16,7 +16,7 @@
     "title": "Skip generic-borrow lookup for calls without a candidate borrow",
     "type": ""
   },
-  "synced_at": "2026-12-29T19:58:15Z",
+  "synced_at": "2026-12-29T20:02:17Z",
   "synced_event": "0473dygcq",
-  "synced_hash": "2c34b7a239d75aec"
+  "synced_hash": "6b063b3b3e813f50"
 }
