@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8196070882"
+    ],
     "labels": [],
     "open": true,
     "title": "Measure scanner-side source traversal and extraction",
     "type": ""
   },
-  "synced_at": "2026-12-29T18:43:45Z",
-  "synced_event": "0473a7rfd",
-  "synced_hash": "e424f2b46107b5c8"
+  "synced_at": "2026-12-29T18:44:16Z",
+  "synced_event": "0473a8ibw",
+  "synced_hash": "fefdc3a6484ca678"
 }
