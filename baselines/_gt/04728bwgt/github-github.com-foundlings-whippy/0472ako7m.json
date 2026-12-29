@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize redundant patterns in standard matches macros",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:11:11Z",
+  "synced_at": "2026-12-29T06:56:42Z",
   "synced_event": "04729s4de",
-  "synced_hash": ""
+  "synced_hash": "d345b4b057ffe2fe"
 }
