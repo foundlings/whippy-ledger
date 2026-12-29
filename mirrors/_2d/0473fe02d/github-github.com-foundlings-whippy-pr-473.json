@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-profile-cache-contract",
+  "items": [
+    "0473fe02d"
+  ],
+  "kind": "pr",
+  "number": 473,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
