@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-29T16:55:18Z", "commits": ["101e6a7974ccc82c1af587b7508fc960465dd650"], "evidence_ref": "04734wyd5", "results": [{"actual": "Pinned Clippy reported 5:16 and 13:16. Whippy reported neither warning and emitted no extras on the four negative controls.", "check": 1, "outcome": "fail"}], "revision": "04734vtkw", "type": "observation"}
