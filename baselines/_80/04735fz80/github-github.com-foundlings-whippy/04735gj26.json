@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8193339060"
+    ],
     "labels": [],
     "open": true,
     "title": "Restore strict worker checks on the clamp checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T17:06:27Z",
-  "synced_event": "04735fzct",
-  "synced_hash": "a888cdfa70af1eb5"
+  "synced_at": "2026-12-29T17:06:47Z",
+  "synced_event": "04735gfhw",
+  "synced_hash": "3661dc5551047b66"
 }
