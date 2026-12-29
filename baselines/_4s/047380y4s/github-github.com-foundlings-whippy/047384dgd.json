@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8194881456"
+    ],
     "labels": [],
     "open": true,
     "title": "Cover signed integer remainder diagnostics and zero-comparison policy",
     "type": ""
   },
-  "synced_at": "2026-12-29T17:58:56Z",
-  "synced_event": "047380y59",
-  "synced_hash": "c8296e10440321d1"
+  "synced_at": "2026-12-29T18:00:55Z",
+  "synced_event": "047384af3",
+  "synced_hash": "3f74bceab530082a"
 }
