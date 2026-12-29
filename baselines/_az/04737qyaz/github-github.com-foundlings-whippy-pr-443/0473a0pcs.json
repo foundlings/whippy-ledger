@@ -1,4 +1,5 @@
 {
+  "base": "main",
   "draft": true,
   "pr_url": "https://github.com/foundlings/whippy/pull/443",
   "state": "open",
