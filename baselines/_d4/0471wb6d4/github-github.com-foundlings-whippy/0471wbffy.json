@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize Iterator position checks in search_is_some",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T02:05:25Z",
+  "synced_event": "0471wb6dr",
+  "synced_hash": "c2ff5ef7bd8e1e6d"
+}
