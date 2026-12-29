@@ -1,5 +1,7 @@
 {
+  "column": "Backlog",
   "linked": [],
+  "priority": "P3",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -10,7 +12,7 @@
     "title": "Implement remaining type and conversion checks",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:31:50Z",
+  "synced_at": "2026-12-29T06:54:08Z",
   "synced_event": "046y8axe6",
-  "synced_hash": "113f8eedddf42c73"
+  "synced_hash": "d9cff2e9e0dc0701"
 }

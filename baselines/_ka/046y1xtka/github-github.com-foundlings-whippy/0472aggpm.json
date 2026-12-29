@@ -1,6 +1,8 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -13,7 +15,7 @@
     "title": "Measure full, incremental and edited scans",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:58:02Z",
+  "synced_at": "2026-12-29T06:54:11Z",
   "synced_event": "046y9kth3",
-  "synced_hash": "49029a697dadfa25"
+  "synced_hash": "98964b8ec75c540f"
 }

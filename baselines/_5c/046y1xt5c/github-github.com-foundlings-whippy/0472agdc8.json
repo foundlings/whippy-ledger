@@ -1,5 +1,7 @@
 {
+  "column": "Backlog",
   "linked": [],
+  "priority": "P3",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -10,7 +12,7 @@
     "title": "Cover bindings and reachability",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:31:43Z",
+  "synced_at": "2026-12-29T06:54:08Z",
   "synced_event": "046y8aqa7",
-  "synced_hash": "29aa49aea1cd34e1"
+  "synced_hash": "50e61f419061fab8"
 }

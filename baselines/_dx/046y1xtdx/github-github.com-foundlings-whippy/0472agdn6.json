@@ -1,5 +1,7 @@
 {
+  "column": "Backlog",
   "linked": [],
+  "priority": "P3",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -10,7 +12,7 @@
     "title": "Implement remaining expression and signature checks",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:31:56Z",
+  "synced_at": "2026-12-29T06:54:08Z",
   "synced_event": "046y8b40w",
-  "synced_hash": "82c461b9240a178b"
+  "synced_hash": "206b22f2ae44a5b6"
 }
