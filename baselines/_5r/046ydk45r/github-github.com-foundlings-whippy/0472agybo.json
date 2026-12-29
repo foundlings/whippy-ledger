@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Resolve float truncations written in local declarative macro bodies",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:34:05Z",
+  "synced_at": "2026-12-29T06:54:28Z",
   "synced_event": "046yeagdc",
-  "synced_hash": "bb833ab5dd86ba25"
+  "synced_hash": "716a9dc0676cf67c"
 }

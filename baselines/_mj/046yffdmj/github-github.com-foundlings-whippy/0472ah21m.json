@@ -7,14 +7,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8116046910"
+      "8116390217"
     ],
     "labels": [],
     "open": false,
-    "title": "Check custom indexing when an inherent get returns Option",
+    "title": "Detect direct Option and Result map fallback chains",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:52:55Z",
-  "synced_event": "046yf7sgy",
-  "synced_hash": "36f2f656d0ae2a52"
+  "synced_at": "2026-12-29T06:54:32Z",
+  "synced_event": "046ygdbbn",
+  "synced_hash": "0d4b69306a7a2986"
 }

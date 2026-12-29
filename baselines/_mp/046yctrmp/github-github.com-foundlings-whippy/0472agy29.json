@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Flag truncating direct float casts",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:34:11Z",
+  "synced_at": "2026-12-29T06:54:28Z",
   "synced_event": "046yeaog0",
-  "synced_hash": "d05e7cdb07b327ea"
+  "synced_hash": "6481ee54976048fd"
 }

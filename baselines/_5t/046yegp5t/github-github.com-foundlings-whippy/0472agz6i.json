@@ -1,0 +1,22 @@
+{
+  "cmap": {},
+  "column": "Done",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8116046910"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Check custom indexing when an inherent get returns Option",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:54:29Z",
+  "synced_event": "046yf7sgy",
+  "synced_hash": "6bb04e955d2a0730"
+}

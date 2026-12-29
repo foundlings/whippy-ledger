@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect narrowing integer casts with typed scalar sources",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:53:02Z",
+  "synced_at": "2026-12-29T06:54:31Z",
   "synced_event": "046yf7ya6",
-  "synced_hash": "e3e456c14cb7fab2"
+  "synced_hash": "1a54cc21118496a5"
 }

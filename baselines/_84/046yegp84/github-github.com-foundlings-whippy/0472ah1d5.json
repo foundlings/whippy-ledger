@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect direct primitive integer division",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:53:09Z",
+  "synced_at": "2026-12-29T06:54:31Z",
   "synced_event": "046yf858o",
-  "synced_hash": "b52b204873e5cf9f"
+  "synced_hash": "f444db7a357dcb98"
 }

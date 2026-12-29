@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Respect opt-in pedantic truncation diagnostics",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:34:18Z",
+  "synced_at": "2026-12-29T06:54:28Z",
   "synced_event": "046yeav1t",
-  "synced_hash": "aa90deb771ac1446"
+  "synced_hash": "bef9a3f3a5a0eff7"
 }

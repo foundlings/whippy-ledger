@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Fingerprint one loaded source snapshot once per batch request",
     "type": ""
   },
-  "synced_at": "2026-12-27T09:16:28Z",
+  "synced_at": "2026-12-29T06:54:31Z",
   "synced_event": "046ygd4bu",
-  "synced_hash": "7aa2a681637d63dc"
+  "synced_hash": "c1a4c3e90808441f"
 }
