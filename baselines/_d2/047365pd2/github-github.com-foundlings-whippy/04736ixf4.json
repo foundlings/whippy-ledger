@@ -5,7 +5,7 @@
       "sha": "8c84230d0fd2670d"
     }
   },
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8193758461"
+      "8193758461",
+      "8193911012"
     ],
     "labels": [],
     "open": true,
     "title": "Recognize direct Result matches that return the same error",
     "type": ""
   },
-  "synced_at": "2026-12-29T17:21:25Z",
+  "synced_at": "2026-12-29T17:28:34Z",
   "synced_event": "04736f820",
-  "synced_hash": "541a22742284264d"
+  "synced_hash": "885071fd823bc5c1"
 }
