@@ -13,7 +13,7 @@
       "sha": "ceadc1910d948494"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -24,14 +24,15 @@
     "comments": [
       "8186582509",
       "8188507822",
-      "8193146385"
+      "8193146385",
+      "8193179572"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect redundant raw pointer casts with resolved pointee evidence",
     "type": ""
   },
-  "synced_at": "2026-12-29T13:32:22Z",
-  "synced_event": "047355zf3",
-  "synced_hash": "1d228cbfd1707b3e"
+  "synced_at": "2026-12-29T17:01:12Z",
+  "synced_event": "047356n4r",
+  "synced_hash": "3b597b8fd614bcdf"
 }
