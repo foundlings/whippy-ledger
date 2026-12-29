@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8195157621"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize built-in dereference in eager-safe Option fallbacks",
     "type": ""
   },
-  "synced_at": "2026-12-29T18:09:54Z",
-  "synced_event": "04738kx75",
-  "synced_hash": "7e2d1a27a06cc7b4"
+  "synced_at": "2026-12-29T18:10:52Z",
+  "synced_event": "04738maa1",
+  "synced_hash": "8f6628dc549d13a4"
 }
