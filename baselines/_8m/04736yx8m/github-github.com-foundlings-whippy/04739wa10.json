@@ -3,6 +3,10 @@
     "8194413425": {
       "ledger": "04737a70y",
       "sha": "7e34d5f86b671b3d"
+    },
+    "8195877370": {
+      "ledger": "04739w3jv",
+      "sha": "2902327b1df38231"
     }
   },
   "column": "In review",
@@ -22,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T17:45:53Z",
-  "synced_event": "04737a70y",
+  "synced_event": "04739w3jv",
   "synced_hash": "fec7e147d9860e30"
 }
