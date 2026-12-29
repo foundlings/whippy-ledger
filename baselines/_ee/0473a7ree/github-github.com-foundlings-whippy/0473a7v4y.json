@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Measure scanner-side source traversal and extraction",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T18:43:45Z",
+  "synced_event": "0473a7rfd",
+  "synced_hash": "e424f2b46107b5c8"
+}
