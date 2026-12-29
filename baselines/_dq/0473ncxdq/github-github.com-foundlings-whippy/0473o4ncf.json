@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize resolved standard todo macro invocations",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:55:42Z",
+  "synced_at": "2026-12-29T23:07:19Z",
   "synced_event": "0473nx65m",
-  "synced_hash": "eba403b40e69e8a3"
+  "synced_hash": "2e82fead7094e562"
 }
