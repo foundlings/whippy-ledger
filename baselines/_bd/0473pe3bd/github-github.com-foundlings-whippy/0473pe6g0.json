@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Diagnose written shared and mutable reference casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T23:33:16Z",
+  "synced_event": "0473pe3db",
+  "synced_hash": "6f6234c637702f6e"
+}
