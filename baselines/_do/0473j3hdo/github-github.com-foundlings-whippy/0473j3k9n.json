@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Attribute library artifacts during the public ArrayVec scan",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T21:45:00Z",
+  "synced_event": "0473j3hry",
+  "synced_hash": "292f597bf855fc6f"
+}

@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Match grouped pointer-cast primary locations",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T21:45:00Z",
+  "synced_event": "0473j3hju",
+  "synced_hash": "472ef5ea386f9d86"
+}
