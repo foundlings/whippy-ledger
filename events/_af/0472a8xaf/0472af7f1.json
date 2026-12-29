@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-29T06:53:27Z", "commits": ["ca4bb79cd07aa5073646609260f0986f0e6240da"], "evidence_ref": "0472af7dr", "results": [{"actual": "Verified the merged main README, searched case-insensitively with zero matches, and confirmed the PR changes only README.md with a clean diff.", "check": 1, "outcome": "pass"}], "revision": "0472aac2n", "type": "observation"}
