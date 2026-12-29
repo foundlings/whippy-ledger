@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect non-snake-case written lifetime declarations",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:54:14Z",
+  "synced_at": "2026-12-29T20:57:28Z",
   "synced_event": "0473gp494",
-  "synced_hash": "74496180955786c9"
+  "synced_hash": "3f2b8c2e327c76a1"
 }
