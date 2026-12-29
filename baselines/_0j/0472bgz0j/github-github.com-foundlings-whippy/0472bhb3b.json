@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize standard map key and value iterator closures",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T07:15:06Z",
+  "synced_event": "0472bh00k",
+  "synced_hash": "fbabc89fe37125c5"
+}
