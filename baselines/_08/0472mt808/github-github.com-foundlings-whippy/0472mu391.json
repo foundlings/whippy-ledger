@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8182890048"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify the combined test-prefix and fallback coverage checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T10:45:43Z",
-  "synced_event": "0472mt8fj",
-  "synced_hash": "16a81f43d8157c65"
+  "synced_at": "2026-12-29T10:46:11Z",
+  "synced_event": "0472mu04e",
+  "synced_hash": "d71829af2d9ffcba"
 }
