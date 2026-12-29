@@ -21,7 +21,7 @@
       "sha": "7ef149fd3e9166b3"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -33,14 +33,15 @@
       "8192854994",
       "8192914338",
       "8192970118",
-      "8195734273"
+      "8195734273",
+      "8195747381"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize direct Option returns without a semicolon",
     "type": ""
   },
-  "synced_at": "2026-12-29T16:53:11Z",
-  "synced_event": "04739o0g8",
-  "synced_hash": "e44183ac28b614c9"
+  "synced_at": "2026-12-29T18:32:22Z",
+  "synced_event": "04739o7ah",
+  "synced_hash": "71d0c6198cbed2e9"
 }
