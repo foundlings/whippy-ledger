@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +11,11 @@
       "8201890950"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize written empty borrowed values in mem::replace",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:35:05Z",
-  "synced_event": "0473mkqkr",
-  "synced_hash": "f8ea9939e45851af"
+  "synced_at": "2026-12-29T23:46:50Z",
+  "synced_event": "0473q2b63",
+  "synced_hash": "17f7c513e90678ba"
 }
