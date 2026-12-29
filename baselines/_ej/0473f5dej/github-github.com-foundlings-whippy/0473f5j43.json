@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify four additional written syntax diagnostics against pinned nagz",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T20:24:29Z",
+  "synced_event": "0473f5dg6",
+  "synced_hash": "df0ed343f8ddf850"
+}
