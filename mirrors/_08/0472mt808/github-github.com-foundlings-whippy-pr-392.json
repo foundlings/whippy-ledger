@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-test-prefix-fallback-checkpoint",
+  "items": [
+    "0472mt808"
+  ],
+  "kind": "pr",
+  "number": 392,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
