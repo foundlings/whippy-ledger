@@ -37,7 +37,7 @@
       "sha": "480cf1897cad5d34"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -58,11 +58,11 @@
       "8193200200"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove redundant Result unwraps under compound guards",
     "type": ""
   },
-  "synced_at": "2026-12-29T14:47:57Z",
-  "synced_event": "047357zbb",
-  "synced_hash": "8f01380a2ef6747d"
+  "synced_at": "2026-12-29T17:02:09Z",
+  "synced_event": "047358g8z",
+  "synced_hash": "807aa48e035bd425"
 }
