@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report semantic cache write admission per mode",
     "type": ""
   },
-  "synced_at": "2026-12-29T18:55:33Z",
+  "synced_at": "2026-12-29T19:01:20Z",
   "synced_event": "0473b2jcv",
-  "synced_hash": "8f59bd2615d25df1"
+  "synced_hash": "2530ec06847b37b9"
 }
