@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Recognize immediately consumed standard iterator collections",
     "type": ""
   },
-  "synced_at": "2026-12-29T07:27:08Z",
+  "synced_at": "2026-12-29T08:05:57Z",
   "synced_event": "0472cph65",
-  "synced_hash": "186ace0683bdf15b"
+  "synced_hash": "86e9ba162f26f324"
 }
