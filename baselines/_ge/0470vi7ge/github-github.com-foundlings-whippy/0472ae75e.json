@@ -5,8 +5,10 @@
       "sha": "ca1d65c8eb873af2"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -20,7 +22,7 @@
     "title": "Recognize unnecessary wrappers in success-only functions",
     "type": ""
   },
-  "synced_at": "2026-12-28T19:28:52Z",
+  "synced_at": "2026-12-29T06:56:34Z",
   "synced_event": "0471rocd7",
-  "synced_hash": "29be1f8f7bbd9d9e"
+  "synced_hash": "f4925abec6c9aabd"
 }

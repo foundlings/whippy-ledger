@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Preserve the repaired statement control alongside the never_loop diagnostic",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:18:06Z",
+  "synced_at": "2026-12-29T06:56:33Z",
   "synced_event": "04712jgay",
-  "synced_hash": "eb273077a8a2a9e0"
+  "synced_hash": "4c01423cc8f2ed42"
 }

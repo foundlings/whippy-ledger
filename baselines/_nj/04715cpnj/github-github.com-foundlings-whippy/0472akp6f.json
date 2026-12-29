@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Handle ergonomic async closure captures in the ordinary UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-29T02:27:18Z",
+  "synced_at": "2026-12-29T06:56:39Z",
   "synced_event": "0471w7met",
-  "synced_hash": "f89e9774d113348b"
+  "synced_hash": "7c7b1e4c6b86b294"
 }

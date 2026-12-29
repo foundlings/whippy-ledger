@@ -5,8 +5,10 @@
       "sha": "eca912e2a2a0321b"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -20,7 +22,7 @@
     "title": "Check unnecessary Debug formatting at supported value sites",
     "type": ""
   },
-  "synced_at": "2026-12-28T19:28:53Z",
+  "synced_at": "2026-12-29T06:56:36Z",
   "synced_event": "0471rocmh",
-  "synced_hash": "08166bfad7f79cd4"
+  "synced_hash": "9f92f93df58f6c47"
 }

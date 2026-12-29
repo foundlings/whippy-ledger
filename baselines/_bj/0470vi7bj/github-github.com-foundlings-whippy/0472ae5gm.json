@@ -5,8 +5,10 @@
       "sha": "f8c2ab143d7c7b84"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -20,7 +22,7 @@
     "title": "Recognize negated predicates and compound Boolean expressions",
     "type": ""
   },
-  "synced_at": "2026-12-28T19:28:52Z",
+  "synced_at": "2026-12-29T06:56:33Z",
   "synced_event": "0471rocas",
-  "synced_hash": "432e3dccb347af11"
+  "synced_hash": "4706bfcbe393e81b"
 }

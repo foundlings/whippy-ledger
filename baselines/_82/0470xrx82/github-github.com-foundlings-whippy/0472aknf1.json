@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Keep the edit gate offline and run compiler checks only on demand",
     "type": ""
   },
-  "synced_at": "2026-12-28T19:28:53Z",
+  "synced_at": "2026-12-29T06:56:37Z",
   "synced_event": "0471bwetk",
-  "synced_hash": "fdb7cfcf7dc3a9bf"
+  "synced_hash": "3e12d293570c6d96"
 }
