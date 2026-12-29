@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,7 +17,7 @@
     "title": "Cover same-type and inferred target pointer casts",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:35:48Z",
+  "synced_at": "2026-12-29T21:36:18Z",
   "synced_event": "0473inoj7",
-  "synced_hash": "9f2e7f8693c380b4"
+  "synced_hash": "ea72e64b5608bb0c"
 }
