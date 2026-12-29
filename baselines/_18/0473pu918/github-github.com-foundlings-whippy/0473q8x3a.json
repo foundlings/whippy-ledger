@@ -5,7 +5,7 @@
       "sha": "29f6be58cfba022c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8203851417"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Verify the three queued Nagz compatibility deliveries together",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:49:26Z",
-  "synced_event": "0473q8ib7",
-  "synced_hash": "ca61a5e422af07cd"
+  "synced_at": "2026-12-29T23:50:39Z",
+  "synced_event": "0473q8u1c",
+  "synced_hash": "5758dd24b01a1fc5"
 }
