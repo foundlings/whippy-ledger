@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Match pinned lint levels for written standard matches invocations",
     "type": ""
   },
-  "synced_at": "2026-12-29T12:37:39Z",
+  "synced_at": "2026-12-29T12:53:18Z",
   "synced_event": "0472soag9",
-  "synced_hash": "ae9e04c35452d3d7"
+  "synced_hash": "9ee4ed1bef514754"
 }
