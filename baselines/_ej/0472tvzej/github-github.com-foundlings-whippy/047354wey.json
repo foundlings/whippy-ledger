@@ -7,6 +7,10 @@
     "8193146385": {
       "ledger": "047354sey",
       "sha": "ee2d8e0512ab22f5"
+    },
+    "8193179572": {
+      "ledger": "047355zf3",
+      "sha": "ceadc1910d948494"
     }
   },
   "column": "In review",
@@ -28,6 +32,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T13:32:22Z",
-  "synced_event": "047354sey",
+  "synced_event": "047355zf3",
   "synced_hash": "1d228cbfd1707b3e"
 }

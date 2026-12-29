@@ -9,7 +9,7 @@
       "sha": "04bdaeb35bd2a58a"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -22,11 +22,11 @@
       "8193139537"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Verify the combined test-prefix and fallback coverage checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T10:53:46Z",
-  "synced_event": "047354k6h",
-  "synced_hash": "eb8a031ff27a8429"
+  "synced_at": "2026-12-29T17:01:02Z",
+  "synced_event": "047354vga",
+  "synced_hash": "6f99c823ab11f245"
 }

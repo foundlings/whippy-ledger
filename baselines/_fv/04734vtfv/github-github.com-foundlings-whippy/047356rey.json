@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize plain Option matches with early None returns",
     "type": ""
   },
-  "synced_at": "2026-12-29T16:54:56Z",
+  "synced_at": "2026-12-29T17:01:01Z",
   "synced_event": "047350abq",
-  "synced_hash": "1d75f8b92d9df600"
+  "synced_hash": "f6cc046b71cf451c"
 }
