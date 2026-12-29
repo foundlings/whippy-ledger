@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Preserve target-mode diagnostic occurrences for strict replays",
     "type": ""
   },
-  "synced_at": "2026-12-29T11:22:36Z",
+  "synced_at": "2026-12-29T11:33:14Z",
   "synced_event": "0472omehd",
-  "synced_hash": "1831faf9b56f5361"
+  "synced_hash": "f29ba8d70b5318e1"
 }
