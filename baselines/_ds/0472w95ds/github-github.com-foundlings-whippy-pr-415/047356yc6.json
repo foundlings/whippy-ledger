@@ -1,5 +1,5 @@
 {
-  "base": "whippy-redundant-raw-pointer-casts",
+  "base": "main",
   "draft": true,
   "pr_url": "https://github.com/foundlings/whippy/pull/415",
   "reviews_seen": "2026-12-29T15:09:17Z",
