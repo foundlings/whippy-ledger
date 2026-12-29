@@ -1,5 +1,5 @@
 {
-  "base": "whippy-test-prefix-fallback-checkpoint",
+  "base": "main",
   "draft": true,
   "pr_url": "https://github.com/foundlings/whippy/pull/409",
   "reviews_seen": "2026-12-29T14:19:10Z",
