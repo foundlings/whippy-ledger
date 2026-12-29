@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover signed integer remainder diagnostics and zero-comparison policy",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T17:58:56Z",
+  "synced_event": "047380y59",
+  "synced_hash": "c8296e10440321d1"
+}
