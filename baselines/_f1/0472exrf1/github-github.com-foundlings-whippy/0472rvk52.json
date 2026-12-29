@@ -5,7 +5,7 @@
       "sha": "73ab23f736d90235"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8185484105"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Verify the next combined breadth checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T08:44:38Z",
-  "synced_event": "0472rv5d6",
-  "synced_hash": "8d041b68d8eb5feb"
+  "synced_at": "2026-12-29T12:29:05Z",
+  "synced_event": "0472rvdfv",
+  "synced_hash": "9b7b338913961397"
 }
