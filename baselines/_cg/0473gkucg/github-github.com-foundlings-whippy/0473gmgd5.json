@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8199562135"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect non-snake-case written lifetime declarations",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:53:54Z",
-  "synced_event": "0473gkui8",
-  "synced_hash": "979610c964317b64"
+  "synced_at": "2026-12-29T20:54:14Z",
+  "synced_event": "0473gmdd8",
+  "synced_hash": "74496180955786c9"
 }
