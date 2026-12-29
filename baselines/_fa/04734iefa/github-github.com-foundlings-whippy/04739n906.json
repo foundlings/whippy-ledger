@@ -11,6 +11,10 @@
     "8192970118": {
       "ledger": "04734u83n",
       "sha": "a93d30bfd0b44a92"
+    },
+    "8195734273": {
+      "ledger": "04739n6cr",
+      "sha": "2c95de1b9c709e97"
     }
   },
   "column": "In review",
@@ -32,6 +36,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T16:53:11Z",
-  "synced_event": "04734u83n",
+  "synced_event": "04739n6cr",
   "synced_hash": "e44183ac28b614c9"
 }
