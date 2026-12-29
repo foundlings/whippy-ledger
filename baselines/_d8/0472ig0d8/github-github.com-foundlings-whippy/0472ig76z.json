@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect redundant prefixes on Rust test functions",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T09:37:22Z",
+  "synced_event": "0472ig0jv",
+  "synced_hash": "d82c681ec9d2f405"
+}
