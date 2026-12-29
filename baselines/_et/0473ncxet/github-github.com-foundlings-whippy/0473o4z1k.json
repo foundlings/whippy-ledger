@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8202870898"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize accessible underscore-prefixed public fields",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:51:46Z",
-  "synced_event": "0473ncypb",
-  "synced_hash": "04e59200c1cd8c49"
+  "synced_at": "2026-12-29T23:07:31Z",
+  "synced_event": "0473o4vad",
+  "synced_hash": "296157e66f63919c"
 }
