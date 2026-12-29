@@ -1,6 +1,8 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -13,7 +15,7 @@
     "title": "Offer Whippy under MIT OR Apache-2.0",
     "type": ""
   },
-  "synced_at": "2026-12-27T04:36:16Z",
+  "synced_at": "2026-12-29T06:54:14Z",
   "synced_event": "046y2nuaj",
-  "synced_hash": "b9ac91edd31fc9b0"
+  "synced_hash": "2b313075b92cef30"
 }

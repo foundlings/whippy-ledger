@@ -1,6 +1,8 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
+  "priority": "P3",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -13,7 +15,7 @@
     "title": "Complete portable replay evidence",
     "type": ""
   },
-  "synced_at": "2026-12-27T10:18:45Z",
+  "synced_at": "2026-12-29T06:54:14Z",
   "synced_event": "046yjex21",
-  "synced_hash": "4fe2ede7b959364a"
+  "synced_hash": "8f40c72da1987994"
 }

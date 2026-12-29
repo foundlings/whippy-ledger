@@ -1,5 +1,7 @@
 {
+  "column": "In progress",
   "linked": [],
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -10,7 +12,7 @@
     "title": "Build a fast independent Rust linter without compiling inspected projects",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:48:00Z",
+  "synced_at": "2026-12-29T06:54:17Z",
   "synced_event": "046y93nbn",
-  "synced_hash": "c3ab61c75e7e9eea"
+  "synced_hash": "677d780c536237e1"
 }

@@ -1,6 +1,8 @@
 {
+  "column": "In progress",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -11,7 +13,7 @@
     "title": "Match arithmetic side effects across operators, calls and types",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:30:20Z",
+  "synced_at": "2026-12-29T06:54:20Z",
   "synced_event": "046y89ea6",
-  "synced_hash": "58b5d498622635d6"
+  "synced_hash": "5bd4601b34a2d444"
 }
