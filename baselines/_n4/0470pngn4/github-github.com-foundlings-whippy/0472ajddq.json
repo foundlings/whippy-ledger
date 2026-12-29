@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Measure nested types and long functions",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:19:55Z",
+  "synced_at": "2026-12-29T06:55:53Z",
   "synced_event": "04712nnb7",
-  "synced_hash": "c579e1dd446260a3"
+  "synced_hash": "0924ef3194b2ab0d"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check standard trait implementation consistency",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:19:48Z",
+  "synced_at": "2026-12-29T06:55:55Z",
   "synced_event": "04712nefq",
-  "synced_hash": "56fe21a3467d5a26"
+  "synced_hash": "4177706613fe48cc"
 }

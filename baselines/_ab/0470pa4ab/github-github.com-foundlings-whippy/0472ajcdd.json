@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Review recently integrated checks against the pinned compiler and Clippy implementations",
     "type": ""
   },
-  "synced_at": "2026-12-28T14:59:42Z",
+  "synced_at": "2026-12-29T06:55:52Z",
   "synced_event": "0470yq32i",
-  "synced_hash": "fc9ee0f2bc18e883"
+  "synced_hash": "44576f27326f2933"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check public documentation contracts",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:20:02Z",
+  "synced_at": "2026-12-29T06:55:52Z",
   "synced_event": "04712nu9w",
-  "synced_hash": "77800789f436814d"
+  "synced_hash": "7768d9a61eb8536d"
 }

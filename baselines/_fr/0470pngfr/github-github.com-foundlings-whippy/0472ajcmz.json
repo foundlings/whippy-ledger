@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check documentation text and example markup",
     "type": ""
   },
-  "synced_at": "2026-12-28T16:19:41Z",
+  "synced_at": "2026-12-29T06:55:52Z",
   "synced_event": "04712n72d",
-  "synced_hash": "4000956c51d527b2"
+  "synced_hash": "bcad3ce171b755bb"
 }
