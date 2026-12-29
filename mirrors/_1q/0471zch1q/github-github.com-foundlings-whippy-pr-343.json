@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-342-changed-restrictions",
+  "items": [
+    "0471zch1q"
+  ],
+  "kind": "pr",
+  "number": 343,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
