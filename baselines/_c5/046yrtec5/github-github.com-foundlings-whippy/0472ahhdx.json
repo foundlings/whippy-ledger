@@ -7,14 +7,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8120299313"
+      "8120708898"
     ],
     "labels": [],
     "open": false,
-    "title": "Detect identity conversion function items passed to map operations",
+    "title": "Reuse the unchanged mode when only semantic questions change",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:43:07Z",
-  "synced_event": "046yrhebq",
-  "synced_hash": "c24037cee419be99"
+  "synced_at": "2026-12-29T06:54:47Z",
+  "synced_event": "046ysfg2g",
+  "synced_hash": "be136581c2c2401b"
 }

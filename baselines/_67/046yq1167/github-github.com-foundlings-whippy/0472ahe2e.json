@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Distinguish leading comments from trailing comments in nested if checks",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:21:07Z",
+  "synced_at": "2026-12-29T06:54:44Z",
   "synced_event": "046yqeof6",
-  "synced_hash": "f513978bc6dd3f3d"
+  "synced_hash": "098dc1b36f6191f3"
 }

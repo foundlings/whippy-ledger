@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],

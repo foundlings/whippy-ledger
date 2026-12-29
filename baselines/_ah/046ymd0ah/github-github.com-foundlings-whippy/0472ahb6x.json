@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect self-named source files for external modules",
     "type": ""
   },
-  "synced_at": "2026-12-27T11:32:11Z",
+  "synced_at": "2026-12-29T06:54:41Z",
   "synced_event": "046yo0sg4",
-  "synced_hash": "a205e07e23d16e9f"
+  "synced_hash": "a736d951bcdd3536"
 }

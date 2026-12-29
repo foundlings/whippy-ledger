@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect redundant closures forwarding arguments to functions",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:07:20Z",
+  "synced_at": "2026-12-29T06:54:43Z",
   "synced_event": "046ypr1es",
-  "synced_hash": "dbaab0a726ff789f"
+  "synced_hash": "998cb35db7845b8f"
 }

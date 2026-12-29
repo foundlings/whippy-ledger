@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize forwarding closures that only call a receiver method",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:43:14Z",
+  "synced_at": "2026-12-29T06:54:46Z",
   "synced_event": "046yrhk4b",
-  "synced_hash": "d5c58e95848dd196"
+  "synced_hash": "02618b50354dc464"
 }

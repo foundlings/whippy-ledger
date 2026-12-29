@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check sign loss after written signed arithmetic",
     "type": ""
   },
-  "synced_at": "2026-12-27T12:07:13Z",
+  "synced_at": "2026-12-29T06:54:43Z",
   "synced_event": "046ypqvae",
-  "synced_hash": "9db13a00cfb5373e"
+  "synced_hash": "db4b1bf11e9b2710"
 }
