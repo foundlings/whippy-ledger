@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Verify combined ownership cast and Result coverage checkpoint",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:57:13Z",
+  "synced_at": "2026-12-29T06:58:47Z",
   "synced_event": "04729tv3n",
-  "synced_hash": "000af1d309ca055b"
+  "synced_hash": "f6620c6429b7f646"
 }
