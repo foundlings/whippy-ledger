@@ -3,6 +3,10 @@
     "8194597479": {
       "ledger": "04737mi9d",
       "sha": "c0ed74fdef7ea276"
+    },
+    "8195906919": {
+      "ledger": "04739xw2q",
+      "sha": "edbb1593a3ff8f42"
     }
   },
   "column": "In review",
@@ -22,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T17:52:29Z",
-  "synced_event": "04737mi9d",
+  "synced_event": "04739xw2q",
   "synced_hash": "774fb6f87aebd7ca"
 }
