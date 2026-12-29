@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +11,11 @@
       "8188314246"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Require Qew 7.3.1 for Whippy",
     "type": ""
   },
-  "synced_at": "2026-12-29T14:13:31Z",
-  "synced_event": "0472wzt9u",
-  "synced_hash": "e075aac5b7e2d207"
+  "synced_at": "2026-12-29T14:14:25Z",
+  "synced_event": "0472x0za8",
+  "synced_hash": "fee4e0d2df1cda64"
 }
