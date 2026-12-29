@@ -15,6 +15,10 @@
     "8195734273": {
       "ledger": "04739n6cr",
       "sha": "2c95de1b9c709e97"
+    },
+    "8195747381": {
+      "ledger": "04739o0g8",
+      "sha": "7ef149fd3e9166b3"
     }
   },
   "column": "In review",
@@ -37,6 +41,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T16:53:11Z",
-  "synced_event": "04739nqbq",
+  "synced_event": "04739o0g8",
   "synced_hash": "e44183ac28b614c9"
 }
