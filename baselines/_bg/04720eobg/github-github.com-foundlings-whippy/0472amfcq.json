@@ -1,0 +1,22 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8173022873"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Detect standard ownership copies before split",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:57:05Z",
+  "synced_event": "047217td6",
+  "synced_hash": "cd0aef6c5fa88b47"
+}

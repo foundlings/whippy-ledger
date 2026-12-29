@@ -5,8 +5,10 @@
       "sha": "875d491aba952e5a"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],

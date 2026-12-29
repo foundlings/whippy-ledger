@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Preserve changed-mode scope after restriction configuration edits",
     "type": ""
   },
-  "synced_at": "2026-12-29T03:11:52Z",
+  "synced_at": "2026-12-29T06:57:05Z",
   "synced_event": "0471zd4eo",
-  "synced_hash": "b90621cd1c13e302"
+  "synced_hash": "352f358f8ab7fd6a"
 }

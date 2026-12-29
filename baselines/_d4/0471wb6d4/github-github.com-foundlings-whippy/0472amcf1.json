@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize Iterator position checks in search_is_some",
     "type": ""
   },
-  "synced_at": "2026-12-29T02:27:33Z",
+  "synced_at": "2026-12-29T06:57:02Z",
   "synced_event": "0471x229h",
-  "synced_hash": "c50b659a27a62be6"
+  "synced_hash": "b0400e88a946ec10"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Diagnose string find predicate checks",
     "type": ""
   },
-  "synced_at": "2026-12-29T03:12:43Z",
+  "synced_at": "2026-12-29T06:57:03Z",
   "synced_event": "0471zh37h",
-  "synced_hash": "47caaa3e779841ed"
+  "synced_hash": "b8eccd8666d4dccb"
 }
