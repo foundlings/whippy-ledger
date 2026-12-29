@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8204003352": {
+      "ledger": "0473qgycs",
+      "sha": "f5873f99ac60d7ab"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8203489054",
+      "8204003352"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Diagnose written shared and mutable reference casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T23:56:34Z",
+  "synced_event": "0473qid02",
+  "synced_hash": "2363aa691834b692"
+}
