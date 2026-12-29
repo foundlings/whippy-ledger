@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8188507822": {
+      "ledger": "0472x9hbw",
+      "sha": "8affacfbd0ac84c6"
+    }
+  },
   "column": "In review",
   "linked": [],
   "parent_capped": 160,
@@ -9,7 +14,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8186582509"
+      "8186582509",
+      "8188507822"
     ],
     "labels": [],
     "open": true,
@@ -17,6 +23,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T13:32:22Z",
-  "synced_event": "0472vqa8i",
+  "synced_event": "0472x9t5w",
   "synced_hash": "1d228cbfd1707b3e"
 }
