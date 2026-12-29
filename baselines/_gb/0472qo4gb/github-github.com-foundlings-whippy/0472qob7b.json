@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 30,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify target modes spans and edits together on the frozen workspace",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T12:04:26Z",
+  "synced_event": "0472qo4hi",
+  "synced_hash": "cba964e4b31329b6"
+}
