@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-scanner-metrics",
+  "items": [
+    "0473a7ree"
+  ],
+  "kind": "pr",
+  "number": 452,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
