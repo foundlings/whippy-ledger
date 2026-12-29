@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect Option let-else question-mark rewrites with tail returns",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T15:55:21Z",
+  "synced_event": "04731z28d",
+  "synced_hash": "f57f2823e62cdbd9"
+}
