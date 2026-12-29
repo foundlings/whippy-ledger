@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 143,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Reuse semantic replies outside an edited crate dependency closure",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:32:37Z",
+  "synced_at": "2026-12-29T06:57:25Z",
   "synced_event": "0470hpc00",
-  "synced_hash": "9a98ce2ea377b495"
+  "synced_hash": "3d0428c776be1ed7"
 }

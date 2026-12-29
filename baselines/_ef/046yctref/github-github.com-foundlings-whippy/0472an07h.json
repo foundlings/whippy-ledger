@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 29,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Flag redundant IntoIterator on existing iterators",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:33:52Z",
+  "synced_at": "2026-12-29T06:57:25Z",
   "synced_event": "046yea31j",
-  "synced_hash": "1cee761b1045764d"
+  "synced_hash": "a961b491a128d753"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 29,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Diagnose identity conversions through From and Into on direct expressions",
     "type": ""
   },
-  "synced_at": "2026-12-27T08:00:15Z",
+  "synced_at": "2026-12-29T06:57:22Z",
   "synced_event": "046ycnf4k",
-  "synced_hash": "1d63847a63fdb435"
+  "synced_hash": "352dbca90d587bc3"
 }

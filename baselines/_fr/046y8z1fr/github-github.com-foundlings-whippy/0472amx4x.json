@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 28,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Distinguish wrapping division and remainder from exempt wrapper operations",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:39:25Z",
+  "synced_at": "2026-12-29T06:57:22Z",
   "synced_event": "046ybms0n",
-  "synced_hash": "ac352f950da361e0"
+  "synced_hash": "755cb39cc8a56657"
 }

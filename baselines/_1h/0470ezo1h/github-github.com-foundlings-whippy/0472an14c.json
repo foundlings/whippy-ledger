@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 26,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Separate compiler and Clippy catalog counts from example occurrences",
     "type": ""
   },
-  "synced_at": "2026-12-28T09:32:49Z",
+  "synced_at": "2026-12-29T06:57:26Z",
   "synced_event": "0470hpqau",
-  "synced_hash": "fff4fa4d2e7582b1"
+  "synced_hash": "538a4aa93da6ffb2"
 }

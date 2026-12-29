@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 28,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Distinguish narrow and wide floating-point arithmetic from f32 and f64",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:39:38Z",
+  "synced_at": "2026-12-29T06:57:23Z",
   "synced_event": "046ybn5bw",
-  "synced_hash": "c2145525bc08257e"
+  "synced_hash": "8ced5986f3dbcc37"
 }
