@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect numeric fallback in isolated floating matches",
     "type": ""
   },
-  "synced_at": "2026-12-29T10:40:33Z",
+  "synced_at": "2026-12-29T10:50:41Z",
   "synced_event": "0472mjact",
-  "synced_hash": "089157332d4e6c96"
+  "synced_hash": "c8d0c160a5f94170"
 }
