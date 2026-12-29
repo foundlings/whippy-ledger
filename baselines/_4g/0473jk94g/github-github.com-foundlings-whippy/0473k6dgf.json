@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Verify pre-2024 let-and-return calls with non-borrowing outputs",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:58:46Z",
+  "synced_at": "2026-12-29T22:07:05Z",
   "synced_event": "0473k5zav",
-  "synced_hash": "6fdcb634e7cab495"
+  "synced_hash": "d20908a7bb6d9109"
 }
