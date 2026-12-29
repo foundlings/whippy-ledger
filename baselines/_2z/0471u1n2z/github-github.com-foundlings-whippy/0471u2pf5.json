@@ -1,17 +1,20 @@
 {
+  "cmap": {},
   "linked": [],
   "parent_capped": 160,
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8170273044"
+    ],
     "labels": [],
     "open": true,
     "title": "Account for registered rules outside the selected Clippy fixtures",
     "type": ""
   },
-  "synced_at": "2026-12-29T01:19:01Z",
-  "synced_event": "0471u1n8x",
-  "synced_hash": "7a75472f2e04f5a7"
+  "synced_at": "2026-12-29T01:19:32Z",
+  "synced_event": "0471u2kf2",
+  "synced_hash": "b96e1694de0605ac"
 }
