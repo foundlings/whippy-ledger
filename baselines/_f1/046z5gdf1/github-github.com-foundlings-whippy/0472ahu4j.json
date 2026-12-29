@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check redundant shared borrows in tuple elements",
     "type": ""
   },
-  "synced_at": "2026-12-27T17:38:01Z",
+  "synced_at": "2026-12-29T06:54:59Z",
   "synced_event": "046z5xyax",
-  "synced_hash": "82a476779d8a52d6"
+  "synced_hash": "3ff25543b7fba08a"
 }

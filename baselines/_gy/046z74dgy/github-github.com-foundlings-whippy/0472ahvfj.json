@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize borrowed parameters in standard debug macro calls",
     "type": ""
   },
-  "synced_at": "2026-12-27T18:12:07Z",
+  "synced_at": "2026-12-29T06:55:00Z",
   "synced_event": "046z7md9j",
-  "synced_hash": "2b52872c215ba264"
+  "synced_hash": "3b5dbd3fd571fd63"
 }

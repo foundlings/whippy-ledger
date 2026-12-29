@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Prove additional trait obligations for iterator argument conversions",
     "type": ""
   },
-  "synced_at": "2026-12-27T18:48:25Z",
+  "synced_at": "2026-12-29T06:55:02Z",
   "synced_event": "046z9dndd",
-  "synced_hash": "530fd070d648b9a9"
+  "synced_hash": "95e6e4a3b0ece67c"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Prove numeric fallback for unused closures with inferred outputs",
     "type": ""
   },
-  "synced_at": "2026-12-27T19:40:41Z",
+  "synced_at": "2026-12-29T06:55:04Z",
   "synced_event": "046zby75e",
-  "synced_hash": "389645b5c6314ba0"
+  "synced_hash": "2677ae68b727ac34"
 }

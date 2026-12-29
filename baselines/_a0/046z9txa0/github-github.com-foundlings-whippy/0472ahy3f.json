@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Resolve the pinned external macro_rules dependency in UI comparisons",
     "type": ""
   },
-  "synced_at": "2026-12-27T19:07:00Z",
+  "synced_at": "2026-12-29T06:55:03Z",
   "synced_event": "046zaah55",
-  "synced_hash": "df25082b077cc724"
+  "synced_hash": "2e3617cd2a044f5f"
 }

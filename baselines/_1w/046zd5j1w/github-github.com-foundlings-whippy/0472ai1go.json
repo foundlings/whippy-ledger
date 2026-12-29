@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Prove fallback for discarded generic record and tuple constructors",
     "type": ""
   },
-  "synced_at": "2026-12-27T20:15:43Z",
+  "synced_at": "2026-12-29T06:55:06Z",
   "synced_event": "046zdo9aq",
-  "synced_hash": "4982b1fe60a9bec2"
+  "synced_hash": "e981a3370ca2567e"
 }

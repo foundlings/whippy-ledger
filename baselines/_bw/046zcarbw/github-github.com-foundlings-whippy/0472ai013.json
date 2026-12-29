@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize unconstrained numeric arguments to generic methods",
     "type": ""
   },
-  "synced_at": "2026-12-27T19:57:55Z",
+  "synced_at": "2026-12-29T06:55:05Z",
   "synced_event": "046zcsr84",
-  "synced_hash": "f444bf4cfeeb486a"
+  "synced_hash": "bbdecbe96048c6cb"
 }

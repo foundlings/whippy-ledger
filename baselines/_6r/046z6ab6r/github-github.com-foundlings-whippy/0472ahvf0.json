@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Use declared tuple fields for function and method borrow checks",
     "type": ""
   },
-  "synced_at": "2026-12-27T17:54:42Z",
+  "synced_at": "2026-12-29T06:55:00Z",
   "synced_event": "046z6rjdg",
-  "synced_hash": "e13bb29f9cf4bd5b"
+  "synced_hash": "324d6c1ee060457f"
 }
