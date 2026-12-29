@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect same-mutability casts between different raw pointers",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:19:48Z",
+  "synced_at": "2026-12-29T21:25:36Z",
   "synced_event": "0473hzkg0",
-  "synced_hash": "f3f9cd030e4123a1"
+  "synced_hash": "561ac833f322f1f8"
 }
