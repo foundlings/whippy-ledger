@@ -12,7 +12,9 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8186346738"
+    ],
     "labels": [],
     "open": true,
     "title": "Compare test-prefix rename suggestions with Clippy",

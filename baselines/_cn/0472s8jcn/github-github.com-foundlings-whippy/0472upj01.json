@@ -5,7 +5,7 @@
       "sha": "3c966bc5fd81e1ae"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8185708213"
+      "8185708213",
+      "8187037032"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match pinned lint levels for written standard matches invocations",
     "type": ""
   },
-  "synced_at": "2026-12-29T12:53:18Z",
-  "synced_event": "0472upca6",
-  "synced_hash": "9ee4ed1bef514754"
+  "synced_at": "2026-12-29T13:27:41Z",
+  "synced_event": "0472upm2t",
+  "synced_hash": "8ab24283f6d6af2f"
 }
