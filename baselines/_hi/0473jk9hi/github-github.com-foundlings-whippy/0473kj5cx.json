@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8201609967"
+    ],
     "labels": [],
     "open": true,
     "title": "Keep generated lint coverage readable as text",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:54:47Z",
-  "synced_event": "0473jka2w",
-  "synced_hash": "6698412ad88ecd9a"
+  "synced_at": "2026-12-29T22:14:33Z",
+  "synced_event": "0473kj284",
+  "synced_hash": "590e51a34526206b"
 }
