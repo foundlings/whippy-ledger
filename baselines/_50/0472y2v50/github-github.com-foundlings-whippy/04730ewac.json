@@ -19,6 +19,10 @@
     "8190328919": {
       "ledger": "04730c1e8",
       "sha": "92841e825de361b8"
+    },
+    "8190351194": {
+      "ledger": "04730en5e",
+      "sha": "ca724cf5dfff315f"
     }
   },
   "column": "In review",
@@ -42,6 +46,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T14:48:47Z",
-  "synced_event": "04730c1e8",
+  "synced_event": "04730en5e",
   "synced_hash": "86097df6dd653ef0"
 }
