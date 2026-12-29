@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-29T22:21:11Z", "commits": ["7003945b27655a2ef62754cad4498fd74694db0d"], "evidence_ref": "0473kvmce", "results": [{"actual": "Coverage registry test rejected clippy::manual_c_str_literals for containing NUL. The generated baseline contained exactly two NUL bytes.", "check": 1, "outcome": "fail"}], "revision": "0473jka2w", "type": "observation"}
