@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8196876414"
+    ],
     "labels": [],
     "open": true,
     "title": "Keep reusable semantic answers when one cache batch exceeds its budget",
     "type": ""
   },
-  "synced_at": "2026-12-29T19:11:19Z",
-  "synced_event": "0473bk1jx",
-  "synced_hash": "6997229592386f55"
+  "synced_at": "2026-12-29T19:13:42Z",
+  "synced_event": "0473bp1gx",
+  "synced_hash": "09811a839f5f645d"
 }
