@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize direct Option returns without a semicolon",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T16:47:28Z",
+  "synced_event": "04734ienf",
+  "synced_hash": "a90b875a1c89bbed"
+}
