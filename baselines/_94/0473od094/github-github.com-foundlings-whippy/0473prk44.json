@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Verify the queued breadth changes together for public main",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:12:41Z",
+  "synced_at": "2026-12-29T23:40:32Z",
   "synced_event": "0473ou6hd",
-  "synced_hash": "5659cfb731f0d057"
+  "synced_hash": "d716e4370a0c7149"
 }
