@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-29T16:51:42Z", "author": "887", "key": "option-none-selected", "text": "The raw selected-corpus comparison against PR #425 verified exactly one added warning at line 64 column 9 in each profile, preserving all previous diagnostic sites and severities. Native matched 5,818 and the Clippy profile matched 5,827 with zero extras.", "type": "commented"}
