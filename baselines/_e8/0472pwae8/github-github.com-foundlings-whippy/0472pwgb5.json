@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 30,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Retain all single-character binding primary spans",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T11:48:46Z",
+  "synced_event": "0472pwajk",
+  "synced_hash": "4e10fef12bc28cf5"
+}
