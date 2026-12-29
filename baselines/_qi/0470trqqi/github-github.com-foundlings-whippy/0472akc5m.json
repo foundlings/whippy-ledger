@@ -9,8 +9,10 @@
       "sha": "58ed1f80e2481a58"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -25,7 +27,7 @@
     "title": "Check bounds, exported results and allocations",
     "type": ""
   },
-  "synced_at": "2026-12-29T00:31:40Z",
+  "synced_at": "2026-12-29T06:56:27Z",
   "synced_event": "0471roks9",
-  "synced_hash": "3f7b886acf7227d0"
+  "synced_hash": "4bbb40bfac0cc247"
 }

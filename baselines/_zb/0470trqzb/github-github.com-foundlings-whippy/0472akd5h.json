@@ -9,8 +9,10 @@
       "sha": "4134b53c80c3b8d6"
     }
   },
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -25,7 +27,7 @@
     "title": "Check redundant syntax and labels in ordinary Rust",
     "type": ""
   },
-  "synced_at": "2026-12-29T00:31:41Z",
+  "synced_at": "2026-12-29T06:56:28Z",
   "synced_event": "0471romox",
-  "synced_hash": "e17cbd8b94468dce"
+  "synced_hash": "4d163d26e4731f59"
 }
