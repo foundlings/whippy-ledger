@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Identify independent numeric fallback in standard vec lists",
     "type": ""
   },
-  "synced_at": "2026-12-28T00:37:13Z",
+  "synced_at": "2026-12-29T06:55:15Z",
   "synced_event": "046zrgjdo",
-  "synced_hash": "10e115796b67b353"
+  "synced_hash": "a7a0e20209b60371"
 }

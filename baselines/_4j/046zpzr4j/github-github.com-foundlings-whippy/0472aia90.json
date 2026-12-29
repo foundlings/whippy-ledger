@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect sign loss after extracting signed Option and Result bindings",
     "type": ""
   },
-  "synced_at": "2026-12-28T00:17:26Z",
+  "synced_at": "2026-12-29T06:55:15Z",
   "synced_event": "046zqhncg",
-  "synced_hash": "40db328ed9903d94"
+  "synced_hash": "e3cd0019aa92cc3a"
 }

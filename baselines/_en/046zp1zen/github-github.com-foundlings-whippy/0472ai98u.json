@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Resolve borrowed binary callbacks in Iterator::reduce",
     "type": ""
   },
-  "synced_at": "2026-12-27T23:58:36Z",
+  "synced_at": "2026-12-29T06:55:14Z",
   "synced_event": "046zpkdcy",
-  "synced_hash": "a41e5b4b91b09e5f"
+  "synced_hash": "bb6dd87a5d5d1154"
 }

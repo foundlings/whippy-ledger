@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Detect discarded Result errors in map_err wildcard closures",
     "type": ""
   },
-  "synced_at": "2026-12-27T23:39:42Z",
+  "synced_at": "2026-12-29T06:55:14Z",
   "synced_event": "046zonyaa",
-  "synced_hash": "e2417549154899f4"
+  "synced_hash": "d4a5bf8226611c2e"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Recognize direct standard panic_any calls and aliases",
     "type": ""
   },
-  "synced_at": "2026-12-28T01:18:17Z",
+  "synced_at": "2026-12-29T06:55:17Z",
   "synced_event": "046ztgy3k",
-  "synced_hash": "72f3b1d2991ff35e"
+  "synced_hash": "72b5ab85bbc75f0b"
 }
