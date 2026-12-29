@@ -3,6 +3,10 @@
     "8190014523": {
       "ledger": "0472zuxa4",
       "sha": "3e7a678c2ca8c9ea"
+    },
+    "8190062503": {
+      "ledger": "0472zxt43",
+      "sha": "1f589bb03a96a5b5"
     }
   },
   "column": "In review",
@@ -22,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T15:12:51Z",
-  "synced_event": "0472zuxa4",
+  "synced_event": "0472zxt43",
   "synced_hash": "5e48f830ad3c6712"
 }
