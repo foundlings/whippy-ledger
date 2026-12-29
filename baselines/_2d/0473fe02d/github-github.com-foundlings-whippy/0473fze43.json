@@ -5,7 +5,7 @@
       "sha": "5a0f13d0aa3dbdcf"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_number": 143,
   "priority": "P1",
@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8198929015"
+      "8198929015",
+      "8199228302"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Verify retained identical requests across compatible diagnostic profiles",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:36:02Z",
-  "synced_event": "0473fz35z",
-  "synced_hash": "fb1e96f0880ea730"
+  "synced_at": "2026-12-29T20:41:22Z",
+  "synced_event": "0473fza0s",
+  "synced_hash": "8da98fd4afcca194"
 }
