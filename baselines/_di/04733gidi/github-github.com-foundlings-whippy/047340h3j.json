@@ -3,6 +3,10 @@
     "8192437419": {
       "ledger": "04733xk3m",
       "sha": "488a5715ef98c3b3"
+    },
+    "8192485251": {
+      "ledger": "047340eey",
+      "sha": "3a1e6fbb954ffc1d"
     }
   },
   "column": "In review",
@@ -13,7 +17,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8192176862"
+      "8192176862",
+      "8192437419"
     ],
     "labels": [],
     "open": true,
@@ -21,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T16:33:42Z",
-  "synced_event": "04733xk3m",
+  "synced_event": "047340eey",
   "synced_hash": "87b423e1d3104de2"
 }
