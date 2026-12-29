@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize default-equivalent constructors in mem::replace",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:07:41Z",
+  "synced_at": "2026-12-29T22:13:53Z",
   "synced_event": "0473kgpg5",
-  "synced_hash": "4f4d303b603e66a2"
+  "synced_hash": "02ee3734c9ba612e"
 }
