@@ -7,14 +7,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8121078625"
+      "8122840106"
     ],
     "labels": [],
     "open": false,
-    "title": "Honor configured disallowed methods on primitive types and slices",
+    "title": "Check nested deny severity for disallowed macro invocations",
     "type": ""
   },
-  "synced_at": "2026-12-27T13:18:50Z",
-  "synced_event": "046yt8n9r",
-  "synced_hash": "2d65bc24f7ee12d5"
+  "synced_at": "2026-12-29T06:54:53Z",
+  "synced_event": "046yxrbb4",
+  "synced_hash": "5769a632133eed6a"
 }

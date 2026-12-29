@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Resolve external method and type restrictions in the pinned UI workspace",
     "type": ""
   },
-  "synced_at": "2026-12-27T14:14:52Z",
+  "synced_at": "2026-12-29T06:54:51Z",
   "synced_event": "046yvzpa8",
-  "synced_hash": "c982dac404ad936a"
+  "synced_hash": "3ba5a78fb738e704"
 }

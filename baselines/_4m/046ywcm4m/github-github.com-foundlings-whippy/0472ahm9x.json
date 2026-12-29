@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Match disallowed standard macro re-exports by resolved identity",
     "type": ""
   },
-  "synced_at": "2026-12-27T14:32:28Z",
+  "synced_at": "2026-12-29T06:54:51Z",
   "synced_event": "046ywuucg",
-  "synced_hash": "76bf9838bee8673c"
+  "synced_hash": "3cf38a40ec42fc0b"
 }

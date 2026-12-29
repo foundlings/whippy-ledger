@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check redundant borrows on field, callable and method receivers",
     "type": ""
   },
-  "synced_at": "2026-12-27T13:58:28Z",
+  "synced_at": "2026-12-29T06:54:48Z",
   "synced_event": "046yv6j4e",
-  "synced_hash": "cc6a19d2f19f7a24"
+  "synced_hash": "437de9d031381f35"
 }

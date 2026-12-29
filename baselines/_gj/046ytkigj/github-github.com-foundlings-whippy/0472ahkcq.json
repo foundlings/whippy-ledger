@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Distinguish nested output references and independent function lifetimes",
     "type": ""
   },
-  "synced_at": "2026-12-27T13:58:34Z",
+  "synced_at": "2026-12-29T06:54:50Z",
   "synced_event": "046yv6r7r",
-  "synced_hash": "6c4e91006745dba7"
+  "synced_hash": "1fd21b63c1bff507"
 }

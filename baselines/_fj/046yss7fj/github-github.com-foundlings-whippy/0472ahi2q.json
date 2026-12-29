@@ -1,0 +1,22 @@
+{
+  "cmap": {},
+  "column": "Done",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8121078625"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Honor configured disallowed methods on primitive types and slices",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:54:48Z",
+  "synced_event": "046yt8n9r",
+  "synced_hash": "937ca0c6d34ea275"
+}
