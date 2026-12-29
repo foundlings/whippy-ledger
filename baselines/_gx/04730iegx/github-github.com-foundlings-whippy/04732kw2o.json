@@ -23,6 +23,10 @@
     "8191607446": {
       "ledger": "04732i8fi",
       "sha": "6a2176ccc545836d"
+    },
+    "8191651351": {
+      "ledger": "04732ks0b",
+      "sha": "cb03d8c5be63c8a4"
     }
   },
   "column": "In review",
@@ -47,6 +51,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T15:50:15Z",
-  "synced_event": "04732i8fi",
+  "synced_event": "04732ks0b",
   "synced_hash": "88eff4b060fc7ac3"
 }
