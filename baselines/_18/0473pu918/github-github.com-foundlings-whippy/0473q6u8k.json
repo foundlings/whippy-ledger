@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Verify the three queued Nagz compatibility deliveries together",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:48:58Z",
+  "synced_at": "2026-12-29T23:49:26Z",
   "synced_event": "0473q4mhm",
-  "synced_hash": "864fc324bdbd4bbd"
+  "synced_hash": "ca61a5e422af07cd"
 }
