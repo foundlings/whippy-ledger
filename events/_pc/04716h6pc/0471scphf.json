@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-29T00:44:29Z", "commits": ["e1a022316eba4286742df103c872c3bbbe7f4374"], "evidence_ref": "0471scph1", "results": [{"actual": "Clippy accepted the escaped character alternatives and left the range quiet. Whippy incorrectly warned on the range at 17:23.", "check": 1, "outcome": "fail"}], "revision": "04716h8v7", "type": "observation"}
