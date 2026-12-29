@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 143,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify retained identical requests across compatible diagnostic profiles",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T20:29:31Z",
+  "synced_event": "0473fe04u",
+  "synced_hash": "da11df474f605dc3"
+}
