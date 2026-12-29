@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 26,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Pin and compare the complete Clippy driver inventory",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:37:04Z",
+  "synced_at": "2026-12-29T06:57:17Z",
   "synced_event": "046y8jwd8",
-  "synced_hash": "72d390b0eabdc722"
+  "synced_hash": "169c63c12cd839f6"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 28,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Resolve saturating and wrapping integer division and remainder calls",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:47:05Z",
+  "synced_at": "2026-12-29T06:57:20Z",
   "synced_event": "046y9220e",
-  "synced_hash": "7834172b620f0b5a"
+  "synced_hash": "567ee4fc81654aec"
 }

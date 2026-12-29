@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 28,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Report the first unsafe operation in nested integer expressions and boxed negation",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:24:36Z",
+  "synced_at": "2026-12-29T06:57:20Z",
   "synced_event": "046yawd0s",
-  "synced_hash": "6fd033f28d915864"
+  "synced_hash": "d7b39cfa716d85fc"
 }

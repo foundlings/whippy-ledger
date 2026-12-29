@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 26,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Pin the published nagz release surface independently",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:41:21Z",
+  "synced_at": "2026-12-29T06:57:20Z",
   "synced_event": "046y8s75h",
-  "synced_hash": "30a5589733299b0f"
+  "synced_hash": "bb0d4407ebdad63c"
 }

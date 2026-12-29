@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 26,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Keep Qew review and evidence rules in both agent entry points",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:30:06Z",
+  "synced_at": "2026-12-29T06:57:17Z",
   "synced_event": "046y87x3f",
-  "synced_hash": "b1e771b6ce2edc56"
+  "synced_hash": "888606173bfacd00"
 }

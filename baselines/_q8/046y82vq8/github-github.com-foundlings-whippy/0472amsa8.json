@@ -1,6 +1,8 @@
 {
+  "column": "Backlog",
   "linked": [],
   "parent_number": 28,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -11,7 +13,7 @@
     "title": "Check arithmetic method calls and remaining constant expressions",
     "type": ""
   },
-  "synced_at": "2026-12-27T06:33:29Z",
+  "synced_at": "2026-12-29T06:57:17Z",
   "synced_event": "046y8dr5v",
-  "synced_hash": "17006cc3d6daf6df"
+  "synced_hash": "989927e246a40895"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 28,
+  "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Resolve explicit Add, AddAssign and SubAssign arithmetic methods",
     "type": ""
   },
-  "synced_at": "2026-12-27T07:10:42Z",
+  "synced_at": "2026-12-29T06:57:20Z",
   "synced_event": "046ya7j1p",
-  "synced_hash": "5fab35a1621423b2"
+  "synced_hash": "ac2b8b0e29a8776c"
 }
