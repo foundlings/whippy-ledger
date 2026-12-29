@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check borrowed local forwarding for immediate standard consumers",
     "type": ""
   },
-  "synced_at": "2026-12-27T15:56:54Z",
+  "synced_at": "2026-12-29T06:54:54Z",
   "synced_event": "046z0zk2h",
-  "synced_hash": "df9baab9dcdcabb0"
+  "synced_hash": "b01f5c6c454ce7f6"
 }

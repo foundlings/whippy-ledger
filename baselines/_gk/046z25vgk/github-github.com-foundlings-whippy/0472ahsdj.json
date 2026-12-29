@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Bound unsigned reductions before narrowing casts",
     "type": ""
   },
-  "synced_at": "2026-12-27T16:30:26Z",
+  "synced_at": "2026-12-29T06:54:57Z",
   "synced_event": "046z2n3ge",
-  "synced_hash": "2fb6088b56b56989"
+  "synced_hash": "243535bcbc9fcc78"
 }

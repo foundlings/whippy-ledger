@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Respect method MSRV when checking explicit receiver lifetimes",
     "type": ""
   },
-  "synced_at": "2026-12-27T16:13:42Z",
+  "synced_at": "2026-12-29T06:54:55Z",
   "synced_event": "046z1td3i",
-  "synced_hash": "801442065dfc0a16"
+  "synced_hash": "ea55bfa191cfda22"
 }
