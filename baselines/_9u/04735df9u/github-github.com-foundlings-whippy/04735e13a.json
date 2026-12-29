@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Restore exhaustive evidence matches in rule tests",
     "type": ""
   },
-  "synced_at": "2026-12-29T17:04:58Z",
-  "synced_event": "04735dfab",
-  "synced_hash": ""
+  "synced_at": "2026-12-29T17:05:19Z",
+  "synced_event": "04735e3eb",
+  "synced_hash": "74f6a4a340380cff"
 }
