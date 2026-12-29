@@ -33,7 +33,7 @@
       "sha": "07fd412bcb39de49"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -48,14 +48,15 @@
       "8192667784",
       "8192693888",
       "8192741374",
-      "8195699961"
+      "8195699961",
+      "8195713714"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect direct Result error propagation from if-let",
     "type": ""
   },
-  "synced_at": "2026-12-29T16:33:42Z",
-  "synced_event": "04739kw7x",
-  "synced_hash": "87b423e1d3104de2"
+  "synced_at": "2026-12-29T18:31:09Z",
+  "synced_event": "04739m38d",
+  "synced_hash": "8195ee8311f341c6"
 }
