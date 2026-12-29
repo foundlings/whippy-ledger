@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Compare test-prefix rename suggestions with Clippy",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T09:52:09Z",
+  "synced_event": "0472j6d7t",
+  "synced_hash": "5a31915d3ffd4bc8"
+}
