@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 134,
   "priority": "P1",
@@ -16,7 +16,7 @@
     "title": "Detect repeated names and common affixes on private written struct fields",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:12:56Z",
+  "synced_at": "2026-12-29T20:19:53Z",
   "synced_event": "0473ermiy",
-  "synced_hash": "1ff8315d4b7a4061"
+  "synced_hash": "5506440d12030566"
 }
