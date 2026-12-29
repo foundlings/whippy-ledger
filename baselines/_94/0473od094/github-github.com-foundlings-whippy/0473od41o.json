@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify the queued breadth changes together for public main",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T23:12:14Z",
+  "synced_event": "0473od0bg",
+  "synced_hash": "6b15277920662921"
+}
