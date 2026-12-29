@@ -11,6 +11,10 @@
     "8189688100": {
       "ledger": "0472zarcc",
       "sha": "df0689152c52b3d5"
+    },
+    "8190301454": {
+      "ledger": "04730bt7i",
+      "sha": "58b12bdc5b22a666"
     }
   },
   "column": "In review",
@@ -23,7 +27,8 @@
     "comments": [
       "8188987332",
       "8189257313",
-      "8189649116"
+      "8189649116",
+      "8189688100"
     ],
     "labels": [],
     "open": true,
@@ -31,6 +36,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T14:48:47Z",
-  "synced_event": "0472zarcc",
+  "synced_event": "04730bt7i",
   "synced_hash": "86097df6dd653ef0"
 }
