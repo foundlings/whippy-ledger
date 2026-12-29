@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect constant comparisons outside fixed-width widening ranges",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T23:58:27Z",
+  "synced_event": "0473qn88o",
+  "synced_hash": "ac2fa737f000d0d6"
+}
