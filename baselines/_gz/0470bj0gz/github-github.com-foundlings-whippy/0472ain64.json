@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 134,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Establish live nagz differential coverage for the first ten shared lint names",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:02:11Z",
+  "synced_at": "2026-12-29T06:55:27Z",
   "synced_event": "0470d9c9b",
-  "synced_hash": "1afdf5a1009da886"
+  "synced_hash": "8ac348955ece0740"
 }

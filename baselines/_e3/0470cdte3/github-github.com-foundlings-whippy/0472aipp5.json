@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 134,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Compare numeric closure result heuristics under the Clippy profile",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:25:19Z",
+  "synced_at": "2026-12-29T06:55:29Z",
   "synced_event": "0470edy3f",
-  "synced_hash": "798eac7b5ce4f62b"
+  "synced_hash": "355735b808fd4801"
 }

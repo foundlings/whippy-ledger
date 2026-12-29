@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Add redundant_field_names for written Rust record expressions",
     "type": ""
   },
-  "synced_at": "2026-12-28T07:38:41Z",
+  "synced_at": "2026-12-29T06:55:26Z",
   "synced_event": "0470c42dm",
-  "synced_hash": "26fee32eafa33c1d"
+  "synced_hash": "e3a61061a40476ba"
 }

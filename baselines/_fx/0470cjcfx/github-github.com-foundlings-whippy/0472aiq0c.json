@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 134,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Identify forwarding through Deref callables in the Clippy profile",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:25:33Z",
+  "synced_at": "2026-12-29T06:55:30Z",
   "synced_event": "0470eee62",
-  "synced_hash": "3f6fc7b23f9a7d1f"
+  "synced_hash": "99b37feef6cb8a44"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "Done",
   "linked": [],
   "parent_number": 134,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Offer explicit Clippy and nagz diagnostic profiles for argument spans and exits",
     "type": ""
   },
-  "synced_at": "2026-12-28T08:02:25Z",
+  "synced_at": "2026-12-29T06:55:28Z",
   "synced_event": "0470d9rez",
-  "synced_hash": "2c15806b27b1e898"
+  "synced_hash": "e02fd233dd0afdd0"
 }
