@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover eager values in additional Option and Result fallback methods",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T05:07:55Z",
+  "synced_event": "0472590h0",
+  "synced_hash": "e35e628745f93910"
+}
