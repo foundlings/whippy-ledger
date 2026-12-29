@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify standalone module naming and worker gap together",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T06:17:36Z",
+  "synced_event": "04728oh5p",
+  "synced_hash": "1df33e65dc99c4c0"
+}
