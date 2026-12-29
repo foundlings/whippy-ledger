@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify fourteen literal and numeric diagnostics against pinned nagz",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T22:51:52Z",
+  "synced_event": "0473ncyga",
+  "synced_hash": "8a79207548c22a88"
+}

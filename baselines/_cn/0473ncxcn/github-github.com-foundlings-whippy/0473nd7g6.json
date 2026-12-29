@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify seven attribute, type and output diagnostics against pinned nagz",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T22:51:52Z",
+  "synced_event": "0473ncygr",
+  "synced_hash": "7ad5134e2b1b9619"
+}

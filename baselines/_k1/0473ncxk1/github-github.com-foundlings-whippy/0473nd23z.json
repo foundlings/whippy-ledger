@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check excessive Boolean parameters in direct free functions",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T22:51:47Z",
+  "synced_event": "0473ncywj",
+  "synced_hash": "78fd9206408c0dc2"
+}
