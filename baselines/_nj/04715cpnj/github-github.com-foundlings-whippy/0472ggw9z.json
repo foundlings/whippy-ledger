@@ -14,7 +14,8 @@
     "assignees": [],
     "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Follow-up to `0470trqj0`\n\n## Scope\n\nOne ordinary UI input using async use closures fails to parse, leaving two indexed Clippy expectations unobserved. The broad replay keeps both visible.\n\nSupport valid direct async use closures in the source parser without executing inspected code or treating malformed inputs as valid. Limit the work to this syntax and the corresponding reported redundant closure checks. Preserve byte positions and retain diagnostics for incorrect syntax. Exclude unrelated language features, edits to upstream cases and broad parser replacements.\n\n## Acceptance criteria\n\nAdd independent valid, malformed and shifted source cases plus a served edit and reversal. Require the two indexed sites in ui/redundant_closure_call_early.rs to match code, primary start and level. Require no failed expectations, extras or previous match losses across the ordinary replay and both selected profiles. Check local and public integration gates.\n\n## Progress\n\n- [ ] Claim the reviewed revision in Qew.\n- [ ] Show the failure with a separate control.\n- [ ] Verify the focused changes and previous results.\n- [ ] Verify integration locally and in a fresh public clone.\n- [ ] Confirm landed change IDs and Qew evidence.",
     "comments": [
-      "8171030041"
+      "8171030041",
+      "8180112670"
     ],
     "labels": [],
     "open": true,
