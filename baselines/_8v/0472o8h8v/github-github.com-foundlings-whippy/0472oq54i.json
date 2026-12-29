@@ -5,7 +5,7 @@
       "sha": "28645588532d27d9"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8183633497"
+      "8183633497",
+      "8183868413"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Attribute repeated Clippy workspace diagnostics to scan modes",
     "type": ""
   },
-  "synced_at": "2026-12-29T11:20:38Z",
-  "synced_event": "0472oq08z",
-  "synced_hash": "f4acabff023a568b"
+  "synced_at": "2026-12-29T11:25:34Z",
+  "synced_event": "0472oqgaf",
+  "synced_hash": "c23ed4ab09f8c29c"
 }
