@@ -1,4 +1,5 @@
 {
+  "base": "whippy-question-mark-tail",
   "draft": true,
   "pr_url": "https://github.com/foundlings/whippy/pull/423",
   "state": "open",
