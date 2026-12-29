@@ -27,9 +27,13 @@
     "8193236833": {
       "ledger": "04735a67h",
       "sha": "84c7ef54f96f1687"
+    },
+    "8193265131": {
+      "ledger": "04735b42x",
+      "sha": "d3d1bcb955aa4204"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {

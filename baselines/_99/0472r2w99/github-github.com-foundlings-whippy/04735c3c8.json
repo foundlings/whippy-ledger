@@ -1,0 +1,37 @@
+{
+  "cmap": {
+    "8191421343": {
+      "ledger": "047327ahr",
+      "sha": "197707830020c5b1"
+    },
+    "8191481183": {
+      "ledger": "04732arb1",
+      "sha": "2bf61d054705fdd1"
+    },
+    "8193266945": {
+      "ledger": "04735befb",
+      "sha": "d5fbac929e50beaf"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8185094844",
+      "8191421343",
+      "8191481183"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Detect ASCII string case conversions compared to written literals",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T12:29:38Z",
+  "synced_event": "04735befb",
+  "synced_hash": "e1408a26dc19ca71"
+}
