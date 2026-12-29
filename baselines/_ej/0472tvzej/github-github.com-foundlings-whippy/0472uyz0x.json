@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect redundant raw pointer casts with resolved pointee evidence",
     "type": ""
   },
-  "synced_at": "2026-12-29T13:10:39Z",
+  "synced_at": "2026-12-29T13:32:22Z",
   "synced_event": "0472u3eiy",
-  "synced_hash": "40ac19a8837c0a2c"
+  "synced_hash": "1d228cbfd1707b3e"
 }
