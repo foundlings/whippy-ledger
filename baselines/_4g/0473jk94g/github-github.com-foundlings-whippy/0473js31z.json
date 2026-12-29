@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8201215780"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify pre-2024 let-and-return calls with non-borrowing outputs",
     "type": ""
   },
-  "synced_at": "2026-12-29T21:54:47Z",
-  "synced_event": "0473jk9nt",
-  "synced_hash": "d2929424eff3e92c"
+  "synced_at": "2026-12-29T21:58:46Z",
+  "synced_event": "0473jryfw",
+  "synced_hash": "6fdcb634e7cab495"
 }
