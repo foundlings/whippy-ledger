@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check redundant branches, blocks and exchanges",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:48:55Z",
+  "synced_at": "2026-12-29T06:56:47Z",
   "synced_event": "0471smug7",
-  "synced_hash": "131533a319053691"
+  "synced_hash": "e7d8a09e82317ff9"
 }

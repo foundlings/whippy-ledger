@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check unhandled children, input and path operations",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:49:37Z",
+  "synced_at": "2026-12-29T06:56:50Z",
   "synced_event": "0471evn6i",
-  "synced_hash": "e0e4536c5a074fbc"
+  "synced_hash": "52d67d9352e771a0"
 }

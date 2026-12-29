@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check configured renames, fields, guards and nesting",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:50:12Z",
+  "synced_at": "2026-12-29T06:56:51Z",
   "synced_event": "0471fdxgd",
-  "synced_hash": "d76b5677f7174175"
+  "synced_hash": "eedbfb698d43bcf1"
 }

@@ -1,7 +1,9 @@
 {
   "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
@@ -14,7 +16,7 @@
     "title": "Check nested futures and wake operations",
     "type": ""
   },
-  "synced_at": "2026-12-28T20:49:05Z",
+  "synced_at": "2026-12-29T06:56:47Z",
   "synced_event": "0471svvfb",
-  "synced_hash": "a556a9632bf41e55"
+  "synced_hash": "791bd2ac4e97f25d"
 }
