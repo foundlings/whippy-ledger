@@ -7,6 +7,10 @@
     "8192485251": {
       "ledger": "047340eey",
       "sha": "3a1e6fbb954ffc1d"
+    },
+    "8192530067": {
+      "ledger": "047342y10",
+      "sha": "67ce09357737da2d"
     }
   },
   "column": "In review",
@@ -18,7 +22,8 @@
     "body": "",
     "comments": [
       "8192176862",
-      "8192437419"
+      "8192437419",
+      "8192485251"
     ],
     "labels": [],
     "open": true,
@@ -26,6 +31,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T16:33:42Z",
-  "synced_event": "047340eey",
+  "synced_event": "047342y10",
   "synced_hash": "87b423e1d3104de2"
 }
