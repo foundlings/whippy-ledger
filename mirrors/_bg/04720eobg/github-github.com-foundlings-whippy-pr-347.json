@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-346-ownership-before-split",
+  "items": [
+    "04720eobg"
+  ],
+  "kind": "pr",
+  "number": 347,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
