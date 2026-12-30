@@ -5,7 +5,7 @@
       "sha": "8749a73673eac5f0"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8232938810"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize late initialization across direct assignments and complete branches",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:58:06Z",
-  "synced_event": "0475eepgr",
-  "synced_hash": "b57273a5b663b9b5"
+  "synced_at": "2026-12-30T19:58:51Z",
+  "synced_event": "0475eez8p",
+  "synced_hash": "74b535fb4b570b75"
 }
