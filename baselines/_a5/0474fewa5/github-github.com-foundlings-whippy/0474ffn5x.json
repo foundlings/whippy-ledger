@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8214911261"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect shared prefixes and suffixes in if chains",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:24:41Z",
-  "synced_event": "0474fex8c",
-  "synced_hash": "bb8856d9b9534916"
+  "synced_at": "2026-12-30T08:25:01Z",
+  "synced_event": "0474ffcdk",
+  "synced_hash": "7da8de545947de6c"
 }
