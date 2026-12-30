@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve 12 needless_borrow patterns and one unambiguous trait receiver",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:49:34Z",
+  "synced_at": "2026-12-30T22:09:09Z",
   "synced_event": "0475kicf1",
-  "synced_hash": "0e849059607d1210"
+  "synced_hash": "e5f85e1cb529840d"
 }
