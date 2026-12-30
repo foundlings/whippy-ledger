@@ -5,7 +5,7 @@
       "sha": "11b1e255e5d71aeb"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8233925212"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve manual Option filters and preserve predicate edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:36:37Z",
-  "synced_event": "0475gaujt",
-  "synced_hash": "3921dc4d6fc752aa"
+  "synced_at": "2026-12-30T20:37:26Z",
+  "synced_event": "0475gb40v",
+  "synced_hash": "908c72ae7f88f241"
 }
