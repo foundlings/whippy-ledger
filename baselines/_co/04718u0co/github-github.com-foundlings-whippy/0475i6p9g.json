@@ -15,7 +15,8 @@
     "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Found while verifying [#241](https://github.com/foundlings/whippy/issues/241)\n\n## Scope\n\nThe frozen report writer consumes both the key and the value. Counting only parsed name references misses the key passed through writeln! and adds a false for_kv_map warning.\n\nHandle wildcard and underscore-prefixed patterns and references from written macro inputs in for_kv_map. Keep standard map identity and borrowed-iteration guards. Exclude general macro execution and full dataflow.\n\n## Acceptance criteria\n\nExercise bare wildcards, unused and used underscore bindings, use inside a formatting macro, both directions and a non-map. Require exact locations and levels against pinned Clippy in both profiles, no extra for_kv_map on the frozen project and no regression in scripts/check-container_idioms.py. Preserve existing matches in both selected UI profiles and pass the combined local and fresh public gates.\n\nThe committed red control fails before the fix. Afterward the positive and quiet cases agree with the driver and clean and warm frozen results agree.\n\n## Progress\n\n- [x] Claim the reviewed Qew revision.\n- [x] Commit and reproduce the failing control.\n- [x] Verify the corrected rule and the frozen project.\n- [ ] Verify selected UI profiles and both gates.\n- [ ] Land the proof and check the ledger and issue.",
     "comments": [
       "8160099113",
-      "8169235246"
+      "8169235246",
+      "8234856744"
     ],
     "labels": [],
     "open": true,
