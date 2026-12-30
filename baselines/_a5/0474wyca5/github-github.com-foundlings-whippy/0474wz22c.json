@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8223297681"
+    ],
     "labels": [],
     "open": true,
     "title": "Remove temporary cache-check workspaces after success and failure",
     "type": ""
   },
-  "synced_at": "2026-12-30T14:02:07Z",
-  "synced_event": "0474wyd1b",
-  "synced_hash": "166d43e3a074c9e6"
+  "synced_at": "2026-12-30T14:02:29Z",
+  "synced_event": "0474wyveq",
+  "synced_hash": "dacedd1384a95ca6"
 }
