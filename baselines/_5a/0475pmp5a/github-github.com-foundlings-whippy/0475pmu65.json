@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve ten impossible_comparisons warnings across ordered bounds",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T23:26:54Z",
+  "synced_event": "0475pmpgz",
+  "synced_hash": "1c49244c42408560"
+}
