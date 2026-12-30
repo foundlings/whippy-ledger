@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8221207148"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve floating-point bounds in manual_clamp",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:37:07Z",
-  "synced_event": "0474ssmfu",
-  "synced_hash": "f830a487e78cffbb"
+  "synced_at": "2026-12-30T12:42:44Z",
+  "synced_event": "0474t1z9x",
+  "synced_hash": "a49ab5e6fdf9fea7"
 }
