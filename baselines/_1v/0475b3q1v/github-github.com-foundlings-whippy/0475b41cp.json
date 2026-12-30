@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve diverging expressions and nested transfers for never_loop",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T18:51:06Z",
+  "synced_event": "0475b3q99",
+  "synced_hash": "151673e31c6a1e92"
+}
