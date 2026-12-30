@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8236609896"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve twelve iterator cloning diagnostics and their suggested edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:26:58Z",
-  "synced_event": "0475movoo",
-  "synced_hash": "1241c4edc704b78c"
+  "synced_at": "2026-12-30T22:27:39Z",
+  "synced_event": "0475mq2f9",
+  "synced_hash": "7b3a54ea118b5acd"
 }
