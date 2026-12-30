@@ -5,7 +5,7 @@
       "sha": "d76dccb6719088d1"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8206423624"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose primitive square-root expressions that compute a hypotenuse",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:42:35Z",
-  "synced_event": "0473vryi2",
-  "synced_hash": "fd88bfbfe0049e67"
+  "synced_at": "2026-12-30T01:43:31Z",
+  "synced_event": "0473vs922",
+  "synced_hash": "e12aac6f0660c56e"
 }
