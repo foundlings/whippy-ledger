@@ -5,7 +5,7 @@
       "sha": "c7e32ac4676e659d"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8234135828"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve manual ASCII comparisons and preserve receiver borrowing",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:44:46Z",
-  "synced_event": "0475gpsgk",
-  "synced_hash": "28db42ea4a5cd058"
+  "synced_at": "2026-12-30T20:45:38Z",
+  "synced_event": "0475gq3ea",
+  "synced_hash": "b0c769c85df384f6"
 }
