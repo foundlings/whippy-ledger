@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Check ASCII range patterns across assertions, const contexts and borrowed closures",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:54:36Z",
+  "synced_at": "2026-12-30T18:55:10Z",
   "synced_event": "0475b3gjf",
-  "synced_hash": "70c22f40a04c6da3"
+  "synced_hash": "5bcefce562993188"
 }
