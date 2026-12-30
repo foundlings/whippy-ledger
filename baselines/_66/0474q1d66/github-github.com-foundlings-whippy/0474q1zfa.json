@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8219694005"
+    ],
     "labels": [],
     "open": true,
     "title": "Close pull requests whose exact heads already landed",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:40:55Z",
-  "synced_event": "0474q1e57",
-  "synced_hash": "a3c9239161ec7d7e"
+  "synced_at": "2026-12-30T11:41:14Z",
+  "synced_event": "0474q1wbt",
+  "synced_hash": "25d06904a2238a8e"
 }
