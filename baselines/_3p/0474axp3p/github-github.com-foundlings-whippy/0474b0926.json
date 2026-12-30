@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8212862845"
+    ],
     "labels": [],
     "open": true,
     "title": "Check implicit borrows of constant Index receivers",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:53:07Z",
-  "synced_event": "0474axp5t",
-  "synced_hash": "7b451e37ae999520"
+  "synced_at": "2026-12-30T06:54:24Z",
+  "synced_event": "0474azxek",
+  "synced_hash": "4e1b97709c227805"
 }
