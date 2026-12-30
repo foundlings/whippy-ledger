@@ -17,11 +17,11 @@
       "8219226812"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize redundant Boolean and standard variant matches invocations",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:30:45Z",
-  "synced_event": "0474pbf34",
-  "synced_hash": "66e20af48e7d96f9"
+  "synced_at": "2026-12-30T11:32:51Z",
+  "synced_event": "0474pku1y",
+  "synced_hash": "b7a81ad48ed8be49"
 }
