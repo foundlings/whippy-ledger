@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [
     "0474d7m63",
     "0474dxa0p"
@@ -19,7 +19,7 @@
     "title": "Restrict Nagz restriction group expansion to recognized lints",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:22:20Z",
+  "synced_at": "2026-12-30T08:27:32Z",
   "synced_event": "0474fa0ce",
-  "synced_hash": "b82a5a1592af6e4b"
+  "synced_hash": "488a10dcab99153e"
 }
