@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve twelve manual_unwrap_or_default diagnostics across two inputs",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T22:31:37Z",
+  "synced_event": "0475mwvn5",
+  "synced_hash": "021ec32f487518ab"
+}
