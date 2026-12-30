@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [
     "0474bucgy"
   ],
@@ -18,7 +18,7 @@
     "title": "Resolve active private variants in imported constant products",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:27:39Z",
+  "synced_at": "2026-12-30T07:28:33Z",
   "synced_event": "0474cnvet",
-  "synced_hash": "6dde78eea9ded35a"
+  "synced_hash": "721eeed00b9fc38a"
 }
