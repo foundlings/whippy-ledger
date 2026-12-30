@@ -5,7 +5,7 @@
       "sha": "8dff21ba2f558a64"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8236196121"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve 12 needless_borrow patterns and one unambiguous trait receiver",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:09:39Z",
-  "synced_event": "0475kvefg",
-  "synced_hash": "0e849059607d1210"
+  "synced_at": "2026-12-30T22:10:38Z",
+  "synced_event": "0475kvr3m",
+  "synced_hash": "14a60c095a691817"
 }
