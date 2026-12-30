@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Diagnose redundant casts after inherent floating-point powi",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T02:24:08Z",
+  "synced_event": "0473xrsgn",
+  "synced_hash": "4adea934973930c2"
+}
