@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8219496949"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize sort comparators with equivalent owned integer keys",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:32:33Z",
-  "synced_event": "0474pji94",
-  "synced_hash": "5b68ce4460be980f"
+  "synced_at": "2026-12-30T11:33:02Z",
+  "synced_event": "0474pnvg2",
+  "synced_hash": "795d42d0da269853"
 }
