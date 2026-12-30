@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8210430527"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve semantic evidence for shared files in distinct binary targets",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:52:41Z",
-  "synced_event": "047451ni5",
-  "synced_hash": "0334b22ba2836b24"
+  "synced_at": "2026-12-30T04:56:06Z",
+  "synced_event": "047457f7d",
+  "synced_hash": "7b59dd6f0890091f"
 }
