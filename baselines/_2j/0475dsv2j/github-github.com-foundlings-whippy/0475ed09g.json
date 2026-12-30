@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Recognize late initialization across direct assignments and complete branches",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:50:04Z",
+  "synced_at": "2026-12-30T19:57:39Z",
   "synced_event": "0475e8jd6",
-  "synced_hash": "b57273a5b663b9b5"
+  "synced_hash": "5efdff29da411ff2"
 }
