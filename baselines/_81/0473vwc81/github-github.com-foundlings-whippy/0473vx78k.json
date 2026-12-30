@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8206491624"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect primitive squared powers added or subtracted",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:45:57Z",
-  "synced_event": "0473vwc83",
-  "synced_hash": "6bf0e3c66d4fcd0a"
+  "synced_at": "2026-12-30T01:46:20Z",
+  "synced_event": "0473vx2cm",
+  "synced_hash": "34243f5dd1430ccb"
 }
