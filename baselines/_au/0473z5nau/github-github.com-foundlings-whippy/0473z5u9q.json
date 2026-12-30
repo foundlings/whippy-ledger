@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover direct checked unwrap and expect in both guard arms",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T02:52:34Z",
+  "synced_event": "0473z5nfr",
+  "synced_hash": "21ede5b23a192c97"
+}
