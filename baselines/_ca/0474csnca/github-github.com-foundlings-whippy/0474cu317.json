@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8213688236"
+    ],
     "labels": [],
     "open": true,
     "title": "Restrict Nagz pedantic group expansion to its pinned lint inventory",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:30:57Z",
-  "synced_event": "0474csncm",
-  "synced_hash": "68ada0545362a541"
+  "synced_at": "2026-12-30T07:31:37Z",
+  "synced_event": "0474cty74",
+  "synced_hash": "0b2f739a34cf8d71"
 }
