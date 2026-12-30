@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T09:20:08Z", "commits": ["532a5e75be5f42a708899f5f91013e459f853893"], "evidence_ref": "0474i504p", "results": [{"actual": "The original positives and inference-sensitive controls matched pinned Clippy. Clean and served diagnostics agreed after edit and reversal.", "check": 2, "outcome": "pass"}], "revision": "0474hg5ms", "type": "observation"}
