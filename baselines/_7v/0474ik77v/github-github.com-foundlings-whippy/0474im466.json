@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect needless owned keys passed to HashSet removal",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T09:29:24Z",
+  "synced_event": "0474ik79a",
+  "synced_hash": "0c9502ba58405726"
+}
