@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose primitive square-root expressions that compute a hypotenuse",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:41:58Z",
+  "synced_at": "2026-12-30T01:42:35Z",
   "synced_event": "0473vcvif",
-  "synced_hash": "c960cf30a1ead81a"
+  "synced_hash": "fd88bfbfe0049e67"
 }
