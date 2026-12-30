@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Check nested match fallbacks, guarded arms and reference patterns",
     "type": ""
   },
-  "synced_at": "2026-12-30T17:55:29Z",
+  "synced_at": "2026-12-30T18:03:42Z",
   "synced_event": "04758og05",
-  "synced_hash": "19533f1a62981386"
+  "synced_hash": "536a902c13028c37"
 }
