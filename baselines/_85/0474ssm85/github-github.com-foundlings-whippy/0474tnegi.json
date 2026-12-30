@@ -5,7 +5,7 @@
       "sha": "4c05cd952d38e258"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8221496399"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve floating-point bounds in manual_clamp",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:53:20Z",
-  "synced_event": "0474tmzmb",
-  "synced_hash": "a49ab5e6fdf9fea7"
+  "synced_at": "2026-12-30T12:54:23Z",
+  "synced_event": "0474tna48",
+  "synced_hash": "1ce41c6bfce4530e"
 }
