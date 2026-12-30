@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve ten deref_addrof warnings on repeat arrays and projected places",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:47:21Z",
+  "synced_at": "2026-12-30T23:53:09Z",
   "synced_event": "0475qsvd2",
-  "synced_hash": "14b03b18b8bef3b7"
+  "synced_hash": "169d26a025770cfd"
 }
