@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T12:12:16Z", "commits": ["3e4d650b699690a934afe975fa5392f1c2e58eed"], "evidence_ref": "0474rkbcd", "results": [{"actual": "python3 scripts/check-sort-integer-key.py on 65778228 missed all seven added comparator controls and emitted no extras.", "check": 2, "outcome": "fail"}], "revision": "0474rhfft", "type": "observation"}
