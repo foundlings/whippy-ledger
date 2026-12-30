@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -13,7 +13,7 @@
     "title": "Resolve unnecessary_map_or predicates and preserve comparison edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:21:42Z",
-  "synced_event": "0475cmcek",
-  "synced_hash": "a1f84bf88afea8f9"
+  "synced_at": "2026-12-30T19:28:18Z",
+  "synced_event": "0475cvdhc",
+  "synced_hash": "85085b07dff56bc8"
 }
