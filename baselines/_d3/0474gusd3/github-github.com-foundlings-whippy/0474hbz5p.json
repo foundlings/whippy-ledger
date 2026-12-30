@@ -1,0 +1,28 @@
+{
+  "cmap": {
+    "8215834700": {
+      "ledger": "0474h95fn",
+      "sha": "50295d4f7899b321"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8215601871",
+      "8215834700"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Detect explicit dereferences in typed closure returns",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T09:03:50Z",
+  "synced_event": "0474hbfe7",
+  "synced_hash": "8e3cd13d35805faf"
+}
