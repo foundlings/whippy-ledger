@@ -183,6 +183,10 @@
     "8219898261": {
       "ledger": "0474qg2h1",
       "sha": "8f8c11dd2feaf7bb"
+    },
+    "8219902992": {
+      "ledger": "0474qgfee",
+      "sha": "f5aea41d6a86b908"
     }
   },
   "column": "In progress",
@@ -237,7 +241,8 @@
       "8219873566",
       "8219879432",
       "8219884595",
-      "8219893707"
+      "8219893707",
+      "8219898261"
     ],
     "labels": [],
     "open": true,
@@ -245,6 +250,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:52:44Z",
-  "synced_event": "0474qg2h1",
+  "synced_event": "0474qgfee",
   "synced_hash": "da5807ea192584ff"
 }
