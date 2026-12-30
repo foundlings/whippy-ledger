@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-trait-const-borrow",
+  "items": [
+    "04749b292"
+  ],
+  "kind": "pr",
+  "number": 602,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
