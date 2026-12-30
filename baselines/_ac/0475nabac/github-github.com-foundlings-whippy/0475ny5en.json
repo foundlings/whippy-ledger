@@ -5,7 +5,7 @@
       "sha": "ccf93e82c8553386"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8237173088"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve twelve option_map_unit_fn diagnostics and their suggestions",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:51:54Z",
-  "synced_event": "0475nxsgq",
-  "synced_hash": "6216e23059cc8974"
+  "synced_at": "2026-12-30T22:52:44Z",
+  "synced_event": "0475ny2fv",
+  "synced_hash": "f36f1b3d7de2388a"
 }
