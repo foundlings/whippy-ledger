@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Recognize map entry lookups with occupied and vacant branches",
     "type": ""
   },
-  "synced_at": "2026-12-30T16:53:31Z",
+  "synced_at": "2026-12-30T16:54:05Z",
   "synced_event": "047556ibj",
-  "synced_hash": "0da19808dfc850e0"
+  "synced_hash": "81cb5283653de725"
 }
