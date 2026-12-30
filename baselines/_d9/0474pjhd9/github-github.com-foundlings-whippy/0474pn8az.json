@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize sort comparators with equivalent owned integer keys",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T11:32:33Z",
+  "synced_event": "0474pji94",
+  "synced_hash": "5b68ce4460be980f"
+}
