@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve Option dereference mappings and honor the Rust 1.40 boundary",
     "type": ""
   },
-  "synced_at": "2026-12-30T14:55:18Z",
+  "synced_at": "2026-12-30T14:55:52Z",
   "synced_event": "0474zc4m5",
-  "synced_hash": "35a2c1b0ede24b3e"
+  "synced_hash": "a6ee94f028dd84fa"
 }
