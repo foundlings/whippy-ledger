@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report single-byte string patterns on standard str methods",
     "type": ""
   },
-  "synced_at": "2026-12-29T23:53:29Z",
+  "synced_at": "2026-12-30T00:01:41Z",
   "synced_event": "0473qgufb",
-  "synced_hash": "ebaea39ec397fd8a"
+  "synced_hash": "f5740aa7f2b9cb5d"
 }
