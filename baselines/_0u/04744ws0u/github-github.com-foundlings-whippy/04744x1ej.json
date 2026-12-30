@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize redundant self type names in written Rust patterns",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T04:49:56Z",
+  "synced_event": "04744wsgn",
+  "synced_hash": "69e65147ddefccbd"
+}
