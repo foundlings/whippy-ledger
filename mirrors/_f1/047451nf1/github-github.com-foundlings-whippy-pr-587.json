@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-shared-source-ownership",
+  "items": [
+    "047451nf1"
+  ],
+  "kind": "pr",
+  "number": 587,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
