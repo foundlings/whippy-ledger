@@ -5,7 +5,7 @@
       "sha": "d2bdd5497b2c46a3"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8206602624"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose primitive floating-point multiply-add expressions",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:51:18Z",
-  "synced_event": "0473w73c0",
-  "synced_hash": "0c1c6a49fe893651"
+  "synced_at": "2026-12-30T01:52:27Z",
+  "synced_event": "0473w7fct",
+  "synced_hash": "1a1779ee8fe3d9e8"
 }
