@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8223099224"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish enclosing block exits and nested labeled breaks in never_loop",
     "type": ""
   },
-  "synced_at": "2026-12-30T13:54:25Z",
-  "synced_event": "0474wk5gb",
-  "synced_hash": "dd98f14ffc1b8281"
+  "synced_at": "2026-12-30T13:55:04Z",
+  "synced_event": "0474wm0eh",
+  "synced_hash": "c81a4813d1442c05"
 }
