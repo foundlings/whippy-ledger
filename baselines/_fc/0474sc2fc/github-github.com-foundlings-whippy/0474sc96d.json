@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize guarded match and assignment forms of integer manual_clamp",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T12:27:59Z",
+  "synced_event": "0474sc2gv",
+  "synced_hash": "f2055e8f59ec7e55"
+}
