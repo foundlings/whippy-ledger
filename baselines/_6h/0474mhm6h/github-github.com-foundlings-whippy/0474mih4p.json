@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8217935213"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect repeated self types in trait implementation declarations",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:28:42Z",
-  "synced_event": "0474mhmgn",
-  "synced_hash": "1d928a68e08ed662"
+  "synced_at": "2026-12-30T10:29:11Z",
+  "synced_event": "0474miea3",
+  "synced_hash": "350120b300a43311"
 }
