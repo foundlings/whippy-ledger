@@ -9,7 +9,7 @@
       "sha": "450b6fc69b6179fb"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -28,7 +28,7 @@
     "title": "Check string pattern and comparison idioms",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:56:22Z",
-  "synced_event": "0471rohef",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T21:14:57Z",
+  "synced_event": "0475i4m45",
+  "synced_hash": "e94ef6fa5c19b378"
 }
