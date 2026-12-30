@@ -5,7 +5,7 @@
       "sha": "9533b5d97162ff70"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8211042134"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve semantic evidence for shared files in distinct binary targets",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:25:38Z",
-  "synced_event": "04746r3bx",
-  "synced_hash": "7b59dd6f0890091f"
+  "synced_at": "2026-12-30T05:27:44Z",
+  "synced_event": "04746rhbw",
+  "synced_hash": "6f317c5a720bfed0"
 }
