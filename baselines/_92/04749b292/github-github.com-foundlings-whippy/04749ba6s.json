@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve borrows of trait constant defaults and overrides",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T06:19:55Z",
+  "synced_event": "04749b2f7",
+  "synced_hash": "1231aeb5ac779c56"
+}
