@@ -5,7 +5,7 @@
       "sha": "72f59e24d6622c0f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8205894381"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose numerically imprecise exponential and logarithm expressions",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:17:45Z",
-  "synced_event": "0473ujoei",
-  "synced_hash": "63a30aa4dc9913bc"
+  "synced_at": "2026-12-30T01:18:53Z",
+  "synced_event": "0473uk094",
+  "synced_hash": "0e59c93f4ee52291"
 }
