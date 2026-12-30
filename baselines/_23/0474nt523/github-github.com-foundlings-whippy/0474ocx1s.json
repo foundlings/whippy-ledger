@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8218859162": {
+      "ledger": "0474oct0w",
+      "sha": "373ad49077bf077b"
+    }
+  },
   "column": "In progress",
   "linked": [],
   "parent_capped": 160,
@@ -9,7 +14,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8218584481"
+      "8218584481",
+      "8218859162"
     ],
     "labels": [],
     "open": true,
@@ -17,6 +23,6 @@
     "type": ""
   },
   "synced_at": "2026-12-30T11:06:29Z",
-  "synced_event": "0474o52ep",
+  "synced_event": "0474ocwfp",
   "synced_hash": "885a4e1a8d622f2e"
 }
