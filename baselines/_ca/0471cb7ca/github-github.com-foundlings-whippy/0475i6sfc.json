@@ -15,7 +15,8 @@
     "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Found while verifying [#226](https://github.com/foundlings/whippy/issues/226)\n\n## Scope\n\nThe source policy control now reports an ambiguous gap for shared.rs. One widening cast of a u8 parameter into u16 asks for two type facts and a slice-pointer check, although no active rule needs them.\n\nFilter questions for direct, unshadowed numeric parameters converted to a different primitive type. Respect enabled cast checks, shadowing and alias uncertainty. Gate absolute-value checks on actual calls and slice-pointer checks on plausible pointer casts. Exclude general type inference, changes to gap reporting, and suppressing unresolved queries.\n\n## Acceptance criteria\n\nRecord failing evidence for direct widening, same-type, reassigned or shadowed bindings, type aliases, abs calls and raw slice casts. Verify the default widening control has none of the three redundant questions, a requested widening check still reports, and ambiguous or active checks retain evidence. Match original driver locations and levels, run unchanged check-policy.py, pointer and cast controls, preserve the selected and broad replays and pass both integration gates.\n\n## Progress\n\n- [x] Claim the reviewed Qew revision.\n- [x] Reproduce the issue in an independent control.\n- [x] Verify the corrected queries and existing comparisons.\n- [ ] Pass the selected profiles and both gates.\n- [ ] Verify the landed changes, ledger and issue.",
     "comments": [
       "8162019777",
-      "8169236040"
+      "8169236040",
+      "8234860963"
     ],
     "labels": [],
     "open": true,
