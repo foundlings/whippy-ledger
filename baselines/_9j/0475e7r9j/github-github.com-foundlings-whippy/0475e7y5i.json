@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve legacy numeric constants and reproduce the pinned fixes",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T19:54:38Z",
+  "synced_event": "0475e7rcs",
+  "synced_hash": "1e37749507f4bc65"
+}
