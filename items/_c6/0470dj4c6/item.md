@@ -1,5 +1,5 @@
 id: 0470dj4c6
-kind: issue
+kind: epic
 title: Scale warm and edited lint runs with the affected definitions
 parent: A
 needs: 
