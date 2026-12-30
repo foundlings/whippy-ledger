@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Match mirrored destructuring in standard slice sort closures",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:11:05Z",
+  "synced_at": "2026-12-30T12:22:17Z",
   "synced_event": "0474rqz58",
-  "synced_hash": "6491e833deb4fd78"
+  "synced_hash": "51c5d085c5e2ee18"
 }
