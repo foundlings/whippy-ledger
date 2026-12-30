@@ -1,0 +1,17 @@
+{
+  "linked": [],
+  "parent_capped": 160,
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize redundant guarded None patterns in standard matches macros",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T11:06:16Z",
+  "synced_event": "0474oc06j",
+  "synced_hash": "a3e2990a79af48dd"
+}
