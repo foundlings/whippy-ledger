@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8237649976"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve eleven wrong_self_convention warnings for by-value receivers",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:08:10Z",
-  "synced_event": "0475opj8m",
-  "synced_hash": "b17ce5884d086bc2"
+  "synced_at": "2026-12-30T23:13:17Z",
+  "synced_event": "0475oy7dj",
+  "synced_hash": "2f3ae1f96ae23a29"
 }
