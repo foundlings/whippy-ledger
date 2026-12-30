@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "In progress",
   "linked": [],
   "parent_capped": 160,
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8232146823"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve unnecessary_map_or predicates and preserve comparison edits",
     "type": ""
   },
   "synced_at": "2026-12-30T19:28:18Z",
-  "synced_event": "0475cvdhc",
+  "synced_event": "0475cxxjj",
   "synced_hash": "85085b07dff56bc8"
 }
