@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,6 +17,6 @@
     "type": ""
   },
   "synced_at": "2026-12-30T04:08:44Z",
-  "synced_event": "04742w83k",
+  "synced_event": "04742wfgg",
   "synced_hash": "e5235bd929493979"
 }
