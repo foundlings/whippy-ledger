@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Seal scanner and worker inputs during pinned corpus replay",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T03:18:52Z",
+  "synced_event": "04740frgm",
+  "synced_hash": "7242280e8c1bd527"
+}
