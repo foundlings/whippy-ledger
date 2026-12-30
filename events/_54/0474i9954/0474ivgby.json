@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T09:34:51Z", "commits": ["1e8274213dea2fbf1e5c423e01f61ca4204f029b"], "evidence_ref": "0474iv8f8", "results": [{"actual": "Original positives and controls matched pinned Clippy and both edits matched between served and clean runs.", "check": 2, "outcome": "pass"}], "revision": "0474i99fb", "type": "observation"}
