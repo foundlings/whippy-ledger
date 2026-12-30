@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T20:47:07Z", "commits": ["da2194c933a42acf01c39752290c8e8b25238eb7"], "evidence_ref": "0475gsx18", "results": [{"actual": "Six driver findings with edits, all six absent from clean Whippy, zero extras.", "check": 2, "outcome": "fail"}], "revision": "0475gimct", "type": "observation"}
