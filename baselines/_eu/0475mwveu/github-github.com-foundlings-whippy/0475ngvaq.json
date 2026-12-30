@@ -5,7 +5,7 @@
       "sha": "4345dca976d85c16"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8236956417"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve twelve manual_unwrap_or_default diagnostics across two inputs",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:42:24Z",
-  "synced_event": "0475nggdn",
-  "synced_hash": "185d6cbb26015df8"
+  "synced_at": "2026-12-30T22:43:14Z",
+  "synced_event": "0475ngsa8",
+  "synced_hash": "412616f1592dc95c"
 }
