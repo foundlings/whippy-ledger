@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check ASCII range patterns across assertions, const contexts and borrowed closures",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T18:39:14Z",
+  "synced_event": "0475aiig7",
+  "synced_hash": "6570dd3c3ca50c6b"
+}
