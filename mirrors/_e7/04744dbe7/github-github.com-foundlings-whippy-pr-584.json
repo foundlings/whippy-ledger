@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-duration-stable-units",
+  "items": [
+    "04744dbe7"
+  ],
+  "kind": "pr",
+  "number": 584,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
