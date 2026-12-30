@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect shared tail expressions in match arms",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T07:02:01Z",
+  "synced_event": "0474bcvfw",
+  "synced_hash": "6b4a96438ca72b0b"
+}
