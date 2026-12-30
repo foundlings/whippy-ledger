@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8219895152": {
+      "ledger": "0474qfng7",
+      "sha": "7c7da9afe04aa2be"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +21,7 @@
     "title": "Check drop semantics, const values and standard helpers",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:49:21Z",
-  "synced_event": "0474qfng7",
-  "synced_hash": "e61e656b48761628"
+  "synced_at": "2026-12-29T06:56:48Z",
+  "synced_event": "0471te5g8",
+  "synced_hash": ""
 }
