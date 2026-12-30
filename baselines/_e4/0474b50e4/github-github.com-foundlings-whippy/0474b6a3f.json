@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8212934761"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve active private variants in imported constant products",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:57:23Z",
-  "synced_event": "0474b50ec",
-  "synced_hash": "224086a18b9a9f42"
+  "synced_at": "2026-12-30T06:57:59Z",
+  "synced_event": "0474b5r6z",
+  "synced_hash": "8f21f53dd88b274f"
 }
