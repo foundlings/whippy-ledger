@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T09:32:05Z", "commits": ["5b76ca7d812d00b9c602a93aa4e2861e5f974e37"], "evidence_ref": "0474iqp9k", "results": [{"actual": "Pinned fixture replay added only the five planned HashSet key locations and matched their exact messages and severity without regressions.", "check": 1, "outcome": "pass"}], "revision": "0474ik79a", "type": "observation"}
