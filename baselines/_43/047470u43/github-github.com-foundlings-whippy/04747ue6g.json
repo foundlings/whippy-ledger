@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Pin nagz changed-diagnostic behavior on original Git controls",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:43:24Z",
+  "synced_at": "2026-12-30T05:49:42Z",
   "synced_event": "04747tea9",
-  "synced_hash": "9bb8064fe72dc848"
+  "synced_hash": "4ff4801af844d14a"
 }
