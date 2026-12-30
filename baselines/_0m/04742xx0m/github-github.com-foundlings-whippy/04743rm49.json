@@ -5,7 +5,7 @@
       "sha": "9c8aaf50d24859df"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8209815044"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize Option predicate compositions and Result-to-Option predicate chains",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:25:16Z",
-  "synced_event": "04743qx6j",
-  "synced_hash": "71dcb7a41d41f9d2"
+  "synced_at": "2026-12-30T04:26:25Z",
+  "synced_event": "04743rd2k",
+  "synced_hash": "32754bcde92eb789"
 }
