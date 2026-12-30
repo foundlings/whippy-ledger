@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-replay-binary-provenance",
+  "items": [
+    "04740fr0a"
+  ],
+  "kind": "pr",
+  "number": 561,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
