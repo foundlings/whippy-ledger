@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect redundant casts of inference-stable trait method results",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T09:06:12Z",
+  "synced_event": "0474hg5ms",
+  "synced_hash": "3505ff9986af0aa1"
+}
