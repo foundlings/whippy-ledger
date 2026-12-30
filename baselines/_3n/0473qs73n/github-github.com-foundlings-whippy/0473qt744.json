@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8204120927"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify the raw pointer borrow and byte pattern branches together",
     "type": ""
   },
-  "synced_at": "2026-12-30T00:01:27Z",
-  "synced_event": "0473qs7dj",
-  "synced_hash": "09cc18fc6c576801"
+  "synced_at": "2026-12-30T00:01:55Z",
+  "synced_event": "0473qszp5",
+  "synced_hash": "54d4b6fc46dfb58b"
 }
