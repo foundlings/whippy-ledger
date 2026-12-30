@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-eager-clone",
+  "items": [
+    "0475movgk"
+  ],
+  "kind": "pr",
+  "number": 757,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
