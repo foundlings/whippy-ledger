@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8217279039"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect standard maps with zero-sized values",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:02:22Z",
-  "synced_event": "0474k7e42",
-  "synced_hash": "3269ea10d03b2d18"
+  "synced_at": "2026-12-30T10:02:43Z",
+  "synced_event": "0474k80fn",
+  "synced_hash": "9a7f66687573e789"
 }
