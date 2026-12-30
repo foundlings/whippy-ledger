@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T22:12:26Z", "commits": ["9e205504ecc1681286db1abb39988d7753a89b6f"], "evidence_ref": "0475kz6f4", "results": [{"actual": "python3 scripts/check-equal-assertions.py confirmed 12 initial and 11 edited driver warnings. Native clean missed all twelve with no extras.", "check": 2, "outcome": "fail"}], "revision": "0475k9ia2", "type": "observation"}
