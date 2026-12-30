@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T12:20:21Z", "commits": ["6d0340f8ea1a8aa1ec80863c58ac4721b5f97fa4"], "evidence_ref": "0474rz65v", "results": [{"actual": "scripts/check-lazy-arithmetic.py against 65778228 missed the nine marked Clippy warnings without extras.", "check": 2, "outcome": "fail"}], "revision": "0474rx67o", "type": "observation"}
