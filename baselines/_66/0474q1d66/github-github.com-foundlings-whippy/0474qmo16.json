@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -12,11 +12,11 @@
       "8219694005"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Close pull requests whose exact heads already landed",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:41:14Z",
-  "synced_event": "0474q1wbt",
-  "synced_hash": "25d06904a2238a8e"
+  "synced_at": "2026-12-30T11:52:38Z",
+  "synced_event": "0474qmg44",
+  "synced_hash": "eac5c69764c25a18"
 }
