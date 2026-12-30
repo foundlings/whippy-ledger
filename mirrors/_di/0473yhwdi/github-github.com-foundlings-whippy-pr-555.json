@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-borrowed-checked-unwrap",
+  "items": [
+    "0473yhwdi"
+  ],
+  "kind": "pr",
+  "number": 555,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
