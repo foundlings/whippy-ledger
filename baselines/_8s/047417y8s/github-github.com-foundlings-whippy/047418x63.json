@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8208786658"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize indexed copy and clone loops with standard slice-like operands",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:34:42Z",
-  "synced_event": "047417y9p",
-  "synced_hash": "ea74e78da8f4bed3"
+  "synced_at": "2026-12-30T03:35:15Z",
+  "synced_event": "047418uoz",
+  "synced_hash": "8320a9c7fcbded4c"
 }
