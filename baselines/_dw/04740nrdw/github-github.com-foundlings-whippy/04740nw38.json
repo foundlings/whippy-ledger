@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Restore the edit gate command contract test",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T03:22:56Z",
+  "synced_event": "04740nrmk",
+  "synced_hash": "e5c14feaf9290128"
+}
