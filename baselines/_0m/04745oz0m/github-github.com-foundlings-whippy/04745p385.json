@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize redundant self type names in inherent method signatures",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T05:05:43Z",
+  "synced_event": "04745oz6v",
+  "synced_hash": "22d61be9054ce538"
+}
