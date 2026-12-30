@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,7 +18,7 @@
     "title": "Preserve borrowed Option bindings in question_mark let-else edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:15:42Z",
+  "synced_at": "2026-12-30T18:16:20Z",
   "synced_event": "047597zh0",
-  "synced_hash": "0483388a87a43464"
+  "synced_hash": "73c18397690bfdfb"
 }
