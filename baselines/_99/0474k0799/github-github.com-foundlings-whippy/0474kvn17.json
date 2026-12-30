@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8217175981"
+      "8217175981",
+      "8217563769"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect unnecessary owned values in single opaque return paths",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:13:45Z",
-  "synced_event": "0474ksd6o",
-  "synced_hash": "fd46116b949ebf33"
+  "synced_at": "2026-12-30T10:15:56Z",
+  "synced_event": "0474kvrct",
+  "synced_hash": "62972d75475d8beb"
 }
