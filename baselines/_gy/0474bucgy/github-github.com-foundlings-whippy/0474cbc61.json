@@ -5,7 +5,7 @@
       "sha": "81a22e9183ed8cb0"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8213440658"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Supply the pinned interior-mutable auxiliary crate in ordinary replay",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:19:43Z",
-  "synced_event": "0474c8v31",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T07:21:17Z",
+  "synced_event": "0474cba66",
+  "synced_hash": "16a58ea6ad77f564"
 }
