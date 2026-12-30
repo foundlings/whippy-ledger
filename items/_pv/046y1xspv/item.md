@@ -1,5 +1,5 @@
 id: 046y1xspv
-kind: task
+kind: epic
 title: Supply trusted prebuilt proc macros and generated inputs
 parent: 
 needs: 
