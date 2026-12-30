@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Check contiguous integer patterns inside standard matches invocations",
     "type": ""
   },
-  "synced_at": "2026-12-30T13:33:55Z",
-  "synced_event": "0474vjp43",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T13:36:44Z",
+  "synced_event": "0474vmycq",
+  "synced_hash": "f37a8bffd4b959bd"
 }
