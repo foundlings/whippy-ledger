@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8237842289"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve eleven transmute_ptr_to_ref diagnostics for pointer wrappers",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:17:45Z",
-  "synced_event": "0475p6072",
-  "synced_hash": "eafccf03a10f64ab"
+  "synced_at": "2026-12-30T23:21:47Z",
+  "synced_event": "0475pcvhr",
+  "synced_hash": "248005fbe5e62707"
 }
