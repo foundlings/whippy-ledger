@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect unnecessary copied and cloned items in borrowed iteration loops",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:36:29Z",
+  "synced_at": "2026-12-30T09:56:07Z",
   "synced_event": "0474jcqai",
-  "synced_hash": "d60e6da91ca18a45"
+  "synced_hash": "85f193bd74e2c9ec"
 }
