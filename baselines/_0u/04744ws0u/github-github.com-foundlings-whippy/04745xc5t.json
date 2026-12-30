@@ -5,7 +5,7 @@
       "sha": "b51239a4efdff340"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,14 +15,15 @@
     "comments": [
       "8210319085",
       "8210516530",
-      "8210535682"
+      "8210535682",
+      "8210705717"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize redundant self type names in written Rust patterns",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:09:17Z",
-  "synced_event": "04745vpf6",
-  "synced_hash": "ecbac8b5aadf8614"
+  "synced_at": "2026-12-30T05:10:35Z",
+  "synced_event": "04745x8a4",
+  "synced_hash": "3889bec7743a93ae"
 }
