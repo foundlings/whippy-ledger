@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T23:22:16Z", "commits": ["b11a2607bbd2ceb649a791e908371eb3465254ac"], "evidence_ref": "0475pdwah", "results": [{"actual": "python3 scripts/check-wrapped-pointer.py found eight missing primary warnings and zero extras against the pinned driver.", "check": 2, "outcome": "fail"}], "revision": "0475p6072", "type": "observation"}
