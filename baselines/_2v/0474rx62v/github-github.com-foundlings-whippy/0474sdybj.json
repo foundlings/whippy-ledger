@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Recognize primitive arithmetic closures in bool::then",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:19:36Z",
+  "synced_at": "2026-12-30T12:29:01Z",
   "synced_event": "0474s7n87",
-  "synced_hash": "1eea2ee33e5a9012"
+  "synced_hash": "d318a98fee874f88"
 }
