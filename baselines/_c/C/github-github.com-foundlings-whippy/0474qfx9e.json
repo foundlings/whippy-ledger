@@ -175,6 +175,10 @@
     "8219884595": {
       "ledger": "0474qf9bv",
       "sha": "641f007f5d06b9b3"
+    },
+    "8219893707": {
+      "ledger": "0474qfnhy",
+      "sha": "909a775d8d072c28"
     }
   },
   "column": "In progress",
@@ -236,6 +240,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:52:44Z",
-  "synced_event": "0474qf9bv",
+  "synced_event": "0474qfnhy",
   "synced_hash": "da5807ea192584ff"
 }
