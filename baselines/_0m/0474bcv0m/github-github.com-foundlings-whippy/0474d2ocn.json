@@ -5,7 +5,7 @@
       "sha": "1ce98cc9a1fdaf91"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8213780178"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect shared tail expressions in match arms",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:35:15Z",
-  "synced_event": "0474d28ay",
-  "synced_hash": "8fe9df822262d8f1"
+  "synced_at": "2026-12-30T07:36:37Z",
+  "synced_event": "0474d2k6r",
+  "synced_hash": "986c616cc0723134"
 }
