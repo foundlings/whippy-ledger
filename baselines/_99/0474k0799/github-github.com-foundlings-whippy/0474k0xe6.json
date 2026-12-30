@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8217175981"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect unnecessary owned values in single opaque return paths",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:58:13Z",
-  "synced_event": "0474k07cu",
-  "synced_hash": "6de18dec148f21e7"
+  "synced_at": "2026-12-30T09:58:31Z",
+  "synced_event": "0474k0uec",
+  "synced_hash": "fd46116b949ebf33"
 }
