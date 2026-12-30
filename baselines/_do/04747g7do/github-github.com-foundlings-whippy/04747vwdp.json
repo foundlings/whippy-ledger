@@ -1,5 +1,6 @@
 {
-  "column": "Backlog",
+  "cmap": {},
+  "column": "In progress",
   "linked": [
     "047470u43"
   ],
@@ -9,13 +10,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8211534377"
+    ],
     "labels": [],
     "open": true,
     "title": "Apply nagz base counts to written standard output diagnostics",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:42:04Z",
-  "synced_event": "04747g7es",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T05:50:46Z",
+  "synced_event": "04747w1fo",
+  "synced_hash": "f35f1b89c9efc202"
 }
