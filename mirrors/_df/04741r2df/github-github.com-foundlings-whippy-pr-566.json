@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-manual-memcpy-counter",
+  "items": [
+    "04741r2df"
+  ],
+  "kind": "pr",
+  "number": 566,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
