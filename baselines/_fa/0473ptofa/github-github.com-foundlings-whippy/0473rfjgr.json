@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +11,11 @@
       "8203775766"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report explicit and implicit borrows as raw pointers",
     "type": ""
   },
-  "synced_at": "2026-12-30T00:01:21Z",
-  "synced_event": "0473rf5e4",
-  "synced_hash": "b83ed5b928cce887"
+  "synced_at": "2026-12-30T00:14:54Z",
+  "synced_event": "0473rfd16",
+  "synced_hash": "c2f901ffbefba54b"
 }
