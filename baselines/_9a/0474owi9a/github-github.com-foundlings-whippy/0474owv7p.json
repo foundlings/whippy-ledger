@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize redundant Boolean and standard variant matches invocations",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T11:17:45Z",
+  "synced_event": "0474owibm",
+  "synced_hash": "ffa10fa5b002b73b"
+}
