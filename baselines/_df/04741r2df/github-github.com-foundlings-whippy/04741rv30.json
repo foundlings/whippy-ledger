@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8209002531"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize indexed copy loops with trailing unit-step counters",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:45:17Z",
-  "synced_event": "04741r2fy",
-  "synced_hash": "8292d185a2708883"
+  "synced_at": "2026-12-30T03:45:43Z",
+  "synced_event": "04741rrdw",
+  "synced_hash": "83a0594e8e17836a"
 }
