@@ -5,7 +5,7 @@
       "sha": "5811237739baec61"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8210555604"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect suboptimal units in written stable Duration constructors",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:01:51Z",
-  "synced_event": "04745kmbm",
-  "synced_hash": "90c6bda9d7ee1b7f"
+  "synced_at": "2026-12-30T05:04:00Z",
+  "synced_event": "04745kx4v",
+  "synced_hash": "b08fa1efcba9cc86"
 }
