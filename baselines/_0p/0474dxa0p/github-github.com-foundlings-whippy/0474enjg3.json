@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [
     "0474cmj5x"
   ],
@@ -18,7 +18,7 @@
     "title": "Preserve Nagz source overrides beneath group forbids",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:57:58Z",
+  "synced_at": "2026-12-30T08:08:40Z",
   "synced_event": "0474eiaf5",
-  "synced_hash": "cf52fa4b923b0c3a"
+  "synced_hash": "f00e83accaef2a61"
 }
