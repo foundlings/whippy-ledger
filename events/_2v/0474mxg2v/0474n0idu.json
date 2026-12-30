@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T10:39:03Z", "commits": ["b01769d4f021ae8c6c9a15656ae9570936c78dfd"], "evidence_ref": "0474n0i9i", "results": [{"actual": "Pinned Clippy reports both marked bounded index loops and accepts the four quiet cases. Baseline Whippy misses both findings without extras.", "check": 2, "outcome": "fail"}], "revision": "0474mxg8f", "type": "observation"}
