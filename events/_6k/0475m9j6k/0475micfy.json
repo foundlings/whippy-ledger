@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T22:23:37Z", "commits": ["a2a1150d8d369f38e22d48218cafd94a8cf2454b"], "evidence_ref": "0475micfv", "results": [{"actual": "python3 scripts/check-equal.py accepted all 17 driver anchors then compared only 16 sites and failed with a false extra at line 51 column 13.", "check": 1, "outcome": "fail"}], "revision": "0475mbu0n", "type": "observation"}
