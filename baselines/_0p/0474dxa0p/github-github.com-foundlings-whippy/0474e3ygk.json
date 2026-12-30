@@ -1,6 +1,8 @@
 {
   "column": "Ready",
-  "linked": [],
+  "linked": [
+    "0474cmj5x"
+  ],
   "parent_number": 134,
   "priority": "P2",
   "seen": {
