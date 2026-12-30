@@ -5,7 +5,7 @@
       "sha": "a7a31a83a7623fd6"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [
     "047470u43"
   ],
@@ -20,11 +20,11 @@
       "8211962834"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Apply nagz base counts to written standard output diagnostics",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:11:01Z",
-  "synced_event": "04748yqc4",
-  "synced_hash": "f35f1b89c9efc202"
+  "synced_at": "2026-12-30T06:13:02Z",
+  "synced_event": "04748z283",
+  "synced_hash": "4e271fcca97205c0"
 }
