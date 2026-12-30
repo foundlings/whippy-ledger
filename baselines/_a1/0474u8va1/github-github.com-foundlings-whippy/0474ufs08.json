@@ -5,7 +5,7 @@
       "sha": "eef90ce36874dff9"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8221857101"
+      "8221857101",
+      "8221923959"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Restore exhaustive evidence matches in three rule test helpers",
     "type": ""
   },
-  "synced_at": "2026-12-30T13:07:18Z",
-  "synced_event": "0474udmix",
-  "synced_hash": "0992b085d81b41db"
+  "synced_at": "2026-12-30T13:10:56Z",
+  "synced_event": "0474ufmfa",
+  "synced_hash": "18689aff0aeb009e"
 }
