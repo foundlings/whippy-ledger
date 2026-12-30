@@ -5,7 +5,7 @@
       "sha": "1e824dfff3342987"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8215501558"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect explicit dereferences passed to typed callables",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:49:27Z",
-  "synced_event": "0474gpt9u",
-  "synced_hash": "a18bd4b4310a154a"
+  "synced_at": "2026-12-30T08:52:40Z",
+  "synced_event": "0474gqh93",
+  "synced_hash": "dcd28b490dd74f2b"
 }
