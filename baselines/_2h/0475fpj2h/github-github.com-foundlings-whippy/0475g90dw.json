@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve manual Option filters and preserve predicate edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:29:57Z",
+  "synced_at": "2026-12-30T20:36:09Z",
   "synced_event": "0475g48e8",
-  "synced_hash": "3921dc4d6fc752aa"
+  "synced_hash": "be2574e49836d077"
 }
