@@ -215,6 +215,14 @@
     "8219948335": {
       "ledger": "0474qjeoy",
       "sha": "add7e3dc44e202f1"
+    },
+    "8219956434": {
+      "ledger": "0474qjvks",
+      "sha": "9dfca52a97ebda2a"
+    },
+    "8219956842": {
+      "ledger": "0474qk9d4",
+      "sha": "fc0c2b95b31c610b"
     }
   },
   "column": "In progress",
@@ -277,7 +285,8 @@
       "8219919324",
       "8219925793",
       "8219932696",
-      "8219940077"
+      "8219940077",
+      "8219948335"
     ],
     "labels": [],
     "open": true,
@@ -285,6 +294,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:52:44Z",
-  "synced_event": "0474qjeoy",
+  "synced_event": "0474qk9d4",
   "synced_hash": "da5807ea192584ff"
 }
