@@ -5,7 +5,7 @@
       "sha": "d1a54b6035a4a7ab"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [
     "0474csnca"
   ],
@@ -20,11 +20,11 @@
       "8214230305"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Include default Clippy categories in the aggregate all selector",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:55:33Z",
-  "synced_event": "0474e2ddz",
-  "synced_hash": "860003c133cbe2ae"
+  "synced_at": "2026-12-30T07:57:10Z",
+  "synced_event": "0474e2r07",
+  "synced_hash": "1dae526f19c10648"
 }
