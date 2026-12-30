@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose specialized logarithm bases and same-base log division",
     "type": ""
   },
-  "synced_at": "2026-12-30T02:19:58Z",
+  "synced_at": "2026-12-30T02:20:42Z",
   "synced_event": "0473xgogw",
-  "synced_hash": "d34669a5bb0ffdca"
+  "synced_hash": "9bb1773778279dda"
 }
