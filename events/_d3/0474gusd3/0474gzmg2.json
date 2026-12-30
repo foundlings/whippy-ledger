@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T08:56:26Z", "commits": ["332d6b396016bb7b4ab46ab821c444e1c5f10059"], "evidence_ref": "0474gzmdm", "results": [{"actual": "Pinned fixture replay added exactly 253:41, 301:20 and 304:9 with no lost matches, extras or wrong levels.", "check": 1, "outcome": "pass"}], "revision": "0474gusm8", "type": "observation"}
