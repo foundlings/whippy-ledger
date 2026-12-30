@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect repeated self types in recursive data declarations",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:12:27Z",
+  "synced_at": "2026-12-30T10:33:01Z",
   "synced_event": "0474m2qf4",
-  "synced_hash": "2f0b0aa77c09f0ee"
+  "synced_hash": "3ca4c676b1e285b1"
 }
