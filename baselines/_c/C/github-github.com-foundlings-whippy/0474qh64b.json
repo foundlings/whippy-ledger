@@ -187,6 +187,10 @@
     "8219902992": {
       "ledger": "0474qgfee",
       "sha": "f5aea41d6a86b908"
+    },
+    "8219911504": {
+      "ledger": "0474qgua3",
+      "sha": "0a35cb4ded667ac3"
     }
   },
   "column": "In progress",
@@ -242,7 +246,8 @@
       "8219879432",
       "8219884595",
       "8219893707",
-      "8219898261"
+      "8219898261",
+      "8219902992"
     ],
     "labels": [],
     "open": true,
@@ -250,6 +255,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:52:44Z",
-  "synced_event": "0474qgfee",
+  "synced_event": "0474qgua3",
   "synced_hash": "da5807ea192584ff"
 }
