@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve manual Option filters and preserve predicate edits",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T20:24:49Z",
+  "synced_event": "0475fpjd6",
+  "synced_hash": "afcfcaf05aab8946"
+}
