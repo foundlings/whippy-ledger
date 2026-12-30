@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Move eligible nested if conditions into match guards",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T17:23:39Z",
+  "synced_event": "04756twii",
+  "synced_hash": "d5c83c933f8f2013"
+}
