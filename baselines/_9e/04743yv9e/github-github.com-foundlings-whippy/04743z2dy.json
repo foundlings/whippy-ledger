@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect infinite loops in written async functions and immediately awaited blocks",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T04:30:42Z",
+  "synced_event": "04743yvex",
+  "synced_hash": "58ad40b93d20ea42"
+}
