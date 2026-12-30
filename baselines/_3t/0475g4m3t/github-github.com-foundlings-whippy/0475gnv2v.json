@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve manual ASCII comparisons and preserve receiver borrowing",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:38:12Z",
+  "synced_at": "2026-12-30T20:44:14Z",
   "synced_event": "0475gi1dh",
-  "synced_hash": "28db42ea4a5cd058"
+  "synced_hash": "5d3fc80545efc4ba"
 }
