@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect redundant casts of inference-stable trait method results",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:17:03Z",
+  "synced_at": "2026-12-30T09:18:42Z",
   "synced_event": "0474hukaj",
-  "synced_hash": "04e6e4890e8c0c97"
+  "synced_hash": "48ee8b255c63cf70"
 }
