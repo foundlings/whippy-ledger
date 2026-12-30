@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve signed abs casts in written standard assert_eq arguments",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T15:09:58Z",
+  "synced_event": "047509ocu",
+  "synced_hash": "1e10e0efdd53077d"
+}
