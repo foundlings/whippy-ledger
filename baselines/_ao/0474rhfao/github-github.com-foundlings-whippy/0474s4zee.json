@@ -5,7 +5,7 @@
       "sha": "0a102703a9bee62b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8220726075"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match mirrored destructuring in standard slice sort closures",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:22:49Z",
-  "synced_event": "0474s4k5x",
-  "synced_hash": "6491e833deb4fd78"
+  "synced_at": "2026-12-30T12:23:48Z",
+  "synced_event": "0474s4v72",
+  "synced_hash": "f0bb675ec875f3b6"
 }
