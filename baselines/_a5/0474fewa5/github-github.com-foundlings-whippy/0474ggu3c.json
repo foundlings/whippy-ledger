@@ -5,7 +5,7 @@
       "sha": "67f71a73e976decb"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8215382606"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect shared prefixes and suffixes in if chains",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:44:29Z",
-  "synced_event": "0474gge8n",
-  "synced_hash": "7da8de545947de6c"
+  "synced_at": "2026-12-30T08:46:08Z",
+  "synced_event": "0474ggq90",
+  "synced_hash": "9a84630a50b3ace3"
 }
