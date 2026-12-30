@@ -5,7 +5,7 @@
       "sha": "abca16bfc4e5c12e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8213903361"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Restrict Nagz pedantic group expansion to its pinned lint inventory",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:40:51Z",
-  "synced_event": "0474decg5",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T07:45:33Z",
+  "synced_event": "0474detdg",
+  "synced_hash": "df25b218db76c3c7"
 }

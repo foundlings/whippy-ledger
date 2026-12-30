@@ -1,0 +1,19 @@
+{
+  "column": "Backlog",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Restrict Nagz restriction group expansion to recognized lints",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T07:45:47Z",
+  "synced_event": "0474df3fp",
+  "synced_hash": "75e4e057779b8b87"
+}
