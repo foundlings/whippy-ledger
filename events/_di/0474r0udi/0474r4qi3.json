@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T12:03:10Z", "commits": ["648157725d470b9b6249ec724260a0c50a7eb0d9"], "evidence_ref": "0474r4qfw", "results": [{"actual": "python3 scripts/check-sort-integer-key.py against the prior worker missed pinned warnings at 29:5, 31:5, 32:5 and 36:5 with no extras.", "check": 2, "outcome": "fail"}], "revision": "0474r0ugh", "type": "observation"}
