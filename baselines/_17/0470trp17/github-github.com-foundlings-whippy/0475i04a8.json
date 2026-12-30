@@ -15,7 +15,8 @@
     "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trp17` \u00b7 Reviewed revision `0470trr76`\n\n## Scope\n\nWhippy leaves the following Clippy lints unregistered in the current coverage report. Projects using `unsound_collection_transmute`, `eager_transmute`, `wrong_transmute`, `useless_transmute`, `missing_transmute_annotations`, `transmute_int_to_non_zero`, `transmute_int_to_bool` have no corresponding diagnostics.\n\nAdd independent checks for `unsound_collection_transmute`, `eager_transmute`, `wrong_transmute`, `useless_transmute`, `missing_transmute_annotations`, `transmute_int_to_non_zero`, `transmute_int_to_bool` using the pinned Clippy implementations as guidance. Resolve standard conversion calls with explicit types, collection operands, primitive destinations and eager evaluation. Distinguish user functions with the same spelling. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned Clippy driver, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Match at least one pinned UI site for each name. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #252](https://github.com/foundlings/whippy/pull/252) \u00b7 `python3 scripts/check-move_bits.py`\n\nThe earlier build missed 10 original observations. Red `sqptmtvx`. First implementation `tmtkmlzr`. Integrated check `yrnsskwn`.\n\nThe selected native comparison matched 60 sites and missed 18 across these 7 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
     "comments": [
       "8151569586",
-      "8169217338"
+      "8169217338",
+      "8234795129"
     ],
     "labels": [],
     "open": true,
@@ -24,5 +25,5 @@
   },
   "synced_at": "2026-12-29T06:56:16Z",
   "synced_event": "0471roero",
-  "synced_hash": "d7e281bc8187b582"
+  "synced_hash": ""
 }
