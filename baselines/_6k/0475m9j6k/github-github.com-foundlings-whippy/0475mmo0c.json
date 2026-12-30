@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Require all 17 driver diagnostics in the typed eq_op check",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:25:06Z",
+  "synced_at": "2026-12-30T22:25:37Z",
   "synced_event": "0475micfy",
-  "synced_hash": "37601102c3d68f9d"
+  "synced_hash": "a849824bb5d91d2d"
 }
