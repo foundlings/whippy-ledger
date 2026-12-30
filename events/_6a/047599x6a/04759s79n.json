@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T18:23:47Z", "commits": ["cb39e40e2711ae135b110deb724da17c90ee30cf"], "evidence_ref": "04759s73d", "results": [{"actual": "First native comparison found 12 extra counter diagnostics on 11 manual copy loops. Original copy control reproduced one extra at line 28.", "check": 3, "outcome": "fail"}], "revision": "047599x99", "type": "observation"}
