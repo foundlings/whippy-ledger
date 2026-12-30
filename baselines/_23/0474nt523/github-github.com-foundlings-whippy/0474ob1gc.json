@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect bounded range loop indexes through nested standard arrays and vectors",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:55:37Z",
+  "synced_at": "2026-12-30T11:05:40Z",
   "synced_event": "0474o52ep",
-  "synced_hash": "885a4e1a8d622f2e"
+  "synced_hash": "7ab0dbc29f7528e8"
 }
