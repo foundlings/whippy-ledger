@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve len_zero on custom receivers and verified macro constants",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:11:23Z",
+  "synced_at": "2026-12-30T20:18:28Z",
   "synced_event": "0475faoby",
-  "synced_hash": "2a5adcb49aae7e98"
+  "synced_hash": "775c23d46e80ba1d"
 }
