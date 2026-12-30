@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve eager expect messages and preserve lazy panic edits",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T20:16:16Z",
+  "synced_event": "0475f9uiq",
+  "synced_hash": "293aef3517d23954"
+}
