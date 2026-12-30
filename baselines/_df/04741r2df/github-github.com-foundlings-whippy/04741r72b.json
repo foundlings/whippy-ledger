@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize indexed copy loops with trailing unit-step counters",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T03:45:17Z",
+  "synced_event": "04741r2fy",
+  "synced_hash": "8292d185a2708883"
+}
