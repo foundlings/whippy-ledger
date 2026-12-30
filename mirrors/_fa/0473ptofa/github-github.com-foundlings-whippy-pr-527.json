@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-borrow-as-ptr",
+  "items": [
+    "0473ptofa"
+  ],
+  "kind": "pr",
+  "number": 527,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
