@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve ten needless_nonzero_get operator warnings and removal edits",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T23:52:23Z",
+  "synced_event": "0475qvc5i",
+  "synced_hash": "720792958378c4c6"
+}
