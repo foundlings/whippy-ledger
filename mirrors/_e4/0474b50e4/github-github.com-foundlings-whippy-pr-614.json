@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-imported-const-variant",
+  "items": [
+    "0474b50e4"
+  ],
+  "kind": "pr",
+  "number": 614,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
