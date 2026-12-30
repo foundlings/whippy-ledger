@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8213604835"
+    ],
     "labels": [],
     "open": true,
     "title": "Include default Clippy categories in the aggregate all selector",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:27:20Z",
-  "synced_event": "0474cmjd3",
-  "synced_hash": "4296f2ba0dc35711"
+  "synced_at": "2026-12-30T07:27:51Z",
+  "synced_event": "0474cne77",
+  "synced_hash": "7d6c8a3eabb7bdac"
 }
