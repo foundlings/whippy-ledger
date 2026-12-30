@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify the raw pointer borrow and byte pattern branches together",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T00:01:27Z",
+  "synced_event": "0473qs7dj",
+  "synced_hash": "09cc18fc6c576801"
+}
