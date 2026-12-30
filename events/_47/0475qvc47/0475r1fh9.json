@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T23:55:50Z", "commits": ["f00323b6d30b4ec320a9130b58cfd69f4bc43aca"], "evidence_ref": "0475r1fgq", "results": [{"actual": "check-nonzero-operators.py missed six driver locations and produced zero extras.", "check": 2, "outcome": "fail"}], "revision": "0475qvc5i", "type": "observation"}
