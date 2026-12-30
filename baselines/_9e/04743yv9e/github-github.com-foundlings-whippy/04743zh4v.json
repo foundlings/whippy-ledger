@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8209923745"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect infinite loops in written async functions and immediately awaited blocks",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:30:42Z",
-  "synced_event": "04743yvex",
-  "synced_hash": "58ad40b93d20ea42"
+  "synced_at": "2026-12-30T04:31:00Z",
+  "synced_event": "04743zc5t",
+  "synced_hash": "e6d70ac8bf0e1f2a"
 }
