@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,7 +17,7 @@
     "title": "Recognize Boolean map comparisons to Some or Ok",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:08:59Z",
+  "synced_at": "2026-12-30T04:14:40Z",
   "synced_event": "04742yteb",
-  "synced_hash": "15bb7f33a978ac37"
+  "synced_hash": "c06d95a15e2ad6d9"
 }
