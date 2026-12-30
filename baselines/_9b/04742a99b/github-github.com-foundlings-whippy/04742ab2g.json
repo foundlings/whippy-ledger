@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize Boolean map followed by unwrap_or_default",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T03:56:26Z",
+  "synced_event": "04742a9cv",
+  "synced_hash": "97b0529fec90d8ae"
+}
