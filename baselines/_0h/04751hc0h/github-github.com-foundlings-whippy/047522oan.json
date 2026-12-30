@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Recognize Option map branches with wildcard fallbacks, references and destructuring",
     "type": ""
   },
-  "synced_at": "2026-12-30T15:35:12Z",
+  "synced_at": "2026-12-30T15:46:39Z",
   "synced_event": "04751tscb",
-  "synced_hash": "5c6b3fee9e3b37ec"
+  "synced_hash": "05261dcbf98cd934"
 }
