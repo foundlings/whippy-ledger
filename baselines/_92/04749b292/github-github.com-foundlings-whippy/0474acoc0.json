@@ -5,7 +5,7 @@
       "sha": "9a0d6000beb92883"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8212566678"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve borrows of trait constant defaults and overrides",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:39:53Z",
-  "synced_event": "0474ac44r",
-  "synced_hash": "47537b50e358e6da"
+  "synced_at": "2026-12-30T06:41:12Z",
+  "synced_event": "0474achay",
+  "synced_hash": "e3ae91417a69a6d4"
 }
