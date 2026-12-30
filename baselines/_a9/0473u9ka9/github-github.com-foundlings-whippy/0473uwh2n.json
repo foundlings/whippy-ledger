@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose specialized primitive floating-point powers",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:13:20Z",
+  "synced_at": "2026-12-30T01:25:32Z",
   "synced_event": "0473unedi",
-  "synced_hash": "c95d3daaa7b7bbea"
+  "synced_hash": "e2737d55028413c1"
 }
