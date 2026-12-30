@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-map-unit",
+  "items": [
+    "04751r87a"
+  ],
+  "kind": "pr",
+  "number": 700,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
