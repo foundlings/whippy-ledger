@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8208536354"
+    ],
     "labels": [],
     "open": true,
     "title": "Restore the edit gate command contract test",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:22:56Z",
-  "synced_event": "04740nrmk",
-  "synced_hash": "e5c14feaf9290128"
+  "synced_at": "2026-12-30T03:23:25Z",
+  "synced_event": "04740ocnf",
+  "synced_hash": "5ffc990ba56beef2"
 }
