@@ -1,5 +1,5 @@
 id: 046y1xsns
-kind: task
+kind: epic
 title: Support macro-generated arithmetic and casts
 parent: 
 needs: 
