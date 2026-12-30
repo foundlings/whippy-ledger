@@ -17,11 +17,11 @@
       "8204383883"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Verify the raw pointer borrow and byte pattern branches together",
     "type": ""
   },
-  "synced_at": "2026-12-30T00:12:10Z",
-  "synced_event": "0473rek8t",
-  "synced_hash": "54d4b6fc46dfb58b"
+  "synced_at": "2026-12-30T00:14:39Z",
+  "synced_event": "0473rex8p",
+  "synced_hash": "6a60426b0ec35399"
 }
