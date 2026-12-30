@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve manual unwrap_or fallbacks on Option and Result",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:57:57Z",
+  "synced_at": "2026-12-30T20:58:28Z",
   "synced_event": "0475h4ycz",
-  "synced_hash": "d3b7d5de472b5ada"
+  "synced_hash": "56412fcaa078ac2d"
 }
