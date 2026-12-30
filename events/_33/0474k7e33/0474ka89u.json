@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T10:03:53Z", "commits": ["773dc72cc87263c5b3c5d8406f84e9f0fb5d016d"], "evidence_ref": "0474ka86p", "results": [{"actual": "Pinned Clippy reported all six original positive sites and accepted the quiet examples. Baseline Whippy missed all six and emitted no extras.", "check": 2, "outcome": "fail"}], "revision": "0474k7e42", "type": "observation"}
