@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Cover direct checked unwrap and expect in both guard arms",
     "type": ""
   },
-  "synced_at": "2026-12-30T02:53:42Z",
+  "synced_at": "2026-12-30T03:26:33Z",
   "synced_event": "047403sg2",
-  "synced_hash": "31f66e358e43b593"
+  "synced_hash": "64aaf9a904892008"
 }
