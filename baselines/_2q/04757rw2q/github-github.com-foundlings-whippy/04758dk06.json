@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8229729042"
+    ],
     "labels": [],
     "open": true,
     "title": "Check nested match fallbacks, guarded arms and reference patterns",
     "type": ""
   },
-  "synced_at": "2026-12-30T17:42:58Z",
-  "synced_event": "04757rw2y",
-  "synced_hash": "9cf1c8e7415aa653"
+  "synced_at": "2026-12-30T17:55:29Z",
+  "synced_event": "04758dfmy",
+  "synced_hash": "19533f1a62981386"
 }
