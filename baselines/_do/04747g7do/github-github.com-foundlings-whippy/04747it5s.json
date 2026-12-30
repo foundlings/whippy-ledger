@@ -1,6 +1,8 @@
 {
   "column": "Backlog",
-  "linked": [],
+  "linked": [
+    "047470u43"
+  ],
   "parent_number": 134,
   "priority": "P2",
   "seen": {
