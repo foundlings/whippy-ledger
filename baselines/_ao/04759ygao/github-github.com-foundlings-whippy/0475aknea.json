@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve shift operand widths and edits for manual_rotate",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:39:51Z",
+  "synced_at": "2026-12-30T18:40:26Z",
   "synced_event": "0475aibfx",
-  "synced_hash": "3351714f30bbfc41"
+  "synced_hash": "3688622b0b3217a7"
 }
