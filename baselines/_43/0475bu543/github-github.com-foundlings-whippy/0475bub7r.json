@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve eager_transmute guards, constrained types and lazy edits",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T19:05:51Z",
+  "synced_event": "0475bu59r",
+  "synced_hash": "3160c4f9f3c1fc81"
+}
