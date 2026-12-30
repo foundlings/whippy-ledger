@@ -5,7 +5,7 @@
       "sha": "b9898d89e9a8e71c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8232435573"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve unnecessary_map_or predicates and preserve comparison edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:37:57Z",
-  "synced_event": "0475dfag6",
-  "synced_hash": "85085b07dff56bc8"
+  "synced_at": "2026-12-30T19:38:48Z",
+  "synced_event": "0475dfk57",
+  "synced_hash": "63987b431dc75b95"
 }
