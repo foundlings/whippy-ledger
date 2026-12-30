@@ -5,7 +5,7 @@
       "sha": "c216a53762d0704a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8237370173"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve eleven missing iter_out_of_bounds warnings for skip and take",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:00:37Z",
-  "synced_event": "0475ocpdp",
-  "synced_hash": "d3beddc6d6b5963a"
+  "synced_at": "2026-12-30T23:01:28Z",
+  "synced_event": "0475od15i",
+  "synced_hash": "a176b095a1803109"
 }
