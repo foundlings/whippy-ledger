@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect constant comparisons outside fixed-width widening ranges",
     "type": ""
   },
-  "synced_at": "2026-12-30T00:04:51Z",
+  "synced_at": "2026-12-30T00:20:11Z",
   "synced_event": "0473qyk7x",
-  "synced_hash": "5a6549eb462846f9"
+  "synced_hash": "8004ede9f10e82c4"
 }
