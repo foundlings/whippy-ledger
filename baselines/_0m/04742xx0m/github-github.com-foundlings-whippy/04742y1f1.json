@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize Option predicate compositions and Result-to-Option predicate chains",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T04:09:41Z",
+  "synced_event": "04742xx3s",
+  "synced_hash": "4d880fd6adf41ebf"
+}
