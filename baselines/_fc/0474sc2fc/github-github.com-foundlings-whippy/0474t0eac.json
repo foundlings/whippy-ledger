@@ -5,7 +5,7 @@
       "sha": "b6eb42a702f0442a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8221167180"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize guarded match and assignment forms of integer manual_clamp",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:40:23Z",
-  "synced_event": "0474syq0w",
-  "synced_hash": "0c62a8c39142fc3a"
+  "synced_at": "2026-12-30T12:41:39Z",
+  "synced_event": "0474t0ge7",
+  "synced_hash": "44a8b38e999f276a"
 }
