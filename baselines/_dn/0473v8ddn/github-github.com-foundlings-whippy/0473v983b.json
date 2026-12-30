@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8206206627"
+    ],
     "labels": [],
     "open": true,
     "title": "Diagnose primitive floating-point multiply-add expressions",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:32:31Z",
-  "synced_event": "0473v8dhi",
-  "synced_hash": "1f9ca4425b61de54"
+  "synced_at": "2026-12-30T01:32:56Z",
+  "synced_event": "0473v92fd",
+  "synced_hash": "0c1c6a49fe893651"
 }
