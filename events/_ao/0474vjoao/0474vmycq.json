@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T13:34:53Z", "commits": ["fea7e3afa5175c8703c2b27164f7e8496ca7efac"], "evidence_ref": "0474vmy7o", "results": [{"actual": "python3 scripts/check-matches-ranges.py verified five pinned warnings and reported all five missing, zero extras.", "check": 2, "outcome": "fail"}], "revision": "0474vjp43", "type": "observation"}
