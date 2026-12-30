@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -17,6 +17,6 @@
     "type": ""
   },
   "synced_at": "2026-12-30T06:52:10Z",
-  "synced_event": "0474anbc0",
+  "synced_event": "0474awkeh",
   "synced_hash": "0b42505edc315dfd"
 }
