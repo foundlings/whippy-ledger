@@ -5,7 +5,7 @@
       "sha": "c8bcdea9e446763e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [
     "047451nf1"
   ],
@@ -19,11 +19,11 @@
       "8211106085"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Honor direct crate Duration constructor feature declarations",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:28:59Z",
-  "synced_event": "04746uqeq",
-  "synced_hash": "ee95972d13093105"
+  "synced_at": "2026-12-30T05:29:45Z",
+  "synced_event": "04746v357",
+  "synced_hash": "fb9a1c637a04de9a"
 }
