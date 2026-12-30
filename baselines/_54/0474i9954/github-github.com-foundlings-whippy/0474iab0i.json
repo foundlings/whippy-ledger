@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8216317775"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect unnecessary UTF-8 allocations before borrowing str",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:22:35Z",
-  "synced_event": "0474i99fb",
-  "synced_hash": "68a1df3ab077438d"
+  "synced_at": "2026-12-30T09:23:10Z",
+  "synced_event": "0474ia8af",
+  "synced_hash": "7ce5be85f9f64173"
 }
