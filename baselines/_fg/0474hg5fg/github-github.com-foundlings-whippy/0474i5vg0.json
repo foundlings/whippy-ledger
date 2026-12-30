@@ -5,7 +5,7 @@
       "sha": "38dd92f07d83168a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8216222339"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect redundant casts of inference-stable trait method results",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:18:42Z",
-  "synced_event": "0474i5g4m",
-  "synced_hash": "48ee8b255c63cf70"
+  "synced_at": "2026-12-30T09:20:35Z",
+  "synced_event": "0474i5r0g",
+  "synced_hash": "d6eff82fcdbba291"
 }
