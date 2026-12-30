@@ -1,8 +1,8 @@
 {
   "cmap": {
-    "8219754747": {
-      "ledger": "0474q5zip",
-      "sha": "f1d87b3ca878c490"
+    "8219749771": {
+      "ledger": "0474q5kgo",
+      "sha": "322fe1cedbef9309"
     }
   },
   "column": "In progress",
@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8174580184"
+      "8175042981",
+      "8219749771"
     ],
     "labels": [],
     "open": true,
-    "title": "Recognize eager-safe fallback paths and fields",
+    "title": "Cover eager values in additional Option and Result fallback methods",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:57:05Z",
-  "synced_event": "04726jmob",
+  "synced_at": "2026-12-29T06:57:08Z",
+  "synced_event": "04726zx5p",
   "synced_hash": ""
 }
