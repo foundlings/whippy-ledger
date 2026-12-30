@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect unnecessary UTF-8 allocations before borrowing str",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T09:22:35Z",
+  "synced_event": "0474i99fb",
+  "synced_hash": "68a1df3ab077438d"
+}
