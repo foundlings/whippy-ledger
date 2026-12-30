@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T08:57:30Z", "commits": ["c55d7cd076484b090dbb1c8a77120b7c8e9d9c44"], "evidence_ref": "0474h1fa3", "results": [{"actual": "All six pinned constructor locations and levels match. No previous diagnostics were lost, with zero extras or wrong levels.", "check": 1, "outcome": "pass"}], "revision": "0474gjp2q", "type": "observation"}
