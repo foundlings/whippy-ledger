@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize indexed copy and clone loops with standard slice-like operands",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:35:15Z",
+  "synced_at": "2026-12-30T03:48:02Z",
   "synced_event": "04741pii6",
-  "synced_hash": "8320a9c7fcbded4c"
+  "synced_hash": "5b8ff3f49776e8d9"
 }
