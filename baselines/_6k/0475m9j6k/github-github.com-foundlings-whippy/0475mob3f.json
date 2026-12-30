@@ -5,7 +5,7 @@
       "sha": "75cba9605a5d4bf7"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8236572664"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Require all 17 driver diagnostics in the typed eq_op check",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:25:37Z",
-  "synced_event": "0475mntbh",
-  "synced_hash": "a849824bb5d91d2d"
+  "synced_at": "2026-12-30T22:26:36Z",
+  "synced_event": "0475mo58y",
+  "synced_hash": "5ecb7cf770893095"
 }
