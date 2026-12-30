@@ -1,5 +1,5 @@
 id: 046y82vc9
-kind: issue
+kind: epic
 title: Pin complete Clippy and nagz inventories and differential evidence
 parent: A
 needs: 
