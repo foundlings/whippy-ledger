@@ -5,7 +5,7 @@
       "sha": "4ac6d702a3bf77c3"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8236480323"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve twelve eq_op diagnostics in standard assertion macros",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:21:39Z",
-  "synced_event": "0475mfzjt",
-  "synced_hash": "e545af63a44aa3d9"
+  "synced_at": "2026-12-30T22:22:37Z",
+  "synced_event": "0475mgb75",
+  "synced_hash": "d4911cb4e5b50aeb"
 }
