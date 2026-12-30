@@ -5,7 +5,7 @@
       "sha": "7a3f9f43950a154f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8211357868"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect written pointer and reference transmute pairs",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:41:31Z",
-  "synced_event": "04747hhg4",
-  "synced_hash": "997230aa3cd448b0"
+  "synced_at": "2026-12-30T05:43:04Z",
+  "synced_event": "04747ht74",
+  "synced_hash": "bfe4a2b84f779889"
 }
