@@ -5,7 +5,7 @@
       "sha": "27ae87ff66e044f6"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8212796286"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Inspect active values in borrowed constant products",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:50:41Z",
-  "synced_event": "0474av5ap",
-  "synced_hash": "c3c2b17e239a1ff3"
+  "synced_at": "2026-12-30T06:51:50Z",
+  "synced_event": "0474avj8z",
+  "synced_hash": "c47a73c2461af05c"
 }
