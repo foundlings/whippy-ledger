@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve eager_transmute guards, constrained types and lazy edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:15:10Z",
+  "synced_at": "2026-12-30T19:23:49Z",
   "synced_event": "0475cmoa0",
-  "synced_hash": "d98a0ee86c5af1cb"
+  "synced_hash": "b8886390b2ccdbd9"
 }
