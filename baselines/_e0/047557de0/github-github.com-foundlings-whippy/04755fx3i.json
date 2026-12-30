@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8228115466"
+    ],
     "labels": [],
     "open": true,
     "title": "Preserve conditional insertion and early exits in vacant map edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T16:50:39Z",
-  "synced_event": "047557dg5",
-  "synced_hash": "11f25041217d5ae8"
+  "synced_at": "2026-12-30T16:55:37Z",
+  "synced_event": "04755fqci",
+  "synced_hash": "63b51d12a1e87fff"
 }
