@@ -5,7 +5,7 @@
       "sha": "11592bc89f39b48f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8234746754"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve remaining question_mark sites in the primary UI file",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:09:09Z",
-  "synced_event": "0475hwq6h",
-  "synced_hash": "0ea45114b5cb55e7"
+  "synced_at": "2026-12-30T21:10:10Z",
+  "synced_event": "0475hx346",
+  "synced_hash": "27580f7c8e21cbc2"
 }
