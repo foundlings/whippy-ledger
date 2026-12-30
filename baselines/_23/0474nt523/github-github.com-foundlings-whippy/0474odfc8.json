@@ -5,7 +5,7 @@
       "sha": "373ad49077bf077b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8218859162"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect bounded range loop indexes through nested standard arrays and vectors",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:06:29Z",
-  "synced_event": "0474ocwfp",
-  "synced_hash": "885a4e1a8d622f2e"
+  "synced_at": "2026-12-30T11:07:04Z",
+  "synced_event": "0474oda5w",
+  "synced_hash": "70abc28078e37638"
 }
