@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve explicit loop counters across shadowed bindings and iterator forms",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T18:13:50Z",
+  "synced_event": "047599x99",
+  "synced_hash": "97b0a99779cf6aa3"
+}
