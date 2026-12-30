@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check nested match fallbacks, guarded arms and reference patterns",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T17:42:58Z",
+  "synced_event": "04757rw2y",
+  "synced_hash": "9cf1c8e7415aa653"
+}
