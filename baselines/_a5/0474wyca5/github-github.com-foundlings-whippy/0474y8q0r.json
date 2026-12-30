@@ -5,7 +5,7 @@
       "sha": "ba518b8ee5adbf3c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8223996430"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Remove temporary cache-check workspaces after success and failure",
     "type": ""
   },
-  "synced_at": "2026-12-30T14:27:04Z",
-  "synced_event": "0474y84fv",
-  "synced_hash": "dacedd1384a95ca6"
+  "synced_at": "2026-12-30T14:28:32Z",
+  "synced_event": "0474y8ict",
+  "synced_hash": "956238f85363bd65"
 }
