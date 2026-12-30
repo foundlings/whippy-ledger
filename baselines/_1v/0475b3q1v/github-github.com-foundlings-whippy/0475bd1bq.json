@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8231369101"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve diverging expressions and nested transfers for never_loop",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:51:06Z",
-  "synced_event": "0475b3q99",
-  "synced_hash": "151673e31c6a1e92"
+  "synced_at": "2026-12-30T18:56:25Z",
+  "synced_event": "0475bcycj",
+  "synced_hash": "14deb0b2147af496"
 }
