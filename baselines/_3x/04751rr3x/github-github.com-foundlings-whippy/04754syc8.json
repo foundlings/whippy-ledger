@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Check closure captures and coercions in mapped blocks and vec expressions",
     "type": ""
   },
-  "synced_at": "2026-12-30T16:41:39Z",
+  "synced_at": "2026-12-30T16:42:12Z",
   "synced_event": "04754n95g",
-  "synced_hash": "ee5510fe50221e5d"
+  "synced_hash": "a48640c8a9cd1173"
 }
