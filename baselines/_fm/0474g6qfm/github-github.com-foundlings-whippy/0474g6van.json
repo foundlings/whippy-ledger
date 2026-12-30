@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect explicit dereferences passed to typed callables",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T08:40:15Z",
+  "synced_event": "0474g6qoh",
+  "synced_hash": "57643c78526a1246"
+}
