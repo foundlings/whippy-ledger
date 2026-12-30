@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve shift operand widths and edits for manual_rotate",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T18:27:34Z",
+  "synced_event": "04759yghn",
+  "synced_hash": "27dc9f5e6d739ec6"
+}
