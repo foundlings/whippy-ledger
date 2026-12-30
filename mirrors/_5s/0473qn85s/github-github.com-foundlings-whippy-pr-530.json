@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-invalid-upcast-comparisons",
+  "items": [
+    "0473qn85s"
+  ],
+  "kind": "pr",
+  "number": 530,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
