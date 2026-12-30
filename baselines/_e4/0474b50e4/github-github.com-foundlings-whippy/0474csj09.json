@@ -5,7 +5,7 @@
       "sha": "1f9f4fa4e659908b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [
     "0474bucgy"
   ],
@@ -20,11 +20,11 @@
       "8213632019"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve active private variants in imported constant products",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:28:33Z",
-  "synced_event": "0474crseh",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T07:30:45Z",
+  "synced_event": "0474cs6d1",
+  "synced_hash": "416e2e7ab4894aac"
 }
