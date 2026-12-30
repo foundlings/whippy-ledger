@@ -5,7 +5,7 @@
       "sha": "bd002bc9cf3ac1c8"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8229985181"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check nested match fallbacks, guarded arms and reference patterns",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:04:45Z",
-  "synced_event": "04758vecm",
-  "synced_hash": "19533f1a62981386"
+  "synced_at": "2026-12-30T18:05:35Z",
+  "synced_event": "04758vq1f",
+  "synced_hash": "541132901e8e3042"
 }
