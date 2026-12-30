@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -12,11 +12,11 @@
       "8220032393"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Clear historical pull requests with unique commits",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:55:17Z",
-  "synced_event": "0474qqti7",
-  "synced_hash": "8b1bc3308b852b05"
+  "synced_at": "2026-12-30T11:59:12Z",
+  "synced_event": "0474qxo3z",
+  "synced_hash": "bced295c1629b7b5"
 }
