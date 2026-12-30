@@ -15,7 +15,8 @@
     "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Found while verifying [#295](https://github.com/foundlings/whippy/issues/295)\n\n## Scope\n\nThe assignment matcher now has 15 of 38 pinned manual_retain locations. Twenty-two borrowed iterator forms and a filtered character stream still allocate a replacement collection without a warning.\n\nSupport direct standard `iter().filter(...).copied()` or `cloned()` and `chars().filter(...).to_owned()` before collect on the same simple name. Require a compatible closure pattern, standard receiver and written MSRV. Exclude indirect iterator chains, richer places, complete method resolution and suggestion edits.\n\n## Acceptance criteria\n\nCommit a failing positive and negative driver comparison for borrowed sequences and strings. Include non-reference bindings, a changed destination, custom methods, explicit collect types and written MSRV negatives. Require 38 of 38 ordinary manual_retain locations against the pinned UI with zero extras, exact independent driver starts and levels in both profiles, no regressions in the frozen project or selected profiles and both combined gates.\n\nDirect standard forms match, ambiguous or structurally different forms stay quiet, and the implementation stays independent of compilation of scanned packages.\n\n## Progress\n\n- [x] Claim the reviewed Qew revision.\n- [x] Commit and reproduce the failing control.\n- [x] Verify the corrected rule and the frozen project.\n- [ ] Verify selected UI profiles and both gates.\n- [ ] Land the proof and check the ledger and issue.",
     "comments": [
       "8160508046",
-      "8169235731"
+      "8169235731",
+      "8234858776"
     ],
     "labels": [],
     "open": true,
