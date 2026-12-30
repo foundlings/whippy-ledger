@@ -1,5 +1,5 @@
 id: 046y82w16
-kind: issue
+kind: epic
 title: Verify diagnostic fidelity, fixes and independent workspace replays
 parent: A
 needs: 
