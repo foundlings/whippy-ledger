@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8238039838"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve ten impossible_comparisons warnings across ordered bounds",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:26:54Z",
-  "synced_event": "0475pmpgz",
-  "synced_hash": "1c49244c42408560"
+  "synced_at": "2026-12-30T23:30:29Z",
+  "synced_event": "0475pss58",
+  "synced_hash": "a49c6e8406ac8e48"
 }
