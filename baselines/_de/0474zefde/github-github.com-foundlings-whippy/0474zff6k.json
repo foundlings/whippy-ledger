@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8224712588"
+    ],
     "labels": [],
     "open": true,
     "title": "Match signed abs casts across integer widths with precise unsigned_abs edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T14:52:18Z",
-  "synced_event": "0474zefkt",
-  "synced_hash": "d44e544c27fd0ded"
+  "synced_at": "2026-12-30T14:52:50Z",
+  "synced_event": "0474zf78t",
+  "synced_hash": "59761f5cdcc5d24a"
 }
