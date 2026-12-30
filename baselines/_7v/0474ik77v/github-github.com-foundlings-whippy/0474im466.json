@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8216472538"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect needless owned keys passed to HashSet removal",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:29:24Z",
-  "synced_event": "0474ik79a",
-  "synced_hash": "0c9502ba58405726"
+  "synced_at": "2026-12-30T09:31:22Z",
+  "synced_event": "0474im9by",
+  "synced_hash": "46be337dee38c186"
 }
