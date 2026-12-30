@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Check implicit borrows of constant Index receivers",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:09:29Z",
+  "synced_at": "2026-12-30T07:15:32Z",
   "synced_event": "0474c0jf2",
-  "synced_hash": "60699ae057fee3bb"
+  "synced_hash": "4e1b97709c227805"
 }
