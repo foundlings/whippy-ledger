@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T12:31:40Z", "commits": ["a822503451445bdf9d8d534aef48028e462074af"], "evidence_ref": "0474sikd4", "results": [{"actual": "python3 scripts/check-integer-clamp.py on 683539a5 missed six original pinned diagnostics and emitted no extras.", "check": 2, "outcome": "fail"}], "revision": "0474sc2gv", "type": "observation"}
