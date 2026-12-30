@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Recognize equal written operands and constant values in eq_op",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:45:38Z",
+  "synced_at": "2026-12-30T06:03:52Z",
   "synced_event": "047485027",
-  "synced_hash": "93b07dfbdaf5acee"
+  "synced_hash": "cc40443c7da62277"
 }
