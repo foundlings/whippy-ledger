@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve unnecessary_map_or predicates and preserve comparison edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:37:20Z",
+  "synced_at": "2026-12-30T19:37:57Z",
   "synced_event": "0475dbo9f",
-  "synced_hash": "a98b255f9bf847b7"
+  "synced_hash": "85085b07dff56bc8"
 }
