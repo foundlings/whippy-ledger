@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8218150920"
+      "8218150920",
+      "8218669376"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect bounded range loops that only index one standard collection",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:56:53Z",
-  "synced_event": "0474nfcgc",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T10:59:14Z",
+  "synced_event": "0474nz63m",
+  "synced_hash": "1eca75ad3ac2d5a8"
 }
