@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [
     "0474csnca"
   ],
@@ -18,7 +18,7 @@
     "title": "Include default Clippy categories in the aggregate all selector",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:45:37Z",
+  "synced_at": "2026-12-30T07:55:33Z",
   "synced_event": "0474dz4h5",
-  "synced_hash": "b2aeddb6479dfd4a"
+  "synced_hash": "860003c133cbe2ae"
 }
