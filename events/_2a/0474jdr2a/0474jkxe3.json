@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T09:49:42Z", "commits": ["fb0abc4124bcbb08472ff0d2c4e7b6d800987753"], "evidence_ref": "0474jkx5q", "results": [{"actual": "Pinned Clippy matched the four marked original cases and quiet controls. Baseline Whippy missed three locations with no extras.", "check": 2, "outcome": "fail"}], "revision": "0474jdre1", "type": "observation"}
