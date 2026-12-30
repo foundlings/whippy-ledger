@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8213885533"
+    ],
     "labels": [],
     "open": true,
     "title": "Report the Nagz blanket restriction notice for configured groups",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:39:33Z",
-  "synced_event": "0474d7nei",
-  "synced_hash": "38f447ab592dbbbf"
+  "synced_at": "2026-12-30T07:40:28Z",
+  "synced_event": "0474d98eu",
+  "synced_hash": "1883a928f8f07c12"
 }
