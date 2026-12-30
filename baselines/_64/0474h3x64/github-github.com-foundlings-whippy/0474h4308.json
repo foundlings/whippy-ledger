@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover the remaining pinned explicit auto-deref coercion contexts",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T08:59:03Z",
+  "synced_event": "0474h3xa0",
+  "synced_hash": "f2f649298f7e52c2"
+}
