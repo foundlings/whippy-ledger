@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect bounded range loops that only index one standard collection",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T10:37:22Z",
+  "synced_event": "0474mxg8f",
+  "synced_hash": "bf0057240995f7ff"
+}
