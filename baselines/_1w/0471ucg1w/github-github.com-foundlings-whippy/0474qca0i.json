@@ -39,6 +39,10 @@
     "8219844729": {
       "ledger": "0474qc9an",
       "sha": "77708598823b7b61"
+    },
+    "8219852577": {
+      "ledger": "0474qco37",
+      "sha": "5524fca2ea4e714d"
     }
   },
   "column": "Done",
@@ -68,6 +72,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T08:57:26Z",
-  "synced_event": "0474qc9an",
+  "synced_event": "0474qco37",
   "synced_hash": "da529ec665e4b57a"
 }
