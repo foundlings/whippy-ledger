@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect primitive squared powers added or subtracted",
     "type": ""
   },
-  "synced_at": "2026-12-30T02:06:23Z",
+  "synced_at": "2026-12-30T02:07:05Z",
   "synced_event": "0473wh7c8",
-  "synced_hash": "412307e3412568a0"
+  "synced_hash": "34243f5dd1430ccb"
 }
