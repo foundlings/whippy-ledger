@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8219226812"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize redundant Boolean and standard variant matches invocations",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:17:45Z",
-  "synced_event": "0474owibm",
-  "synced_hash": "ffa10fa5b002b73b"
+  "synced_at": "2026-12-30T11:21:51Z",
+  "synced_event": "0474p3qe6",
+  "synced_hash": "960426262e274d64"
 }
