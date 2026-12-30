@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T09:26:05Z", "commits": ["edfd7162d45594609e9166f2c68e0bfcca9f5868"], "evidence_ref": "0474iff02", "results": [{"actual": "Integrated pinned fixture adds only 192:13, 194:13, 197:13, 199:13 and 289:14. Prior matches, levels and companion diagnostics are preserved.", "check": 1, "outcome": "pass"}], "revision": "0474i15am", "type": "observation"}
