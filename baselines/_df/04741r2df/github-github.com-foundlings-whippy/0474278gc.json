@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize indexed copy loops with trailing unit-step counters",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:45:43Z",
+  "synced_at": "2026-12-30T03:54:40Z",
   "synced_event": "04742403j",
-  "synced_hash": "83a0594e8e17836a"
+  "synced_hash": "ce36369b4dfe6a5a"
 }
