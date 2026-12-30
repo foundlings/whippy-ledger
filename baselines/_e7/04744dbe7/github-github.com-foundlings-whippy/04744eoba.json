@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8210102187"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect suboptimal units in written stable Duration constructors",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:39:11Z",
-  "synced_event": "04744dbk1",
-  "synced_hash": "d017b0946bb8d783"
+  "synced_at": "2026-12-30T04:39:52Z",
+  "synced_event": "04744ehcj",
+  "synced_hash": "90c6bda9d7ee1b7f"
 }
