@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose numerically imprecise exponential and logarithm expressions",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:17:12Z",
+  "synced_at": "2026-12-30T01:17:45Z",
   "synced_event": "0473u7p6j",
-  "synced_hash": "d62aa39616704a77"
+  "synced_hash": "63a30aa4dc9913bc"
 }
