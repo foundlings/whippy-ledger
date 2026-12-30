@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve semantic evidence for shared files in distinct binary targets",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:56:06Z",
+  "synced_at": "2026-12-30T05:12:26Z",
   "synced_event": "04745mgay",
-  "synced_hash": "7b59dd6f0890091f"
+  "synced_hash": "aa68d0014f3b0efb"
 }
