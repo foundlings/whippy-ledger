@@ -18,11 +18,11 @@
       "8216590318"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect unnecessary UTF-8 allocations before borrowing str",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:33:53Z",
+  "synced_at": "2026-12-30T09:35:31Z",
   "synced_event": "0474iw3a9",
-  "synced_hash": "7ce5be85f9f64173"
+  "synced_hash": "3328d21c458828e3"
 }
