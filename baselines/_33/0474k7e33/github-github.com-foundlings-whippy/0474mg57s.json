@@ -5,7 +5,7 @@
       "sha": "9b833a83e72631f8"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8217879594"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect standard maps with zero-sized values",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:26:27Z",
-  "synced_event": "0474mfo89",
-  "synced_hash": "9a7f66687573e789"
+  "synced_at": "2026-12-30T10:27:50Z",
+  "synced_event": "0474mfzg6",
+  "synced_hash": "55ef73a66d5a7bc4"
 }
