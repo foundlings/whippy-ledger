@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve eleven wrong_self_convention warnings for by-value receivers",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:20:06Z",
+  "synced_at": "2026-12-30T23:20:36Z",
   "synced_event": "0475p4w5q",
-  "synced_hash": "f420726b3c69378a"
+  "synced_hash": "2f3ae1f96ae23a29"
 }
