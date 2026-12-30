@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-auto-deref-closure-returns",
+  "items": [
+    "0474gusd3"
+  ],
+  "kind": "pr",
+  "number": 632,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
