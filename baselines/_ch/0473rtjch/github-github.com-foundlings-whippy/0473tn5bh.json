@@ -5,7 +5,7 @@
       "sha": "d97947e56137291e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8205468811"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check identifier lengths in resolved trait implementation signatures",
     "type": ""
   },
-  "synced_at": "2026-12-30T00:58:25Z",
-  "synced_event": "0473tmpdf",
-  "synced_hash": "dd359b82423bb08f"
+  "synced_at": "2026-12-30T00:59:38Z",
+  "synced_event": "0473tn1fi",
+  "synced_hash": "ab910075178f3afa"
 }
