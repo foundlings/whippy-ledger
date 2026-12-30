@@ -5,7 +5,7 @@
       "sha": "f5eb2fc5ca81b773"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8217141903"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect unnecessary copied and cloned items in borrowed iteration loops",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:56:37Z",
-  "synced_event": "0474jzkee",
-  "synced_hash": "d60e6da91ca18a45"
+  "synced_at": "2026-12-30T09:57:59Z",
+  "synced_event": "0474jzw77",
+  "synced_hash": "d0e0c7a911cace18"
 }
