@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Preserve unsafe blocks in manual_map suggestions",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T15:40:23Z",
+  "synced_event": "04751rha9",
+  "synced_hash": "1d46a53c7bc25ad5"
+}

@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check closure captures and coercions in mapped blocks and vec expressions",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T15:40:40Z",
+  "synced_event": "04751rre7",
+  "synced_hash": "59425ec2ce9495f5"
+}
