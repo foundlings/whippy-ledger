@@ -19,14 +19,15 @@
     "body": "",
     "comments": [
       "8198084039",
-      "8220115392"
+      "8220115392",
+      "8220125206"
     ],
     "labels": [],
     "open": true,
     "title": "Skip generic-borrow lookup for calls without a candidate borrow",
     "type": ""
   },
-  "synced_at": "2026-12-29T20:02:17Z",
-  "synced_event": "0473dygcq",
-  "synced_hash": "6b063b3b3e813f50"
+  "synced_at": "2026-12-30T12:10:03Z",
+  "synced_event": "0474qwhes",
+  "synced_hash": "2c34b7a239d75aec"
 }
