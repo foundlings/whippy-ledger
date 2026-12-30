@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T22:46:11Z", "commits": ["d27f1dd0af61a72e9a8baa916b44703070e2cb0d"], "evidence_ref": "0475nn1gi", "results": [{"actual": "python3 scripts/check-option-unit.py found six missing warnings at lines 9 through 14 and zero extras against the pinned driver.", "check": 2, "outcome": "fail"}], "revision": "0475nac5t", "type": "observation"}
