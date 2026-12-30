@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T21:12:24Z", "branch": "main", "commits": ["72c68f5cdeabd2acd04710632daad37dc9108489"], "evidence": ["lqtrxmml"], "reason": "Passing controls and replay evidence in the ledger. Verified 72c68f5c is an ancestor of public main 671e50ac.", "type": "completed"}
