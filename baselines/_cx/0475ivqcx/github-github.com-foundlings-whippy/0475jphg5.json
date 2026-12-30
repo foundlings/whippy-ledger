@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve 13 checked unwrap gaps across four pinned UI inputs",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:45:55Z",
+  "synced_at": "2026-12-30T21:46:25Z",
   "synced_event": "0475jik6r",
-  "synced_hash": "e4daa5e01deb8cd5"
+  "synced_hash": "a13f7da8e76fa72a"
 }
