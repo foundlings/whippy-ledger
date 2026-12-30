@@ -5,7 +5,7 @@
       "sha": "dceb9b5932a7bcf4"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Check non-normalized Unicode literals",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:56:36Z",
-  "synced_event": "0471rocma",
-  "synced_hash": "38912af7d57dd28f"
+  "synced_at": "2026-12-30T21:15:11Z",
+  "synced_event": "0475i594f",
+  "synced_hash": "b3b07734dfc2a7c8"
 }

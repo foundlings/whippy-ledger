@@ -5,7 +5,7 @@
       "sha": "2da0f6900d0de066"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Detect stable sorting of primitive slices",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:56:36Z",
-  "synced_event": "0471rocff",
-  "synced_hash": "97e10c66e12f5ea5"
+  "synced_at": "2026-12-30T21:15:10Z",
+  "synced_event": "0475i58ch",
+  "synced_hash": "4a0fb03886790970"
 }
