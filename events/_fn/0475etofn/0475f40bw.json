@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T20:12:45Z", "commits": ["e3a8ef63754b96616812bfaec1851759743b858c"], "evidence_ref": "0475f408z", "results": [{"actual": "Seven missing custom and trait warnings plus one extra range warning with MSRV 1.46.", "check": 2, "outcome": "fail"}], "revision": "0475etooj", "type": "observation"}
