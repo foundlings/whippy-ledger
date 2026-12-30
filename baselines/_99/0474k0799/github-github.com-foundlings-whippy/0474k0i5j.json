@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect unnecessary owned values in single opaque return paths",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T09:58:13Z",
+  "synced_event": "0474k07cu",
+  "synced_hash": "6de18dec148f21e7"
+}
