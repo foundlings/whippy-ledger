@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T08:50:36Z", "commits": ["ad08d18223d6e3dc12a72411d647d7b7f46f4af6"], "evidence_ref": "0474gpmbi", "results": [{"actual": "Pinned fixture recovered all 12 scheduled callable locations plus line 297, with no lost matches, extras or wrong levels.", "check": 1, "outcome": "pass"}], "revision": "0474g6qoh", "type": "observation"}
