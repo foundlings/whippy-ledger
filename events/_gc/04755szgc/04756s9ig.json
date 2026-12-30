@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T17:22:34Z", "commits": ["de385e9181ba0ea943c87173233a749f3be6c244"], "evidence_ref": "04756s9c4", "results": [{"actual": "Additional original control at line 37 produced one extra when the other branch inserted a different key. Pinned Clippy was quiet.", "check": 2, "outcome": "fail"}], "revision": "04755szi2", "type": "observation"}
