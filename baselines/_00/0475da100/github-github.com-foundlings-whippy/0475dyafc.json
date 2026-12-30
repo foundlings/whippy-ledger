@@ -5,7 +5,7 @@
       "sha": "09878c6501a4e00b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8232694981"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare swapped operands and renamed loop bindings in if_same_then_else",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:48:15Z",
-  "synced_event": "0475dxwgx",
-  "synced_hash": "936f52c751c133fc"
+  "synced_at": "2026-12-30T19:49:05Z",
+  "synced_event": "0475dy779",
+  "synced_hash": "25e0ebf40b13c750"
 }
