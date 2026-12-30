@@ -5,7 +5,7 @@
       "sha": "b04d0ff0ea5e85df"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8207577242"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose redundant casts after inherent floating-point powi",
     "type": ""
   },
-  "synced_at": "2026-12-30T02:37:06Z",
-  "synced_event": "0473yfw0z",
-  "synced_hash": "60f4d10a9766d3c4"
+  "synced_at": "2026-12-30T02:38:21Z",
+  "synced_event": "0473yg81n",
+  "synced_hash": "a6148604a7658881"
 }
