@@ -1,5 +1,5 @@
 id: 046y1xssu
-kind: task
+kind: epic
 title: Resolve target and feature ambiguity
 parent: 
 needs: 
