@@ -1,0 +1,53 @@
+{
+  "cmap": {
+    "8180112657": {
+      "ledger": "0472gdrc6",
+      "sha": "690d11fa54ab0b03"
+    },
+    "8219831798": {
+      "ledger": "0474q7mjv",
+      "sha": "b8c859d5335d3ac8"
+    },
+    "8219832185": {
+      "ledger": "0474q9fc7",
+      "sha": "94e18bc72d5049d4"
+    },
+    "8219832536": {
+      "ledger": "0474q9ve2",
+      "sha": "dcecf13f498a7cc8"
+    },
+    "8219832838": {
+      "ledger": "0474qa9gd",
+      "sha": "76223e1cc2d0c553"
+    },
+    "8219833197": {
+      "ledger": "0474qao63",
+      "sha": "1aee685ea7c593a6"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8170412397",
+      "8180112657",
+      "8219831798",
+      "8219832185",
+      "8219832536",
+      "8219832838",
+      "8219833197"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Clear the combined Clippy gate for the breadth stack",
+    "type": ""
+  },
+  "synced_at": "2026-12-29T08:57:26Z",
+  "synced_event": "0474qao63",
+  "synced_hash": "da529ec665e4b57a"
+}

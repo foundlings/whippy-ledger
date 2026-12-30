@@ -3,6 +3,10 @@
     "8180113478": {
       "ledger": "0472gdroq",
       "sha": "be2481c64fb13104"
+    },
+    "8219832374": {
+      "ledger": "0474q7mbd",
+      "sha": "62155c622af71fad"
     }
   },
   "column": "Done",
@@ -23,6 +27,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T08:56:06Z",
-  "synced_event": "0472gf90s",
+  "synced_event": "0474q7mbd",
   "synced_hash": "be5eeb7f4a24f563"
 }

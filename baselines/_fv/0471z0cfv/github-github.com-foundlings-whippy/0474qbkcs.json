@@ -3,6 +3,10 @@
     "8180113553": {
       "ledger": "0472gdrh4",
       "sha": "6d4a8c44bb405459"
+    },
+    "8219832379": {
+      "ledger": "0474q75jr",
+      "sha": "9d85f5d69cf1cd0c"
     }
   },
   "column": "Done",
@@ -15,7 +19,8 @@
     "body": "",
     "comments": [
       "8172422531",
-      "8180113553"
+      "8180113553",
+      "8219832379"
     ],
     "labels": [],
     "open": false,
@@ -23,6 +28,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T21:18:00Z",
-  "synced_event": "0473hs22w",
+  "synced_event": "0474q75jr",
   "synced_hash": "daac0070040fc325"
 }
