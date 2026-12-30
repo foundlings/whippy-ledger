@@ -5,7 +5,7 @@
       "sha": "7ee57708556d4db2"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8208698210"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Seal scanner and worker inputs during pinned corpus replay",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:30:34Z",
-  "synced_event": "047412og2",
-  "synced_hash": "1a2e5a15527b8a59"
+  "synced_at": "2026-12-30T03:31:51Z",
+  "synced_event": "047412zgt",
+  "synced_hash": "ae9924fe149bba71"
 }
