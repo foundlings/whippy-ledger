@@ -5,7 +5,7 @@
       "sha": "2294784a6ba26964"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -19,11 +19,11 @@
       "8209621864"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize Boolean map comparisons to Some or Ok",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:15:51Z",
-  "synced_event": "047439kfr",
-  "synced_hash": "15bb7f33a978ac37"
+  "synced_at": "2026-12-30T04:16:42Z",
+  "synced_event": "047439vdd",
+  "synced_hash": "06f4662ec67d9961"
 }
