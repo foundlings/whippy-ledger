@@ -5,7 +5,7 @@
       "sha": "c1a0e41ac10a83b1"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8204559622"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect constant comparisons outside fixed-width widening ranges",
     "type": ""
   },
-  "synced_at": "2026-12-30T00:20:11Z",
-  "synced_event": "0473rra8i",
-  "synced_hash": "8004ede9f10e82c4"
+  "synced_at": "2026-12-30T00:21:27Z",
+  "synced_event": "0473rrk51",
+  "synced_hash": "78cde34efcbacf64"
 }
