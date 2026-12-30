@@ -5,7 +5,7 @@
       "sha": "7d2ef00b3c85b1bf"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8216936350"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect needless owned keys passed to HashSet removal",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:48:13Z",
-  "synced_event": "0474jkees",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T09:49:43Z",
+  "synced_event": "0474jkoh3",
+  "synced_hash": "a9b39e5cd10c4a4a"
 }
