@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize map entry lookups with occupied and vacant branches",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T16:38:36Z",
+  "synced_event": "04754mj93",
+  "synced_hash": "5faed93f9216908e"
+}
