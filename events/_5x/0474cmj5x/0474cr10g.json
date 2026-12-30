@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T07:29:46Z", "commits": ["8d7290c9067c49608a6b278ab7ab503ef4c8aa55"], "evidence_ref": "0474cqsdg", "results": [{"actual": "The direct Cargo lint-level control returns Deny instead of Warn for the default-category lint under all=warn.", "check": 2, "outcome": "fail"}], "revision": "0474cmjd3", "type": "observation"}
