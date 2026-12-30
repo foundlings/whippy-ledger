@@ -18,11 +18,11 @@
       "8232093545"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Resolve eager_transmute guards, constrained types and lazy edits",
     "type": ""
   },
   "synced_at": "2026-12-30T19:26:03Z",
   "synced_event": "0475ctcfj",
-  "synced_hash": "18ebfafc76834eb1"
+  "synced_hash": ""
 }
