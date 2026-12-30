@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -13,7 +13,7 @@
     "title": "Recognize map entry lookups with occupied and vacant branches",
     "type": ""
   },
-  "synced_at": "2026-12-30T16:38:36Z",
-  "synced_event": "04754mj93",
-  "synced_hash": "5faed93f9216908e"
+  "synced_at": "2026-12-30T16:45:46Z",
+  "synced_event": "04754x2e9",
+  "synced_hash": "81cb5283653de725"
 }
