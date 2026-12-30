@@ -1,5 +1,5 @@
 id: 046y1xtdx
-kind: task
+kind: epic
 title: Implement remaining expression and signature checks
 parent: 
 needs: 
