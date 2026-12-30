@@ -1,5 +1,5 @@
 id: 046y82vq8
-kind: task
+kind: epic
 title: Check arithmetic method calls and remaining constant expressions
 parent: 046y82veb
 needs: 
