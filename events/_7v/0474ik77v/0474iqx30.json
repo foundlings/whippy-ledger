@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T09:32:12Z", "commits": ["5b76ca7d812d00b9c602a93aa4e2861e5f974e37"], "evidence_ref": "0474iqp9k", "results": [{"actual": "All five original findings and quiet controls match pinned Clippy. Clean and served reports agree after edit and reversal.", "check": 2, "outcome": "pass"}], "revision": "0474ik79a", "type": "observation"}
