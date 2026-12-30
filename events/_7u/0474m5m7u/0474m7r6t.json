@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T10:22:51Z", "commits": ["a252d1c74f0aacfc13c8aff22ca3d8277ad6878b"], "evidence_ref": "0474m7r1v", "results": [{"actual": "Pinned Clippy finds seven original expression qualifiers and accepts the quiet cases. Baseline Whippy misses all seven with no extras.", "check": 2, "outcome": "fail"}], "revision": "0474m5me9", "type": "observation"}
