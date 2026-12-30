@@ -15,7 +15,8 @@
     "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470vi7bj` \u00b7 Reviewed revision `0470vi81m` \u00b7 Follow-up to `0470qi1b7`\n\n## Scope\n\nEight of the fifteen distinct misses on the frozen project involve negated predicates. Two others are conjunctions of negated expressions. The existing nonminimal_bool rule misses all ten.\n\nExtend nonminimal_bool to standard Option and Result predicates and supported direct closures with invertible bodies. Cover direct assertions and De Morgan simplifications that preserve evaluation order and effects. Respect minimum versions and custom receivers. Exclude general minimization, executing expansion code and automatic edits.\n\n## Acceptance criteria\n\nUse the upstream Boolean decision and pin original driver cases for standard pairs, direct closure bodies, assertions, compound negation, evaluation order, a custom shadow, a non-invertible closure, minimum-version boundaries and lint levels including edits and reversal. Retain earlier UI occurrences without added extras in both profiles. Resolve all ten distinct nonminimal_bool misses on the frozen project, without duplicating earlier findings. Verify public gates.\n\n## Progress\n\n- [x] Claim the reviewed revision in Qew.\n- [x] Reproduce the gap with a separate failing control.\n- [x] Implement the change and verify the targeted comparisons.\n- [ ] Pass the combined gate and verify the public replay.\n- [ ] Verify the recorded evidence in the ledger.",
     "comments": [
       "8152547166",
-      "8169233779"
+      "8169233779",
+      "8234821720"
     ],
     "labels": [],
     "open": true,
