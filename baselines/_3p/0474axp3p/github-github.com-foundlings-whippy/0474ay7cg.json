@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check implicit borrows of constant Index receivers",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T06:53:07Z",
+  "synced_event": "0474axp5t",
+  "synced_hash": "7b451e37ae999520"
+}
