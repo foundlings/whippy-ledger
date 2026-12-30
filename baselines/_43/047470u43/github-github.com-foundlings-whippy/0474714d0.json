@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Pin nagz changed-diagnostic behavior on original Git controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T05:33:09Z",
+  "synced_event": "047470uay",
+  "synced_hash": "ce46b38676da84e4"
+}
