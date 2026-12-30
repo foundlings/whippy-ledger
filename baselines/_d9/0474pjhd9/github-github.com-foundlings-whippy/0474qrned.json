@@ -5,7 +5,7 @@
       "sha": "6dfca96e2d3b6798"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8220015078"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize sort comparators with equivalent owned integer keys",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:53:51Z",
-  "synced_event": "0474qrfgy",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T11:58:25Z",
+  "synced_event": "0474qrs0h",
+  "synced_hash": "b85593c1083c09c7"
 }
