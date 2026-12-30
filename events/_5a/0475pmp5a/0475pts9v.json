@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T23:30:57Z", "commits": ["b0c7bfc8651143eaa6941bde2ddf2294888f6a68"], "evidence_ref": "0475pts32", "results": [{"actual": "python3 scripts/check-impossible-bounds.py found nine missing primary warnings and zero extras against the pinned driver.", "check": 2, "outcome": "fail"}], "revision": "0475pmpgz", "type": "observation"}
