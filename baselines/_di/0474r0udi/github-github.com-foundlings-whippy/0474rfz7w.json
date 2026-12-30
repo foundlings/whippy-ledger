@@ -5,7 +5,7 @@
       "sha": "f83464cdf7c723b5"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8220378755"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize owned String and copied field sort keys",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:08:48Z",
-  "synced_event": "0474rfjmv",
-  "synced_hash": "96e41046fbe220bc"
+  "synced_at": "2026-12-30T12:09:51Z",
+  "synced_event": "0474rfv1e",
+  "synced_hash": "88d40bcdb0193ab9"
 }
