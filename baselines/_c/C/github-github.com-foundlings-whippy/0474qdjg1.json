@@ -163,6 +163,10 @@
     "8219868832": {
       "ledger": "0474qe2ob",
       "sha": "42d82b5060267508"
+    },
+    "8219873566": {
+      "ledger": "0474qeggo",
+      "sha": "0c652c7108c649c7"
     }
   },
   "column": "In progress",
@@ -221,6 +225,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:52:44Z",
-  "synced_event": "0474qe2ob",
+  "synced_event": "0474qeggo",
   "synced_hash": "da5807ea192584ff"
 }
