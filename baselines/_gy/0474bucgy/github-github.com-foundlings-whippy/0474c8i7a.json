@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Supply the pinned interior-mutable auxiliary crate in ordinary replay",
     "type": ""
   },
-  "synced_at": "2026-12-30T07:18:39Z",
+  "synced_at": "2026-12-30T07:19:43Z",
   "synced_event": "0474c78gb",
-  "synced_hash": "a075b6a615e4cb2b"
+  "synced_hash": "fa0ab174a01dbe4d"
 }
