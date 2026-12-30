@@ -5,7 +5,7 @@
       "sha": "86f6570391f28e24"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8238360095"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve ten impossible_comparisons warnings across ordered bounds",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:44:07Z",
-  "synced_event": "0475qi72u",
-  "synced_hash": "a49c6e8406ac8e48"
+  "synced_at": "2026-12-30T23:45:27Z",
+  "synced_event": "0475qie0a",
+  "synced_hash": "8b4849d85846dfb1"
 }
