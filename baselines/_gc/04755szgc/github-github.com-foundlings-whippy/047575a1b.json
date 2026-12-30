@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Report map entry checks that cannot move the key into an edit",
     "type": ""
   },
-  "synced_at": "2026-12-30T17:17:52Z",
+  "synced_at": "2026-12-30T17:30:21Z",
   "synced_event": "04756xsfi",
-  "synced_hash": "b4941f7e2720ee2c"
+  "synced_hash": "965548829563ac30"
 }
