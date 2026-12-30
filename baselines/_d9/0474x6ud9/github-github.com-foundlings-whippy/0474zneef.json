@@ -5,7 +5,7 @@
       "sha": "1c362d002d214695"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8224812175"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve Option dereference mappings and honor the Rust 1.40 boundary",
     "type": ""
   },
-  "synced_at": "2026-12-30T14:55:52Z",
-  "synced_event": "0474zmx2o",
-  "synced_hash": "a6ee94f028dd84fa"
+  "synced_at": "2026-12-30T14:56:54Z",
+  "synced_event": "0474zn86w",
+  "synced_hash": "c197af2e352322e8"
 }
