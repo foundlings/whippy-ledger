@@ -5,7 +5,7 @@
       "sha": "663d6eb8809aaaaf"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8218495125"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect repeated self types in trait implementation declarations",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:51:41Z",
-  "synced_event": "0474nnwos",
-  "synced_hash": "350120b300a43311"
+  "synced_at": "2026-12-30T10:52:24Z",
+  "synced_event": "0474no7ar",
+  "synced_hash": "23df3a0a76a4c4a7"
 }
