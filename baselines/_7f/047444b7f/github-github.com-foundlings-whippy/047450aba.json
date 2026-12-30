@@ -5,7 +5,7 @@
       "sha": "dd9b4e86b56ecb63"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8210313999"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Include standard and local declarative macro bodies in infinite loop exit analysis",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:49:35Z",
-  "synced_event": "04744zxkh",
-  "synced_hash": "eb3cbc57fdc1750f"
+  "synced_at": "2026-12-30T04:51:53Z",
+  "synced_event": "0474508f1",
+  "synced_hash": "4f7134bdbd1b5891"
 }
