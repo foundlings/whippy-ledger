@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-swapped-branches",
+  "items": [
+    "0475da100"
+  ],
+  "kind": "pr",
+  "number": 729,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
