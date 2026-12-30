@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8207054344"
+    ],
     "labels": [],
     "open": true,
     "title": "Measure a warm served body edit on the pinned public Syn workspace",
     "type": ""
   },
-  "synced_at": "2026-12-30T02:12:05Z",
-  "synced_event": "0473x65ii",
-  "synced_hash": "d6b2b7f14801115d"
+  "synced_at": "2026-12-30T02:13:21Z",
+  "synced_event": "0473x7pcp",
+  "synced_hash": "955745c00b945b77"
 }
