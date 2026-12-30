@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8209623226"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve Boolean comparison operands produced by declarative macros",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:15:39Z",
-  "synced_event": "04743858i",
-  "synced_hash": "2f573d868427e4b2"
+  "synced_at": "2026-12-30T04:16:14Z",
+  "synced_event": "0474393ke",
+  "synced_hash": "147b968a65e0bdaf"
 }
