@@ -5,7 +5,7 @@
       "sha": "4412281819d097a3"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8219209781"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize redundant guarded None patterns in standard matches macros",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:20:50Z",
-  "synced_event": "0474p2sgh",
-  "synced_hash": "c3fb2635ce6e70ea"
+  "synced_at": "2026-12-30T11:21:29Z",
+  "synced_event": "0474p3393",
+  "synced_hash": "b68c107df4bdbf0b"
 }
