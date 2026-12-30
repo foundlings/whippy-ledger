@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect bounded range loops that only index one standard collection",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:37:49Z",
+  "synced_at": "2026-12-30T10:56:53Z",
   "synced_event": "0474nfcgc",
-  "synced_hash": "c32041b8297cea32"
+  "synced_hash": "46596ad86a408950"
 }
