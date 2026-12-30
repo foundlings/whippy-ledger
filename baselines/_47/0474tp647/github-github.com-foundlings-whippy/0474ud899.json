@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve direct implied bounds and generic substitutions in impl Trait",
     "type": ""
   },
-  "synced_at": "2026-12-30T13:08:57Z",
+  "synced_at": "2026-12-30T13:09:27Z",
   "synced_event": "0474u6jh2",
-  "synced_hash": "2b9c28ebb81da8f4"
+  "synced_hash": "be11ee598b526e55"
 }
