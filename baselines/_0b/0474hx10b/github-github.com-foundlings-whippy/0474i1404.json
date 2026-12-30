@@ -10,14 +10,15 @@
     "body": "",
     "comments": [
       "8216133264",
-      "8216186476"
+      "8216186476",
+      "8216197570"
     ],
     "labels": [],
     "open": true,
     "title": "Detect unnecessary slice ownership for immediate iteration",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:17:51Z",
+  "synced_at": "2026-12-30T09:18:30Z",
   "synced_event": "0474i1q8d",
-  "synced_hash": "5c7a48976edf19e7"
+  "synced_hash": "03536a10ae579ccc"
 }
