@@ -5,7 +5,7 @@
       "sha": "723006001970d3f3"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8211522339"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Pin nagz changed-diagnostic behavior on original Git controls",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:49:42Z",
-  "synced_event": "04747vhbh",
-  "synced_hash": "4ff4801af844d14a"
+  "synced_at": "2026-12-30T05:50:34Z",
+  "synced_event": "04747vt3i",
+  "synced_hash": "40f60a3e17033817"
 }
