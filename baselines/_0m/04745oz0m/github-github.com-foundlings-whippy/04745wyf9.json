@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8210715182"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize redundant self type names in inherent method signatures",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:05:43Z",
-  "synced_event": "04745oz6v",
-  "synced_hash": "22d61be9054ce538"
+  "synced_at": "2026-12-30T05:10:22Z",
+  "synced_event": "04745wrfs",
+  "synced_hash": "01ba0139c0133813"
 }
