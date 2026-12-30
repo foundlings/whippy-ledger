@@ -3,6 +3,10 @@
     "8186346738": {
       "ledger": "0472tgvbo",
       "sha": "24ec4f6982af302a"
+    },
+    "8220111812": {
+      "ledger": "0474quvfk",
+      "sha": "bb7ca3898617dab9"
     }
   },
   "column": "In review",
@@ -22,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T19:31:14Z",
-  "synced_event": "0473cdumb",
+  "synced_event": "0474quvfk",
   "synced_hash": "fbb7baa251cbc48b"
 }
