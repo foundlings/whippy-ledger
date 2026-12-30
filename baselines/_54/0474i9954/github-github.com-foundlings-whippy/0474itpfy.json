@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect unnecessary UTF-8 allocations before borrowing str",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:33:09Z",
+  "synced_at": "2026-12-30T09:33:53Z",
   "synced_event": "0474igt2e",
-  "synced_hash": "f2af88bbd87cb02d"
+  "synced_hash": "7ce5be85f9f64173"
 }
