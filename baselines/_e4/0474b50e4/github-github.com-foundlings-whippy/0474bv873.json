@@ -1,7 +1,9 @@
 {
   "cmap": {},
   "column": "In progress",
-  "linked": [],
+  "linked": [
+    "0474bucgy"
+  ],
   "parent_capped": 160,
   "priority": "P2",
   "seen": {
