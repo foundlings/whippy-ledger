@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect repeated self types in constructor and associated expression paths",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:41:21Z",
+  "synced_at": "2026-12-30T10:42:00Z",
   "synced_event": "0474mh19z",
-  "synced_hash": "f03c36d43151cebe"
+  "synced_hash": "3a16d17b87bbddb9"
 }
