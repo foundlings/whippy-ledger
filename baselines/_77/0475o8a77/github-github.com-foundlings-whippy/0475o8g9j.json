@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve eleven min_max warnings on reversed literal bounds",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T22:58:41Z",
+  "synced_event": "0475o8a93",
+  "synced_hash": "3fd8be61d66ca8fb"
+}
