@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize equal written operands and constant values in eq_op",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T05:45:19Z",
+  "synced_event": "04747mo0w",
+  "synced_hash": "da3e3b29862be18d"
+}
