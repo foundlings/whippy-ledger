@@ -9,7 +9,7 @@
       "sha": "811afd91f7acd10d"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -27,7 +27,7 @@
     "title": "Retain all single-character binding primary spans",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:46:49Z",
-  "synced_event": "0474q4feo",
-  "synced_hash": "5291e1211e2f69c1"
+  "synced_at": "2026-12-30T21:15:47Z",
+  "synced_event": "0475i4mb9",
+  "synced_hash": "4e10fef12bc28cf5"
 }
