@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8210237229"
+    ],
     "labels": [],
     "open": true,
     "title": "Honor direct crate Duration constructor feature declarations",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:45:49Z",
-  "synced_event": "04744pe90",
-  "synced_hash": "5389cf8a1f051011"
+  "synced_at": "2026-12-30T04:46:29Z",
+  "synced_event": "04744qx8s",
+  "synced_hash": "08d6c82d45470e0c"
 }
