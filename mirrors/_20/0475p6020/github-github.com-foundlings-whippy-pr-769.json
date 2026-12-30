@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-wrapped-pointer",
+  "items": [
+    "0475p6020"
+  ],
+  "kind": "pr",
+  "number": 769,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
