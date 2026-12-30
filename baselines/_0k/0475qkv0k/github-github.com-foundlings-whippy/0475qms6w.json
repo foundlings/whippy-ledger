@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8238423983"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve ten deref_addrof warnings on repeat arrays and projected places",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:46:51Z",
-  "synced_event": "0475qkv8v",
-  "synced_hash": "e913e303fe560554"
+  "synced_at": "2026-12-30T23:47:21Z",
+  "synced_event": "0475qmq2e",
+  "synced_hash": "14b03b18b8bef3b7"
 }
