@@ -1,5 +1,5 @@
 id: 046y1xtic
-kind: task
+kind: epic
 title: Close gaps in partial rules
 parent: 
 needs: 
