@@ -5,7 +5,7 @@
       "sha": "c13d1f1eb9bcdef4"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8208055727"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose guarded unwrap through standard Option and Result borrow adapters",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:00:08Z",
-  "synced_event": "0473zm6dk",
-  "synced_hash": "d57107c97ef7a973"
+  "synced_at": "2026-12-30T03:03:18Z",
+  "synced_event": "0473zmkgk",
+  "synced_hash": "79c4369654f2c254"
 }
