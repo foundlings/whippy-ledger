@@ -5,7 +5,7 @@
       "sha": "7de1f43b61395c5c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8229687589"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Move eligible nested if conditions into match guards",
     "type": ""
   },
-  "synced_at": "2026-12-30T17:53:23Z",
-  "synced_event": "04758b3cr",
-  "synced_hash": "51efe9a4b1399e28"
+  "synced_at": "2026-12-30T17:54:18Z",
+  "synced_event": "04758bd9s",
+  "synced_hash": "2fb43e4a5eb6472d"
 }
