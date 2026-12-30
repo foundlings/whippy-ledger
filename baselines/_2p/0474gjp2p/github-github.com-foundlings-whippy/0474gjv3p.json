@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect explicit dereferences in typed constructor fields",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T08:47:50Z",
+  "synced_event": "0474gjp2q",
+  "synced_hash": "2d67160449ee2bcf"
+}
