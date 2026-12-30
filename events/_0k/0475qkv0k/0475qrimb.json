@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T23:50:03Z", "commits": ["cf21f631caf1846727b0a70280f696b8e849ec12"], "evidence_ref": "0475qridy", "results": [{"actual": "check-projected-borrows.py matched all eight locations but suggested (*s.point) instead of s.point for a shared read at line 23.", "check": 2, "outcome": "fail"}], "revision": "0475qkv8v", "type": "observation"}
