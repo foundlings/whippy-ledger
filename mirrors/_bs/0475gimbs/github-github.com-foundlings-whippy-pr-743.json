@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-unwrap-fallbacks",
+  "items": [
+    "0475gimbs"
+  ],
+  "kind": "pr",
+  "number": 743,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
