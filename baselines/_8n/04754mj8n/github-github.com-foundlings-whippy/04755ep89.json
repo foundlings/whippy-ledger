@@ -5,7 +5,7 @@
       "sha": "7ab9d552050c5d05"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8228086491"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize map entry lookups with occupied and vacant branches",
     "type": ""
   },
-  "synced_at": "2026-12-30T16:54:05Z",
-  "synced_event": "04755e9bs",
-  "synced_hash": "81cb5283653de725"
+  "synced_at": "2026-12-30T16:54:53Z",
+  "synced_event": "04755ek8z",
+  "synced_hash": "df03fd1e9cf6ad3d"
 }
