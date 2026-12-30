@@ -5,7 +5,7 @@
       "sha": "c7c36ebe1a83e5d0"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8231347910"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check ASCII range patterns across assertions, const contexts and borrowed closures",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:55:10Z",
-  "synced_event": "0475bbwjj",
-  "synced_hash": "5bcefce562993188"
+  "synced_at": "2026-12-30T18:55:59Z",
+  "synced_event": "0475bc7az",
+  "synced_hash": "4cc6e7e54645a973"
 }
