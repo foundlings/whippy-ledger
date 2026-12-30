@@ -5,7 +5,7 @@
       "sha": "9a34fc4ded481fa7"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8237632501"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve eleven min_max warnings on reversed literal bounds",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:12:01Z",
-  "synced_event": "0475ox9bs",
-  "synced_hash": "e6dc62d502fc4940"
+  "synced_at": "2026-12-30T23:12:51Z",
+  "synced_event": "0475oxj4x",
+  "synced_hash": "4ac30c619915d4c8"
 }
