@@ -5,7 +5,7 @@
       "sha": "982db4f3fb3f2b33"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8209071036"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize indexed copy and clone loops with standard slice-like operands",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:48:39Z",
-  "synced_event": "047420bcy",
-  "synced_hash": "8320a9c7fcbded4c"
+  "synced_at": "2026-12-30T03:50:53Z",
+  "synced_event": "047420nfp",
+  "synced_hash": "ce921fc43ac2506d"
 }
