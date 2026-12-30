@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Respect option_map_unit_fn levels for unit-valued Option mappings",
     "type": ""
   },
-  "synced_at": "2026-12-30T16:11:42Z",
+  "synced_at": "2026-12-30T16:12:44Z",
   "synced_event": "04752p5b2",
-  "synced_hash": "8b3dde2cfb5e38df"
+  "synced_hash": "6e75e445a4ee19a5"
 }
