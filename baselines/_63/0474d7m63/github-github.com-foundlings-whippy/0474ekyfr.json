@@ -5,7 +5,7 @@
       "sha": "c8e64bb89a5f4d18"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_number": 134,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8214469912"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report the Nagz blanket restriction notice for configured groups",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:05:47Z",
-  "synced_event": "0474ei259",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T08:07:47Z",
+  "synced_event": "0474ekyap",
+  "synced_hash": "9b4a238ed56f2997"
 }
