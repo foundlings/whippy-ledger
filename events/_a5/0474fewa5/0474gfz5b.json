@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T08:45:34Z", "commits": ["2a6a0afc8a843ad64ce22c91a0c42c38ec505018"], "evidence_ref": "0474gfz3z", "results": [{"actual": "Matched all 39 Clippy locations, levels and messages across the five pinned fixtures without duplicates.", "check": 1, "outcome": "pass"}], "revision": "0474fex8c", "type": "observation"}
