@@ -1,5 +1,5 @@
 id: 046y1xtd3
-kind: task
+kind: epic
 title: Implement remaining type and conversion checks
 parent: 
 needs: 
