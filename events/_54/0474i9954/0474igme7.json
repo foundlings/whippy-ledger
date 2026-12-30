@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T09:26:46Z", "commits": ["4794f2ff8f5e3a1567c986a40177a1d877f58d34"], "evidence_ref": "0474igmdx", "results": [{"actual": "Pinned fixture matches all three UTF-8 allocation locations, messages and levels, with zero extras or changed prior matches.", "check": 1, "outcome": "pass"}], "revision": "0474i99fb", "type": "observation"}
