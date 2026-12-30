@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T19:15:59Z", "commits": ["2ea64d8c80c7c459c657d0d318c532fa41add6b2"], "evidence_ref": "0475cbpdt", "results": [{"actual": "python3 scripts/check-eager-transmute.py missed four of five driver results and incorrectly accepted the unrelated xx guard for x.", "check": 2, "outcome": "fail"}], "revision": "0475bu59r", "type": "observation"}
