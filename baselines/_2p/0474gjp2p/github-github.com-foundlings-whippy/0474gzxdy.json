@@ -5,7 +5,7 @@
       "sha": "1ce121d90a8f21a2"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8215477188"
+      "8215477188",
+      "8215662828"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect explicit dereferences in typed constructor fields",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:56:15Z",
-  "synced_event": "0474gztdt",
-  "synced_hash": "3ba61efe0d1efe4e"
+  "synced_at": "2026-12-30T08:58:17Z",
+  "synced_event": "0474h259b",
+  "synced_hash": "4abd647092803edf"
 }
