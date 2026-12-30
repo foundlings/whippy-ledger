@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T12:43:51Z", "commits": ["eefe992c25082b0ff4415558c0d6ea999ac8c47e"], "evidence_ref": "0474t4g51", "results": [{"actual": "python3 scripts/check-float-clamp.py on 3c9f0c50 missed all six original Clippy-profile diagnostics and emitted no extras.", "check": 2, "outcome": "fail"}], "revision": "0474ssmfu", "type": "observation"}
