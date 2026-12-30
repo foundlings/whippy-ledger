@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T21:01:37Z", "commits": ["b06e3438f35b31d091183cef27bfc5319e8f8afa"], "evidence_ref": "0475hhs5d", "results": [{"actual": "Driver issued 11 machine edits. Clean Whippy missed all 11 and produced no extras.", "check": 2, "outcome": "fail"}], "revision": "0475h1fcw", "type": "observation"}
