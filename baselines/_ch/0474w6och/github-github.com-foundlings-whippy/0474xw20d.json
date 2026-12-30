@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Remove temporary UI replay trees after each run",
     "type": ""
   },
-  "synced_at": "2026-12-30T14:20:19Z",
+  "synced_at": "2026-12-30T14:21:08Z",
   "synced_event": "0474wbjcx",
-  "synced_hash": "58f3b54a03d437ba"
+  "synced_hash": "aacfa3afd9198625"
 }
