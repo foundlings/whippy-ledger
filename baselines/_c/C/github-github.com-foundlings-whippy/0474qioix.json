@@ -203,6 +203,10 @@
     "8219925793": {
       "ledger": "0474qi4ez",
       "sha": "cc6b51d8661a1db9"
+    },
+    "8219932696": {
+      "ledger": "0474qijjb",
+      "sha": "4bfbf6ea1151603b"
     }
   },
   "column": "In progress",
@@ -262,7 +266,8 @@
       "8219902992",
       "8219911504",
       "8219918939",
-      "8219919324"
+      "8219919324",
+      "8219925793"
     ],
     "labels": [],
     "open": true,
@@ -270,6 +275,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:52:44Z",
-  "synced_event": "0474qi4ez",
+  "synced_event": "0474qijjb",
   "synced_hash": "da5807ea192584ff"
 }
