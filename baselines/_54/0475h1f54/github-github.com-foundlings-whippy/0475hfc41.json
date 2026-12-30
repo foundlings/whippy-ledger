@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8234516017"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve remaining question_mark sites in the primary UI file",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:52:13Z",
-  "synced_event": "0475h1fcw",
-  "synced_hash": "5956f4fa4bbfa5bb"
+  "synced_at": "2026-12-30T21:00:17Z",
+  "synced_event": "0475hf8f4",
+  "synced_hash": "0ea45114b5cb55e7"
 }
