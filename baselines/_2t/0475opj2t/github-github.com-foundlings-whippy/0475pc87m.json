@@ -5,7 +5,7 @@
       "sha": "22c14fd211e6a40a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8237823999"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve eleven wrong_self_convention warnings for by-value receivers",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:20:36Z",
-  "synced_event": "0475pbvbn",
-  "synced_hash": "2f3ae1f96ae23a29"
+  "synced_at": "2026-12-30T23:21:22Z",
+  "synced_event": "0475pc55r",
+  "synced_hash": "65c4957f59d6f33a"
 }
