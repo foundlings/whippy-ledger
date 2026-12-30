@@ -5,7 +5,7 @@
       "sha": "de69e069e093a400"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8220891763"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize primitive arithmetic closures in bool::then",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:29:32Z",
-  "synced_event": "0474sg2gy",
-  "synced_hash": "1eea2ee33e5a9012"
+  "synced_at": "2026-12-30T12:30:36Z",
+  "synced_event": "0474sgffu",
+  "synced_hash": "eb32b919b6b59fcd"
 }
