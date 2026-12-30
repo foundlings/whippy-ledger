@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8218872208"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize redundant guarded None patterns in standard matches macros",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:06:16Z",
-  "synced_event": "0474oc06j",
-  "synced_hash": "a3e2990a79af48dd"
+  "synced_at": "2026-12-30T11:07:24Z",
+  "synced_event": "0474odw97",
+  "synced_hash": "c3fb2635ce6e70ea"
 }
