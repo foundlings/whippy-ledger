@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect shared prefixes and suffixes in if chains",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T08:24:41Z",
+  "synced_event": "0474fex8c",
+  "synced_hash": "bb8856d9b9534916"
+}
