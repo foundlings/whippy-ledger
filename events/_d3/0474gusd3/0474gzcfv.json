@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T08:56:17Z", "commits": ["5e38c19b3b771300c3ba736d46dd85adaea3dec9"], "evidence_ref": "0474gzc2a", "results": [{"actual": "Pinned Clippy reports three original typed closure returns that the base scanner misses. Inferred and trait object controls are quiet.", "check": 2, "outcome": "fail"}], "revision": "0474gusm8", "type": "observation"}
