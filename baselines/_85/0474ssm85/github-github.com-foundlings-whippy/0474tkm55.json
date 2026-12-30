@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve floating-point bounds in manual_clamp",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:52:48Z",
+  "synced_at": "2026-12-30T12:53:20Z",
   "synced_event": "0474tbu1n",
-  "synced_hash": "a35cbf4d4476c947"
+  "synced_hash": "a49ab5e6fdf9fea7"
 }
