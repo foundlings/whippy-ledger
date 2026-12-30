@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve eleven missing iter_out_of_bounds warnings for skip and take",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T22:49:58Z",
+  "synced_event": "0475ntd9r",
+  "synced_hash": "94d68ec0af21d8ce"
+}
