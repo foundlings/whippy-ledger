@@ -5,7 +5,7 @@
       "sha": "af668c16c2014009"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 143,
   "priority": "P1",
@@ -14,7 +14,8 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8197990276"
+      "8197990276",
+      "8220115497"
     ],
     "labels": [],
     "open": true,
