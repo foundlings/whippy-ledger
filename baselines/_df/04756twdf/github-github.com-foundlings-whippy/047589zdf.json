@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Move eligible nested if conditions into match guards",
     "type": ""
   },
-  "synced_at": "2026-12-30T17:52:35Z",
+  "synced_at": "2026-12-30T17:53:23Z",
   "synced_event": "04757vsea",
-  "synced_hash": "3cc40c8a11d0d246"
+  "synced_hash": "51efe9a4b1399e28"
 }
