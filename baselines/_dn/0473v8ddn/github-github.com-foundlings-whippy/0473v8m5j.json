@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Diagnose primitive floating-point multiply-add expressions",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T01:32:31Z",
+  "synced_event": "0473v8dhi",
+  "synced_hash": "1f9ca4425b61de54"
+}
