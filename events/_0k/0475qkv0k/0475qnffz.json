@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T23:47:40Z", "commits": ["0f7c42492206011189a61ecc2b83735480e9d604"], "evidence_ref": "0475qnf9p", "results": [{"actual": "check-projected-borrows.py missed all seven pinned warnings with zero extras.", "check": 2, "outcome": "fail"}], "revision": "0475qkv8v", "type": "observation"}
