@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8209720216"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect infinite loops in written synchronous Rust bodies",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:20:29Z",
-  "synced_event": "04743g977",
-  "synced_hash": "a5d065cf9c1c4c3b"
+  "synced_at": "2026-12-30T04:21:00Z",
+  "synced_event": "04743h5fy",
+  "synced_hash": "86b134b01049437a"
 }
