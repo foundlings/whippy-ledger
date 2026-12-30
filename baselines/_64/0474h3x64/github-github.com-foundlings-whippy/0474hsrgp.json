@@ -5,7 +5,7 @@
       "sha": "89a15cb26efe9944"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8216015311"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Cover the remaining pinned explicit auto-deref coercion contexts",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:10:33Z",
-  "synced_event": "0474hs29z",
-  "synced_hash": "d320af1dbe367d9f"
+  "synced_at": "2026-12-30T09:12:56Z",
+  "synced_event": "0474hsf8p",
+  "synced_hash": "763b1b1bab7718c5"
 }
