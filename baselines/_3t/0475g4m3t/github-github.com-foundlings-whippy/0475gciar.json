@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8233954210"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve manual ASCII comparisons and preserve receiver borrowing",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:33:36Z",
-  "synced_event": "0475g4m98",
-  "synced_hash": "c10a096a6560693c"
+  "synced_at": "2026-12-30T20:38:12Z",
+  "synced_event": "0475gcefq",
+  "synced_hash": "28db42ea4a5cd058"
 }
