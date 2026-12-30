@@ -5,7 +5,7 @@
       "sha": "fb912d83c525f951"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8233475474"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve len_zero on custom receivers and verified macro constants",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:18:57Z",
-  "synced_event": "0475ffjdw",
-  "synced_hash": "2a5adcb49aae7e98"
+  "synced_at": "2026-12-30T20:19:47Z",
+  "synced_event": "0475ffuh0",
+  "synced_hash": "230200fd31af2f72"
 }
