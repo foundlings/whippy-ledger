@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect repeated self types in trait implementation declarations",
     "type": ""
   },
-  "synced_at": "2026-12-30T10:29:11Z",
+  "synced_at": "2026-12-30T10:51:01Z",
   "synced_event": "0474mvcbh",
-  "synced_hash": "350120b300a43311"
+  "synced_hash": "307f3085f5eec5de"
 }
