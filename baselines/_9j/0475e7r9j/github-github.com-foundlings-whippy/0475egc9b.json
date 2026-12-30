@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8232966948"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve legacy numeric constants and reproduce the pinned fixes",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:54:38Z",
-  "synced_event": "0475e7rcs",
-  "synced_hash": "1e37749507f4bc65"
+  "synced_at": "2026-12-30T19:59:36Z",
+  "synced_event": "0475eg8ca",
+  "synced_hash": "cd71df66d706365b"
 }
