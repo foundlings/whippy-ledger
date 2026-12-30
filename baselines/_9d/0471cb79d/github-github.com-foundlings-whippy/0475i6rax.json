@@ -9,7 +9,7 @@
       "sha": "bc5fb43291a7b24e"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -27,7 +27,7 @@
     "title": "Avoid worker queries for known unit-struct constructors",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:56:59Z",
-  "synced_event": "0471rocxo",
-  "synced_hash": "65ccfa3f114d0dcb"
+  "synced_at": "2026-12-30T21:15:36Z",
+  "synced_event": "0475i40a1",
+  "synced_hash": "1ee98fe3632f2387"
 }

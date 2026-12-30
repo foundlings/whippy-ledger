@@ -5,7 +5,7 @@
       "sha": "5760ef766f32e97f"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Avoid unit argument queries when syntax proves a non-unit value",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:56:54Z",
-  "synced_event": "0471rodh3",
-  "synced_hash": "2d2fe8f78ce5d27d"
+  "synced_at": "2026-12-30T21:15:32Z",
+  "synced_event": "0475i3pb9",
+  "synced_hash": "0eb5ce4b5072ada9"
 }
