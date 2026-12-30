@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve semantic evidence for shared files in distinct binary targets",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T04:52:41Z",
+  "synced_event": "047451ni5",
+  "synced_hash": "0334b22ba2836b24"
+}
