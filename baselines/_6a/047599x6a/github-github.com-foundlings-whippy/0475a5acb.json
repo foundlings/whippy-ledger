@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve explicit loop counters across shadowed bindings and iterator forms",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:30:56Z",
+  "synced_at": "2026-12-30T18:31:30Z",
   "synced_event": "04759y65s",
-  "synced_hash": "7bec9bed5128d559"
+  "synced_hash": "0ab981c86a4fbd47"
 }
