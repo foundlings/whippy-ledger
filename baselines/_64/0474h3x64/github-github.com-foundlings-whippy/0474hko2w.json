@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Cover the remaining pinned explicit auto-deref coercion contexts",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:59:33Z",
+  "synced_at": "2026-12-30T09:08:48Z",
   "synced_event": "0474h9ccn",
-  "synced_hash": "d320af1dbe367d9f"
+  "synced_hash": "396d23a29e56bb06"
 }
