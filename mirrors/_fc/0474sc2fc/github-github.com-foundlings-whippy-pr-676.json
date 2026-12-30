@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-integer-clamp",
+  "items": [
+    "0474sc2fc"
+  ],
+  "kind": "pr",
+  "number": 676,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
