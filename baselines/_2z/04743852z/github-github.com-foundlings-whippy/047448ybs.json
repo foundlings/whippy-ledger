@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve Boolean comparison operands produced by declarative macros",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:16:14Z",
+  "synced_at": "2026-12-30T04:36:30Z",
   "synced_event": "04743p349",
-  "synced_hash": "147b968a65e0bdaf"
+  "synced_hash": "ec2034ef3056d08d"
 }
