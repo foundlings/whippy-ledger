@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_number": 25,
   "priority": "P1",
@@ -17,7 +17,7 @@
     "title": "Measure cold warm and edited scans on the large Rust workspace",
     "type": ""
   },
-  "synced_at": "2026-12-29T08:58:25Z",
-  "synced_event": "0473dckj8",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T21:11:07Z",
+  "synced_event": "0475hys3m",
+  "synced_hash": "0db2819f228b120d"
 }
