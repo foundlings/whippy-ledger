@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8209223643"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize Boolean map followed by unwrap_or_default",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:56:26Z",
-  "synced_event": "04742a9cv",
-  "synced_hash": "97b0529fec90d8ae"
+  "synced_at": "2026-12-30T03:56:44Z",
+  "synced_event": "04742aoee",
+  "synced_hash": "dc184e520100c1c6"
 }
