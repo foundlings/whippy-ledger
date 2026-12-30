@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Restore the edit gate command contract test",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:25:49Z",
+  "synced_at": "2026-12-30T03:27:18Z",
   "synced_event": "04740p5bp",
-  "synced_hash": "fd6bc11f1af4e28f"
+  "synced_hash": "5ffc990ba56beef2"
 }
