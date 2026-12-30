@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In progress",
+  "cmap": {
+    "8206110050": {
+      "ledger": "0473uys6p",
+      "sha": "8c4960f444769c04"
+    }
+  },
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8205788304"
+      "8205788304",
+      "8206110050"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose specialized primitive floating-point powers",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:26:44Z",
-  "synced_event": "0473unedi",
-  "synced_hash": "c95d3daaa7b7bbea"
+  "synced_at": "2026-12-30T01:28:29Z",
+  "synced_event": "0473v0a0p",
+  "synced_hash": "bc1c83fdfa2d3f30"
 }
