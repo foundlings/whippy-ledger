@@ -5,7 +5,7 @@
       "sha": "c30bb2e8c783a0fa"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [
     "0474cmj5x"
   ],
@@ -20,11 +20,11 @@
       "8214758623"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Preserve Nagz source overrides beneath group forbids",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:18:01Z",
-  "synced_event": "0474f587q",
-  "synced_hash": "cf52fa4b923b0c3a"
+  "synced_at": "2026-12-30T08:19:15Z",
+  "synced_event": "0474f5j49",
+  "synced_hash": "ac1f58dc2e85775b"
 }
