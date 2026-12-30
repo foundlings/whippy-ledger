@@ -5,7 +5,7 @@
       "sha": "398347e1830bfa1e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8233238962"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve legacy numeric constants and reproduce the pinned fixes",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:09:50Z",
-  "synced_event": "0475ezub6",
-  "synced_hash": "cd71df66d706365b"
+  "synced_at": "2026-12-30T20:10:37Z",
+  "synced_event": "0475f054k",
+  "synced_hash": "99ddc3b549b9fd15"
 }
