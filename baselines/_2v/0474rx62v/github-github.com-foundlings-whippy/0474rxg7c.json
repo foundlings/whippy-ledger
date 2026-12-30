@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize primitive arithmetic closures in bool::then",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T12:19:21Z",
+  "synced_event": "0474rx67o",
+  "synced_hash": "8632bd2022c82076"
+}
