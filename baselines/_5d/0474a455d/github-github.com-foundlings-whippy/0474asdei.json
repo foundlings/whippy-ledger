@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Inspect active values in borrowed constant products",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:36:41Z",
+  "synced_at": "2026-12-30T06:49:47Z",
   "synced_event": "0474afgfv",
-  "synced_hash": "c3c2b17e239a1ff3"
+  "synced_hash": "bf443b73950f4599"
 }
