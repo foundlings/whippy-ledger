@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve ten impossible_comparisons warnings across ordered bounds",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:43:35Z",
+  "synced_at": "2026-12-30T23:44:07Z",
   "synced_event": "0475q8tcm",
-  "synced_hash": "4764400da450e2ae"
+  "synced_hash": "a49c6e8406ac8e48"
 }
