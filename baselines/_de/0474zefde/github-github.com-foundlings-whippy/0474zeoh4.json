@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Match signed abs casts across integer widths with precise unsigned_abs edits",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T14:52:18Z",
+  "synced_event": "0474zefkt",
+  "synced_hash": "d44e544c27fd0ded"
+}
