@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Seal scanner and worker inputs during pinned corpus replay",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:19:31Z",
+  "synced_at": "2026-12-30T03:26:50Z",
   "synced_event": "04740jtfx",
-  "synced_hash": "1a2e5a15527b8a59"
+  "synced_hash": "a5eb28542f585b4a"
 }
