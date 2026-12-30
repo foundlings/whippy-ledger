@@ -5,7 +5,7 @@
       "sha": "fa383fcd0088dddc"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Check operator implementations and method identity",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:54:46Z",
-  "synced_event": "0474qi49e",
-  "synced_hash": "67698b88f506bd2a"
+  "synced_at": "2026-12-30T21:15:20Z",
+  "synced_event": "0475i2j9i",
+  "synced_hash": "399ec5ff722deb56"
 }

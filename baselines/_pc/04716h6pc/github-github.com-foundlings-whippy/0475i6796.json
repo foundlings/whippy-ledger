@@ -5,7 +5,7 @@
       "sha": "a1f1a0b23e31788f"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Check character predicates, slicing and byte traversal",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:54:44Z",
-  "synced_event": "0474qjvdx",
-  "synced_hash": "208acb0fe3ac5e6b"
+  "synced_at": "2026-12-30T21:15:17Z",
+  "synced_event": "0475i241d",
+  "synced_hash": "572d49d22bd5a658"
 }
