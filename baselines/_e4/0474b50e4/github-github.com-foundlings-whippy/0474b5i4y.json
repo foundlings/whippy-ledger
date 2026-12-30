@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve active private variants in imported constant products",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T06:57:23Z",
+  "synced_event": "0474b50ec",
+  "synced_hash": "224086a18b9a9f42"
+}
