@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8220920759"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize guarded match and assignment forms of integer manual_clamp",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:27:59Z",
-  "synced_event": "0474sc2gv",
-  "synced_hash": "f2055e8f59ec7e55"
+  "synced_at": "2026-12-30T12:31:05Z",
+  "synced_event": "0474shd5s",
+  "synced_hash": "0c62a8c39142fc3a"
 }
