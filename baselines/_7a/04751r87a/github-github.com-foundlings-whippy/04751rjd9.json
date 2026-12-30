@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Respect option_map_unit_fn levels for unit-valued Option mappings",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T15:40:04Z",
+  "synced_event": "04751r89w",
+  "synced_hash": "f7a59ca10ad170fc"
+}
