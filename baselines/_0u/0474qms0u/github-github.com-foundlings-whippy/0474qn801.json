@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Clear historical pull requests with unique commits",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T11:52:58Z",
+  "synced_event": "0474qms7q",
+  "synced_hash": "e00e5ace743eaf95"
+}
