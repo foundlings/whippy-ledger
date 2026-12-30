@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Match mirrored destructuring in standard slice sort closures",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T12:10:41Z",
+  "synced_event": "0474rhfft",
+  "synced_hash": "f92266c7edf08c24"
+}
