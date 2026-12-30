@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve eleven transmute_ptr_to_ref diagnostics for pointer wrappers",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:21:47Z",
+  "synced_at": "2026-12-30T23:28:49Z",
   "synced_event": "0475pkbka",
-  "synced_hash": "248005fbe5e62707"
+  "synced_hash": "e9157ab6c90a81bc"
 }
