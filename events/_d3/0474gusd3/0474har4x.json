@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T09:02:56Z", "commits": ["cc30f2d5e5bdb77570730f6e896d6d63ca984e47"], "evidence_ref": "0474har4c", "results": [{"actual": "All three pinned closure return locations and levels match with no losses or extras.", "check": 1, "outcome": "pass"}], "revision": "0474gusm8", "type": "observation"}
