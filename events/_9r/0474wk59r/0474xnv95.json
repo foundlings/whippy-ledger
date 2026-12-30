@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T14:16:15Z", "commits": ["81011aba825a46d004e20e69aff5c74c0b2508a3"], "evidence_ref": "0474xnv35", "results": [{"actual": "Focused release test never_loop reported three of eight expected loop spans before the fix. The original flow test passed.", "check": 2, "outcome": "fail"}], "revision": "0474wk5gb", "type": "observation"}
