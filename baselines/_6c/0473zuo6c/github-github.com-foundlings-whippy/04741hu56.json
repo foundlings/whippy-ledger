@@ -5,7 +5,7 @@
       "sha": "d3e52a54070a715a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8208871469"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose mismatched bit width across integer and NonZero types",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:38:55Z",
-  "synced_event": "04741hb87",
-  "synced_hash": "a6b5a7ec67f1fda2"
+  "synced_at": "2026-12-30T03:40:27Z",
+  "synced_event": "04741hoge",
+  "synced_hash": "3ac759e19ead29ad"
 }
