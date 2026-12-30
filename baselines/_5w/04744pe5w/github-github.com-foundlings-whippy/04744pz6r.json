@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Honor direct crate Duration constructor feature declarations",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T04:45:49Z",
+  "synced_event": "04744pe90",
+  "synced_hash": "5389cf8a1f051011"
+}
