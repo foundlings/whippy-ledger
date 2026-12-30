@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8214469912": {
+      "ledger": "0474ei259",
+      "sha": "c8e64bb89a5f4d18"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8213885533"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Report the Nagz blanket restriction notice for configured groups",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T08:05:47Z",
+  "synced_event": "0474ei259",
+  "synced_hash": "1883a928f8f07c12"
+}

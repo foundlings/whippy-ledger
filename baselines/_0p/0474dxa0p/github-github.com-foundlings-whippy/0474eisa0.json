@@ -1,7 +1,9 @@
 {
   "cmap": {},
   "column": "In progress",
-  "linked": [],
+  "linked": [
+    "0474cmj5x"
+  ],
   "parent_number": 134,
   "priority": "P2",
   "seen": {
@@ -9,14 +11,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8213885533"
+      "8214274433"
     ],
     "labels": [],
     "open": true,
-    "title": "Report the Nagz blanket restriction notice for configured groups",
+    "title": "Preserve Nagz source overrides beneath group forbids",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:05:47Z",
-  "synced_event": "0474egtdk",
-  "synced_hash": "1883a928f8f07c12"
+  "synced_at": "2026-12-30T07:57:58Z",
+  "synced_event": "0474eiaf5",
+  "synced_hash": "cf52fa4b923b0c3a"
 }
