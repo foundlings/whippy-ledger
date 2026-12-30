@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8226283724"
+      "8226283724",
+      "8226947876"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Respect option_map_unit_fn levels for unit-valued Option mappings",
     "type": ""
   },
-  "synced_at": "2026-12-30T16:12:44Z",
-  "synced_event": "04753ct66",
-  "synced_hash": "6e75e445a4ee19a5"
+  "synced_at": "2026-12-30T16:13:44Z",
+  "synced_event": "04753e37b",
+  "synced_hash": "59da34da2b930845"
 }
