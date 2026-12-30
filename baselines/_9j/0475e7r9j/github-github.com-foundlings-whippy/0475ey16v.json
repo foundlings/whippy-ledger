@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve legacy numeric constants and reproduce the pinned fixes",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:59:36Z",
+  "synced_at": "2026-12-30T20:09:20Z",
   "synced_event": "0475eucf3",
-  "synced_hash": "cd71df66d706365b"
+  "synced_hash": "778ba914e77e585e"
 }
