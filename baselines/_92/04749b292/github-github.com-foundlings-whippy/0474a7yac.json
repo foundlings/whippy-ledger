@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve borrows of trait constant defaults and overrides",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:25:11Z",
+  "synced_at": "2026-12-30T06:38:28Z",
   "synced_event": "04749zqfh",
-  "synced_hash": "47537b50e358e6da"
+  "synced_hash": "b707663485b0cc9c"
 }
