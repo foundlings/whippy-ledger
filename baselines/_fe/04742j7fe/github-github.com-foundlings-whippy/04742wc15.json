@@ -8,14 +8,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8209334659"
+      "8209334659",
+      "8209467724"
     ],
     "labels": [],
     "open": true,
     "title": "Recognize Boolean map comparisons to Some or Ok",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:02:14Z",
-  "synced_event": "04742mje5",
-  "synced_hash": "15bb7f33a978ac37"
+  "synced_at": "2026-12-30T04:08:44Z",
+  "synced_event": "04742w83k",
+  "synced_hash": "e5235bd929493979"
 }
