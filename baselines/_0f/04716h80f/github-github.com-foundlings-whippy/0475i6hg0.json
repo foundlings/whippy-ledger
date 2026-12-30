@@ -5,7 +5,7 @@
       "sha": "fdcbcaeccbb35149"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Check documentation structure, attributes and module reuse",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:54:49Z",
-  "synced_event": "0474qegg6",
-  "synced_hash": "11e41bbf2eb7c8d3"
+  "synced_at": "2026-12-30T21:15:27Z",
+  "synced_event": "0475i3adc",
+  "synced_hash": "55f1cf37fb45d88b"
 }

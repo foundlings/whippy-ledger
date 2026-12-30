@@ -5,7 +5,7 @@
       "sha": "b64b81a4290c9306"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Check lock guards, shared ownership and suspension points",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:54:48Z",
-  "synced_event": "0474qg2bt",
-  "synced_hash": "9ab108e348067574"
+  "synced_at": "2026-12-30T21:15:24Z",
+  "synced_event": "0475i2y4e",
+  "synced_hash": "95d30c9641a204c7"
 }

@@ -5,7 +5,7 @@
       "sha": "7c7da9afe04aa2be"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Check drop semantics, const values and standard helpers",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:54:49Z",
-  "synced_event": "0474qfng7",
-  "synced_hash": "e61e656b48761628"
+  "synced_at": "2026-12-30T21:15:26Z",
+  "synced_event": "0475i311g",
+  "synced_hash": "2734ed04417b56e8"
 }
