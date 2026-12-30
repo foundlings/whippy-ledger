@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8216015311": {
+      "ledger": "0474hp5d7",
+      "sha": "89a15cb26efe9944"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8215726517"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Cover the remaining pinned explicit auto-deref coercion contexts",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T09:10:33Z",
+  "synced_event": "0474hp5d7",
+  "synced_hash": "d320af1dbe367d9f"
+}

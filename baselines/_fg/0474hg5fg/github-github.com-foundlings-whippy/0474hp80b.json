@@ -9,14 +9,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8215726517"
+      "8215903487"
     ],
     "labels": [],
     "open": true,
-    "title": "Cover the remaining pinned explicit auto-deref coercion contexts",
+    "title": "Detect redundant casts of inference-stable trait method results",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:10:33Z",
-  "synced_event": "0474h9ccn",
-  "synced_hash": "d320af1dbe367d9f"
+  "synced_at": "2026-12-30T09:06:35Z",
+  "synced_event": "0474hp170",
+  "synced_hash": "48ee8b255c63cf70"
 }
