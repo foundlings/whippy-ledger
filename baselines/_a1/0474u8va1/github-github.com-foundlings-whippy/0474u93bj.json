@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Restore exhaustive evidence matches in three rule test helpers",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T13:06:58Z",
+  "synced_event": "0474u8vbe",
+  "synced_hash": "5a7445ac2f0bd453"
+}
