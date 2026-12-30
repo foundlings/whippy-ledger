@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8225438602"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve signed abs casts in written standard assert_eq arguments",
     "type": ""
   },
-  "synced_at": "2026-12-30T15:09:58Z",
-  "synced_event": "047509ocu",
-  "synced_hash": "1e10e0efdd53077d"
+  "synced_at": "2026-12-30T15:18:43Z",
+  "synced_event": "04750pmke",
+  "synced_hash": "e89240de050ae516"
 }
