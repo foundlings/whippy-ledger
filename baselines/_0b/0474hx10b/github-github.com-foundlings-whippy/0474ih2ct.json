@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,7 +18,7 @@
     "title": "Detect unnecessary slice ownership for immediate iteration",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:26:29Z",
+  "synced_at": "2026-12-30T09:27:06Z",
   "synced_event": "0474ifn6c",
-  "synced_hash": "3fbc4b9742a5fec9"
+  "synced_hash": "03536a10ae579ccc"
 }
