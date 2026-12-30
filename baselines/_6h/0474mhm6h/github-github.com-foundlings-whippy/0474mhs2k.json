@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect repeated self types in trait implementation declarations",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T10:28:42Z",
+  "synced_event": "0474mhmgn",
+  "synced_hash": "1d928a68e08ed662"
+}
