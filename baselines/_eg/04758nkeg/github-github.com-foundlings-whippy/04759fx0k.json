@@ -5,7 +5,7 @@
       "sha": "f3f710b9483372a9"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8230295715"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Preserve borrowed Option bindings in question_mark let-else edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:16:20Z",
-  "synced_event": "04759febo",
-  "synced_hash": "73c18397690bfdfb"
+  "synced_at": "2026-12-30T18:17:17Z",
+  "synced_event": "04759fra1",
+  "synced_hash": "21fba572a4616cd1"
 }
