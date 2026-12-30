@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve twelve option_map_unit_fn diagnostics and their suggestions",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T22:39:27Z",
+  "synced_event": "0475nac5t",
+  "synced_hash": "3657982edd0a4bc8"
+}
