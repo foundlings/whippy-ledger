@@ -1,5 +1,5 @@
 id: 046y82vyf
-kind: issue
+kind: epic
 title: Compare scan costs and workflows against published nagz behavior
 parent: A
 needs: 
