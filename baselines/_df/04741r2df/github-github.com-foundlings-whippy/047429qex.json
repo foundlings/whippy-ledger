@@ -5,7 +5,7 @@
       "sha": "ddfb454597b7c768"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8209203093"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize indexed copy loops with trailing unit-step counters",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:55:18Z",
-  "synced_event": "047429cgo",
-  "synced_hash": "83a0594e8e17836a"
+  "synced_at": "2026-12-30T03:56:07Z",
+  "synced_event": "047429ngu",
+  "synced_hash": "0d2beafa15baaf8a"
 }
