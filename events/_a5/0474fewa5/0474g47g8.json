@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T08:38:42Z", "commits": ["c1fb26343f243ebcede9654e36af53ddd1a54ecc"], "evidence_ref": "0474g4780", "results": [{"actual": "All 39 targeted diagnostics match locations, levels, messages and multiplicity in five pinned fixtures; no extras or misses.", "check": 1, "outcome": "pass"}], "revision": "0474fex8c", "type": "observation"}
