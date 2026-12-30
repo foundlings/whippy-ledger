@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8206681447"
+    ],
     "labels": [],
     "open": true,
     "title": "Diagnose specialized logarithm bases and same-base log division",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:54:35Z",
-  "synced_event": "0473wb88q",
-  "synced_hash": "15bfedf45f5bf52f"
+  "synced_at": "2026-12-30T01:55:28Z",
+  "synced_event": "0473wco7g",
+  "synced_hash": "9bb1773778279dda"
 }
