@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report the Nagz blanket restriction notice for configured groups",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T07:39:33Z",
+  "synced_event": "0474d7nei",
+  "synced_hash": "38f447ab592dbbbf"
+}
