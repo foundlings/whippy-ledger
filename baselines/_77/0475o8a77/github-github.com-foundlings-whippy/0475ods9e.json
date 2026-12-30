@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8237388060"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve eleven min_max warnings on reversed literal bounds",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:58:41Z",
-  "synced_event": "0475o8a93",
-  "synced_hash": "3fd8be61d66ca8fb"
+  "synced_at": "2026-12-30T23:01:52Z",
+  "synced_event": "0475odo59",
+  "synced_hash": "e6dc62d502fc4940"
 }
