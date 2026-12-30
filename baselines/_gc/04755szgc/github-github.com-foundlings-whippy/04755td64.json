@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report map entry checks that cannot move the key into an edit",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T17:02:48Z",
+  "synced_event": "04755szi2",
+  "synced_hash": "f6fdd02e5395d971"
+}
