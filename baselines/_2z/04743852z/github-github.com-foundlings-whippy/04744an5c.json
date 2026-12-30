@@ -17,11 +17,11 @@
       "8210057177"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve Boolean comparison operands produced by declarative macros",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:37:15Z",
-  "synced_event": "04744aj1h",
-  "synced_hash": "147b968a65e0bdaf"
+  "synced_at": "2026-12-30T04:39:04Z",
+  "synced_event": "04744cm92",
+  "synced_hash": "467872887724aa7e"
 }
