@@ -5,7 +5,7 @@
       "sha": "9b60cc66a6595e0e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8211864566"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize equal written operands and constant values in eq_op",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:06:30Z",
-  "synced_event": "04748oyey",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T06:09:02Z",
+  "synced_event": "04748pabx",
+  "synced_hash": "601602a53246552a"
 }
