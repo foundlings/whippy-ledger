@@ -5,7 +5,7 @@
       "sha": "5c3124fda22b242f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8224147894"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check contiguous integer patterns inside standard matches invocations",
     "type": ""
   },
-  "synced_at": "2026-12-30T14:32:17Z",
-  "synced_event": "0474yhoa0",
-  "synced_hash": "f37a8bffd4b959bd"
+  "synced_at": "2026-12-30T14:34:21Z",
+  "synced_event": "0474yi20i",
+  "synced_hash": "2621277c64c5d105"
 }
