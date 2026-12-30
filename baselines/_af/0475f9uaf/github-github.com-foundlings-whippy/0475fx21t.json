@@ -5,7 +5,7 @@
       "sha": "dfa5920099b427ca"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8233708757"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve eager expect messages and preserve lazy panic edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:28:18Z",
-  "synced_event": "0475fwomx",
-  "synced_hash": "b7749cb3da46c2bf"
+  "synced_at": "2026-12-30T20:29:11Z",
+  "synced_event": "0475fwz8o",
+  "synced_hash": "be831395147fa9bb"
 }
