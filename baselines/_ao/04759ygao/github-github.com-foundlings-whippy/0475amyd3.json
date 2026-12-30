@@ -5,7 +5,7 @@
       "sha": "51d779ea86bbc7fe"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8230960388"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve shift operand widths and edits for manual_rotate",
     "type": ""
   },
-  "synced_at": "2026-12-30T18:40:26Z",
-  "synced_event": "0475amj67",
-  "synced_hash": "3688622b0b3217a7"
+  "synced_at": "2026-12-30T18:41:12Z",
+  "synced_event": "0475amvd6",
+  "synced_hash": "fc4b056585f6caf7"
 }
