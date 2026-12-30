@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve Boolean comparison operands produced by declarative macros",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T04:15:39Z",
+  "synced_event": "04743858i",
+  "synced_hash": "2f573d868427e4b2"
+}
