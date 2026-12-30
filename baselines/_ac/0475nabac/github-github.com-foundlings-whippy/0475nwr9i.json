@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve twelve option_map_unit_fn diagnostics and their suggestions",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:51:27Z",
+  "synced_at": "2026-12-30T22:51:54Z",
   "synced_event": "0475nrsjm",
-  "synced_hash": "5b5365584eb1475a"
+  "synced_hash": "6216e23059cc8974"
 }
