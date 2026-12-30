@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Include default Clippy categories in the aggregate all selector",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T07:27:20Z",
+  "synced_event": "0474cmjd3",
+  "synced_hash": "4296f2ba0dc35711"
+}
