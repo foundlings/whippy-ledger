@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Supply the pinned interior-mutable auxiliary crate in ordinary replay",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T07:11:28Z",
+  "synced_event": "0474buchu",
+  "synced_hash": "561e724f48768b76"
+}
