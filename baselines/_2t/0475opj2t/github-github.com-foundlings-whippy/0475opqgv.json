@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve eleven wrong_self_convention warnings for by-value receivers",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T23:08:10Z",
+  "synced_event": "0475opj8m",
+  "synced_hash": "b17ce5884d086bc2"
+}
