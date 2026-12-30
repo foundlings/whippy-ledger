@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Compare swapped operands and renamed loop bindings in if_same_then_else",
     "type": ""
   },
-  "synced_at": "2026-12-30T19:47:48Z",
+  "synced_at": "2026-12-30T19:48:15Z",
   "synced_event": "0475dtcer",
-  "synced_hash": "e74e49b089338095"
+  "synced_hash": "936f52c751c133fc"
 }
