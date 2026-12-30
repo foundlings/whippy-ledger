@@ -18,11 +18,11 @@
       "8221923967"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve direct implied bounds and generic substitutions in impl Trait",
     "type": ""
   },
-  "synced_at": "2026-12-30T13:09:27Z",
-  "synced_event": "0474uf6do",
-  "synced_hash": "be11ee598b526e55"
+  "synced_at": "2026-12-30T13:10:46Z",
+  "synced_event": "0474ufdf5",
+  "synced_hash": "7221139ce51f75ca"
 }
