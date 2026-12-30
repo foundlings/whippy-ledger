@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8236791761"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve twelve manual_unwrap_or_default diagnostics across two inputs",
     "type": ""
   },
-  "synced_at": "2026-12-30T22:31:37Z",
-  "synced_event": "0475mwvn5",
-  "synced_hash": "021ec32f487518ab"
+  "synced_at": "2026-12-30T22:35:32Z",
+  "synced_event": "0475n3jjd",
+  "synced_hash": "185d6cbb26015df8"
 }
