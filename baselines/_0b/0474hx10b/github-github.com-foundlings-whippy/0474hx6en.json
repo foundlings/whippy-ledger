@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect unnecessary slice ownership for immediate iteration",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T09:15:26Z",
+  "synced_event": "0474hx167",
+  "synced_hash": "5c7a48976edf19e7"
+}
