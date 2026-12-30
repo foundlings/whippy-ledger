@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8204620411"
+    ],
     "labels": [],
     "open": true,
     "title": "Check identifier lengths in resolved trait implementation signatures",
     "type": ""
   },
-  "synced_at": "2026-12-30T00:22:33Z",
-  "synced_event": "0473rtjf8",
-  "synced_hash": "f8d2ac16d9b968ed"
+  "synced_at": "2026-12-30T00:23:14Z",
+  "synced_event": "0473runh0",
+  "synced_hash": "dd359b82423bb08f"
 }
