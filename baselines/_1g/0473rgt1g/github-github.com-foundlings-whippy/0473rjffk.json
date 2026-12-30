@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8204479520"
+    ],
     "labels": [],
     "open": true,
     "title": "Check written identifier length outside trait implementation signatures",
     "type": ""
   },
-  "synced_at": "2026-12-30T00:16:25Z",
-  "synced_event": "0473rgt9n",
-  "synced_hash": "1043488b96fab912"
+  "synced_at": "2026-12-30T00:17:13Z",
+  "synced_event": "0473rj9h5",
+  "synced_hash": "59075f3e781845d5"
 }
