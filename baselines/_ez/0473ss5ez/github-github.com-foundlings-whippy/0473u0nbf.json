@@ -5,7 +5,7 @@
       "sha": "29d83aae023c7f9a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8205641258"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match configured Clippy identifier-length messages",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:06:14Z",
-  "synced_event": "0473u08ck",
-  "synced_hash": "12b2ab93864a85b2"
+  "synced_at": "2026-12-30T01:07:30Z",
+  "synced_event": "0473u0j9i",
+  "synced_hash": "a9e1dd0583b1bd1a"
 }
