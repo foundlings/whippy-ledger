@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8223099224"
+      "8223099224",
+      "8224574614"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish enclosing block exits and nested labeled breaks in never_loop",
     "type": ""
   },
-  "synced_at": "2026-12-30T14:46:16Z",
-  "synced_event": "0474yoygk",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T14:48:47Z",
+  "synced_event": "0474z61fh",
+  "synced_hash": "55f3fef0f52184b6"
 }
