@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8220181516"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize owned String and copied field sort keys",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:01:03Z",
-  "synced_event": "0474r0ugh",
-  "synced_hash": "c9a76787ce301173"
+  "synced_at": "2026-12-30T12:01:27Z",
+  "synced_event": "0474r1egn",
+  "synced_hash": "96e41046fbe220bc"
 }
