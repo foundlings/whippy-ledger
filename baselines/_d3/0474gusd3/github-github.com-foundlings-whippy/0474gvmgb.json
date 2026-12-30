@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8215601871"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect explicit dereferences in typed closure returns",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:53:43Z",
-  "synced_event": "0474gusm8",
-  "synced_hash": "a9c3c8645d138c5e"
+  "synced_at": "2026-12-30T08:54:10Z",
+  "synced_event": "0474gvid6",
+  "synced_hash": "09f092f1410a3daa"
 }
