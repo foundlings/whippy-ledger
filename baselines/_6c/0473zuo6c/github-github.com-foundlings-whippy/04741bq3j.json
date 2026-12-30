@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose mismatched bit width across integer and NonZero types",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:07:46Z",
+  "synced_at": "2026-12-30T03:36:53Z",
   "synced_event": "04740id8w",
-  "synced_hash": "a6b5a7ec67f1fda2"
+  "synced_hash": "50340d01ceec445c"
 }
