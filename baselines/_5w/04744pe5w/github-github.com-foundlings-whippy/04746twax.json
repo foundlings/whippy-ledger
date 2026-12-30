@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [
     "047451nf1"
   ],
@@ -17,7 +17,7 @@
     "title": "Honor direct crate Duration constructor feature declarations",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:28:10Z",
+  "synced_at": "2026-12-30T05:28:59Z",
   "synced_event": "04746svfs",
-  "synced_hash": "b786addc6cc89471"
+  "synced_hash": "ee95972d13093105"
 }
