@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8234171609"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve manual unwrap_or fallbacks on Option and Result",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:41:46Z",
-  "synced_event": "0475gimct",
-  "synced_hash": "18dbc078dab0c3a6"
+  "synced_at": "2026-12-30T20:46:36Z",
+  "synced_event": "0475grujr",
+  "synced_hash": "56412fcaa078ac2d"
 }
