@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T23:36:53Z", "commits": ["6aa61d6f0088bf23d4ee4f06fc48b441cbd0bad2"], "evidence_ref": "0475q3yc5", "results": [{"actual": "check-impossible-bounds.py missed both named numeric controls on lines 38 and 39.", "check": 2, "outcome": "fail"}], "revision": "0475pmpgz", "type": "observation"}
