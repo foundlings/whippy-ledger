@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Detect written pointer and reference transmute pairs",
     "type": ""
   },
-  "synced_at": "2026-12-30T05:40:37Z",
+  "synced_at": "2026-12-30T05:41:31Z",
   "synced_event": "04747eadc",
-  "synced_hash": "a465c9156187182d"
+  "synced_hash": "997230aa3cd448b0"
 }
