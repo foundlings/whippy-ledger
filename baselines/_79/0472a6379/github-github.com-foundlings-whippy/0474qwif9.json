@@ -3,6 +3,10 @@
     "8220113266": {
       "ledger": "0474quhee",
       "sha": "408b8039e088aba0"
+    },
+    "8220123862": {
+      "ledger": "0474qwhok",
+      "sha": "6271ec573f05da99"
     }
   },
   "column": "In review",
@@ -23,6 +27,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T09:17:08Z",
-  "synced_event": "0474quhee",
+  "synced_event": "0474qwhok",
   "synced_hash": "a1503db278e855fa"
 }

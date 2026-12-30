@@ -5,7 +5,7 @@
       "sha": "d6048b9f3f7772f2"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8220112434"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep generated lint coverage readable as text",
     "type": ""
   },
-  "synced_at": "2026-12-29T22:23:02Z",
-  "synced_event": "0473m0f3t",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T11:58:47Z",
+  "synced_event": "0474qx02g",
+  "synced_hash": "3300c0dd0f011bd6"
 }
