@@ -191,6 +191,14 @@
     "8219911504": {
       "ledger": "0474qgua3",
       "sha": "0a35cb4ded667ac3"
+    },
+    "8219918939": {
+      "ledger": "0474qh9fw",
+      "sha": "47fa835c273eacd5"
+    },
+    "8219919324": {
+      "ledger": "0474qhpjv",
+      "sha": "c0503a2f8c3087c6"
     }
   },
   "column": "In progress",
@@ -256,6 +264,6 @@
     "type": ""
   },
   "synced_at": "2026-12-29T06:52:44Z",
-  "synced_event": "0474qgua3",
+  "synced_event": "0474qhpjv",
   "synced_hash": "da5807ea192584ff"
 }
