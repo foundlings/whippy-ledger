@@ -12,11 +12,11 @@
       "8176596333"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check duplicate-module diagnostics in the source-policy matrix",
     "type": ""
   },
-  "synced_at": "2026-12-29T06:57:11Z",
-  "synced_event": "0472997bz",
-  "synced_hash": "59bf0f29ffd41e8b"
+  "synced_at": "2026-12-30T21:15:43Z",
+  "synced_event": "0475i2c7w",
+  "synced_hash": "0ace502c0782a4d5"
 }
