@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve len_zero on custom receivers and verified macro constants",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T20:06:50Z",
+  "synced_event": "0475etooj",
+  "synced_hash": "b196888c3a1cb1d9"
+}
