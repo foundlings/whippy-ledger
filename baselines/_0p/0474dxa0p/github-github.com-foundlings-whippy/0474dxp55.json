@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 134,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Preserve Nagz source overrides beneath group forbids",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T07:54:04Z",
+  "synced_event": "0474dxb24",
+  "synced_hash": "c4967d70177fd594"
+}
