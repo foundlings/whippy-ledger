@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8205534023"
+    ],
     "labels": [],
     "open": true,
     "title": "Diagnose numerically imprecise exponential and logarithm expressions",
     "type": ""
   },
-  "synced_at": "2026-12-30T01:01:17Z",
-  "synced_event": "0473tpy69",
-  "synced_hash": "68f3b77d2e3361ee"
+  "synced_at": "2026-12-30T01:01:57Z",
+  "synced_event": "0473tqzds",
+  "synced_hash": "63a30aa4dc9913bc"
 }
