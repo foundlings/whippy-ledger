@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Recognize owned String and copied field sort keys",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:01:27Z",
+  "synced_at": "2026-12-30T12:08:20Z",
   "synced_event": "0474r7zge",
-  "synced_hash": "96e41046fbe220bc"
+  "synced_hash": "7ec135bd83b06e24"
 }
