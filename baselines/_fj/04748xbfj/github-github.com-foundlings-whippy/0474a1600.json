@@ -5,7 +5,7 @@
       "sha": "1df1a1b816c2a944"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8212432170"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve borrows of constants with definitely mutable product types",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:33:29Z",
-  "synced_event": "0474a0r31",
-  "synced_hash": "5e9d8d824cb553a3"
+  "synced_at": "2026-12-30T06:34:30Z",
+  "synced_event": "0474a1390",
+  "synced_hash": "5aabae9b2f551590"
 }
