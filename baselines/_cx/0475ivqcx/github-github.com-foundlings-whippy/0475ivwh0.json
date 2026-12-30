@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve 13 checked unwrap gaps across four pinned UI inputs",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:29:41Z",
+  "synced_event": "0475ivqhr",
+  "synced_hash": "4efd5d8f37f73085"
+}
