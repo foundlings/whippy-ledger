@@ -5,7 +5,7 @@
       "sha": "42d2207e62a39057"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8235333957"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve remaining unnecessary_cast sites in the primary UI file",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:33:16Z",
-  "synced_event": "0475j438g",
-  "synced_hash": "b7edd72d3dad43bf"
+  "synced_at": "2026-12-30T21:34:45Z",
+  "synced_event": "0475j4a2f",
+  "synced_hash": "1661a317a2a07e62"
 }
