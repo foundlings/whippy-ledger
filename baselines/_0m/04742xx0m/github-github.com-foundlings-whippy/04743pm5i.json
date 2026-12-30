@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize Option predicate compositions and Result-to-Option predicate chains",
     "type": ""
   },
-  "synced_at": "2026-12-30T04:24:24Z",
+  "synced_at": "2026-12-30T04:25:16Z",
   "synced_event": "047435485",
-  "synced_hash": "76b491138896c866"
+  "synced_hash": "71dcb7a41d41f9d2"
 }
