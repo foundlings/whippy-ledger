@@ -5,7 +5,7 @@
       "sha": "8f6906a2dbdc2f3c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8226243365"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize Option map branches with wildcard fallbacks, references and destructuring",
     "type": ""
   },
-  "synced_at": "2026-12-30T15:47:15Z",
-  "synced_event": "047525bdr",
-  "synced_hash": "5c6b3fee9e3b37ec"
+  "synced_at": "2026-12-30T15:48:31Z",
+  "synced_event": "047525p48",
+  "synced_hash": "8286acc7230ae9dd"
 }
