@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8216877800"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect unnecessary ToString calls on custom AsRef str receivers",
     "type": ""
   },
-  "synced_at": "2026-12-30T09:45:40Z",
-  "synced_event": "0474jdre1",
-  "synced_hash": "eda95ced66268db6"
+  "synced_at": "2026-12-30T09:46:17Z",
+  "synced_event": "0474jerhv",
+  "synced_hash": "f25e440391d35a38"
 }
