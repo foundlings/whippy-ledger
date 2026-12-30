@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize Boolean map followed by unwrap_or_default",
     "type": ""
   },
-  "synced_at": "2026-12-30T03:56:44Z",
+  "synced_at": "2026-12-30T04:04:39Z",
   "synced_event": "04742gsj5",
-  "synced_hash": "dc184e520100c1c6"
+  "synced_hash": "dc74ed81b7c4fa09"
 }
