@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Diagnose guarded unwrap through standard Option and Result borrow adapters",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T02:39:19Z",
+  "synced_event": "0473yhwg8",
+  "synced_hash": "2496393942edcefc"
+}
