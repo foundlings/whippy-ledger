@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8233736792"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve manual Option filters and preserve predicate edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T20:24:49Z",
-  "synced_event": "0475fpjd6",
-  "synced_hash": "afcfcaf05aab8946"
+  "synced_at": "2026-12-30T20:29:57Z",
+  "synced_event": "0475fy9f7",
+  "synced_hash": "3921dc4d6fc752aa"
 }
