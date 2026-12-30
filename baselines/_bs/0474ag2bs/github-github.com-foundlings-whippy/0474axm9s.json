@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Keep literal escapes readable in lint coverage reports",
     "type": ""
   },
-  "synced_at": "2026-12-30T06:52:10Z",
+  "synced_at": "2026-12-30T06:52:52Z",
   "synced_event": "0474awkeh",
-  "synced_hash": ""
+  "synced_hash": "06e71bfa00105efb"
 }
