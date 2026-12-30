@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-duration-nightly-units",
+  "items": [
+    "04744pe5w"
+  ],
+  "kind": "pr",
+  "number": 589,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
