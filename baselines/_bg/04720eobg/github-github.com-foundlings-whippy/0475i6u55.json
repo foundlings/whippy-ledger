@@ -5,7 +5,7 @@
       "sha": "00f1c71ab89e2617"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8219766854"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect standard ownership copies before split",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:46:46Z",
-  "synced_event": "0474q6ri0",
-  "synced_hash": "b0046bc6753ba479"
+  "synced_at": "2026-12-30T21:15:39Z",
+  "synced_event": "0475i1966",
+  "synced_hash": "a2e7116f087df710"
 }

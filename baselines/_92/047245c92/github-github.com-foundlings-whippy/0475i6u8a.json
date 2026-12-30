@@ -5,7 +5,7 @@
       "sha": "f1d87b3ca878c490"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8219754747"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize eager-safe fallback paths and fields",
     "type": ""
   },
-  "synced_at": "2026-12-30T11:46:47Z",
-  "synced_event": "0474q5zip",
-  "synced_hash": "6f2efc2d3b0fc00f"
+  "synced_at": "2026-12-30T21:15:39Z",
+  "synced_event": "0475i1q0y",
+  "synced_hash": "53261728cbb7340a"
 }
