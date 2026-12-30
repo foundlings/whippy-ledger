@@ -9,7 +9,7 @@
       "sha": "d49d3d7b91df0b7c"
     }
   },
-  "column": "In progress",
+  "column": "Ready",
   "linked": [],
   "parent_number": 143,
   "priority": "P1",
@@ -28,7 +28,7 @@
     "title": "Attribute scanner fact extraction on an independent locked workspace",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:10:03Z",
-  "synced_event": "0474qwh8r",
-  "synced_hash": ""
+  "synced_at": "2026-12-30T21:11:20Z",
+  "synced_event": "0475hz10s",
+  "synced_hash": "77641dd23de6f4d8"
 }
