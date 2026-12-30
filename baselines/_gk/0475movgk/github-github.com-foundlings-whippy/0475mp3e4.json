@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve twelve iterator cloning diagnostics and their suggested edits",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T22:26:58Z",
+  "synced_event": "0475movoo",
+  "synced_hash": "1241c4edc704b78c"
+}
