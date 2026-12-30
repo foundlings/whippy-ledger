@@ -1,5 +1,5 @@
 id: 046y82vtd
-kind: issue
+kind: epic
 title: Verify high-value diagnostics against Clippy
 parent: A
 needs: 
