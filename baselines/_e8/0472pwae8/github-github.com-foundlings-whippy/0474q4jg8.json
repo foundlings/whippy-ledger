@@ -3,9 +3,13 @@
     "8203611042": {
       "ledger": "0473poti6",
       "sha": "0698026bc36c1e82"
+    },
+    "8219733068": {
+      "ledger": "0474q4feo",
+      "sha": "811afd91f7acd10d"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -24,5 +28,5 @@
   },
   "synced_at": "2026-12-29T12:03:28Z",
   "synced_event": "0473poti6",
-  "synced_hash": "72719da4a9b67cce"
+  "synced_hash": ""
 }
