@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve remaining unnecessary_cast sites in the primary UI file",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:06:16Z",
+  "synced_event": "0475hqjdd",
+  "synced_hash": "3610665ea8249e32"
+}
