@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T20:38:48Z", "commits": ["ee62bd66f2a4cb2bebe46d41cfa5705bac7d0977"], "evidence_ref": "0475gdo1r", "results": [{"actual": "Driver issued nine warnings with machine edits. Whippy missed seven and had zero extras.", "check": 2, "outcome": "fail"}], "revision": "0475g4m98", "type": "observation"}
