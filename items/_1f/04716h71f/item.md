@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-28T17:38:21Z
+evidence: murwvxlpsumy
 ---
 The scanner missed an imported Hash implementation when both qualified Borrow views were present. General alias resolution remains outside this check.
 
