@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve direct Option conversions to empty or singleton slices",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T13:27:45Z",
+  "synced_event": "0476vt76v",
+  "synced_hash": "0bc0cbe7a6d7593e"
+}
