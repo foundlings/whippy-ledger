@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve cloned and copied slice iterators collected into Vec",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:52:58Z",
-  "synced_event": "0476zz61w",
-  "synced_hash": "bc47af69ba144f91"
+  "synced_at": "2026-12-31T15:11:39Z",
+  "synced_event": "04770w788",
+  "synced_hash": "2d07c288cd582f1c"
 }
