@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8267024956"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect written for loops over unordered standard hash types",
     "type": ""
   },
-  "synced_at": "2026-12-31T22:28:22Z",
-  "synced_event": "0477n9z5h",
-  "synced_hash": "aecfd3acde62f44c"
+  "synced_at": "2026-12-31T22:35:31Z",
+  "synced_event": "0477nfpbu",
+  "synced_hash": "98e248189ebc9893"
 }

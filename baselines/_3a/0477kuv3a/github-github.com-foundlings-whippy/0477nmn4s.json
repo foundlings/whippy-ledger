@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8267021408"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect Option-producing if expressions",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:59:19Z",
-  "synced_event": "0477kuv6d",
-  "synced_hash": "e3a19b0b98fcb11e"
+  "synced_at": "2026-12-31T22:35:31Z",
+  "synced_event": "0477nfcd3",
+  "synced_hash": "fec076545002e5f4"
 }
