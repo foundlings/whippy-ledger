@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check wrapped boolean guard results",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:33:27Z",
+  "synced_at": "2026-12-31T19:50:52Z",
   "synced_event": "0477eiefu",
-  "synced_hash": "e0b2c0b12ae84a7a"
+  "synced_hash": "f91a51930ea08e2f"
 }
