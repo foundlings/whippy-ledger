@@ -3,9 +3,13 @@
     "8247267756": {
       "ledger": "0476cbp8c",
       "sha": "f1e4c5e33c6b5c3a"
+    },
+    "8248991086": {
+      "ledger": "0476ggdhy",
+      "sha": "de421d1e9926f39d"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
