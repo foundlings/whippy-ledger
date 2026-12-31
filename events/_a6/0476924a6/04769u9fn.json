@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T06:19:34Z", "commits": ["4f83bf159049c1fd1c4dc3bc55eb24471b2fc73e"], "evidence_ref": "04769u9ep", "results": [{"actual": "check-async-await-only.py on the baseline missed five Rust 1.100 warnings at 8:13, 10:13, 11:13, 15:5 and 48:5 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "0476924io", "type": "observation"}
