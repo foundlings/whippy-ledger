@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2026-12-31T01:00:27Z
 discovered_from: 04717v3ez
+evidence: wwpymszrnrou
 ---
 The signature mutation asked about self.0 and a primitive return unrelated to the receiver type.
 
