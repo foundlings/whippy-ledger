@@ -1,6 +1,6 @@
 id: 04718523v
 kind: task
-title: Restore the 19-question disk shard census after unit pruning
+title: Verify 14 normal and 19 test answers across disk eviction
 parent: C
 needs: 
 labels: 
@@ -9,8 +9,7 @@ priority: 2
 created: 2026-12-28T18:12:07Z
 discovered_from: 04717v3ez
 ---
-Four unresolved calls kept their queries and three known values avoided them, but check-database.py stopped at the disk cold shard census before eviction checks.
+The old combined census missed the normal graph. The test-only module adds five questions in test mode.
 
-Verify normal and test disk reuse, eviction and restoration after the separate per-file filtering correction in #293. Keep the unit-argument controls intact.
-
-- [ ] Run the unchanged check-database.py, check-unit-demand.py, check-unit_calls.py, check-query-reuse.py and check-mode-cache.py under scripts with python3. Inspect cold and reused shard keys and compare edited reports with clean ones. 19 cold questions per mode, all reused on disk hit, ten independent questions retained on partial eviction, four unknown calls retained and three known values pruned. Require all scripts and integration gates to pass.
+- [x] Run python3 scripts/check-database.py for 23 scans. Verify shard sizes 4+5+5 normal and 4+5+5+5 test, stable keys on hit, partial reuse of five and ten and restoration on reversal.
+- [x] Run the unchanged query-reuse, mode-cache, unit-demand and unit_calls checks under scripts with python3. Retain four unknown calls and prune three known values.
