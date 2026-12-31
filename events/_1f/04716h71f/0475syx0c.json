@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:35:12Z", "author": "887", "key": "review-main-53f1cc7e", "text": "The six existing trait controls pass but importing Hash instead of spelling std::hash::Hash loses impl_hash_borrow_with_str_and_bytes at 5:6.", "type": "commented"}
