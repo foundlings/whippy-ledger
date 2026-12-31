@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover useless_conversion in written Rust controls and UI replay",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T08:55:00Z",
+  "synced_event": "0476heoig",
+  "synced_hash": "addd16459166331b"
+}
