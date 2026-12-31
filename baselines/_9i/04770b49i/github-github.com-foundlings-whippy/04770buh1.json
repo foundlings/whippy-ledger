@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8257452226"
+    ],
     "labels": [],
     "open": true,
     "title": "Protect both diagnostics on the live block condition",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:59:56Z",
-  "synced_event": "04770b4cw",
-  "synced_hash": "c91fee54c5628a5b"
+  "synced_at": "2026-12-31T15:00:17Z",
+  "synced_event": "04770bqar",
+  "synced_hash": "9d6c191de7877a42"
 }
