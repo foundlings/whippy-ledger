@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T16:55:52Z", "commits": ["48db181a234afe30e9b61d94dd06ac8a16ca96fc"], "evidence_ref": "0477602b6", "results": [{"actual": "The baseline missed six width and precision sites. The focused implementation replay matched all 44 starts with zero extras.", "check": 1, "outcome": "fail"}], "revision": "04775iym7", "type": "observation"}
