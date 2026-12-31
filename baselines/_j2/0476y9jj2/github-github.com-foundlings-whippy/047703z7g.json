@@ -5,7 +5,7 @@
       "sha": "772ee44d5e78abce"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8257335875"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check unnecessary mutable borrows on typed method receivers",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:54:40Z",
-  "synced_event": "047702bdx",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T14:55:41Z",
+  "synced_event": "047703t8r",
+  "synced_hash": "cf3ac7e3b3131239"
 }
