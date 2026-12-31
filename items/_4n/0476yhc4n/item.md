@@ -11,6 +11,6 @@ discovered_from: 0476y9jez
 ---
 Keep current coverage totals in the generated reports. Explain what is scored and where the selected suite needs separate controls.
  
-- [ ] Verify the README links, icon and removal of stale coverage claims.
-- [ ] Check the measurement descriptions against the three coverage routes.
-- [ ] Pass the coverage route test and default gate.
+- [x] Verify the README links, icon and removal of stale coverage claims.
+- [x] Check the measurement descriptions against the three coverage routes.
+- [x] Pass the coverage route test and default gate.
