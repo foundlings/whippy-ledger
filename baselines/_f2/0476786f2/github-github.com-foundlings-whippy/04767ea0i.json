@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8245285061"
+    ],
     "labels": [],
     "open": true,
     "title": "Extend suspicious_splitn to standard string splitn and rsplitn with block-local usize constant bounds and literal addition",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:26:31Z",
-  "synced_event": "0476786gm",
-  "synced_hash": "e5d665e994347a17"
+  "synced_at": "2026-12-31T05:30:15Z",
+  "synced_event": "047679ziz",
+  "synced_hash": "89b4b2a7b3d71d3a"
 }

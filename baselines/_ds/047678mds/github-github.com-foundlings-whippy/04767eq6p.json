@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8245290459"
+    ],
     "labels": [],
     "open": true,
     "title": "Extend unit_return_expecting_ord to standard slice is_sorted_by_key closures returning unit through statement blocks or conditional returns",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:26:50Z",
-  "synced_event": "047678mfj",
-  "synced_hash": "bec9904b68b4b9f3"
+  "synced_at": "2026-12-31T05:30:15Z",
+  "synced_event": "04767ahef",
+  "synced_hash": "804888549465c0a0"
 }
