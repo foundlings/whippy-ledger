@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T01:32:46Z", "commits": ["6ebbaa6867f3a9b242e2fae1751fc0c4114c6b4e"], "evidence_ref": "0475vsm7u", "results": [{"actual": "Gate recorder saw two compare-ui.py invocations instead of one. Both separate runs verified 1210 blobs and staged a workspace.", "check": 1, "outcome": "fail"}], "revision": "0475i936d", "type": "observation"}
