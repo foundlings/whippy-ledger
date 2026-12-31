@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report clippy::ip_constant on written Rust controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:38:28Z",
+  "synced_event": "04764vve2",
+  "synced_hash": "574cbc2b1d8dcae4"
+}
