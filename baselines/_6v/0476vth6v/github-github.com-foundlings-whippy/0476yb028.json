@@ -5,7 +5,7 @@
       "sha": "0ab403e01b36f610"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8255286178"
+      "8255286178",
+      "8256346720"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check redundant iterator cloning before read-only callbacks",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:15:40Z",
-  "synced_event": "0476y5inh",
-  "synced_hash": "f8f43af1e5fd2a08"
+  "synced_at": "2026-12-31T14:18:59Z",
+  "synced_event": "0476y6zg6",
+  "synced_hash": "acdc1df79608608b"
 }

@@ -5,7 +5,7 @@
       "sha": "fce4c7a8cd2c6e20"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8255283007"
+      "8255283007",
+      "8256346705"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve direct Option conversions to empty or singleton slices",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:15:41Z",
-  "synced_event": "0476y5igj",
-  "synced_hash": "0387a0b3fbc8df1f"
+  "synced_at": "2026-12-31T14:18:59Z",
+  "synced_event": "0476y6j98",
+  "synced_hash": "d177b71f98b944e7"
 }

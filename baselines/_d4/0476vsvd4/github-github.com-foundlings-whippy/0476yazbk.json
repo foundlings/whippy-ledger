@@ -5,7 +5,7 @@
       "sha": "c718e9c9f9e513a8"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8255277080"
+      "8255277080",
+      "8256346700"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize explicitly marked local formatting wrappers",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:15:41Z",
-  "synced_event": "0476y5ito",
-  "synced_hash": "50d9fe9a564a8194"
+  "synced_at": "2026-12-31T14:18:59Z",
+  "synced_event": "0476y760c",
+  "synced_hash": "1c3131b7013d865c"
 }
