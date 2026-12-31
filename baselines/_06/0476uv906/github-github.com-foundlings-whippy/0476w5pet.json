@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8254861698"
+      "8254861698",
+      "8255419229"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize repeated sums, literals, Duration and references in manual_abs_diff",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:34:13Z",
-  "synced_event": "0476w4ike",
-  "synced_hash": "da56af2aac1aa7ad"
+  "synced_at": "2026-12-31T13:35:02Z",
+  "synced_event": "0476w5j0n",
+  "synced_hash": "92c03f78b9c211b1"
 }
