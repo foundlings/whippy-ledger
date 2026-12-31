@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend while_immutable_condition to simple local loop predicates with a same-named let binding in the body receiving the only mutable borrow",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:39:23Z",
+  "synced_event": "04767v5cf",
+  "synced_hash": "580348ba43b4da48"
+}
