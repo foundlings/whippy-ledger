@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Register clippy::verbose_bit_mask and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:22:48Z",
-  "synced_event": "04769zom7",
-  "synced_hash": "c826006b3a56d9e1"
+  "synced_at": "2026-12-31T06:25:42Z",
+  "synced_event": "0476a1ifc",
+  "synced_hash": "096c11f4fb8ec812"
 }

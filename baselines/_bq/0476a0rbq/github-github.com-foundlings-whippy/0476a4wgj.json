@@ -9,10 +9,10 @@
     "comments": [],
     "labels": [],
     "open": true,
-    "title": "Register clippy::checked_conversions and compare original written controls",
+    "title": "Register clippy::manual_assert and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:23:31Z",
-  "synced_event": "0476a0j48",
-  "synced_hash": "23118c71fc18eb13"
+  "synced_at": "2026-12-31T06:25:46Z",
+  "synced_event": "0476a2wdz",
+  "synced_hash": "a04731e4120e7e1a"
 }

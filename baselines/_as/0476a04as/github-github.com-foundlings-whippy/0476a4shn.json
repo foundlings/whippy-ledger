@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Register clippy::unused_async and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:23:31Z",
-  "synced_event": "0476a04ee",
-  "synced_hash": "ace90c6e5f08bef3"
+  "synced_at": "2026-12-31T06:25:42Z",
+  "synced_event": "0476a238f",
+  "synced_hash": "e55b626f21cfa338"
 }
