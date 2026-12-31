@@ -5,7 +5,7 @@
       "sha": "6728d9a7d2ee24bf"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248980597"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report active cfg attributes with a negated test predicate",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:37Z",
-  "synced_event": "0476ggbcu",
-  "synced_hash": "cb0293c38d9134ac"
+  "synced_at": "2026-12-31T08:37:31Z",
+  "synced_event": "0476gkff4",
+  "synced_hash": "f65be82feefafa0c"
 }

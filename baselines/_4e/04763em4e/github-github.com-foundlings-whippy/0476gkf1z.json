@@ -5,7 +5,7 @@
       "sha": "57f649509eb9dde8"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248979014"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report direct standard dbg macro calls with test configuration",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:36Z",
-  "synced_event": "0476ggbcp",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:37:23Z",
+  "synced_event": "0476gk11n",
+  "synced_hash": "a227dc0f130c0f7a"
 }
