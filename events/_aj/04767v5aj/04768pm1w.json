@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:56:26Z", "commits": ["b4dab34cfbe0feeac6b3548db4012d4e4bf1d550"], "evidence_ref": "04768pm0q", "results": [{"actual": "Baseline compared with Rust 1.100, zero extras, missing shadowed loop at 7:11.", "check": 1, "outcome": "fail"}], "revision": "04767v5cf", "type": "observation"}
