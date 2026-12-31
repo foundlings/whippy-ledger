@@ -1,0 +1,45 @@
+{
+  "cmap": {
+    "8220115392": {
+      "ledger": "0474qva9q",
+      "sha": "4f214d9515b5b565"
+    },
+    "8220125206": {
+      "ledger": "0474qwhes",
+      "sha": "6d03873826267d04"
+    },
+    "8239448120": {
+      "ledger": "0475sii85",
+      "sha": "7be508d78af02925"
+    },
+    "8241280457": {
+      "ledger": "0475x4s0d",
+      "sha": "a0af17090d96cbe4"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "parent_number": 143,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The early argument filter avoids file-wide work for ineligible direct calls and Command arguments. See docs/measurements.md for the three pairs of Syn measurements and the shared-host timing caveat.\n\n- [x] Count zero expensive lookups on 100 irrelevant calls and one per positive.\n- [x] Compare nine complete reports, lint status and all 9,341 ordinary UI diagnostics.\n- [x] Run strict syntax Clippy in the sole build workspace and verify the same tree with fresh public clone edit and live replay gates.",
+    "comments": [
+      "8198084039",
+      "8220115392",
+      "8220125206",
+      "8234791296",
+      "8239448120",
+      "8240856342",
+      "8241280457"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Reject 100 ineligible calls before generic borrow lookup",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T02:01:48Z",
+  "synced_event": "0475x6q7r",
+  "synced_hash": "4c87d970b0d32d1c"
+}
