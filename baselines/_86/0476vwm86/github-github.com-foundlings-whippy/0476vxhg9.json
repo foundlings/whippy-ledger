@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8255323563"
+    ],
     "labels": [],
     "open": true,
     "title": "Add the opt-in fn_to_numeric_cast_any restriction lint",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:29:45Z",
-  "synced_event": "0476vwm8u",
-  "synced_hash": "bd6046eb6fcf9ffe"
+  "synced_at": "2026-12-31T13:30:18Z",
+  "synced_event": "0476vxa3v",
+  "synced_hash": "de614c632bdaa243"
 }
