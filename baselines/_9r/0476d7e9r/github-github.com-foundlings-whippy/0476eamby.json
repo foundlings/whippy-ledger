@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Register clippy::doc_broken_link and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:30:05Z",
+  "synced_at": "2026-12-31T07:50:58Z",
   "synced_event": "0476d9tox",
-  "synced_hash": ""
+  "synced_hash": "b70e28494f97a977"
 }
