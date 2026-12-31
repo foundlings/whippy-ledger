@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,7 +17,7 @@
     "title": "Measure a warm served body edit on the pinned public Syn workspace",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:53:11Z",
+  "synced_at": "2026-12-31T03:15:43Z",
   "synced_event": "0475zq3ep",
-  "synced_hash": "955745c00b945b77"
+  "synced_hash": "cbabd72396d17e44"
 }
