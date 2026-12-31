@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Extend redundant_async_block to non-move async blocks solely awaiting a proven local future, a future parameter or an inner async block",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:04:37Z",
+  "synced_at": "2026-12-31T06:20:25Z",
   "synced_event": "04769u9fn",
-  "synced_hash": "6650d2935289757b"
+  "synced_hash": "0feef03dee974b63"
 }
