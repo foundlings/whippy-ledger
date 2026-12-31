@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize matching unchecked methods in the same inherent impl",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:01:19Z",
+  "synced_at": "2026-12-31T19:14:04Z",
   "synced_event": "0477cr9ao",
-  "synced_hash": "a5724001ca7e7b07"
+  "synced_hash": "84bf58c10d7cdf35"
 }
