@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:50:42Z", "commits": ["6661c421a564ed9db0439814ed03ca1b6da309a9"], "evidence_ref": "0475tqh9f", "results": [{"actual": "Bare driver emitted two errors and package flags produced two warnings. Existing comparison failed at Cargo.toml 14:1 and 18:1.", "check": 1, "outcome": "fail"}], "revision": "0475tpces", "type": "observation"}
