@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report unknown inner cfg on loaded test modules",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T23:17:11Z",
+  "synced_event": "0477ponj8",
+  "synced_hash": "405ec607e0e8ebcc"
+}

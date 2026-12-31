@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect equality assertions in written test code",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T23:17:11Z",
+  "synced_event": "0477pone6",
+  "synced_hash": "4c69d413c337b87c"
+}
