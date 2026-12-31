@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Extend while_immutable_condition to simple local loop predicates with a same-named let binding in the body receiving the only mutable borrow",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:43:11Z",
+  "synced_at": "2026-12-31T06:00:59Z",
   "synced_event": "04768pm1w",
-  "synced_hash": "5ae561ea57e56080"
+  "synced_hash": "dd518ec14742aeac"
 }
