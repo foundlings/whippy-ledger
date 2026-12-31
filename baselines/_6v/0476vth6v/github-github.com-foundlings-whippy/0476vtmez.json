@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check redundant iterator cloning before read-only callbacks",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T13:27:56Z",
+  "synced_event": "0476vthac",
+  "synced_hash": "670f5160fea7de4c"
+}
