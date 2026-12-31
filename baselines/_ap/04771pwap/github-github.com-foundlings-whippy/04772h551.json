@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check where clauses before associated type definitions",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:30:01Z",
+  "synced_at": "2026-12-31T15:44:13Z",
   "synced_event": "04772gjhf",
-  "synced_hash": "ba815932cb07b79f"
+  "synced_hash": "be09eae261002dfe"
 }
