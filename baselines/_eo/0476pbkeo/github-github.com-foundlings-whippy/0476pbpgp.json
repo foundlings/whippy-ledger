@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check implicit returns at written function and closure tails",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T11:15:34Z",
+  "synced_event": "0476pbkjt",
+  "synced_hash": "c205b42833d6a89a"
+}
