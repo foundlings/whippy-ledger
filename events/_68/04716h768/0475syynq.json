@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:35:13Z", "key": "title", "new": "Detect recursive PartialEq::eq with rhs as the parameter", "old": "Check recursive calls and loop state", "type": "field"}
