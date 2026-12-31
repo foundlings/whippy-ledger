@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Cover suspicious_operation_groupings in written Rust controls and UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:41:39Z",
+  "synced_at": "2026-12-31T09:52:41Z",
   "synced_event": "0476k5ub6",
-  "synced_hash": "699df9562e6913f4"
+  "synced_hash": "f8a8266dfd5b453b"
 }

@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Cover needless_pass_by_ref_mut in written Rust controls and UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:41:23Z",
+  "synced_at": "2026-12-31T09:52:41Z",
   "synced_event": "0476k62ff",
-  "synced_hash": "90d0c77a7a7281aa"
+  "synced_hash": "0d59eda51349b284"
 }
