@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose method clones of standard reference-counted pointers",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:20:12Z",
+  "synced_at": "2026-12-31T14:36:22Z",
   "synced_event": "0476z38mw",
-  "synced_hash": "9a76e030e129000a"
+  "synced_hash": "b4931ca2c9d3056f"
 }
