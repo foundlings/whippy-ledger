@@ -1,12 +1,15 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8246364745"
+    ],
     "labels": [],
     "open": true,
     "title": "Register clippy::manual_assert and compare original written controls",
