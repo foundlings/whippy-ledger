@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Register clippy::same_functions_in_if_condition and compare original written controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T07:29:31Z",
+  "synced_event": "0476d8sfr",
+  "synced_hash": "5cf7448c2a6f43a1"
+}
