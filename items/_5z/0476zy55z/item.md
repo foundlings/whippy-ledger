@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:52:15Z
+evidence: mnmpnxwxsypo xlxylswuvwvs mnowxsnwuztt sukksmknlwwr mntyqmlrwmlu rnoqvklsvryx pztunlkzwtrp lnqzpmntolsw vozxpskrvstz
 ---
 The pinned ordinary replay misses unnecessary_option_map_or_else diagnostics on written Rust.
 
