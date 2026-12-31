@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247657110"
+      "8247653899"
     ],
     "labels": [],
     "open": true,
-    "title": "Register clippy::wildcard_imports and compare original written controls",
+    "title": "Register clippy::enum_glob_use and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:52:01Z",
-  "synced_event": "0476efxfh",
-  "synced_hash": "df2dae46daa54fbe"
+  "synced_at": "2026-12-31T07:51:43Z",
+  "synced_event": "0476gj39u",
+  "synced_hash": "bd377a019b2e5568"
 }

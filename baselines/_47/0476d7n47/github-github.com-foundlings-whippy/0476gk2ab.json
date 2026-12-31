@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247653899"
+      "8247650425"
     ],
     "labels": [],
     "open": true,
-    "title": "Register clippy::enum_glob_use and compare original written controls",
+    "title": "Register clippy::undocumented_unsafe_blocks and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:51:43Z",
-  "synced_event": "0476efp9k",
-  "synced_hash": "bd377a019b2e5568"
+  "synced_at": "2026-12-31T07:51:25Z",
+  "synced_event": "0476gipmm",
+  "synced_hash": "0c1ab09a8dbc4668"
 }

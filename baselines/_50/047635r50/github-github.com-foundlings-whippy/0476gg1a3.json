@@ -17,11 +17,11 @@
       "8248978839"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check stable floating remainder signs for modulo_arithmetic",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:36Z",
-  "synced_event": "0476ggb45",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:37:08Z",
+  "synced_event": "0476gjof3",
+  "synced_hash": "47db587e748df684"
 }

@@ -17,11 +17,11 @@
       "8248978887"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve empty string comparisons in standard println arguments",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:34Z",
-  "synced_event": "0476ggb1m",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:37:08Z",
+  "synced_event": "0476gj5ai",
+  "synced_hash": "58c4c0cccedc40ce"
 }
