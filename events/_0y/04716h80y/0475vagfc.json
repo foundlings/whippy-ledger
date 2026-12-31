@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T01:22:46Z", "commits": ["d0f1a98008b77e643313341cb52b60fbfbfcaabe"], "evidence_ref": "0475vag9n", "results": [{"actual": "The original combined mutation exercised zero of four isolated policy reversals.", "check": 1, "outcome": "fail"}], "revision": "0475sz02o", "type": "observation"}
