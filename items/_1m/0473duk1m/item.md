@@ -8,6 +8,7 @@ owner:
 priority: 1
 created: 2026-12-29T19:57:40Z
 discovered_from: 0473dor0e
+evidence: slpvwqutoqks
 ---
 The early argument filter avoids file-wide work for ineligible direct calls and Command arguments. See docs/measurements.md for the three pairs of Syn measurements and the shared-host timing caveat.
 
