@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Skip item declarations after a diverging statement",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T22:38:14Z",
+  "synced_event": "0477nruim",
+  "synced_hash": "e7efff0772b4aa44"
+}
