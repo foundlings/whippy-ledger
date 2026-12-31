@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8254837508": {
+      "ledger": "0476utvcm",
+      "sha": "7c32f573a1b5ab2b"
+    }
+  },
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -16,6 +21,6 @@
     "type": ""
   },
   "synced_at": "2026-12-31T13:07:36Z",
-  "synced_event": "0476upeco",
+  "synced_event": "0476utvcm",
   "synced_hash": "531adaf996f5b78b"
 }
