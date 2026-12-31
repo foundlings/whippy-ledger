@@ -13,7 +13,7 @@
       "sha": "fe74322cde836f76"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -30,11 +30,11 @@
       "8240302647"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize imported Hash with both Borrow<str> and Borrow<[u8]>",
     "type": ""
   },
-  "synced_at": "2026-12-31T01:14:24Z",
-  "synced_event": "0475uwy9b",
-  "synced_hash": "0446b9b2f0f39575"
+  "synced_at": "2026-12-31T01:15:14Z",
+  "synced_event": "0475uxa3j",
+  "synced_hash": "5d1b54fef87b7885"
 }
