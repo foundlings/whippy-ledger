@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize redundant borrows of temporary strings passed to AsRef parameters",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T11:53:02Z",
+  "synced_event": "0476r5nfu",
+  "synced_hash": "f3695780019b5e47"
+}
