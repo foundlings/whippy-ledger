@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8267823449"
+    ],
     "labels": [],
     "open": true,
     "title": "Report unknown inner cfg on loaded test modules",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:17:11Z",
-  "synced_event": "0477ponj8",
-  "synced_hash": "405ec607e0e8ebcc"
+  "synced_at": "2026-12-31T23:17:42Z",
+  "synced_event": "0477ppekg",
+  "synced_hash": "a462672bb2a61f7e"
 }
