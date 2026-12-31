@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:57:04Z
+evidence: xtxzysoxmwyy wxsnqnxzwsvn mntyqmlrwmlu rnoqvklsvryx pztunlkzwtrp lnqzpmntolsw vozxpskrvstz
 ---
 The rustc catalog lists double_negations as an untracked default warning.
 
