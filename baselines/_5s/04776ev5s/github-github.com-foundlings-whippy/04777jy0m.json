@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check explicitly typed Result errors in closures",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:11:31Z",
+  "synced_at": "2026-12-31T17:27:56Z",
   "synced_event": "04777ize9",
-  "synced_hash": "c668439b8f639811"
+  "synced_hash": "ffa9a3e36d318d24"
 }
