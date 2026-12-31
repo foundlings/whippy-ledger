@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend erasing_op to overloaded multiplication with a literal integer zero on either side where the resolved output equals the other operand type after peeling references",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:39:01Z",
+  "synced_event": "04767uikq",
+  "synced_hash": "7c07b09402c0eb88"
+}
