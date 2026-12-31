@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Register clippy::unused_async_trait_impl and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:29:20Z",
-  "synced_event": "0476d8jfz",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T07:31:09Z",
+  "synced_event": "0476db990",
+  "synced_hash": "8971ccf7e1ff57d0"
 }

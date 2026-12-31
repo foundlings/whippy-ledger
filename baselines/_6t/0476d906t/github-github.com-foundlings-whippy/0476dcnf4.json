@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8247671035"
+    ],
     "labels": [],
     "open": true,
     "title": "Register clippy::elidable_lifetime_names and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:29:39Z",
-  "synced_event": "0476d90ct",
-  "synced_hash": "7e40004601e0c0e7"
+  "synced_at": "2026-12-31T07:31:38Z",
+  "synced_event": "0476dbwg6",
+  "synced_hash": "67e18d4a376c1b06"
 }
