@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check footnotes across written documentation attributes",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:04:13Z",
-  "synced_event": "04773gbc6",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:04:52Z",
+  "synced_event": "04773h5ao",
+  "synced_hash": "52f3d46f598772cc"
 }
