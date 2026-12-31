@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Backlog",
   "linked": [],
   "parent_number": 25,
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "Enumerate releases, lint groups, defaults, flags, configuration and fixes separately. Track conflicts by upstream. Use only nagz documentation and black-box behavior on original controls.",
-    "comments": [],
+    "comments": [
+      "8239205660"
+    ],
     "labels": [],
     "open": true,
     "title": "Pin complete Clippy and nagz inventories and differential evidence",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:14:51Z",
-  "synced_event": "0475i2gdi",
-  "synced_hash": "c73e464bc7a07315"
+  "synced_at": "2026-12-31T00:23:11Z",
+  "synced_event": "0475sd5ea",
+  "synced_hash": "945787285756bdd0"
 }
