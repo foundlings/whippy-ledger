@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect implicit reference adjustments in written patterns",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:56:33Z",
+  "synced_at": "2026-12-31T09:58:14Z",
   "synced_event": "0476khwcy",
-  "synced_hash": "fb9c48290198790a"
+  "synced_hash": "cc394dffef4e8e98"
 }
