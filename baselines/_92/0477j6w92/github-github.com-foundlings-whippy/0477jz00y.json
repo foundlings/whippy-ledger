@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8266092216"
+    ],
     "labels": [],
     "open": true,
     "title": "Emit the Clone clone_from removal for resolved Copy types",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:27:28Z",
-  "synced_event": "0477j6weg",
-  "synced_hash": "8577e39b320299a6"
+  "synced_at": "2026-12-31T21:41:08Z",
+  "synced_event": "0477jyw3n",
+  "synced_hash": "074c9ae19e459ffc"
 }
