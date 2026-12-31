@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:52:15Z
+evidence: qmyvluqolxlq tmoomzkvyloz wynvmxrspxzy tlpvunxlqosx mntyqmlrwmlu rnoqvklsvryx pztunlkzwtrp lnqzpmntolsw vozxpskrvstz
 ---
 The pinned ordinary replay misses chunks_exact_to_as_chunks diagnostics on written Rust.
 
