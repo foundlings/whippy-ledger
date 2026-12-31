@@ -9,7 +9,7 @@
       "sha": "9ebb5af041f036f0"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239375181"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check raw pointers and exposed references",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:14:53Z",
-  "synced_event": "0475i7t48",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:16Z",
+  "synced_event": "0475sr58n",
+  "synced_hash": "530d68bada27ce6d"
 }

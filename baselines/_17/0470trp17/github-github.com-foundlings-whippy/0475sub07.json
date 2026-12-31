@@ -5,7 +5,7 @@
       "sha": "c374fc2b81ed48bf"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239378910"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check transmute target and source constraints",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:11:49Z",
-  "synced_event": "0475i7r0y",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:15Z",
+  "synced_event": "0475srffr",
+  "synced_hash": "c4ad51dcf728db24"
 }

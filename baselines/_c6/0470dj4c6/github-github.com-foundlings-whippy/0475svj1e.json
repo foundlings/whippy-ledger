@@ -1,0 +1,19 @@
+{
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Measure source extraction independently of inference and eliminate unnecessary work before building borrow facts.\n\nFinish after #462 and #463 demonstrate at least 30 scanner samples per phase and zero lookups on the 100 ineligible calls.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Profile Syn extraction and prune ineligible generic borrows",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:33:14Z",
+  "synced_event": "0475sk4fo",
+  "synced_hash": "d8b3a943ac75cf2a"
+}

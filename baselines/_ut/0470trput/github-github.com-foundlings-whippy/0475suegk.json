@@ -9,7 +9,7 @@
       "sha": "162f2d9159728a16"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239382370"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check numeric range and saturation idioms",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:14:54Z",
-  "synced_event": "0475i7v33",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:19Z",
+  "synced_event": "0475srq18",
+  "synced_hash": "e483b5a50f13560e"
 }

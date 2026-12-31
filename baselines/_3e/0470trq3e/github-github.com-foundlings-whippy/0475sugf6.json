@@ -9,7 +9,7 @@
       "sha": "31091be38ded4301"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239387962"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check formatting calls and implementations",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:14:57Z",
-  "synced_event": "0475i7zde",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:23Z",
+  "synced_event": "0475ss65b",
+  "synced_hash": "fa862ce5c7db8308"
 }

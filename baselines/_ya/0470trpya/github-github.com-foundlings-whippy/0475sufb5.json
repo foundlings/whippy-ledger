@@ -9,7 +9,7 @@
       "sha": "0f53d5ebdf03b0ac"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239384007"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check numeric conversions and bit count idioms",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:14:56Z",
-  "synced_event": "0475i7wcu",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:19Z",
+  "synced_event": "0475sru68",
+  "synced_hash": "25d419f6826690f3"
 }
