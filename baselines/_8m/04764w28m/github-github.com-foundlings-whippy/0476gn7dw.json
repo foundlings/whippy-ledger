@@ -5,7 +5,7 @@
       "sha": "923c687c0dd4e6ee"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248982330"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report clippy::map_with_unused_argument_over_ranges on written Rust controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:38Z",
-  "synced_event": "0476ggbkt",
-  "synced_hash": "4fb5213e4daf11ae"
+  "synced_at": "2026-12-31T08:38:25Z",
+  "synced_event": "0476gmw2s",
+  "synced_hash": "531829bbaaf858db"
 }
