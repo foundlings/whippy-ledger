@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect raw pointer constness changes with identical pointees",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:20:33Z",
+  "synced_at": "2026-12-31T14:37:45Z",
   "synced_event": "0476z7od6",
-  "synced_hash": "b6d8aad02f25fbeb"
+  "synced_hash": "8cbf1be41ed84ec7"
 }
