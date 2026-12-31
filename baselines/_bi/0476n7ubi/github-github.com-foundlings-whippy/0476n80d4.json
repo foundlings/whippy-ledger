@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Identify reference-counted buffers in private type positions",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T10:32:35Z",
+  "synced_event": "0476n7ui6",
+  "synced_hash": "9d0e54d0ebefe24c"
+}
