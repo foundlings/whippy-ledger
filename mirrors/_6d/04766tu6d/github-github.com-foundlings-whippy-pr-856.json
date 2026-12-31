@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-deny-iter",
+  "items": [
+    "04766tu6d"
+  ],
+  "kind": "pr",
+  "number": 856,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
