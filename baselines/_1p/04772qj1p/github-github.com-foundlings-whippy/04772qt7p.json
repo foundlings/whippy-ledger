@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8258681340"
+    ],
     "labels": [],
     "open": true,
     "title": "Restore live coverage for four compiler warnings",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:49:13Z",
-  "synced_event": "04772qjga",
-  "synced_hash": "b252f6368034b257"
+  "synced_at": "2026-12-31T15:49:28Z",
+  "synced_event": "04772qvi7",
+  "synced_hash": "7d609cfd697437dd"
 }
