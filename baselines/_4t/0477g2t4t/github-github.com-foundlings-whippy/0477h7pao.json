@@ -5,7 +5,7 @@
       "sha": "58b8e38e2e73186a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8264575839"
+      "8264575839",
+      "8265012955"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check named format arguments addressed by position",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:44:12Z",
-  "synced_event": "0477h6imr",
-  "synced_hash": "db635197f5b8b70a"
+  "synced_at": "2026-12-31T20:44:56Z",
+  "synced_event": "0477h7jai",
+  "synced_hash": "1ba989fe943b5679"
 }
