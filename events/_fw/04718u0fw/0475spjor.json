@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:29:44Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "reason": "Both profiles matched the spaced assignment and rejected nested flat_map, transformed collections and lookalikes with zero frozen manual_retain extras.", "type": "completed"}
