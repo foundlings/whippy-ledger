@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check edition-sensitive array and boxed slice iteration",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T20:04:37Z",
+  "synced_event": "0477f8f8t",
+  "synced_hash": "7ba3040ee2fe23ab"
+}
