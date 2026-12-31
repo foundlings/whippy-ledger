@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Extend suspicious_splitn to standard string splitn and rsplitn with block-local usize constant bounds and literal addition",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:30:15Z",
+  "synced_at": "2026-12-31T05:45:13Z",
   "synced_event": "04767q9ar",
-  "synced_hash": "89b4b2a7b3d71d3a"
+  "synced_hash": "751771493a312fef"
 }
