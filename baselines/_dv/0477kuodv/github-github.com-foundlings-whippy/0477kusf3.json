@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect explicit iteration over standard containers",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T21:59:02Z",
+  "synced_event": "0477kuog5",
+  "synced_hash": "5ecffdf2958eae67"
+}
