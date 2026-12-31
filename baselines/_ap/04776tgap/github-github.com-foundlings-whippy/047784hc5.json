@@ -5,7 +5,7 @@
       "sha": "3ca1fdcae1951e67"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8260606352"
+      "8260606352",
+      "8261182863"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check unnecessary shared right operands with typed operator evidence",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:38:33Z",
-  "synced_event": "047783dgi",
-  "synced_hash": "81b4f975251afa59"
+  "synced_at": "2026-12-31T17:39:20Z",
+  "synced_event": "04778496r",
+  "synced_hash": "6cc36efdd5616b1f"
 }
