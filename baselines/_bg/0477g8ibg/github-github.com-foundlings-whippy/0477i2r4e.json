@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Distinguish function items from pointers in integer casts",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:54:10Z",
+  "synced_at": "2026-12-31T21:02:28Z",
   "synced_event": "0477i167i",
-  "synced_hash": "344cfe7103d07d65"
+  "synced_hash": "ce4712482908a31b"
 }
