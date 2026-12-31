@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:29:58Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "reason": "All 38 manual_retain sites matched without extras, including the borrowed and character additions checked against changed destinations and MSRV guards.", "type": "completed"}
