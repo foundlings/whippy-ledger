@@ -13,7 +13,7 @@
       "sha": "8e1bc40b9623ae02"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -32,11 +32,11 @@
       "8239871459"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match lint_groups_priority errors on manifest lines 14 and 18",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:51:14Z",
-  "synced_event": "0475twqd4",
-  "synced_hash": "2980981d0204da08"
+  "synced_at": "2026-12-31T00:54:38Z",
+  "synced_event": "0475tx060",
+  "synced_hash": "3020297f1bef4007"
 }
