@@ -5,7 +5,7 @@
       "sha": "82d785041cadcc6d"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8267535390"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect Option-producing if expressions",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:00:48Z",
+  "synced_at": "2026-12-31T23:01:12Z",
   "synced_event": "0477ovzcc",
-  "synced_hash": ""
+  "synced_hash": "b9e3f0ee9a9a7287"
 }
