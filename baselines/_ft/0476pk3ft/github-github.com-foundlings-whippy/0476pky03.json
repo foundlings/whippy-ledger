@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8252532250"
+    ],
     "labels": [],
     "open": true,
     "title": "Identify direct clone assignments with explicit clone_from support",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:20:33Z",
-  "synced_event": "0476pk3i1",
-  "synced_hash": "7d192b872d8bf53b"
+  "synced_at": "2026-12-31T11:21:01Z",
+  "synced_event": "0476pkvhb",
+  "synced_hash": "4184eba69689d217"
 }
