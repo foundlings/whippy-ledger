@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize forwarded Result success callbacks",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:28:50Z",
+  "synced_at": "2026-12-31T15:36:30Z",
   "synced_event": "047723am4",
-  "synced_hash": "c3a0165132cbeff6"
+  "synced_hash": "fea3034bff9210c6"
 }
