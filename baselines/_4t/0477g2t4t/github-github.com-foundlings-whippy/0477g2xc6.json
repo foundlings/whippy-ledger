@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check named format arguments addressed by position",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T20:21:42Z",
+  "synced_event": "0477g2tbz",
+  "synced_hash": "44153a291136e337"
+}
