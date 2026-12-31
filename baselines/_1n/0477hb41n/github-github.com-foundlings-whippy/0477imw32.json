@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check function item references formatted as pointers",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:04:00Z",
+  "synced_at": "2026-12-31T21:13:39Z",
   "synced_event": "0477im7ad",
-  "synced_hash": "2f00fabd3052d056"
+  "synced_hash": "dce28ed8f7ae4a34"
 }
