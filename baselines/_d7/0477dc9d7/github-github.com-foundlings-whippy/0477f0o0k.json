@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8263592832"
+      "8263592832",
+      "8264131201"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check zero-repeat vec initializers with observable calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:59:08Z",
-  "synced_event": "0477ezxfb",
-  "synced_hash": "f467ee117582dc68"
+  "synced_at": "2026-12-31T20:00:02Z",
+  "synced_event": "0477f0kcu",
+  "synced_hash": "0196112f33baadc6"
 }
