@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Honor the package minimum Rust version for manual_div_ceil",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:09:15Z",
+  "synced_at": "2026-12-31T23:15:32Z",
   "synced_event": "0477pgtgm",
-  "synced_hash": "aebdb930a8725704"
+  "synced_hash": "28fb421f44a8541e"
 }
