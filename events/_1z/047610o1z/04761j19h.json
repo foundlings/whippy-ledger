@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T03:30:16Z", "commits": ["77a16169767760cd5f05caff64342b92009c0e56"], "evidence_ref": "04761j16u", "results": [{"actual": "check-dangling-layout.py verified 10 pinned warnings and 9 after alignment edit. Pre-change Whippy missed 9 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "047610o7c", "type": "observation"}
