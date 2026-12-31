@@ -17,11 +17,11 @@
       "8248975220"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize borrowed payloads in Box, Rc and Arc",
     "type": ""
   },
-  "synced_at": "2026-12-31T03:28:17Z",
-  "synced_event": "0476fpcg9",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:29Z",
+  "synced_event": "0476gh24v",
+  "synced_hash": "5cacb2934522cb2e"
 }
