@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:56:19Z", "commits": ["5249259ee83bcdbdf4f2a203e4e2876243e695ba"], "evidence_ref": "04768pe6v", "results": [{"actual": "Baseline compared with Rust 1.100, zero extras, missing repeated contains at 5:8 and 9:8.", "check": 1, "outcome": "fail"}], "revision": "04767uxgz", "type": "observation"}
