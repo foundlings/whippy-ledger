@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect written for loops over unordered standard hash types",
     "type": ""
   },
-  "synced_at": "2026-12-31T22:44:21Z",
+  "synced_at": "2026-12-31T23:00:26Z",
   "synced_event": "0477osved",
-  "synced_hash": "97274d27b5b757c9"
+  "synced_hash": "98e248189ebc9893"
 }
