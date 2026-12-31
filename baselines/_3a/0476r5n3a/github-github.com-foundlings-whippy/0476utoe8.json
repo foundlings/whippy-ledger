@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize redundant borrows of temporary strings passed to AsRef parameters",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:39:33Z",
+  "synced_at": "2026-12-31T13:07:36Z",
   "synced_event": "0476upeco",
-  "synced_hash": "85af59b3f47931b5"
+  "synced_hash": "531adaf996f5b78b"
 }
