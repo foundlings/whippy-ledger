@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Count resolved unsafe calls and pointer operations in written blocks",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T11:21:29Z",
+  "synced_event": "0476pmrfv",
+  "synced_hash": "8473ad603c926fcb"
+}
