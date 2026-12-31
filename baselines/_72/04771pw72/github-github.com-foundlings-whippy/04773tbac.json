@@ -1,6 +1,6 @@
 {
   "cmap": {
-    "8259190194": {
+    "8259190004": {
       "ledger": "04773qfgb",
       "sha": "c62fd6e11fedf2e1"
     }
@@ -16,11 +16,11 @@
       "8258164308"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Check omitted ABI strings in extern declarations",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:11:03Z",
-  "synced_event": "04773s17k",
-  "synced_hash": "b263f0f6f10a8726"
+  "synced_at": "2026-12-31T16:03:27Z",
+  "synced_event": "04773kw2p",
+  "synced_hash": ""
 }
