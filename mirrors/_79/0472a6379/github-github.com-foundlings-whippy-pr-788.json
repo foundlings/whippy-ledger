@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-selected-profiles",
+  "items": [
+    "0472a6379"
+  ],
+  "kind": "pr",
+  "number": 788,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
