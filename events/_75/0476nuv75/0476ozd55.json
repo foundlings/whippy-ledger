@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T11:08:23Z", "commits": ["ae98c65171ece307af86d7b276b21afa2aa32d67"], "evidence_ref": "0476ozd08", "results": [{"actual": "The Rust 1.100 driver matched the 18 handwritten warning sites and messages. Whippy without the rule missed all 18 without extras.", "check": 1, "outcome": "fail"}], "revision": "0476nuveo", "type": "observation"}
