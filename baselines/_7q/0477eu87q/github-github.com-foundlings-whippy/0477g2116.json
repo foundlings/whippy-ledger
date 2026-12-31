@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8264158659"
+      "8264158659",
+      "8264547304"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check ineffective specs in marked formatting wrappers",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:20:12Z",
-  "synced_event": "0477g101y",
-  "synced_hash": "cd83f32bcf0e744d"
+  "synced_at": "2026-12-31T20:21:14Z",
+  "synced_event": "0477g1yfx",
+  "synced_hash": "e7c985121d2e3900"
 }
