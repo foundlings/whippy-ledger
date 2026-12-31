@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8250043225"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect mutable calls in debug assertion operands",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:24:04Z",
-  "synced_event": "0476iveaj",
-  "synced_hash": "ec79dae321a801f2"
+  "synced_at": "2026-12-31T09:25:37Z",
+  "synced_event": "0476ixza2",
+  "synced_hash": "5f02dd42cfddc21a"
 }
