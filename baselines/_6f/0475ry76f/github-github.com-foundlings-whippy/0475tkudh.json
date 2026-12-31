@@ -5,7 +5,7 @@
       "sha": "89bfefcd830bf34d"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8239734234"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve ten unwrap_or_default warnings for map entries and Option fallbacks",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:47:16Z",
-  "synced_event": "0475tkeks",
-  "synced_hash": "89120a84e64c6231"
+  "synced_at": "2026-12-31T00:48:03Z",
+  "synced_event": "0475tkr78",
+  "synced_hash": "ca57939c1bb1fefa"
 }
