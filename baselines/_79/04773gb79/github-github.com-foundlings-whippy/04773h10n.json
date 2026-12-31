@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check getters through one standard dereference",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:04:13Z",
-  "synced_event": "04773gbc4",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:04:36Z",
+  "synced_event": "04773gr8n",
+  "synced_hash": "b90f46a41855addc"
 }
