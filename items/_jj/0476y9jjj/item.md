@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:18:04Z
+evidence: qwnzlywtmmvw klznxkxltoys qtvmryzmuzly vsyzzrontyxm oqqoxmqlwslq wrvnylykouzw oryuovolzzym nwyxossxoypw
 ---
 Three double_must_use starts are missing without procedural macro involvement.
 
