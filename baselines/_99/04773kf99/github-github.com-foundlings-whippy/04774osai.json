@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose standard Drop constraints and trait objects",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:06:52Z",
+  "synced_at": "2026-12-31T16:28:55Z",
   "synced_event": "04774o8f2",
-  "synced_hash": "b06b96021ee85d70"
+  "synced_hash": "9cb98870044648b0"
 }
