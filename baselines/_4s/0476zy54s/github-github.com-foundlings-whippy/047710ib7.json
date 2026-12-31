@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize constant chunk sizes without evaluating inspected code",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:53:13Z",
+  "synced_at": "2026-12-31T15:14:06Z",
   "synced_event": "04770zuf0",
-  "synced_hash": "64415c7d142bb423"
+  "synced_hash": "41dcb60eb1c294ef"
 }
