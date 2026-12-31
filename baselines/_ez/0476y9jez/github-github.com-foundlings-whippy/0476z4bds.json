@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize full collection drains discarded as statements",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:20:12Z",
+  "synced_at": "2026-12-31T14:35:29Z",
   "synced_event": "0476z3tka",
-  "synced_hash": "95ff34964dd9076a"
+  "synced_hash": "5fd1a9fdcab2f7a3"
 }
