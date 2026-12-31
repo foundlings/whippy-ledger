@@ -5,7 +5,7 @@
       "sha": "e90cf38487c94af7"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8250789777"
+      "8250789777",
+      "8251915590"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish underscore local reads from writes",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:52:04Z",
-  "synced_event": "0476o747f",
-  "synced_hash": "c51d17310f7ad62b"
+  "synced_at": "2026-12-31T10:53:00Z",
+  "synced_event": "0476o7u2n",
+  "synced_hash": "4969a772a73641b0"
 }
