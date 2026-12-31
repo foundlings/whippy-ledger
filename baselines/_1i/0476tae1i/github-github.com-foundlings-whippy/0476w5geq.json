@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8254165352"
+      "8254165352",
+      "8255419243"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize identity maps that reconstruct structs",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:34:13Z",
-  "synced_event": "0476w4ii6",
-  "synced_hash": "dec5bdbe82e90434"
+  "synced_at": "2026-12-31T13:34:53Z",
+  "synced_event": "0476w5cb4",
+  "synced_hash": "774602e36680f11d"
 }
