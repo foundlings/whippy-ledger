@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T14:34:48Z", "commits": ["f6e892e4a13411a7ba3c0c1dae2f8f122f426e8b"], "evidence_ref": "0476z38f9", "results": [{"actual": "Baseline binary missed 13 original clone_on_ref_ptr starts confirmed by pinned Rust 1.100 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "0476y9jxi", "type": "observation"}
