@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve empty string comparisons in standard println arguments",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:03:46Z",
+  "synced_at": "2026-12-31T04:19:09Z",
   "synced_event": "04763wchn",
-  "synced_hash": "abfebb674d6ec7d2"
+  "synced_hash": "b806d273c0b48ff7"
 }
