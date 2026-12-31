@@ -31,14 +31,15 @@
       "8220111812",
       "8220122058",
       "8234865097",
-      "8239446257"
+      "8239446257",
+      "8241339933"
     ],
     "labels": [],
     "open": true,
     "title": "Match six redundant_test_prefix rename edits and reject invalid names",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:37:28Z",
-  "synced_event": "0475t20xo",
-  "synced_hash": "66768389c1d7f744"
+  "synced_at": "2026-12-31T02:13:12Z",
+  "synced_event": "0475xctau",
+  "synced_hash": "c1940d6b75da0dc1"
 }
