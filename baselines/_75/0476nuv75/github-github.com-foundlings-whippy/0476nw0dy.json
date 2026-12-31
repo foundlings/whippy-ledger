@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8251766067"
+    ],
     "labels": [],
     "open": true,
     "title": "Check redundant crate visibility inside non-exported inline modules",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:45:33Z",
-  "synced_event": "0476nuveo",
-  "synced_hash": "60c16e8167dc5b2d"
+  "synced_at": "2026-12-31T10:46:06Z",
+  "synced_event": "0476nvrfi",
+  "synced_hash": "ae7b412180222335"
 }
