@@ -9,7 +9,7 @@
       "sha": "d53cc95f0b0612db"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -29,7 +29,7 @@
     "title": "Isolate import-rename edits and malformed per-rule settings",
     "type": ""
   },
-  "synced_at": "2026-12-31T01:25:37Z",
+  "synced_at": "2026-12-31T01:26:07Z",
   "synced_event": "0475vebar",
-  "synced_hash": "68796ff16c910c94"
+  "synced_hash": "fb0774d236942a25"
 }
