@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report active cfg attributes with a negated test predicate",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:08:43Z",
+  "synced_event": "04763euct",
+  "synced_hash": "b0884108e8b4f16c"
+}
