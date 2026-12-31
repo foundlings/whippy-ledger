@@ -5,7 +5,7 @@
       "sha": "0f4ec67be53ab7ff"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8250880315"
+      "8250880315",
+      "8251915564"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Identify eager direct fallback calls on Option and Result",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:52:25Z",
-  "synced_event": "0476o74b5",
-  "synced_hash": "e73d8aacb4b54fea"
+  "synced_at": "2026-12-31T10:56:22Z",
+  "synced_event": "0476o82cf",
+  "synced_hash": "c071019ac185034d"
 }

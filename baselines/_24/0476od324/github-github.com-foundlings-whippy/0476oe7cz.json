@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect duplicate resolved traits in a single bound list",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T10:56:37Z",
+  "synced_event": "0476od3em",
+  "synced_hash": "fc05905031acaaf4"
+}
