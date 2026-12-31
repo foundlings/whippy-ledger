@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Match inherent async method diagnostics in Clippy and nagz modes",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T08:30:42Z",
+  "synced_event": "0476g8z7f",
+  "synced_hash": "26cce72eac51e2b6"
+}
