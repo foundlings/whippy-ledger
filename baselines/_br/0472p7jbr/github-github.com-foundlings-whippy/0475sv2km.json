@@ -5,7 +5,7 @@
       "sha": "c4401099b8ef19c4"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239288597"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report machine-applicable raw string hash edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:47Z",
-  "synced_event": "0475i940a",
-  "synced_hash": "00e7d83f980ac1d3"
+  "synced_at": "2026-12-31T00:33:54Z",
+  "synced_event": "0475sj476",
+  "synced_hash": "6e8b350a69744193"
 }

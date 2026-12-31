@@ -9,7 +9,7 @@
       "sha": "bc5fb43291a7b24e"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",

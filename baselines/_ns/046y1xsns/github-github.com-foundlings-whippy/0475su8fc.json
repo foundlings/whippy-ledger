@@ -1,6 +1,13 @@
 {
-  "column": "Backlog",
+  "cmap": {
+    "8239446324": {
+      "ledger": "0475si95n",
+      "sha": "bf63df5efd93b3e7"
+    }
+  },
+  "column": "Ready",
   "linked": [],
+  "parent_number": 28,
   "priority": "P3",
   "seen": {
     "assignee": "",

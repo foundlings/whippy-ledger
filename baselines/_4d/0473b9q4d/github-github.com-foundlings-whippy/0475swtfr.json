@@ -1,7 +1,13 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8239447714": {
+      "ledger": "0475sife7",
+      "sha": "a283a0aed634b162"
+    }
+  },
   "column": "Ready",
   "linked": [],
+  "parent_number": 30,
   "priority": "P2",
   "seen": {
     "assignee": "",

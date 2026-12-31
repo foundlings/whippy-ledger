@@ -9,7 +9,7 @@
       "sha": "811afd91f7acd10d"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239290060"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Retain all single-character binding primary spans",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:47Z",
-  "synced_event": "0475i943w",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:58Z",
+  "synced_event": "0475sj8oh",
+  "synced_hash": "0244d3730b1a8431"
 }

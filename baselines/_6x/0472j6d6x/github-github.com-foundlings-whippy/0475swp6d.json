@@ -11,10 +11,15 @@
     "8220122058": {
       "ledger": "0474qwhkg",
       "sha": "540c7ac8005de342"
+    },
+    "8239446257": {
+      "ledger": "0475siefe",
+      "sha": "c60ce7e8468cd90b"
     }
   },
   "column": "In review",
   "linked": [],
+  "parent_number": 30,
   "priority": "P2",
   "seen": {
     "assignee": "",
