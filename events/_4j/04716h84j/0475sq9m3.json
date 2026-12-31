@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:30:09Z", "author": "887", "key": "review-main-53f1cc7e", "text": "MSRV edits pass but check-version_policy.py reports warnings for package and workspace conflicts where the pinned driver emits errors at 14:1 and 18:1.", "type": "commented"}
