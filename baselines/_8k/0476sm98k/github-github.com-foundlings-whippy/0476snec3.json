@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Restore exhaustive evidence test helpers after UnsafeOperations",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:22:32Z",
-  "synced_event": "0476sm9gy",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T12:23:10Z",
+  "synced_event": "0476snff1",
+  "synced_hash": "6633c2d00cf913c6"
 }
