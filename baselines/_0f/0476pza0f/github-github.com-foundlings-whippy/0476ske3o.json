@@ -5,7 +5,7 @@
       "sha": "fab0e7f7f136846e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8252704886"
+      "8252704886",
+      "8253821111"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect guaranteed unwrap panics in standard print arguments",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:20:40Z",
-  "synced_event": "0476sies3",
-  "synced_hash": "16888982d720de90"
+  "synced_at": "2026-12-31T12:21:57Z",
+  "synced_event": "0476sk4h0",
+  "synced_hash": "97b262f9bc8158d3"
 }
