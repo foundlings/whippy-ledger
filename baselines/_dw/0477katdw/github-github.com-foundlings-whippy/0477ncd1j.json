@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Catch direct format allocations appended to String",
     "type": ""
   },
-  "synced_at": "2026-12-31T22:13:23Z",
+  "synced_at": "2026-12-31T22:29:46Z",
   "synced_event": "0477n7eew",
-  "synced_hash": "365a95e3cd3a34ee"
+  "synced_hash": "830f4d86d4e9f66f"
 }
