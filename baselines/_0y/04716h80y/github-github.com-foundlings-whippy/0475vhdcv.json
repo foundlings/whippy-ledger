@@ -13,7 +13,7 @@
       "sha": "d74634087c12fc9e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -30,11 +30,11 @@
       "8240556163"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Isolate import-rename edits and malformed per-rule settings",
     "type": ""
   },
-  "synced_at": "2026-12-31T01:26:07Z",
-  "synced_event": "0475vh0gh",
-  "synced_hash": "fb0774d236942a25"
+  "synced_at": "2026-12-31T01:26:52Z",
+  "synced_event": "0475vhaez",
+  "synced_hash": "c8859f38be8bbd94"
 }
