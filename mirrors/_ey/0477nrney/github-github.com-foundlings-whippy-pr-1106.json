@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-semver-cargo-docsrs",
+  "items": [
+    "0477nrney"
+  ],
+  "kind": "pr",
+  "number": 1106,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
