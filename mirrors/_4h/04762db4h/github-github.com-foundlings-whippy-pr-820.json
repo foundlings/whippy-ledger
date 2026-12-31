@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-config-base",
+  "items": [
+    "04762db4h"
+  ],
+  "kind": "pr",
+  "number": 820,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
