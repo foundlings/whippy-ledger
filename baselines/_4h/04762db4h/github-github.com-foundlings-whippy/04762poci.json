@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Read the tracked Clippy configuration once under literal Git path handling",
     "type": ""
   },
-  "synced_at": "2026-12-31T03:47:50Z",
+  "synced_at": "2026-12-31T03:54:01Z",
   "synced_event": "04762p1g7",
-  "synced_hash": "87201adadc34fecb"
+  "synced_hash": "a860e3d43398b02d"
 }
