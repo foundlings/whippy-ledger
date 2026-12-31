@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Prove active Cell initializers in associated constants",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:55:58Z",
+  "synced_at": "2026-12-31T12:45:10Z",
   "synced_event": "0476tn89s",
-  "synced_hash": "7fa77325b72d8771"
+  "synced_hash": "fedf787c89a37a6a"
 }
