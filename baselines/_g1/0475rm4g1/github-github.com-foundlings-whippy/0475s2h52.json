@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve ten field_reassign_with_default misses across statement lists",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:10:29Z",
+  "synced_at": "2026-12-31T00:16:55Z",
   "synced_event": "0475rvx4s",
-  "synced_hash": "5f065b08aaa18281"
+  "synced_hash": "11039a7bcbb9f5b8"
 }
