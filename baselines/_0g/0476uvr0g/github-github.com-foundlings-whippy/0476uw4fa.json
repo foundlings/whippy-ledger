@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check 128-bit saturation literals and unsigned subtraction defaults",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T13:08:59Z",
+  "synced_event": "0476uvrc6",
+  "synced_hash": "bb2fdf087c056a88"
+}
