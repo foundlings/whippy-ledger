@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:52:15Z
+evidence: rksuqpvrqwpk zopkqrylmoxz wnlnporzqmys mntyqmlrwmlu rnoqvklsvryx pztunlkzwtrp lnqzpmntolsw vozxpskrvstz
 ---
 The pinned ordinary replay misses manual_inspect diagnostics on written Rust.
 
