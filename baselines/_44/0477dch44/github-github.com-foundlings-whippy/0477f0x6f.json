@@ -5,7 +5,7 @@
       "sha": "d12d6ad84c7bfd88"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8263596478"
+      "8263596478",
+      "8264131223"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check wrapped boolean guard results",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:59:27Z",
-  "synced_event": "0477ezxmc",
-  "synced_hash": "e0b2c0b12ae84a7a"
+  "synced_at": "2026-12-31T20:00:10Z",
+  "synced_event": "0477f0s44",
+  "synced_hash": "7d4b1e7b6e39f13f"
 }
