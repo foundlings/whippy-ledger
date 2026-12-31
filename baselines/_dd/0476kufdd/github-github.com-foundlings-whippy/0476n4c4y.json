@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8250043225"
+      "8250880315"
     ],
     "labels": [],
     "open": true,
-    "title": "Detect mutable calls in debug assertion operands",
+    "title": "Identify eager direct fallback calls on Option and Result",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:26:51Z",
-  "synced_event": "0476mmjhd",
-  "synced_hash": "5f02dd42cfddc21a"
+  "synced_at": "2026-12-31T10:04:52Z",
+  "synced_event": "0476n31cu",
+  "synced_hash": "e73d8aacb4b54fea"
 }

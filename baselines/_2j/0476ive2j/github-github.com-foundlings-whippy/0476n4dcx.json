@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8251438804": {
+      "ledger": "0476myq7q",
+      "sha": "193b28ec8d0b6aff"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8250043225",
+      "8251438804"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Detect mutable calls in debug assertion operands",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T10:30:41Z",
+  "synced_event": "0476mzeh4",
+  "synced_hash": "d1b17fd99378ec76"
+}
