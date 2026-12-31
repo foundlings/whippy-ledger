@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8219875928": {
+      "ledger": "0474qe2fw",
+      "sha": "492ffe044c5e442d"
+    },
+    "8239519261": {
+      "ledger": "0475sz19x",
+      "sha": "d53cc95f0b0612db"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The old combined edit kept import renaming active and could hide stale results for the other settings.\n\n- [x] Run python3 scripts/check-policy_settings.py. Both profiles matched 11 served states against clean results and pinned locations, including four independent reversals. Disabled and allowed cases were quiet, deny escalated every site and four malformed settings per profile returned status 2 with clippy_config_parse.",
+    "comments": [
+      "8158903435",
+      "8219875928",
+      "8234850790",
+      "8239519261",
+      "8240473693"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Isolate import-rename edits and malformed per-rule settings",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:25:37Z",
+  "synced_event": "0475vebar",
+  "synced_hash": "68796ff16c910c94"
+}
