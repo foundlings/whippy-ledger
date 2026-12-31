@@ -5,7 +5,7 @@
       "sha": "7b5e49cc75e325f7"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8260094623"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check footnotes across written documentation attributes",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:46:03Z",
-  "synced_event": "04775hx3g",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:50:52Z",
+  "synced_event": "04775rebg",
+  "synced_hash": "8f16afc895d6341b"
 }

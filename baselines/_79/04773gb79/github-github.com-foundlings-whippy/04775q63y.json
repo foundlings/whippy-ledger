@@ -5,7 +5,7 @@
       "sha": "5c7eb785ae74ec29"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8260094600"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check getters through one standard dereference",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:45:38Z",
-  "synced_event": "04775ht53",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:50:52Z",
+  "synced_event": "04775qk2n",
+  "synced_hash": "b7eddc2e82ea7a1a"
 }

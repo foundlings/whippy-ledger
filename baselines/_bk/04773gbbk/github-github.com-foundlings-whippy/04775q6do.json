@@ -5,7 +5,7 @@
       "sha": "47fc14f5e50d04bb"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8260094604"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check redundant parentheses in written macro arguments and templates",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:45:45Z",
-  "synced_event": "04775ivdj",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:50:53Z",
+  "synced_event": "04775qzgf",
+  "synced_hash": "361be92a4fe9a000"
 }
