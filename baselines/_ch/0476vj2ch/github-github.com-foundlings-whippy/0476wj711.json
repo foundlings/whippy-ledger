@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize direct Boolean comparisons and lazy fallbacks in obfuscated_if_else",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:23:06Z",
+  "synced_at": "2026-12-31T13:42:56Z",
   "synced_event": "0476w8vay",
-  "synced_hash": "6978b2bafdf32faa"
+  "synced_hash": "0c2f2d9157e7444a"
 }
