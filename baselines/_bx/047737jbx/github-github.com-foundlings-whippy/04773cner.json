@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Compare arrayvec library and test diagnostics separately",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:59:22Z",
+  "synced_at": "2026-12-31T16:02:01Z",
   "synced_event": "047738oin",
-  "synced_hash": "0cce1d1273ec0ae3"
+  "synced_hash": "f8f020fdd2a89448"
 }
