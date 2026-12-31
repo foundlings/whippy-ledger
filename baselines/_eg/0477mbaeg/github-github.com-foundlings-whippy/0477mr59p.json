@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Keep the mode cache protocol control in sync with written type evidence",
     "type": ""
   },
-  "synced_at": "2026-12-31T22:10:27Z",
+  "synced_at": "2026-12-31T22:17:22Z",
   "synced_event": "0477me54a",
-  "synced_hash": "ce96ce404d842a32"
+  "synced_hash": "850a0035b0594fd9"
 }
