@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8251497668"
+      "8251497668",
+      "8252496335"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Identify reference-counted buffers in private type positions",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:18:42Z",
-  "synced_event": "0476php6x",
-  "synced_hash": "9657d387d4def293"
+  "synced_at": "2026-12-31T11:19:36Z",
+  "synced_event": "0476pid6g",
+  "synced_hash": "b9bc6a4c5c2c3b6d"
 }
