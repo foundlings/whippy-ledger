@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check unnecessary shared right operands with typed operator evidence",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:30:32Z",
+  "synced_at": "2026-12-31T17:38:33Z",
   "synced_event": "047781fg5",
-  "synced_hash": "3434b140f416e235"
+  "synced_hash": "81b4f975251afa59"
 }
