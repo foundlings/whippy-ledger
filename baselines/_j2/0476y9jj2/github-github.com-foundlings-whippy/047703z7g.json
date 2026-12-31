@@ -13,7 +13,8 @@
     "assignees": [],
     "body": "Six unnecessary_mut_passed starts on explicitly typed function parameters are missing.\n\nSame-file unique inherent methods called on simple nominal parameters in the immediate function body, including parenthesized receiver and argument references. Exclude aliases, generic receivers, trait dispatch, cross-file lookup, macro expansion and fixes.\n\n- [x] Compare the targeted 1.100 UI starts with the recorded baseline. Recover unnecessary_mut_passed.rs starts 176:5 181:5 181:32 185:5 185:32 189:25.\n- [x] Run original driver comparisons with Whippy in both profiles at warn and deny, including a served repair and reversal. Require both diagnostics on each double case and check parameter shadowing, mutable methods, mutable reference and raw mutable pointer arguments, shared inputs, unrelated receiver types and custom same-name methods. Compare original controls with Rust 1.100 at warn and deny in both profiles including suppression and expectation. Require equal clean and served edit and reversal reports.  No missing or additional control diagnostics, duplicates, severity changes or stale results.\n- [x] Regenerate coverage, run the full ordinary replay against the prior record and run sh scripts/gate.sh. Retain all prior matches with zero indexed extras, duplicates, failed inputs or wrong levels. The gate exits zero.",
     "comments": [
-      "8256446519"
+      "8256446519",
+      "8257335875"
     ],
     "labels": [],
     "open": true,
@@ -22,5 +23,5 @@
   },
   "synced_at": "2026-12-31T14:54:40Z",
   "synced_event": "047702bdx",
-  "synced_hash": "0047c1da7dfe68d8"
+  "synced_hash": ""
 }

@@ -5,7 +5,7 @@
       "sha": "2d15e2c41dce12b3"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8257335808"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose method clones of standard reference-counted pointers",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:54:40Z",
-  "synced_event": "047702c5p",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T14:55:34Z",
+  "synced_event": "047703jax",
+  "synced_hash": "676c3562ae8151af"
 }
