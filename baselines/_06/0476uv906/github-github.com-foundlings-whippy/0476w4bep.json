@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize repeated sums, literals, Duration and references in manual_abs_diff",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:20:17Z",
+  "synced_at": "2026-12-31T13:34:13Z",
   "synced_event": "0476w0o71",
-  "synced_hash": "55f34100d57b8bfe"
+  "synced_hash": "da56af2aac1aa7ad"
 }

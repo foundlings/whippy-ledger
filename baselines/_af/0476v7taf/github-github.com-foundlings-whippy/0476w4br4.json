@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Dispatch Result map_err identity checks",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:25:11Z",
+  "synced_at": "2026-12-31T13:34:13Z",
   "synced_event": "0476w1yeh",
-  "synced_hash": "bedcbf1eaae65c9e"
+  "synced_hash": "c2d477bfbc409b42"
 }

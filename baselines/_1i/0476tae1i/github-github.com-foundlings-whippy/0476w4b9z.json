@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize identity maps that reconstruct structs",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:15:38Z",
+  "synced_at": "2026-12-31T13:34:13Z",
   "synced_event": "0476w01eh",
-  "synced_hash": "b0ead59de925705f"
+  "synced_hash": "dec5bdbe82e90434"
 }
