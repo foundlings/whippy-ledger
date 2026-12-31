@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Match primitive float interval conjunctions and the range contains MSRV",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:58:19Z",
+  "synced_at": "2026-12-31T03:14:28Z",
   "synced_event": "04760ifcs",
-  "synced_hash": "f0d5d08d0fb3d793"
+  "synced_hash": "6420c4f46b707f0a"
 }
