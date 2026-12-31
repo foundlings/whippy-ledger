@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report clippy::map_with_unused_argument_over_ranges on written Rust controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:39:24Z",
+  "synced_at": "2026-12-31T04:51:23Z",
   "synced_event": "04765honm",
-  "synced_hash": "4fb5213e4daf11ae"
+  "synced_hash": "2b7bf79f857c06c7"
 }
