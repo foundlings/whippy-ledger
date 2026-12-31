@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize identity forwarding through temporaries and tuples",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:53:29Z",
+  "synced_at": "2026-12-31T15:06:45Z",
   "synced_event": "04770nd64",
-  "synced_hash": "6e3f50509bddaab2"
+  "synced_hash": "1c89ef94453b08c4"
 }
