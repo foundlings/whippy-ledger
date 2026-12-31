@@ -1,11 +1,11 @@
 {
   "cmap": {
-    "8259190205": {
+    "8259189966": {
       "ledger": "04773qfns",
       "sha": "a71a2908bfbcc66b"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -16,11 +16,11 @@
       "8258169965"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Check where clauses before associated type definitions",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:11:03Z",
-  "synced_event": "04773s80c",
-  "synced_hash": "9e71aec868c84576"
+  "synced_at": "2026-12-31T16:03:38Z",
+  "synced_event": "04773faf0",
+  "synced_hash": ""
 }
