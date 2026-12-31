@@ -11,6 +11,10 @@
     "8239443725": {
       "ledger": "0475sikf6",
       "sha": "6d44718702e0f58e"
+    },
+    "8240645244": {
+      "ledger": "0475vopee",
+      "sha": "21b1c3981d1251fd"
     }
   },
   "column": "In review",
@@ -35,6 +39,6 @@
     "type": ""
   },
   "synced_at": "2026-12-31T01:29:48Z",
-  "synced_event": "0475vmr55",
+  "synced_event": "0475vopee",
   "synced_hash": "3aed613d91935f57"
 }
