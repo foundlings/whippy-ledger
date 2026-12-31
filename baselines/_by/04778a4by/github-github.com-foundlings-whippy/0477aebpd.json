@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8262173888": {
+      "ledger": "0477aboee",
+      "sha": "d949105cbf6d5f95"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8261276953",
+      "8262173888"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Check reserved out-of-line module names at a crate root",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T18:25:48Z",
+  "synced_event": "0477aea97",
+  "synced_hash": "7646f1995354ca85"
+}
