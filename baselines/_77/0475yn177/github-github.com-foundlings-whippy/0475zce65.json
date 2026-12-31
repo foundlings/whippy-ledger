@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Persist parallel Luna work and Qew PR union for gates over one minute",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:42:45Z",
+  "synced_at": "2026-12-31T02:45:39Z",
   "synced_event": "0475yocg9",
-  "synced_hash": "f928a7d483a5438f"
+  "synced_hash": "ca7b9ab1985b7e19"
 }
