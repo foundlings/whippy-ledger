@@ -20,7 +20,7 @@
   "seen": {
     "assignee": "",
     "assignees": [],
-    "body": "MSRV edits pass but check-version_policy.py reports warnings for package and workspace conflicts where the pinned driver emits errors at 14:1 and 18:1.\n\nOnly lint_groups_priority at package and workspace scope, retaining the inherited MSRV controls.\n\n- [ ] Run python3 scripts/check-version_policy.py with both profiles on BASE, LOWERED and restored BASE. Compare exact starts, levels and multiplicity with the pinned driver and retain the two MSRV level controls. Two errors at 14:1 and 18:1, zero lowered conflicts and two restored errors per profile, with unchanged served MSRV reversal.",
+    "body": "The direct driver reads priority conflicts without Cargo's lint flags. The package sets `clippy::all` to warn. PR #781 verified both configurations.\n\n- [x] Compare Cargo.toml 14:1 and 18:1 with the bare driver, Cargo flags and explicit deny and allow. Both profiles reproduced two errors, two warnings and zero findings respectively.\n- [x] Run `python3 scripts/check-version_policy.py`. Six served sequences matched fresh scans through lowered priority, equal level and reversal. Both inherited MSRV controls passed.",
     "comments": [
       "8158907350",
       "8219870290",
@@ -36,7 +36,7 @@
     "title": "Match lint_groups_priority errors on manifest lines 14 and 18",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:54:38Z",
-  "synced_event": "0475tx060",
-  "synced_hash": "3020297f1bef4007"
+  "synced_at": "2026-12-31T00:55:30Z",
+  "synced_event": "0475tyh6t",
+  "synced_hash": "b77475f09444914f"
 }
