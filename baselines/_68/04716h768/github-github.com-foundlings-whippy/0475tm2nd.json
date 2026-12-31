@@ -1,0 +1,34 @@
+{
+  "cmap": {
+    "8219920945": {
+      "ledger": "0474qh9cj",
+      "sha": "52e1fbd4421c7cbe"
+    },
+    "8239516384": {
+      "ledger": "0475syz2j",
+      "sha": "7e454b3a521b2c09"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Six recursion and loop controls pass but the independent Token::eq expression self == rhs loses unconditional_recursion at 3:40.\n\nLimit the comparison to a Token implementation with rhs or other, a direct comparison and std::ptr::eq. Preserve the existing range, spin and recursion fixtures.\n\n- [ ] Run python3 scripts/check-recursive_calls.py with the two parameter names and a nonrecursive body against pinned Clippy in both profiles, editing and reverting the comparison. Exactly one driver-matched recursion warning per recursive method, none on pointer equality, all six prior controls retained and no served differences.",
+    "comments": [
+      "8158871048",
+      "8219920945",
+      "8234840558",
+      "8239516384"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Detect recursive PartialEq::eq with rhs as the parameter",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:48:12Z",
+  "synced_event": "0475tm4s9",
+  "synced_hash": "e191aabb55f3aa54"
+}

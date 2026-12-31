@@ -1,0 +1,34 @@
+{
+  "cmap": {
+    "8219934254": {
+      "ledger": "0474qi49e",
+      "sha": "fa383fcd0088dddc"
+    },
+    "8239516238": {
+      "ledger": "0475syx0c",
+      "sha": "37971480c6a43189"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The six existing trait controls pass but importing Hash instead of spelling std::hash::Hash loses impl_hash_borrow_with_str_and_bytes at 5:6.\n\nCheck the direct use std::hash::{Hasher,Hash} form with two qualified Borrow implementations, a single Borrow and an unrelated local Hash. Exclude general trait alias resolution.\n\n- [ ] Extend scripts/check-trait_contracts.py and run it against both profiles and pinned Clippy. Switch the Hash spelling and remove and restore the byte borrow through the server. One matching impl warning with both borrows for each spelling, none with only str or a local trait, six existing controls retained and identical served and clean reversals.",
+    "comments": [
+      "8158862481",
+      "8219934254",
+      "8234838133",
+      "8239516238"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Recognize imported Hash with both Borrow<str> and Borrow<[u8]>",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:48:12Z",
+  "synced_event": "0475tm4e6",
+  "synced_hash": "b58c700174095c28"
+}

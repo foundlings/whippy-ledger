@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:48:07Z", "field": "title", "forge": "Detect recursive PartialEq::eq with rhs as the parameter", "ledger": "Detect recursive PartialEq::eq with rhs as the parameter", "provenance": "forge", "remote_ref": "282", "target": "github-github.com-foundlings-whippy", "type": "forge_divergence"}

@@ -1,0 +1,34 @@
+{
+  "cmap": {
+    "8219875928": {
+      "ledger": "0474qe2fw",
+      "sha": "492ffe044c5e442d"
+    },
+    "8239519261": {
+      "ledger": "0475sz19x",
+      "sha": "d53cc95f0b0612db"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The current config edit leaves the enforced import rename enabled and only malformed import renames are tested, leaving the other three parse failures unverified.\n\nOnly enforced-import-renames, disallowed-fields, await-holding-invalid-types and excessive-nesting-threshold on the existing Range and String fixture.\n\n- [ ] Extend scripts/check-policy_settings.py to change each setting separately, reverse it and compare with clean and pinned results. Exercise malformed values for each, disabled settings, allow and deny. Four isolated edit reversals agree in both profiles, four malformed settings fail setup with clippy_config_parse, disabled and allowed cases stay quiet and denied sites are errors.",
+    "comments": [
+      "8158903435",
+      "8219875928",
+      "8234850790",
+      "8239519261"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Isolate import-rename edits and malformed per-rule settings",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:48:12Z",
+  "synced_event": "0475tm51r",
+  "synced_hash": "2079c2f047b70ba1"
+}
