@@ -9,7 +9,7 @@
       "sha": "2c8b140f4f353c6e"
     }
   },
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -21,14 +21,15 @@
       "8159721583",
       "8169234978",
       "8234855117",
-      "8239442001"
+      "8239442001",
+      "8239968361"
     ],
     "labels": [],
     "open": true,
     "title": "Restore the 19-question disk shard census after unit pruning",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:37:23Z",
-  "synced_event": "0475t208b",
-  "synced_hash": "60b6c485172e2d0f"
+  "synced_at": "2026-12-31T01:01:04Z",
+  "synced_event": "0475u4j6y",
+  "synced_hash": "9ad1890c30199791"
 }

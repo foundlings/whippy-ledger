@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prune value self and primitive returns from inherent use_self requests",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:00:59Z",
+  "synced_event": "0475u77dx",
+  "synced_hash": "02a8a259d2b6206e"
+}
