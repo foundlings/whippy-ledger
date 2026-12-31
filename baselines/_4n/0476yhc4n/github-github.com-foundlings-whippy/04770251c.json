@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Keep public coverage guidance aligned with generated inventories",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:47:05Z",
-  "synced_event": "0476zp4fq",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T14:54:43Z",
+  "synced_event": "047702bft",
+  "synced_hash": "53879b1b8e55f0e6"
 }

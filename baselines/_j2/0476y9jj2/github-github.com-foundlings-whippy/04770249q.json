@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8257335875": {
+      "ledger": "047702bdx",
+      "sha": "772ee44d5e78abce"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -16,6 +21,6 @@
     "type": ""
   },
   "synced_at": "2026-12-31T14:54:40Z",
-  "synced_event": "0476zxifn",
+  "synced_event": "047702bdx",
   "synced_hash": "0047c1da7dfe68d8"
 }

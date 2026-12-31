@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Restore the missing nonzero Empty pointer fixture",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:33:04Z",
-  "synced_event": "0476yzpbk",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T14:54:43Z",
+  "synced_event": "047702bq4",
+  "synced_hash": "8f76e4beaaa01d42"
 }
