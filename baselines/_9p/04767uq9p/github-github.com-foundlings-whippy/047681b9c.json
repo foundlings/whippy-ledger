@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8245520903"
+    ],
     "labels": [],
     "open": true,
     "title": "Extend self_assignment to same-place indexed assignments with a primitive usize local plus integer literal in opposite orders",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:39:08Z",
-  "synced_event": "04767uqd2",
-  "synced_hash": "06df3dc73730d67c"
+  "synced_at": "2026-12-31T05:43:12Z",
+  "synced_event": "04767x280",
+  "synced_hash": "bf40eec723644c37"
 }
