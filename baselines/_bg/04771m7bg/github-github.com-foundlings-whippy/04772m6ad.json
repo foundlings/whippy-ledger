@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect whole-array fills with stable values",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:29:03Z",
+  "synced_at": "2026-12-31T15:46:36Z",
   "synced_event": "04772khik",
-  "synced_hash": "a265ea48beabe1db"
+  "synced_hash": "c49746d8245dc4ee"
 }
