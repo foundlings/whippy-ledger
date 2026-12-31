@@ -17,11 +17,11 @@
       "8256347538"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish Boolean values from borrowed receivers in obfuscated_if_else",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:19:03Z",
-  "synced_event": "0476y6c19",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T14:19:57Z",
+  "synced_event": "0476yce5u",
+  "synced_hash": "9e62274144969fa7"
 }
