@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:29:23Z", "commits": ["fbb77f6a1283dac92b51938cc847a16f36f41c91"], "evidence_ref": "04767d85g", "results": [{"actual": "check-unbounded-adapters.py missed ten pinned warnings at lines 7 through 16 with zero extras against the pre-change binary.", "check": 1, "outcome": "fail"}], "revision": "04766tue5", "type": "observation"}
