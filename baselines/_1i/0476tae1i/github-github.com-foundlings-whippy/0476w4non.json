@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8255419243": {
+      "ledger": "0476w4ii6",
+      "sha": "487aa5ec89881118"
+    }
+  },
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -8,14 +13,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8255016403"
+      "8254165352"
     ],
     "labels": [],
     "open": true,
-    "title": "Dispatch Result map_err identity checks",
+    "title": "Recognize identity maps that reconstruct structs",
     "type": ""
   },
   "synced_at": "2026-12-31T13:34:13Z",
-  "synced_event": "0476w1yeh",
-  "synced_hash": "c2d477bfbc409b42"
+  "synced_event": "0476w4ii6",
+  "synced_hash": "dec5bdbe82e90434"
 }
