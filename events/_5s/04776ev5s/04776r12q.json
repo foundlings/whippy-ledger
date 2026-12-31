@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T17:11:01Z", "commits": ["92589541e0d4ab44a6c140eb6bd71ab6c089a258"], "evidence_ref": "04776r0gh", "results": [{"actual": "Original driver matched the expected closure at 4:25, and baseline Whippy missed it without extras.", "check": 1, "outcome": "fail"}], "revision": "04776ev5z", "type": "observation"}
