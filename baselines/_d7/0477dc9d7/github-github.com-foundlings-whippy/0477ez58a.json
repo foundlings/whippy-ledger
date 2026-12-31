@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check zero-repeat vec initializers with observable calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:48:51Z",
+  "synced_at": "2026-12-31T19:59:08Z",
   "synced_event": "0477exkcn",
-  "synced_hash": "a8718b00c343a0d6"
+  "synced_hash": "f467ee117582dc68"
 }
