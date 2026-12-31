@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize nontransforming map callbacks with borrowing and early exits",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:53:43Z",
+  "synced_at": "2026-12-31T15:12:38Z",
   "synced_event": "04770xfb4",
-  "synced_hash": "b122bc0eab2f1176"
+  "synced_hash": "0f3d217085218ec8"
 }
