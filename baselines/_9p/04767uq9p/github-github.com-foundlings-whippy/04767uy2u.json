@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend self_assignment to same-place indexed assignments with a primitive usize local plus integer literal in opposite orders",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:39:08Z",
+  "synced_event": "04767uqd2",
+  "synced_hash": "06df3dc73730d67c"
+}

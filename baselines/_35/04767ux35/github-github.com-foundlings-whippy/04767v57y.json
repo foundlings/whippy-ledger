@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend ifs_same_cond to identical String contains calls with literal arguments on immutable initialized local String bindings in the same if chain",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:39:15Z",
+  "synced_event": "04767uxgz",
+  "synced_hash": "833e5bd72991cc83"
+}
