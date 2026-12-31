@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Cover useless_conversion in written Rust controls and UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:55:56Z",
+  "synced_at": "2026-12-31T09:41:07Z",
   "synced_event": "0476i8gdq",
-  "synced_hash": "36fcbbdccde917e9"
+  "synced_hash": "1b60f74000142b19"
 }
