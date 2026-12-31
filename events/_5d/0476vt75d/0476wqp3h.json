@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T13:46:39Z", "commits": ["4f0b81020bf31cda68e11bcbb6ca769b819db3c5"], "evidence_ref": "0476wqp35", "results": [{"actual": "Before integration the pinned driver accepted seven starts. Whippy missed lines 5, 10, 17, 18, 19 and 24 with no extras.", "check": 1, "outcome": "fail"}], "revision": "0476vt76v", "type": "observation"}
