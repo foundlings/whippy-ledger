@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check direct c_void return types in written Rust signatures",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T21:00:00Z",
+  "synced_event": "0477hyf9t",
+  "synced_hash": "4db9541b6efe900a"
+}
