@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Skip item declarations after a diverging statement",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:09:41Z",
+  "synced_at": "2026-12-31T23:15:50Z",
   "synced_event": "0477ph7e5",
-  "synced_hash": "aac3cd85c4bdc3a4"
+  "synced_hash": "36ffd5688adc1927"
 }

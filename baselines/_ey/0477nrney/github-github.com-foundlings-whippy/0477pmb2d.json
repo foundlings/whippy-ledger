@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize the docsrs condition Cargo declares for checked targets",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:09:29Z",
+  "synced_at": "2026-12-31T23:15:50Z",
   "synced_event": "0477ph07t",
-  "synced_hash": "977a07606ef51224"
+  "synced_hash": "bf01a4598a33d2ab"
 }
