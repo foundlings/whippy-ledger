@@ -5,7 +5,7 @@
       "sha": "a283a0aed634b162"
     }
   },
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -16,14 +16,15 @@
     "comments": [
       "8196674491",
       "8234869125",
-      "8239447714"
+      "8239447714",
+      "8241831910"
     ],
     "labels": [],
     "open": true,
     "title": "Trace the first divergent identity-conversion answer on unchanged scans",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:37:28Z",
-  "synced_event": "0475t21du",
-  "synced_hash": "9e770ab2b731eab9"
+  "synced_at": "2026-12-31T02:31:15Z",
+  "synced_event": "0475yhj9y",
+  "synced_hash": "224c5f64c7e3d54c"
 }
