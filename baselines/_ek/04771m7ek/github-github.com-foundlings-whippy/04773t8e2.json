@@ -5,7 +5,7 @@
       "sha": "749be59bf69b8ea7"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -18,11 +18,11 @@
       "8258511354"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize redundant string byte access inside formatting arguments",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:02:55Z",
-  "synced_event": "04773gt2a",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:11:01Z",
+  "synced_event": "04773rc05",
+  "synced_hash": "239436e1a8cb2814"
 }

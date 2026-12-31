@@ -5,7 +5,7 @@
       "sha": "8b1e31f12a16a1ff"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -16,11 +16,11 @@
       "8258151259"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Track constant inputs to repeated Vec pushes",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:03:16Z",
-  "synced_event": "04773k4d8",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:11:01Z",
+  "synced_event": "04773rt4q",
+  "synced_hash": "ffc5403ee7652868"
 }

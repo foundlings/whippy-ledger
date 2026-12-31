@@ -5,7 +5,7 @@
       "sha": "5e7d961c75fca1a2"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -16,11 +16,11 @@
       "8258141227"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect whole-array fills with stable values",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:02:45Z",
-  "synced_event": "04773fxen",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:11:01Z",
+  "synced_event": "04773r37k",
+  "synced_hash": "6e4557a965bccbd7"
 }

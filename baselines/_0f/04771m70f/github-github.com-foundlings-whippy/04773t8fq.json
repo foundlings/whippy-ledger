@@ -5,7 +5,7 @@
       "sha": "d2cc1a4af601b3a7"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -16,11 +16,11 @@
       "8258134914"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize forwarded Result success callbacks",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:03:06Z",
-  "synced_event": "04773hsf1",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:11:01Z",
+  "synced_event": "04773rk0h",
+  "synced_hash": "e9850cbcdf359aaf"
 }
