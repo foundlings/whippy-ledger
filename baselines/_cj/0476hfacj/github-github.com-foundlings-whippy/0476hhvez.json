@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8249401461"
+    ],
     "labels": [],
     "open": true,
     "title": "Cover needless_pass_by_ref_mut in written Rust controls and UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:55:24Z",
-  "synced_event": "0476hfaf8",
-  "synced_hash": "25813bf1786b3d81"
+  "synced_at": "2026-12-31T08:56:22Z",
+  "synced_event": "0476hgri2",
+  "synced_hash": "0d59eda51349b284"
 }
