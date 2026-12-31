@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:26:03Z", "key": "title", "new": "Compare arithmetic_side_effects spans in local and external macro calls", "old": "Support macro-generated arithmetic and casts", "type": "field"}
