@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check unnecessary mutable borrows on typed method receivers",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:20:12Z",
+  "synced_at": "2026-12-31T14:30:37Z",
   "synced_event": "0476yv63k",
-  "synced_hash": "ecf1270611c0cec1"
+  "synced_hash": "8cdd43ba86ff7473"
 }
