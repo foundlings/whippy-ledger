@@ -5,7 +5,7 @@
       "sha": "23142d3c5678a48d"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239458997"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check owned comparisons and optional views",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:17Z",
-  "synced_event": "0475i8ngg",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:08Z",
+  "synced_event": "0475sxt9q",
+  "synced_hash": "2b4e107d68dd102f"
 }

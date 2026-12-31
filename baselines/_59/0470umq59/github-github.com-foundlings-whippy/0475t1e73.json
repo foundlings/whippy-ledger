@@ -97,7 +97,7 @@
       "sha": "fd02383d609df8a7"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -135,11 +135,11 @@
       "8239487636"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Review the next 20 rule families in separate pull requests",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:07Z",
-  "synced_event": "0475i8b85",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:03Z",
+  "synced_event": "0475t04ds",
+  "synced_hash": "56f4e1c424bddb41"
 }

@@ -5,7 +5,7 @@
       "sha": "b1380840ef1a2241"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239455823"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check filtered, flattened and discarded iterator results",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:15Z",
-  "synced_event": "0475i8j34",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:04Z",
+  "synced_event": "0475sxj46",
+  "synced_hash": "01abfa8eaee7eea9"
 }

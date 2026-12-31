@@ -21,7 +21,7 @@
       "sha": "a4be7cce5f2a8d6b"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -40,11 +40,11 @@
       "8239489677"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Restore the shared compiler and fixture controls for the expanded registry",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:13Z",
-  "synced_event": "0475i8i9r",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:04Z",
+  "synced_event": "0475t0aha",
+  "synced_hash": "bdc784ccb924fcf2"
 }

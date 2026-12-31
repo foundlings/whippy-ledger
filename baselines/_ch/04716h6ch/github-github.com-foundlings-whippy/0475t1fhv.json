@@ -5,7 +5,7 @@
       "sha": "e56cefb1e90fd7bb"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239452778"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check iterator ends and avoid redundant cloning",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:13Z",
-  "synced_event": "0475i8j9g",
-  "synced_hash": "71ffdfbd408c3846"
+  "synced_at": "2026-12-31T00:37:04Z",
+  "synced_event": "0475sxaj9",
+  "synced_hash": "4ab3178bcf268600"
 }

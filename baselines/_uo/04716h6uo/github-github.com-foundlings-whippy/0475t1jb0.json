@@ -20,11 +20,11 @@
       "8239462300"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check bit rotations, floating classifications and guarded arithmetic",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:19Z",
-  "synced_event": "0475i8pb6",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:11Z",
+  "synced_event": "0475sy2b2",
+  "synced_hash": "64a47642e6ce04dd"
 }

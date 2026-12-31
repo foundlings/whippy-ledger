@@ -5,7 +5,7 @@
       "sha": "d9f73dc8bce1d854"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239457452"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check slice sizing and repeated collection operations",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:15Z",
-  "synced_event": "0475i8kb0",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:07Z",
+  "synced_event": "0475sxp3v",
+  "synced_hash": "5142abd8ff7a347b"
 }
