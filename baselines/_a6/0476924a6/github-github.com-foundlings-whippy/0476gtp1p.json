@@ -17,11 +17,11 @@
       "8248989334"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend redundant_async_block to non-move async blocks solely awaiting a proven local future, a future parameter or an inner async block",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:44Z",
-  "synced_event": "0476ggd20",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:27Z",
+  "synced_event": "0476gsc24",
+  "synced_hash": "406e1c1799b1b1b5"
 }

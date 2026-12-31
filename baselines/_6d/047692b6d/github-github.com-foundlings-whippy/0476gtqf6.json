@@ -17,11 +17,11 @@
       "8248989387"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend manual_split_once to adjacent let bindings consuming a standard splitn or rsplitn iterator with limit two via two next calls using matching unwrap or question mark",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:45Z",
-  "synced_event": "0476ggd94",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:28Z",
+  "synced_event": "0476gsm2t",
+  "synced_hash": "c0f5b41af74c65b2"
 }

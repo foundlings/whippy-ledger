@@ -5,7 +5,7 @@
       "sha": "7dcfb35ac6f0d129"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248988239"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Retain nested tail block locations for cast_slice_different_sizes",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:43Z",
-  "synced_event": "0476ggceh",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:27Z",
+  "synced_event": "0476gqiee",
+  "synced_hash": "88806089740f9ec8"
 }

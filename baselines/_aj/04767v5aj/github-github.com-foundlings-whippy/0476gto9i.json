@@ -5,7 +5,7 @@
       "sha": "f3af08c38a947278"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248987751"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend while_immutable_condition to simple local loop predicates with a same-named let binding in the body receiving the only mutable borrow",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:43Z",
-  "synced_event": "0476ggctt",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:27Z",
+  "synced_event": "0476gr139",
+  "synced_hash": "86a89d6053cc9b6c"
 }
