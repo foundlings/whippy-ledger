@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prove active Cell initializers in associated constants",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T11:55:16Z",
+  "synced_event": "0476r9gdc",
+  "synced_hash": "5a943c2065d2bd39"
+}
