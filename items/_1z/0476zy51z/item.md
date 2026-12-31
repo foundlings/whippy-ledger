@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:52:15Z
+evidence: uvkzvwrywxvs svpurxrnqzsw kqrlknzltryz mntyqmlrwmlu rnoqvklsvryx pztunlkzwtrp lnqzpmntolsw vozxpskrvstz
 ---
 The pinned ordinary replay misses iter_cloned_collect diagnostics on written Rust.
 
