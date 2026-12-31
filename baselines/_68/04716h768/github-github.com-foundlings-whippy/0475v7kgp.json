@@ -9,7 +9,7 @@
       "sha": "7e454b3a521b2c09"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -29,7 +29,7 @@
     "title": "Detect recursive PartialEq::eq with rhs as the parameter",
     "type": ""
   },
-  "synced_at": "2026-12-31T01:20:38Z",
+  "synced_at": "2026-12-31T01:21:08Z",
   "synced_event": "0475v4f4w",
-  "synced_hash": "ab41e84800d48101"
+  "synced_hash": "94b59ab41f4561e7"
 }
