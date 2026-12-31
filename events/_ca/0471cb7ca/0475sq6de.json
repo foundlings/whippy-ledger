@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:30:06Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "reason": "Default widening lost three redundant requests while active and ambiguous casts retained evidence, and policy, raw_api and number_types passed.", "type": "completed"}
