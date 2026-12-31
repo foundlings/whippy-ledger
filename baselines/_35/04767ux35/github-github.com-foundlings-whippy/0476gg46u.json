@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8245523727"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Extend ifs_same_cond to identical String contains calls with literal arguments on immutable initialized local String bindings in the same if chain",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T06:00:42Z",
+  "synced_event": "0476fv5jg",
+  "synced_hash": ""
+}

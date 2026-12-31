@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8247267756": {
+      "ledger": "0476cbp8c",
+      "sha": "f1e4c5e33c6b5c3a"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8246352165",
+      "8247267756"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Register clippy::unnecessary_literal_bound and compare original written controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T06:49:57Z",
+  "synced_event": "0476fx19k",
+  "synced_hash": ""
+}

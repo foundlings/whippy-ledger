@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8245520903"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Extend self_assignment to same-place indexed assignments with a primitive usize local plus integer literal in opposite orders",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T06:01:16Z",
+  "synced_event": "0476fvj85",
+  "synced_hash": ""
+}

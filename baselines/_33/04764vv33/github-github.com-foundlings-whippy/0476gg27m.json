@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8244385582"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Report clippy::ip_constant on written Rust controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:51:02Z",
+  "synced_event": "0476fsc5b",
+  "synced_hash": ""
+}

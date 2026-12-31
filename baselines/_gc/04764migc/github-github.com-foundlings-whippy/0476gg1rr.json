@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8244269457"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Prevent map_or assertion messages from crashing syntax collection",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:36:02Z",
+  "synced_event": "0476frvc9",
+  "synced_hash": ""
+}

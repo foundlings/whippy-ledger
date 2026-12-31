@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8242407600"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Recognize direct Result projections through match and if let",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T03:14:42Z",
+  "synced_event": "0476foreo",
+  "synced_hash": ""
+}

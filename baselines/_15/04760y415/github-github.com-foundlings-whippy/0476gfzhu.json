@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8242827325"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Recognize borrowed payloads in Box, Rc and Arc",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T03:28:17Z",
+  "synced_event": "0476fpcg9",
+  "synced_hash": ""
+}

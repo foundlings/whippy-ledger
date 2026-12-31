@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8245290459"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Extend unit_return_expecting_ord to standard slice is_sorted_by_key closures returning unit through statement blocks or conditional returns",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:46:23Z",
+  "synced_event": "0476fuqff",
+  "synced_hash": ""
+}

@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8243809803"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Report active cfg attributes with a negated test predicate",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:23:54Z",
+  "synced_event": "0476frocv",
+  "synced_hash": ""
+}

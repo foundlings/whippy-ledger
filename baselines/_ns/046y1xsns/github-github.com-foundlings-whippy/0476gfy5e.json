@@ -1,0 +1,28 @@
+{
+  "cmap": {
+    "8239446324": {
+      "ledger": "0475si95n",
+      "sha": "bf63df5efd93b3e7"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "parent_number": 28,
+  "priority": "P3",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The 131 matched arithmetic sites do not exercise expansion provenance for nested addition or a macro argument cast.\n\nUse a local macro invoking another macro with a u32 addition and an argument cast, plus an external declarative equivalent and a constant-only control. Exclude proc macros and unrelated cast rules.\n\n- [ ] Compare both profiles with the pinned driver for these four forms, checking origin, primary start, level and multiplicity after swapping and restoring the argument. Four driver decisions reproduced with zero duplicate sites and identical clean and served output in all three states.",
+    "comments": [
+      "8239446324",
+      "8241868200"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Compare arithmetic_side_effects spans in local and external macro calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T03:15:26Z",
+  "synced_event": "0476fp5jq",
+  "synced_hash": ""
+}

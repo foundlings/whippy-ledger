@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8243705856"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check stable floating remainder signs for modulo_arithmetic",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:19:24Z",
+  "synced_event": "0476fr6f9",
+  "synced_hash": ""
+}
