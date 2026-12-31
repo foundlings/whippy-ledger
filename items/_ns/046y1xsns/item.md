@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 3
 created: 2026-12-27T04:21:37Z
+evidence: tnlmrxny utyqmvxu znosmurv ylrrqtkm
 ---
 The 131 matched arithmetic sites do not exercise expansion provenance for nested addition or a macro argument cast.
 
