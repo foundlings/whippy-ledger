@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247667082"
+      "8247646999"
     ],
     "labels": [],
     "open": true,
-    "title": "Register clippy::same_functions_in_if_condition and compare original written controls",
+    "title": "Register clippy::doc_broken_link and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:52:59Z",
-  "synced_event": "0476gkidy",
-  "synced_hash": "866b99f6f7debd10"
+  "synced_at": "2026-12-31T07:50:58Z",
+  "synced_event": "0476gib5h",
+  "synced_hash": ""
 }

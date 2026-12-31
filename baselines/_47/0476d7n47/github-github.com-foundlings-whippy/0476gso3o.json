@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247663830"
+      "8247650425"
     ],
     "labels": [],
     "open": true,
-    "title": "Register clippy::unused_async_trait_impl and compare original written controls",
+    "title": "Register clippy::undocumented_unsafe_blocks and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:52:41Z",
-  "synced_event": "0476gk4n9",
-  "synced_hash": "5600e76258bd0092"
+  "synced_at": "2026-12-31T07:51:25Z",
+  "synced_event": "0476gipmm",
+  "synced_hash": ""
 }

@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247671035"
+      "8247653899"
     ],
     "labels": [],
     "open": true,
-    "title": "Register clippy::elidable_lifetime_names and compare original written controls",
+    "title": "Register clippy::enum_glob_use and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:53:18Z",
-  "synced_event": "0476gkwgk",
-  "synced_hash": "b2e3eb5a48adad15"
+  "synced_at": "2026-12-31T07:51:43Z",
+  "synced_event": "0476gj39u",
+  "synced_hash": ""
 }

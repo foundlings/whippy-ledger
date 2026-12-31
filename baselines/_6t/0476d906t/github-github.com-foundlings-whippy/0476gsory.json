@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247657110"
+      "8247671035"
     ],
     "labels": [],
     "open": true,
-    "title": "Register clippy::wildcard_imports and compare original written controls",
+    "title": "Register clippy::elidable_lifetime_names and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:52:01Z",
-  "synced_event": "0476gjck6",
-  "synced_hash": "df2dae46daa54fbe"
+  "synced_at": "2026-12-31T07:53:18Z",
+  "synced_event": "0476gkwgk",
+  "synced_hash": ""
 }
