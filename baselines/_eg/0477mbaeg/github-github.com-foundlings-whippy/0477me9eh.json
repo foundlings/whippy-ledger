@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8266640694"
+    ],
     "labels": [],
     "open": true,
     "title": "Keep the mode cache protocol control in sync with written type evidence",
     "type": ""
   },
-  "synced_at": "2026-12-31T22:08:44Z",
-  "synced_event": "0477mbafd",
-  "synced_hash": "19418cd225039c15"
+  "synced_at": "2026-12-31T22:10:27Z",
+  "synced_event": "0477me54a",
+  "synced_hash": "ce96ce404d842a32"
 }
