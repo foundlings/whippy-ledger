@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T03:29:15Z", "commits": ["09fadbfc514ed9c3cc3e79a19a6db8337b6bfbe6"], "evidence_ref": "04761habr", "results": [{"actual": "check-conversion-forms.py verified 9 pinned warnings and 8 after narrowing. Pre-change Whippy missed 8 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "047613xew", "type": "observation"}
