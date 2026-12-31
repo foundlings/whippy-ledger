@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T15:26:07Z
+evidence: ysnqxurmpzvx nutvktunmpnt kqrqpnlrmtzq rqxmpkyqzqot ytqolxwyykwr wxpztuxtsqop pxtxozytkkpw yqlkszvvvtmw tvmkxrsknzky sxlsnxvryktp
 ---
 The pinned ordinary replay misses same_item_push diagnostics on written Rust.
 
