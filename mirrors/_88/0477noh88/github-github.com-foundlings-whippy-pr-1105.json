@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-semver-div-ceil-msrv",
+  "items": [
+    "0477noh88"
+  ],
+  "kind": "pr",
+  "number": 1105,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
