@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8252772108"
+      "8252772108",
+      "8254837517"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve discarded futures and Tokio I/O amounts",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:07:08Z",
-  "synced_event": "0476utva6",
-  "synced_hash": "b9a25a7b77d19c4e"
+  "synced_at": "2026-12-31T13:08:44Z",
+  "synced_event": "0476uvc1m",
+  "synced_hash": "4468499a7171570b"
 }

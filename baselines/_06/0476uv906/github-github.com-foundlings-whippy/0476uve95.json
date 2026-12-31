@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize repeated sums, literals, Duration and references in manual_abs_diff",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T13:08:34Z",
+  "synced_event": "0476uv9h2",
+  "synced_hash": "e81ab815ff722834"
+}
