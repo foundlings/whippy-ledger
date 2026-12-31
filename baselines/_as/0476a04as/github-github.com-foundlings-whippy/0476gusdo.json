@@ -9,7 +9,7 @@
       "sha": "d1a2b203e5469fbe"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -22,11 +22,11 @@
       "8248991105"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::unused_async and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:46Z",
-  "synced_event": "0476ggdix",
-  "synced_hash": "e55b626f21cfa338"
+  "synced_at": "2026-12-31T08:42:47Z",
+  "synced_event": "0476gud53",
+  "synced_hash": "b027eb14599e461b"
 }

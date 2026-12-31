@@ -9,7 +9,7 @@
       "sha": "de421d1e9926f39d"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -22,11 +22,11 @@
       "8248991086"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::unnecessary_literal_bound and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:46Z",
-  "synced_event": "0476ggdhy",
-  "synced_hash": "0c73691b93d2fc15"
+  "synced_at": "2026-12-31T08:42:47Z",
+  "synced_event": "0476gtv7u",
+  "synced_hash": "eafee73003cc8ab7"
 }

@@ -9,7 +9,7 @@
       "sha": "728a34de5a1e8a2b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -22,11 +22,11 @@
       "8248989947"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::verbose_bit_mask and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:45Z",
-  "synced_event": "0476ggdg2",
-  "synced_hash": "096c11f4fb8ec812"
+  "synced_at": "2026-12-31T08:42:47Z",
+  "synced_event": "0476gtf8z",
+  "synced_hash": "0d408068eb049e5d"
 }
