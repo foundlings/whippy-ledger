@@ -5,7 +5,7 @@
       "sha": "12e1105be8e62404"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -19,11 +19,11 @@
       "8250238842"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Measure a warm served body edit on the pinned public Syn workspace",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:34:26Z",
-  "synced_event": "0476jfc5v",
-  "synced_hash": "955745c00b945b77"
+  "synced_at": "2026-12-31T09:35:53Z",
+  "synced_event": "0476jfk8a",
+  "synced_hash": "ce199e8aac6069ab"
 }
