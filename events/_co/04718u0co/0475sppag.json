@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:29:49Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "reason": "The map_uses controls preserved macro and formatted uses of underscore bindings in both directions with zero frozen for_kv_map extras.", "type": "completed"}
