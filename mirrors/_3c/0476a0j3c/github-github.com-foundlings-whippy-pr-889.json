@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-overlap-checked",
+  "items": [
+    "0476a0j3c"
+  ],
+  "kind": "pr",
+  "number": 889,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
