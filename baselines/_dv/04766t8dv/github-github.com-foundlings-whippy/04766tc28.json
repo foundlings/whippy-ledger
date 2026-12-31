@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend unit_cmp to standard assert_eq, assert_ne and debug variants with unit operands including calls and blocks",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:17:47Z",
+  "synced_event": "04766t8ho",
+  "synced_hash": "7afae83c80122c3d"
+}
