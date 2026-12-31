@@ -5,7 +5,7 @@
       "sha": "bf63df5efd93b3e7"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 28,
   "priority": "P3",
@@ -22,7 +22,7 @@
     "title": "Compare arithmetic_side_effects spans in local and external macro calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T03:15:26Z",
-  "synced_event": "0476fp5jq",
+  "synced_at": "2026-12-31T08:35:53Z",
+  "synced_event": "0476ggscd",
   "synced_hash": ""
 }
