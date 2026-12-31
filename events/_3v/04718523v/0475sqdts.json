@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:30:13Z", "author": "887", "key": "review-main-53f1cc7e", "text": "Four unresolved calls kept their queries and three known values avoided them, but check-database.py stopped at the disk cold shard census before eviction checks.", "type": "commented"}
