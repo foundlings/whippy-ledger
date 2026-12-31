@@ -5,7 +5,7 @@
       "sha": "ccb91a239783da3b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8238900604"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve nine written manual_slice_size_calculation warnings and edits",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:08:41Z",
-  "synced_event": "0475rpahi",
-  "synced_hash": "0a06117cb1fd6da6"
+  "synced_at": "2026-12-31T00:09:27Z",
+  "synced_event": "0475rpkdd",
+  "synced_hash": "ca41c8609cdd352d"
 }
