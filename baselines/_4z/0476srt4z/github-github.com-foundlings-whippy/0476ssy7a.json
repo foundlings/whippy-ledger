@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Distinguish String addition and self-assignment diagnostics",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:25:47Z",
-  "synced_event": "0476srtde",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T12:26:23Z",
+  "synced_event": "0476ssofw",
+  "synced_hash": "ddcfccdcf7fb2332"
 }
