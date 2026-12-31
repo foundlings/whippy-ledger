@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check edition-sensitive array and boxed slice iteration",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:35:34Z",
+  "synced_at": "2026-12-31T20:43:57Z",
   "synced_event": "0477h47ob",
-  "synced_hash": "a4a6d3ed93ef4ced"
+  "synced_hash": "254547ced8826857"
 }
