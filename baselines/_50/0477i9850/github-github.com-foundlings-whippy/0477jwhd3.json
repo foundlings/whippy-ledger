@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Emit pinned fill edits for verified whole-slice loops",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:33:27Z",
+  "synced_at": "2026-12-31T21:39:40Z",
   "synced_event": "0477juz75",
-  "synced_hash": "fd00959df8658e00"
+  "synced_hash": "0f3f67b8ec864d4d"
 }
