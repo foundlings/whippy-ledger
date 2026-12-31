@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Distinguish live boxed places from moved or shadowed bindings",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:12:40Z",
+  "synced_at": "2026-12-31T20:20:32Z",
   "synced_event": "0477fyy6k",
-  "synced_hash": "3845f27265653148"
+  "synced_hash": "b8d0c66bd6e376d6"
 }
