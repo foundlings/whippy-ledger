@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:18:04Z
+evidence: xqwxwknmqurl vnstqmzyprqk yyxkyqtptsly wrvnylykouzw oryuovolzzym nwyxossxoypw
 ---
 ptr_cast_constness is untracked, including direct as casts.
 
