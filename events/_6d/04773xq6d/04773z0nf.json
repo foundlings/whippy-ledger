@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T16:14:25Z", "commits": ["12dea98f0e325afe3bfb3f9646d932e86818741a"], "evidence_ref": "04773z0e1", "results": [{"actual": "test_each_live_control_is_required failed because the comparator lacked drop_bounds, dyn_drop and invalid_nan_comparisons.", "check": 1, "outcome": "fail"}], "revision": "04773xqg8", "type": "observation"}
