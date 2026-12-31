@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check emptiness through immutable written initializers",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:50:31Z",
+  "synced_at": "2026-12-31T17:06:28Z",
   "synced_event": "04776hgde",
-  "synced_hash": "d18f35d130f23e05"
+  "synced_hash": "0e7ea694d34c87df"
 }
