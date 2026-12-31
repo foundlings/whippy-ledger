@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169076389": {
+      "ledger": "0471rdncj",
+      "sha": "bdb7e7b79e4ef0cd"
+    },
+    "8169220755": {
+      "ledger": "0471rom0b",
+      "sha": "89fb098e087c1012"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trqs0` \u00b7 Reviewed revision `0470trsug`\n\n## Scope\n\nWhippy leaves the following Clippy lints unregistered in the current coverage report. Projects using `unnecessary_sort_by`, `map_entry`, `field_reassign_with_default`, `for_kv_map`, `iter_cloned_collect`, `manual_clear`, `manual_slice_fill`, `redundant_slicing`, `single_range_in_vec_init` have no corresponding diagnostics.\n\nAdd independent checks for `unnecessary_sort_by`, `map_entry`, `field_reassign_with_default`, `for_kv_map`, `iter_cloned_collect`, `manual_clear`, `manual_slice_fill`, `redundant_slicing`, `single_range_in_vec_init` using the pinned Clippy implementations as guidance. Check recognized standard maps, vectors and slice operations and simple first mutations of fresh local defaults. Exclude ambiguous receiver identity and unknown mutation order. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned Clippy driver, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Match at least one pinned UI site for each name. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #267](https://github.com/foundlings/whippy/pull/267) \u00b7 `python3 scripts/check-container_idioms.py`\n\nThe earlier build missed 10 original observations. Red `qyzzoqou`. First implementation `ywonwnxv`. Integrated check `vvnkoplq`.\n\nThe selected native comparison matched 32 sites and missed 67 across these 9 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151631670",
+      "8169076389",
+      "8169220755",
+      "8234814042",
+      "8239400716"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check collection and field initialization patterns",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:03Z",
+  "synced_event": "0475i868x",
+  "synced_hash": ""
+}

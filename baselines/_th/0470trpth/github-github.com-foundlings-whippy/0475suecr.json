@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169026794": {
+      "ledger": "0471r9ugn",
+      "sha": "722d597f8a272485"
+    },
+    "8169218304": {
+      "ledger": "0471rog4s",
+      "sha": "73a7584c9b65cb50"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trpth` \u00b7 Reviewed revision `0470trrur`\n\n## Scope\n\nWhippy leaves the following Clippy lints unregistered in the current coverage report. Projects using `unit_cmp`, `unit_hash`, `unit_return_expecting_ord`, `unit_arg`, `let_unit_value`, `option_map_unit_fn`, `result_map_unit_fn`, `map_collect_result_unit` have no corresponding diagnostics.\n\nAdd independent checks for `unit_cmp`, `unit_hash`, `unit_return_expecting_ord`, `unit_arg`, `let_unit_value`, `option_map_unit_fn`, `result_map_unit_fn`, `map_collect_result_unit` using the pinned Clippy implementations as guidance. Use positive unit type evidence at operands, closure results, arguments, discarded mappings and local declarations. Exclude generic or inferred types without semantic proof. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned Clippy driver, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Match at least one pinned UI site for each name. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #256](https://github.com/foundlings/whippy/pull/256) \u00b7 `python3 scripts/check-unit_calls.py`\n\nThe earlier build missed 9 original observations. Red `yksrptnq`. First implementation `onxmqttq`. Integrated check `zqnosmqy`.\n\nThe selected native comparison matched 72 sites and missed 31 across these 8 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151586453",
+      "8169026794",
+      "8169218304",
+      "8234804011",
+      "8239380723"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check unit operands, values and calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:14:54Z",
+  "synced_event": "0475i7u4a",
+  "synced_hash": ""
+}

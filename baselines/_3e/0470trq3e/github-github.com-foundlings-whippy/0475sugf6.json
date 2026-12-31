@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169057044": {
+      "ledger": "0471rb9ph",
+      "sha": "d8ca3b8c6e265753"
+    },
+    "8169219314": {
+      "ledger": "0471rohzj",
+      "sha": "31091be38ded4301"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trq3e` \u00b7 Reviewed revision `0470trs2t`\n\n## Scope\n\nWhippy leaves the following Clippy lints unregistered in the current coverage report. Projects using `recursive_format_impl`, `inherent_to_string_shadow_display`, `print_in_format_impl`, `inherent_to_string`, `useless_borrows_in_formatting`, `to_string_in_format_args`, `uninlined_format_args` have no corresponding diagnostics.\n\nAdd independent checks for `recursive_format_impl`, `inherent_to_string_shadow_display`, `print_in_format_impl`, `inherent_to_string`, `useless_borrows_in_formatting`, `to_string_in_format_args`, `uninlined_format_args` using the pinned Clippy implementations as guidance. Check named standard formatting methods and direct macro invocations, simple format fields and inherent methods on types with proven trait implementations. Preserve shadow and alias boundaries. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned Clippy driver, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Match at least one pinned UI site for each name. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #260](https://github.com/foundlings/whippy/pull/260) \u00b7 `python3 scripts/check-format-impls.py`\n\nThe earlier build missed 14 original observations. Red `uqrqxxrk`. First implementation `krzxyrmt`. Integrated check `stmmsutu`.\n\nThe selected native comparison matched 151 sites and missed 13 across these 7 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151603292",
+      "8169057044",
+      "8169219314",
+      "8234808081",
+      "8239387962"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check formatting calls and implementations",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:14:57Z",
+  "synced_event": "0475i7zde",
+  "synced_hash": ""
+}

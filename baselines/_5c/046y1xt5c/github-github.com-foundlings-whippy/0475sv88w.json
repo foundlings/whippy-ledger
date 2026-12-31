@@ -1,0 +1,18 @@
+{
+  "column": "Backlog",
+  "linked": [],
+  "priority": "P3",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Add dead_code, unused_variables, unexpected_cfgs and complete unused_imports using reachable names and complete expansion evidence.",
+    "comments": [],
+    "labels": [],
+    "open": false,
+    "title": "Cover bindings and reachability",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:33:03Z",
+  "synced_event": "0475se328",
+  "synced_hash": "a0a13c0d01defcda"
+}

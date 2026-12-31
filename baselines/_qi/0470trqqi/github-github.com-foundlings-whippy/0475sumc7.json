@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169071976": {
+      "ledger": "0471rdac5",
+      "sha": "d5dc7b4058ac9d11"
+    },
+    "8169220328": {
+      "ledger": "0471roks9",
+      "sha": "58ed1f80e2481a58"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trqqi` \u00b7 Reviewed revision `0470trssq`\n\n## Scope\n\nWhippy leaves the following Clippy lints unregistered in the current coverage report. Projects using `redundant_allocation`, `borrow_interior_mutable_const`, `declare_interior_mutable_const`, `implied_bounds_in_impls`, `result_large_err`, `mutable_key_type`, `result_unit_err`, `extra_unused_type_parameters` have no corresponding diagnostics.\n\nAdd independent checks for `redundant_allocation`, `borrow_interior_mutable_const`, `declare_interior_mutable_const`, `implied_bounds_in_impls`, `result_large_err`, `mutable_key_type`, `result_unit_err`, `extra_unused_type_parameters` using the pinned Clippy implementations as guidance. Check written bounds, standard container and interior mutability types, direct const references and concrete Result signatures with measured error layout. Include custom shadows and unknown layouts. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned Clippy driver, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Match at least one pinned UI site for each name. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #266](https://github.com/foundlings/whippy/pull/266) \u00b7 `python3 scripts/check-api_types.py`\n\nThe earlier build missed 9 original observations. Red `nmwumspq`, `wprkpvrl`. First implementation `lnrvxvoo`. Integrated check `pyzylskl`.\n\nThe selected native comparison matched 85 sites and missed 82 across these 8 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151627629",
+      "8169071976",
+      "8169220328",
+      "8234813184",
+      "8239398726"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check bounds, exported results and allocations",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:03Z",
+  "synced_event": "0475i8583",
+  "synced_hash": ""
+}

@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169057036": {
+      "ledger": "0471rbmcz",
+      "sha": "c5f190659840927d"
+    },
+    "8169219237": {
+      "ledger": "0471roijk",
+      "sha": "94d7f2b8e243b318"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trq6f` \u00b7 Reviewed revision `0470trs85`\n\n## Scope\n\nWhippy leaves the following Clippy lints unregistered in the current coverage report. Projects using `while_immutable_condition`, `no_effect`, `unnecessary_operation`, `needless_late_init`, `diverging_sub_expression`, `short_circuit_statement`, `while_let_loop`, `redundant_closure_call` have no corresponding diagnostics.\n\nAdd independent checks for `while_immutable_condition`, `no_effect`, `unnecessary_operation`, `needless_late_init`, `diverging_sub_expression`, `short_circuit_statement`, `while_let_loop`, `redundant_closure_call` using the pinned Clippy implementations as guidance. Cover ordinary local predicates with explicit mutation evidence, written blocks, empty effects, adjacent declaration and assignment and callable closures. Reject uncertain side effects. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned Clippy driver, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Match at least one pinned UI site for each name. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #261](https://github.com/foundlings/whippy/pull/261) \u00b7 `python3 scripts/check-control_paths.py`\n\nThe earlier build missed 10 original observations. Red `pupoyllm`. First implementation `kymnmxnk`. Integrated check `nuxtsywp`.\n\nThe selected native comparison matched 99 sites and missed 27 across these 8 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151607407",
+      "8169057036",
+      "8169219237",
+      "8234808934",
+      "8239390082"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check loop progress and useless expressions",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:14:57Z",
+  "synced_event": "0475i80ag",
+  "synced_hash": ""
+}

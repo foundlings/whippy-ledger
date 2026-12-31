@@ -1,0 +1,18 @@
+{
+  "column": "Backlog",
+  "linked": [],
+  "priority": "P3",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Define how an isolated, opt-in worker can consume authenticated precomputed expansion data and generated inputs. Require compatible provenance and explicit unavailable outcomes. Never load or execute inspected procedural macros or build scripts.\n\nReview point\n\nBefore accepting any input, review provenance, toolchain compatibility and isolation. Require a bounded child with one compatible artifact and refusal controls for missing, tampered and incompatible data.",
+    "comments": [],
+    "labels": [],
+    "open": false,
+    "title": "Supply trusted prebuilt proc macros and generated inputs",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:33:03Z",
+  "synced_event": "0475s8b8i",
+  "synced_hash": "2409489b51d25390"
+}

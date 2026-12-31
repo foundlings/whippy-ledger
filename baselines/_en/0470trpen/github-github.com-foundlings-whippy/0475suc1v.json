@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169014861": {
+      "ledger": "0471r8wab",
+      "sha": "3bcb99c6b9305ad8"
+    },
+    "8169217318": {
+      "ledger": "0471rof4f",
+      "sha": "7fe6be6a6f416bc7"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trpen` \u00b7 Reviewed revision `0470trrf7`\n\n## Scope\n\nWhippy leaves the following Clippy lints unregistered in the current coverage report. Projects using `cast_slice_different_sizes`, `transmuting_null`, `transmute_null_to_fn`, `transmute_ptr_to_ref`, `transmute_bytes_to_str`, `transmutes_expressible_as_ptr_casts`, `swap_ptr_to_ref` have no corresponding diagnostics.\n\nAdd independent checks for `cast_slice_different_sizes`, `transmuting_null`, `transmute_null_to_fn`, `transmute_ptr_to_ref`, `transmute_bytes_to_str`, `transmutes_expressible_as_ptr_casts`, `swap_ptr_to_ref` using the pinned Clippy implementations as guidance. Use known element sizes, written pointer and reference kinds, null expressions and resolved standard operations. Keep separate the cases whose suggestion would require a fallible conversion. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned Clippy driver, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Match at least one pinned UI site for each name. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #253](https://github.com/foundlings/whippy/pull/253) \u00b7 `python3 scripts/check-transmute_refs.py`\n\nThe earlier build missed 10 original observations. Red `nuwszmpk`, `ymmnrwtm`, `uzuntotm`, `zxxrtkyu`. First implementation `morqwzsy`. Integrated check `vyzvmlxu`.\n\nThe selected native comparison matched 67 sites and missed 18 across these 7 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151573849",
+      "8169014861",
+      "8169217318",
+      "8234799010",
+      "8239373573"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check reference, slice and pointer transmutes",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:11:49Z",
+  "synced_event": "0475i7s8m",
+  "synced_hash": ""
+}

@@ -1,0 +1,30 @@
+{
+  "cmap": {
+    "8169235511": {
+      "ledger": "0471rodos",
+      "sha": "77e2543ca66c6e1b"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Found while verifying [#241](https://github.com/foundlings/whippy/issues/241)\n\n## Scope\n\nThe frozen worker filters inside a flat_map closure. Scanning every expression as text mistakes that nested filter for the collected iterator and adds a false manual_retain warning.\n\nInspect the assignment and its direct iterator chain structurally. Keep simple self-replacement coverage and MSRV guards. Exclude full iterator equivalence, further collection methods and fixes.\n\n## Acceptance criteria\n\nExercise direct self-replacement with spacing variations, a different destination, nested filter in flat_map, intermediate transformations and lookalike methods. Require exact locations and levels against pinned Clippy in both profiles, no extra manual_retain on the frozen project and no regression in scripts/check-iter_loops.py. Preserve existing matches in both selected UI profiles and pass the combined local and fresh public gates.\n\nThe committed red control fails before the fix. Afterward the positive and quiet cases agree with the driver and clean and warm frozen results agree.\n\n## Progress\n\n- [x] Claim the reviewed Qew revision.\n- [x] Commit and reproduce the failing control.\n- [x] Verify the corrected rule and the frozen project.\n- [ ] Verify selected UI profiles and both gates.\n- [ ] Land the proof and check the ledger and issue.",
+    "comments": [
+      "8160103181",
+      "8169235511",
+      "8234857826",
+      "8239355760"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Match the actual filter in retain assignments",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:34Z",
+  "synced_event": "0475i901v",
+  "synced_hash": ""
+}

@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169080214": {
+      "ledger": "0471rdx7m",
+      "sha": "c8bdc9ee8b510a99"
+    },
+    "8169221238": {
+      "ledger": "0471romb0",
+      "sha": "4fabe333b90b74bf"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trquj` \u00b7 Reviewed revision `0470trsvt`\n\n## Scope\n\nWhippy leaves the following rustc lints unregistered in the current coverage report. Projects using `non_snake_case`, `non_camel_case_types`, `non_upper_case_globals`, `non_shorthand_field_patterns` have no corresponding diagnostics.\n\nAdd independent checks for `non_snake_case`, `non_camel_case_types`, `non_upper_case_globals`, `non_shorthand_field_patterns` using the pinned rustc implementations as guidance. Use the compiler implementation for ordinary declared names, fields, bindings, pattern shorthands and self aliases. Cover snake, camel and constant casing exceptions. Skip ambiguous macro-generated or externally named definitions. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned rustc and Clippy drivers, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Preserve prior built-in controls. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #268](https://github.com/foundlings/whippy/pull/268) \u00b7 `python3 scripts/check-rust_names.py`\n\nThe earlier build missed 12 original observations. Red `pqmmkomo`. First implementation `vtsrmlnl`. Integrated check `skkwuoms`.\n\nAll 4 built-ins have a matched occurrence in the shared control. The driver and standalone compiler comparisons differ by one expectation on a Clippy lint. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151635673",
+      "8169080214",
+      "8169221238",
+      "8234814966",
+      "8239402445"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check built-in naming conventions",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:04Z",
+  "synced_event": "0475i87go",
+  "synced_hash": ""
+}

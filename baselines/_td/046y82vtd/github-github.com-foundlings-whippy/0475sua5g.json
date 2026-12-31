@@ -1,0 +1,22 @@
+{
+  "cmap": {},
+  "column": "Backlog",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Choose diagnostics by usefulness, reliability and measured analysis cost. Validate each selected check against Clippy with positive and negative controls and preserve known coverage. The full catalog provides context for gaps.",
+    "comments": [
+      "8239224134"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Verify high-value diagnostics against Clippy",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:14:52Z",
+  "synced_event": "0475i2ng2",
+  "synced_hash": "bfdb9cd3acdb801a"
+}

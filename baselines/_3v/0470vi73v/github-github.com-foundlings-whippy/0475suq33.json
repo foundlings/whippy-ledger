@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169130934": {
+      "ledger": "0471rhpax",
+      "sha": "bff906d596eb49a0"
+    },
+    "8169233742": {
+      "ledger": "0471roc6i",
+      "sha": "a910c4c2347c41b1"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470vi73v` \u00b7 Reviewed revision `0470vi7uo` \u00b7 Follow-up to `0470qi1b7`\n\n## Scope\n\nOn a frozen 22-crate run, the 205 Cargo diagnostics contain 121 unique combinations of lint, primary location, target and level. Eighty-four repeated occurrences have no recorded mode. The raw count alone can misdirect implementation work.\n\nAdd a separate distinct-site view keyed by lint, primary start, target, recorded mode and level to the existing saved-report comparison and its documentation. Retain the multiset, explicit build modes, missing mode flags, fixes, failure accounting and exit behavior. No new dependencies, unverified inference about duplicate causes or project builds.\n\n## Acceptance criteria\n\nRequire independent synthetic controls for repeated and shifted diagnostics, level differences, known mode differences, unnamed modes, separate targets, missing sources, repeated replacements, failures and a strict mismatch that survives equal distinct counts. Verify the frozen run has 205 reference occurrences, 121 distinct sites, 106 exact distinct matches, 15 distinct misses and zero distinct extras while the raw result stays 106 matches and 99 missing. Check the two holdouts and public gates.\n\n## Progress\n\n- [x] Claim the reviewed revision in Qew.\n- [x] Reproduce the gap with a separate failing control.\n- [x] Implement the change and verify the targeted comparisons.\n- [ ] Pass the combined gate and verify the public replay.\n- [ ] Verify the recorded evidence in the ledger.",
+    "comments": [
+      "8152538568",
+      "8169130934",
+      "8169233742",
+      "8234820911",
+      "8239354242"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Report distinct diagnostic sites alongside strict occurrence counts",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:08Z",
+  "synced_event": "0475i8c0n",
+  "synced_hash": ""
+}

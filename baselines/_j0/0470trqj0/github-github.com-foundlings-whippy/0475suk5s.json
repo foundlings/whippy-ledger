@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169068050": {
+      "ledger": "0471rczc9",
+      "sha": "159f538b5d564440"
+    },
+    "8169220315": {
+      "ledger": "0471rokh2",
+      "sha": "66ed5f773b3306e7"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trqj0` \u00b7 Reviewed revision `0470trsrf`\n\n## Scope\n\nWhippy leaves the following Clippy lints unregistered in the current coverage report. Projects using `unnecessary_lazy_evaluations`, `unnecessary_map_or`, `obfuscated_if_else`, `option_as_ref_deref`, `expect_fun_call`, `unnecessary_option_map_or_else`, `unnecessary_result_map_or_else`, `manual_option_as_slice`, `manual_option_zip` have no corresponding diagnostics.\n\nAdd independent checks for `unnecessary_lazy_evaluations`, `unnecessary_map_or`, `obfuscated_if_else`, `option_as_ref_deref`, `expect_fun_call`, `unnecessary_option_map_or_else`, `unnecessary_result_map_or_else`, `manual_option_as_slice`, `manual_option_zip` using the pinned Clippy implementations as guidance. Check standard mapping, fallback and option methods with direct closures, stable literal or binding bodies and lazy versus eager effects. Exclude unknown callee identities. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned Clippy driver, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Match at least one pinned UI site for each name. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #265](https://github.com/foundlings/whippy/pull/265) \u00b7 `python3 scripts/check-closure_values.py`\n\nThe earlier build missed 9 original observations. Red `zkuopqqp`. First implementation `vlvqvvtu`. Integrated check `nwmpzwlu`.\n\nThe selected native comparison matched 55 sites and missed 143 across these 9 names. Both profiles retained earlier matches with zero extras. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151623649",
+      "8169068050",
+      "8169220315",
+      "8234812386",
+      "8239397208"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check fallback expressions and optional values",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:01Z",
+  "synced_event": "0475i84h3",
+  "synced_hash": ""
+}

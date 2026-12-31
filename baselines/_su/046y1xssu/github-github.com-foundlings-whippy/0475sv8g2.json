@@ -1,0 +1,18 @@
+{
+  "column": "Backlog",
+  "linked": [],
+  "priority": "P3",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Model custom harnesses, path aliases, target flags, shared cfg, deleted files and multiple crate instances. Keep gaps visible.",
+    "comments": [],
+    "labels": [],
+    "open": false,
+    "title": "Resolve target and feature ambiguity",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:33:03Z",
+  "synced_event": "0475se2ec",
+  "synced_hash": "4ae05c2491a6cb99"
+}

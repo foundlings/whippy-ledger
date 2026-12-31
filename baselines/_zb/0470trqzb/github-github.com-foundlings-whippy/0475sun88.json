@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8169084423": {
+      "ledger": "0471re8f2",
+      "sha": "192409bda929adf2"
+    },
+    "8169221300": {
+      "ledger": "0471romox",
+      "sha": "4134b53c80c3b8d6"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470trqzb` \u00b7 Reviewed revision `0470trsx0`\n\n## Scope\n\nWhippy leaves the following rustc lints unregistered in the current coverage report. Projects using `unused_parens`, `unused_braces`, `unused_labels`, `unused_doc_comments`, `path_statements` have no corresponding diagnostics.\n\nAdd independent checks for `unused_parens`, `unused_braces`, `unused_labels`, `unused_doc_comments`, `path_statements` using the pinned rustc implementations as guidance. Use the compiler decisions for directly written expression contexts, unused loop labels, doc comments on statements and pure path statements. Check grammar-sensitive exceptions and preserve direct label uses. Cover directly written Rust under default settings. Exclude general macro expansion, automatic fixes, project compilation and exact parity. Document unproven cases.\n\n## Acceptance criteria\n\nInspect and record each upstream decision. For every check compare independent original positive and negative cases against the pinned rustc and Clippy drivers, including exact primary starts, levels and multiplicity. Exercise suppression and escalation. Require complete served reports to match clean ones after an edit and reversal. Preserve prior built-in controls. Preserve all prior selected matches without additional selected extras. Pass local and fresh public clone gates. Every check has a positive, a quiet negative, an upstream decision and a documented coverage boundary. All specified comparisons and gates pass.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [x] Inspect each pinned upstream decision and document exclusions.\n- [x] Commit the failing driver comparison before the implementation.\n- [x] Verify levels, primary sites, positive and negative cases, edits and reversal.\n- [x] Review the individual pull request with its issue, Qew ID and evidence.\n- [ ] Land the reviewed changes and pass both local and fresh public gates.\n- [ ] Record the passing evidence and verify Qew completion.\n\n## Verification\n\n[PR #269](https://github.com/foundlings/whippy/pull/269) \u00b7 `python3 scripts/check-rust_unused.py`\n\nThe earlier build missed 6 original observations. Red `pwypkouw`. First implementation `xysmstrl`. Integrated check `rknvnsxp`.\n\nAll 5 built-ins have a matched occurrence in the shared control. The driver and standalone compiler comparisons differ by one expectation on a Clippy lint. Shared verification is tracked in [PR #272](https://github.com/foundlings/whippy/pull/272).",
+    "comments": [
+      "8151639742",
+      "8169084423",
+      "8169221300",
+      "8234815903",
+      "8239403891"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check redundant syntax and labels in ordinary Rust",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:04Z",
+  "synced_event": "0475i884y",
+  "synced_hash": ""
+}

@@ -1,0 +1,18 @@
+{
+  "column": "In progress",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Keep the worker isolated and compare cold, warm and edited scans without executing inspected projects.\n\nFinish when #28, #30, #143 and #379 have delivered their named arithmetic, diagnostic, profiling and twelve-record workspace checks.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Validate non-compiling diagnostics and large-workspace scan costs",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:33:02Z",
+  "synced_event": "0475sk6np",
+  "synced_hash": "c47b70c432d01675"
+}
