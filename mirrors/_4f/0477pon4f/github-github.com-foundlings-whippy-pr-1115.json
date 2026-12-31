@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "manual-assert-eq",
+  "items": [
+    "0477pon4f"
+  ],
+  "kind": "pr",
+  "number": 1115,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
