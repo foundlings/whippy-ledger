@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect unused mutable reference parameters beyond Vec",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T10:48:50Z",
+  "synced_event": "0476o0mhm",
+  "synced_hash": "06efb5b1660fadcf"
+}
