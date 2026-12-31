@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Identify reference-counted buffers in private type positions",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:33:24Z",
+  "synced_at": "2026-12-31T10:57:52Z",
   "synced_event": "0476o9zdi",
-  "synced_hash": "9657d387d4def293"
+  "synced_hash": "0a9ebd7961d60019"
 }
