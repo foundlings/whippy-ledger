@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check const-to-mut casts on standard as_ptr calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T18:43:15Z",
+  "synced_at": "2026-12-31T18:58:54Z",
   "synced_event": "0477bywec",
-  "synced_hash": "770e50f1e58f11e3"
+  "synced_hash": "afec4fa886461f4a"
 }
