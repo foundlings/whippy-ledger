@@ -5,7 +5,7 @@
       "sha": "60d2a3b9ef7406ae"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239357204"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Count map bindings used by macros",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:34Z",
-  "synced_event": "0475i8zh3",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:44Z",
+  "synced_event": "0475sppag",
+  "synced_hash": "1e369d4da0c07c3f"
 }

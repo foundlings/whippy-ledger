@@ -20,11 +20,11 @@
       "8239363095"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep decidable primitive casts out of the worker",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:37Z",
-  "synced_event": "0475i91ce",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:48Z",
+  "synced_event": "0475sq6de",
+  "synced_hash": "93f6b3d5826cc90b"
 }

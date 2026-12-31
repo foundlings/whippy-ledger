@@ -25,11 +25,11 @@
       "8239361700"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Avoid worker queries for known unit-struct constructors",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:36Z",
-  "synced_event": "0475i91ac",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:47Z",
+  "synced_event": "0475sq2fm",
+  "synced_hash": "c264068102d0d3b0"
 }
