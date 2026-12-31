@@ -229,7 +229,7 @@
       "sha": "c8de77b007125d89"
     }
   },
-  "column": "In progress",
+  "column": "Backlog",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -300,7 +300,7 @@
     "title": "Verify nine migration and cache cases on Rust 1.100",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:37:01Z",
+  "synced_at": "2026-12-31T01:38:14Z",
   "synced_event": "0475t16h2",
-  "synced_hash": "93e9d64240d7cf49"
+  "synced_hash": "c10e24142aa028a6"
 }
