@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Center the Whippy icon above the README heading",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T09:00:19Z",
+  "synced_event": "0476hpk9p",
+  "synced_hash": "042543d62748131b"
+}
