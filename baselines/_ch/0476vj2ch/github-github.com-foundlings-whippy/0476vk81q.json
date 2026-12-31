@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8255166675"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize direct Boolean comparisons and lazy fallbacks in obfuscated_if_else",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:22:27Z",
-  "synced_event": "0476vj2ew",
-  "synced_hash": "3522fafc750369d6"
+  "synced_at": "2026-12-31T13:23:06Z",
+  "synced_event": "0476vk0dv",
+  "synced_hash": "6978b2bafdf32faa"
 }
