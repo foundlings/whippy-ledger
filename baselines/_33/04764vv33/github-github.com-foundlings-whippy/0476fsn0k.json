@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8244382852"
+      "8244385582"
     ],
     "labels": [],
     "open": true,
-    "title": "Report clippy::map_with_unused_argument_over_ranges on written Rust controls",
+    "title": "Report clippy::ip_constant on written Rust controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:51:23Z",
-  "synced_event": "04765honm",
-  "synced_hash": "2b7bf79f857c06c7"
+  "synced_at": "2026-12-31T04:51:02Z",
+  "synced_event": "0476fsc5b",
+  "synced_hash": "919ece6802b42661"
 }
