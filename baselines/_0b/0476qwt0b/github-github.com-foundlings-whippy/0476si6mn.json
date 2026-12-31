@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect written valued breaks returning from tail loops",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:04:31Z",
+  "synced_at": "2026-12-31T12:20:40Z",
   "synced_event": "0476sevba",
-  "synced_hash": "25cc796a0647d9e1"
+  "synced_hash": "aab6af1ba6ca0186"
 }

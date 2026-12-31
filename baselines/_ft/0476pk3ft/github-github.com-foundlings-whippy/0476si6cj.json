@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Identify direct clone assignments with explicit clone_from support",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:08:18Z",
+  "synced_at": "2026-12-31T12:20:40Z",
   "synced_event": "0476sfk82",
-  "synced_hash": "61576f34c1211c09"
+  "synced_hash": "4184eba69689d217"
 }

@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect guaranteed unwrap panics in standard print arguments",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:13:06Z",
+  "synced_at": "2026-12-31T12:20:40Z",
   "synced_event": "0476sga7g",
-  "synced_hash": "694f3c4dbefa0331"
+  "synced_hash": "16888982d720de90"
 }
