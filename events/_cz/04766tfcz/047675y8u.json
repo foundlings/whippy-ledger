@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:25:08Z", "commits": ["766088169c9e51f7f545ebec417f4d4b4622fa9a"], "evidence_ref": "047675y8q", "results": [{"actual": "Against the pre-change binary, check-elided-borrows.py missed four pinned warnings at 5:27, 8:38, 13:29 and 14:42 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "04766tfdy", "type": "observation"}
