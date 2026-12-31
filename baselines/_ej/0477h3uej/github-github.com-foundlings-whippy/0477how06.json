@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check implicit borrowed iteration for standard slices and paths",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:45:44Z",
+  "synced_at": "2026-12-31T20:54:24Z",
   "synced_event": "0477hnwg1",
-  "synced_hash": "4dd4420fe5ced66a"
+  "synced_hash": "bb5bee23082f4ac4"
 }
