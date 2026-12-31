@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:04:58Z", "commits": ["bb674bfc3bbf15a73db2948061a08dbd5d979738"], "evidence_ref": "0475rh30t", "results": [{"actual": "The shadowed receiver control exposed a machine-applicable size_of_val(data) referring to a new array at line 5.", "check": 2, "outcome": "fail"}], "revision": "0475r76mx", "type": "observation"}
