@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check explicitly typed Result errors in closures",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T17:04:39Z",
+  "synced_event": "04776ev5z",
+  "synced_hash": "9e16a4a1429e6e18"
+}
