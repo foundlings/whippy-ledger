@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8220113266": {
+      "ledger": "0474quhee",
+      "sha": "408b8039e088aba0"
+    },
+    "8220123862": {
+      "ledger": "0474qwhok",
+      "sha": "6271ec573f05da99"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The selected replay verified 1,210 blobs twice. Keep the scanner invocations isolated and share only fixture staging and the captured binaries.\n\n- [x] Trace one preparation and three scans in python3 scripts/compare-ui.py --both. All five outputs matched the separate runs byte for byte. One isolated trial took 32.95 seconds versus 42.29 seconds.\n- [x] Verify site, severity, routing and denied mutations, baseline CLI and build-free edit gate with python3 -m unittest discover -s scripts. All 124 tests passed.",
+    "comments": [
+      "8177179824",
+      "8220113266",
+      "8220123862",
+      "8234864156",
+      "8240672537"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Reuse selected UI preparation across verification profiles",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:36:56Z",
+  "synced_event": "0475vypd1",
+  "synced_hash": "09b9a6a7a4e29bc6"
+}
