@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8244382852"
+    ],
     "labels": [],
     "open": true,
     "title": "Report clippy::map_with_unused_argument_over_ranges on written Rust controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:38:35Z",
-  "synced_event": "04764w2an",
-  "synced_hash": "ea9af0e20c8b259b"
+  "synced_at": "2026-12-31T04:39:24Z",
+  "synced_event": "04764xaew",
+  "synced_hash": "4fb5213e4daf11ae"
 }
