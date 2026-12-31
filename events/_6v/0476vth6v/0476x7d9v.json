@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T13:56:23Z", "commits": ["e9d08a8e5ec06a4be6e52f0c9c5d79d77c9fc352"], "evidence_ref": "0476x7d21", "results": [{"actual": "Original driver comparison missed six read callbacks at lines 5, 9, 13, 17, 21 and 25 before integration.", "check": 1, "outcome": "fail"}], "revision": "0476vthac", "type": "observation"}
