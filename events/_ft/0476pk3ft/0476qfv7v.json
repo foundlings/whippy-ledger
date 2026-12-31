@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T11:38:25Z", "commits": ["fa8c588bcb152930f77ba96f2bee8f32429e534e"], "evidence_ref": "0476qfv22", "results": [{"actual": "Nine original assigning_clones warning starts missing and zero extras on the pre-change release compared with the pinned driver.", "check": 1, "outcome": "fail"}], "revision": "0476pk3i1", "type": "observation"}
