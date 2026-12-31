@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T14:35:08Z", "commits": ["1689325f8a65feb62fab8f1b27812cd87578d037"], "evidence_ref": "0476z3tbu", "results": [{"actual": "Corrected control compared to main binary. All 15 pinned Clippy starts missing with no extras.", "check": 1, "outcome": "fail"}], "revision": "0476y9k2r", "type": "observation"}
