@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T16:46:28Z
+evidence: uqzknmtvwtzt zpmstmyrvpyu zlmouqolklsp rnqxqnmnxvsl
 ---
 The pinned ordinary replay misses manual_div_ceil diagnostics on written Rust.
 
