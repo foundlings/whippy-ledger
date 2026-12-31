@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 1
 created: 2026-12-27T06:27:05Z
+evidence_absent: children: all 9 children completed
 ---
 Preserve the 131 ordinary arithmetic_side_effects matches while checking configured integer operations and expansion origins.
 
