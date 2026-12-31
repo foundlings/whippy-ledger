@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8242414589"
+    ],
     "labels": [],
     "open": true,
     "title": "Match primitive float interval conjunctions and the range contains MSRV",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:58:08Z",
-  "synced_event": "0475zyp3g",
-  "synced_hash": "01208e4179108a3e"
+  "synced_at": "2026-12-31T02:58:19Z",
+  "synced_event": "0475zz4b2",
+  "synced_hash": "f0d5d08d0fb3d793"
 }
