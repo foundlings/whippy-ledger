@@ -5,7 +5,7 @@
       "sha": "b36bd471a7dc24c5"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8253821127"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Identify direct clone assignments with explicit clone_from support",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:20:40Z",
-  "synced_event": "0476siejk",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T12:21:47Z",
+  "synced_event": "0476sjuch",
+  "synced_hash": "2ab694c4659b755f"
 }
