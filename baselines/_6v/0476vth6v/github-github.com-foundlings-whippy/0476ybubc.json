@@ -17,7 +17,7 @@
       "8256346720"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Check redundant iterator cloning before read-only callbacks",
     "type": ""
   },

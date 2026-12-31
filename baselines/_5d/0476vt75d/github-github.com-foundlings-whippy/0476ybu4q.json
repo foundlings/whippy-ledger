@@ -17,11 +17,11 @@
       "8256346705"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Resolve direct Option conversions to empty or singleton slices",
     "type": ""
   },
   "synced_at": "2026-12-31T14:18:59Z",
   "synced_event": "0476y6j98",
-  "synced_hash": "d177b71f98b944e7"
+  "synced_hash": ""
 }
