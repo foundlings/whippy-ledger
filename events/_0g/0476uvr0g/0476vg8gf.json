@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T13:20:43Z", "commits": ["04193e8529f884156ae630aa58e403b9e4e27082"], "evidence_ref": "0476vg88p", "results": [{"actual": "Clippy reported six original saturation sites and five with the adjacent fallback. Whippy missed all six at lines 9, 12, 15, 18, 21 and 24.", "check": 1, "outcome": "fail"}], "revision": "0476uvrc6", "type": "observation"}
