@@ -17,11 +17,11 @@
       "8248987669"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend self_assignment to same-place indexed assignments with a primitive usize local plus integer literal in opposite orders",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:43Z",
-  "synced_event": "0476ggcxj",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:23Z",
+  "synced_event": "0476gr900",
+  "synced_hash": "037bf9b1b724672d"
 }

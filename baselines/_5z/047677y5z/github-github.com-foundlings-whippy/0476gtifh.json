@@ -5,7 +5,7 @@
       "sha": "c716c979177ca34f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248984134"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend recursive_format_impl to Display formatting self through balanced borrow and dereference chains in write!",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:41Z",
-  "synced_event": "0476ggcby",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:19Z",
+  "synced_event": "0476gpkap",
+  "synced_hash": "e21adedb0d116046"
 }

@@ -17,11 +17,11 @@
       "8248986350"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend erasing_op to overloaded multiplication with a literal integer zero on either side where the resolved output equals the other operand type after peeling references",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:42Z",
-  "synced_event": "0476ggd0m",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:24Z",
+  "synced_event": "0476grn1h",
+  "synced_hash": "bf020ee8e4c0b18a"
 }

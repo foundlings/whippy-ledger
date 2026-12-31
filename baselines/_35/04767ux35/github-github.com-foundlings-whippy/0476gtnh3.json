@@ -17,11 +17,11 @@
       "8248987687"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend ifs_same_cond to identical String contains calls with literal arguments on immutable initialized local String bindings in the same if chain",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:43Z",
-  "synced_event": "0476ggcn3",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:23Z",
+  "synced_event": "0476gqs5z",
+  "synced_hash": "c9a87d9653dc3881"
 }

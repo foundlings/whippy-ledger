@@ -5,7 +5,7 @@
       "sha": "a12cf63e443664f9"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248985923"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend unit_return_expecting_ord to standard slice is_sorted_by_key closures returning unit through statement blocks or conditional returns",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:42Z",
-  "synced_event": "0476ggcdf",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:19Z",
+  "synced_event": "0476gq5a1",
+  "synced_hash": "55e8237aff05311a"
 }
