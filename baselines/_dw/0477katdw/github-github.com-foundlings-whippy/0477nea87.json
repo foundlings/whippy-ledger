@@ -13,10 +13,11 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8266337371"
+      "8266337371",
+      "8267001855"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Catch direct format allocations appended to String",
     "type": ""
   },
