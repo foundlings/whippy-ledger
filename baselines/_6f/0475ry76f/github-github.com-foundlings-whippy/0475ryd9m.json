@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve ten unwrap_or_default warnings for map entries and Option fallbacks",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:14:28Z",
+  "synced_event": "0475ry7bm",
+  "synced_hash": "460c31931cb57987"
+}
