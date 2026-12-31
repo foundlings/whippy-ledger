@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8249503123"
+    ],
     "labels": [],
     "open": true,
     "title": "Center the Whippy icon above the README heading",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:00:19Z",
-  "synced_event": "0476hpk9p",
-  "synced_hash": "042543d62748131b"
+  "synced_at": "2026-12-31T09:00:45Z",
+  "synced_event": "0476hq8a9",
+  "synced_hash": "dd9dc3ea198ec155"
 }
