@@ -5,7 +5,7 @@
       "sha": "2360a03c5a76bb59"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8262173872"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report discarded calls returning a standard process Child",
     "type": ""
   },
-  "synced_at": "2026-12-31T18:24:41Z",
-  "synced_event": "0477abo9s",
-  "synced_hash": "327e980cb22c92bc"
+  "synced_at": "2026-12-31T18:25:20Z",
+  "synced_event": "0477acx9r",
+  "synced_hash": "555c560c3a8bb917"
 }

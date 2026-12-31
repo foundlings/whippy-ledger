@@ -5,7 +5,7 @@
       "sha": "65ae0fd56a643826"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8262180528"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check a written ceiling division with a local literal divisor macro",
     "type": ""
   },
-  "synced_at": "2026-12-31T18:23:55Z",
-  "synced_event": "0477abo9f",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T18:25:05Z",
+  "synced_event": "0477acngu",
+  "synced_hash": "f842469210dea8b5"
 }
