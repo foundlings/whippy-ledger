@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify profile switches across both target modes and differing defaults",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:04:44Z",
+  "synced_event": "047665vfv",
+  "synced_hash": "f672c8c365436f1f"
+}
