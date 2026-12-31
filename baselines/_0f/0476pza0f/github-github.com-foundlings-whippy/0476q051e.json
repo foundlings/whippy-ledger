@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8252704886"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect guaranteed unwrap panics in standard print arguments",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:28:49Z",
-  "synced_event": "0476pzaca",
-  "synced_hash": "d56db38d7f14ef7a"
+  "synced_at": "2026-12-31T11:29:22Z",
+  "synced_event": "0476pzwgn",
+  "synced_hash": "16888982d720de90"
 }
