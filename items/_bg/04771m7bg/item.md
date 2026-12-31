@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T15:26:07Z
+evidence: vmxokvwspmsy nolylxtvyvnu msumrwzrpyty ytqolxwyykwr wxpztuxtsqop pxtxozytkkpw yqlkszvvvtmw tvmkxrsknzky sxlsnxvryktp
 ---
 The pinned ordinary replay misses manual_slice_fill diagnostics on written Rust.
 
