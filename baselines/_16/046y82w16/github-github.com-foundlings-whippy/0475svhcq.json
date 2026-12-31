@@ -1,0 +1,19 @@
+{
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Target-mode replay, raw delimiter edits and ordered primary spans are delivered. Verify the two outstanding fidelity cases separately.\n\nFinish when #382 and #456 pass, retaining all 205 mode-attributed starts, the five-span sequence and ten raw edit parts on 68cd2da90b0e.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify test-prefix edits and unchanged conversion reports",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:33:12Z",
+  "synced_event": "0475sk2bq",
+  "synced_hash": "5ba72a762dfc5782"
+}

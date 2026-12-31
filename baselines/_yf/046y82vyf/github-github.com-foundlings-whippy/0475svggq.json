@@ -1,5 +1,5 @@
 {
-  "column": "Backlog",
+  "column": "Closed",
   "linked": [],
   "parent_number": 25,
   "priority": "P1",
@@ -9,11 +9,11 @@
     "body": "Use release documentation and the black-box binary on original fixtures as a performance and design reference. Keep measurements comparable by reporting scope, checks and findings. Do not copy source, fixtures or require CLI compatibility.",
     "comments": [],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare scan costs and workflows against published nagz behavior",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:14:51Z",
-  "synced_event": "0475i2q0p",
-  "synced_hash": "bdc54b3d86a33a6d"
+  "synced_at": "2026-12-31T00:33:11Z",
+  "synced_event": "0475se5e4",
+  "synced_hash": "b741ad6a2cfb01c7"
 }

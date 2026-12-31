@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Backlog",
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
   "priority": "P1",
@@ -12,11 +12,11 @@
       "8239205660"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Pin complete Clippy and nagz inventories and differential evidence",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:23:11Z",
-  "synced_event": "0475sd5ea",
-  "synced_hash": "945787285756bdd0"
+  "synced_at": "2026-12-31T00:33:11Z",
+  "synced_event": "0475sdu58",
+  "synced_hash": "7bcee2e85d2415a9"
 }

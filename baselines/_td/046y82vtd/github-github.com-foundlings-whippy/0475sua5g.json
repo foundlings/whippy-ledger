@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Backlog",
+  "column": "Done",
   "linked": [],
   "parent_number": 25,
   "priority": "P1",
@@ -12,11 +12,11 @@
       "8239224134"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Verify high-value diagnostics against Clippy",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:14:52Z",
-  "synced_event": "0475i2ng2",
-  "synced_hash": "bfdb9cd3acdb801a"
+  "synced_at": "2026-12-31T00:33:11Z",
+  "synced_event": "0475se02f",
+  "synced_hash": "97d507e4bed8ba95"
 }

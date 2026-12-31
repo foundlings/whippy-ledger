@@ -1,0 +1,19 @@
+{
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Preserve the 131 ordinary arithmetic_side_effects matches while checking configured integer operations and expansion origins.\n\nFinish when #10 and #32 pass and docs/clippy-scan.md shows 131 arithmetic matches with zero misses or extras.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Verify arithmetic exemptions and macro provenance",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:33:11Z",
+  "synced_event": "0475sidi9",
+  "synced_hash": "95f6b9ecd9ab11cb"
+}

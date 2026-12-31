@@ -1,5 +1,5 @@
 {
-  "column": "Backlog",
+  "column": "Closed",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,11 +8,11 @@
     "body": "",
     "comments": [],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Demonstrate full lint compatibility independently against Clippy and nagz",
     "type": ""
   },
-  "synced_at": "2026-12-30T08:29:39Z",
-  "synced_event": "0470bcjg4",
-  "synced_hash": "64cef17e4562e6a9"
+  "synced_at": "2026-12-31T00:33:07Z",
+  "synced_event": "0475se17j",
+  "synced_hash": "d1172a7adfb47902"
 }
