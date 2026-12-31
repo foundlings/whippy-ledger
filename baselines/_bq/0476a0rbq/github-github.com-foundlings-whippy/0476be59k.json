@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Register clippy::manual_assert and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:25:46Z",
+  "synced_at": "2026-12-31T06:51:46Z",
   "synced_event": "0476b9pev",
-  "synced_hash": "a04731e4120e7e1a"
+  "synced_hash": "ea9d931343335bae"
 }
