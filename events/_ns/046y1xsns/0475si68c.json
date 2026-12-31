@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:26:01Z", "reason": "The arithmetic replay covers written operators but docs/lint-status.md explicitly excludes expansions, so #28 needs this concrete control.", "type": "reopened"}
