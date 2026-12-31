@@ -5,7 +5,7 @@
       "sha": "b2a46d4dd950ac44"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8253821116"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect written valued breaks returning from tail loops",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:20:40Z",
-  "synced_event": "0476siehn",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T12:21:37Z",
+  "synced_event": "0476sjj3v",
+  "synced_hash": "9095e99b408b0420"
 }
