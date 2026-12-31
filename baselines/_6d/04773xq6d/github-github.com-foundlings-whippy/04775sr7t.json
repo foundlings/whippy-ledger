@@ -5,7 +5,7 @@
       "sha": "2d03b69df518da45"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8260095423"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Protect live comparison of Drop and NaN warnings",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:50:55Z",
-  "synced_event": "04775pq60",
-  "synced_hash": "072d382647980f6a"
+  "synced_at": "2026-12-31T16:51:36Z",
+  "synced_event": "04775sc41",
+  "synced_hash": "b3879e147bf25a2d"
 }
