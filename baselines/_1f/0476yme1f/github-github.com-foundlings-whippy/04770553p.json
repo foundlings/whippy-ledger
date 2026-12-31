@@ -5,7 +5,7 @@
       "sha": "d5c1bf4000da295c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8256600029"
+      "8256600029",
+      "8257336687"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Restore three independent Clippy verification routes",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:25:26Z",
-  "synced_event": "047702boe",
-  "synced_hash": "37ccb15025dc339a"
+  "synced_at": "2026-12-31T14:56:23Z",
+  "synced_event": "047704sfo",
+  "synced_hash": "029a2689777242dd"
 }
