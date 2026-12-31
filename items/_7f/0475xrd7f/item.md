@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2026-12-31T02:12:53Z
 discovered_from: 0472j6d6x
+evidence: vzvsupxzsrnl
 ---
 The full gate for #382 failed at workspace Clippy. The baseline on dee2ec5d had 85 distinct resolved-rule sites, 81 worker sites and six CLI sites.
 
