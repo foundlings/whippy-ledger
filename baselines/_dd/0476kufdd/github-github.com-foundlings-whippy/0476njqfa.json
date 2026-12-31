@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8250789777"
+      "8250880315"
     ],
     "labels": [],
     "open": true,
-    "title": "Distinguish underscore local reads from writes",
+    "title": "Identify eager direct fallback calls on Option and Result",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:00:50Z",
-  "synced_event": "0476n2tor",
-  "synced_hash": "c51d17310f7ad62b"
+  "synced_at": "2026-12-31T10:04:52Z",
+  "synced_event": "0476nj4eh",
+  "synced_hash": "e73d8aacb4b54fea"
 }
