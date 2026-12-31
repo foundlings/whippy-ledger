@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The full gate for #382 failed at workspace Clippy. The baseline on dee2ec5d had 85 distinct resolved-rule sites, 81 worker sites and six CLI sites.\n\n- [x] Pass Rust 1.100 strict all-target workspace Clippy without changing workspace policy.\n- [x] Run all 423 tests in the three affected packages.\n- [x] Rebuild the release pair and verify the saved UI records without changes.",
+    "comments": [
+      "8241560121"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Restore strict workspace Clippy across resolved rules, worker and CLI",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T02:23:16Z",
+  "synced_event": "0475y86bo",
+  "synced_hash": "7e7816b97f254e0c"
+}
