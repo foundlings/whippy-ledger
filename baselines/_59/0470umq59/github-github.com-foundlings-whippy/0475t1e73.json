@@ -1,0 +1,145 @@
+{
+  "cmap": {
+    "8169233762": {
+      "ledger": "0471rocnr",
+      "sha": "31a5e919604cb929"
+    },
+    "8169234104": {
+      "ledger": "0471rod9s",
+      "sha": "49ddffdf93c73b72"
+    },
+    "8169234472": {
+      "ledger": "0471rodvr",
+      "sha": "73a42ccddc34cec2"
+    },
+    "8169234807": {
+      "ledger": "0471roej0",
+      "sha": "fae47b8343ff41f3"
+    },
+    "8169235158": {
+      "ledger": "0471roesr",
+      "sha": "ecac86121f2bc563"
+    },
+    "8169235522": {
+      "ledger": "0471rof7h",
+      "sha": "4a1f68b430812ca5"
+    },
+    "8169235896": {
+      "ledger": "0471rofqb",
+      "sha": "0b27e0e6c9e9fba7"
+    },
+    "8169236218": {
+      "ledger": "0471rog0g",
+      "sha": "0f3fcc0382b203aa"
+    },
+    "8169236597": {
+      "ledger": "0471rogb4",
+      "sha": "d99399731957ba03"
+    },
+    "8169236941": {
+      "ledger": "0471rogvh",
+      "sha": "a4e24b9469ef5d94"
+    },
+    "8169237300": {
+      "ledger": "0471roh8s",
+      "sha": "d5f25a8ae4369b12"
+    },
+    "8169237644": {
+      "ledger": "0471rohkm",
+      "sha": "3df8798c164b4d0e"
+    },
+    "8169238033": {
+      "ledger": "0471roi68",
+      "sha": "398c4fc234b8b25e"
+    },
+    "8169238420": {
+      "ledger": "0471roiq1",
+      "sha": "4f625db6a11738c9"
+    },
+    "8169238799": {
+      "ledger": "0471roj8r",
+      "sha": "e9d49a61ea4924e7"
+    },
+    "8169239173": {
+      "ledger": "0471rojn8",
+      "sha": "54a29aa811333d7d"
+    },
+    "8169239525": {
+      "ledger": "0471rok96",
+      "sha": "cdcffc2746be9366"
+    },
+    "8169239919": {
+      "ledger": "0471rokj3",
+      "sha": "b7bbc9bc59a73b36"
+    },
+    "8169240299": {
+      "ledger": "0471rokus",
+      "sha": "5372bae17439cccf"
+    },
+    "8169240685": {
+      "ledger": "0471rom35",
+      "sha": "8ba1514bba64af84"
+    },
+    "8169240974": {
+      "ledger": "0471romfd",
+      "sha": "0ff667828161d80b"
+    },
+    "8169241402": {
+      "ledger": "0471romr2",
+      "sha": "a1b186ba757e3f77"
+    },
+    "8169241873": {
+      "ledger": "0471ron9o",
+      "sha": "bccd2fd8bc4cf54e"
+    },
+    "8169242244": {
+      "ledger": "0471rondh",
+      "sha": "fd02383d609df8a7"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[#160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Delivery `0470umq59` \u00b7 Reviewed revision `0470umqdy`\n\n## Scope\n\nParallel rule authors need separate reviews with identifiable issues, implementation decisions and live test evidence. The previous instructions only described a main-branch push.\n\nUse one reviewed jj branch and one Qew-managed GitHub PR for each of issues 220 through 239. Link the exact issue and Qew ID, show a verification checklist and record red and green changes. Keep rule, group, test and delivery links many-to-many. Update the contributor instructions. Exclude previous batches, unrelated work, releases, squash merges and changing the goal of existing issues.\n\n## Acceptance criteria\n\nRequire exactly 20 distinct agent PRs with 20 distinct issue and Qew pairs. Read each description back, confirm individual checks and evidence, and verify the separate red and green jj changes in reviewed public main. Retain prior results, run the combined local and public fresh-clone gates, and verify Qew completion and public checklist states.\n\n## Progress\n\n- [x] Review the Qew scope and acceptance criteria before starting.\n- [ ] Require exactly 20 distinct agent PRs with 20 distinct issue and Qew pairs. Read each description back, confirm individual checks and evidence, and verify the separate red and green jj changes in reviewed public main. Retain prior results, run the combined local and public fresh-clone gates, and verify Qew completion and public checklist states.\n\n## Review links\n\nChecked 20 unique issue and Qew pairs against the published branch heads. [PR #272](https://github.com/foundlings/whippy/pull/272) is the separate shared verification change.\n\n- [PR #253](https://github.com/foundlings/whippy/pull/253) \u00b7 [#220](https://github.com/foundlings/whippy/issues/220) \u00b7 `0470trpen`\n- [PR #255](https://github.com/foundlings/whippy/pull/255) \u00b7 [#221](https://github.com/foundlings/whippy/issues/221) \u00b7 `0470trps9`\n- [PR #254](https://github.com/foundlings/whippy/pull/254) \u00b7 [#222](https://github.com/foundlings/whippy/issues/222) \u00b7 `0470trpmp`\n- [PR #252](https://github.com/foundlings/whippy/pull/252) \u00b7 [#223](https://github.com/foundlings/whippy/issues/223) \u00b7 `0470trp17`\n- [PR #256](https://github.com/foundlings/whippy/pull/256) \u00b7 [#224](https://github.com/foundlings/whippy/issues/224) \u00b7 `0470trpth`\n- [PR #257](https://github.com/foundlings/whippy/pull/257) \u00b7 [#225](https://github.com/foundlings/whippy/issues/225) \u00b7 `0470trput`\n- [PR #258](https://github.com/foundlings/whippy/pull/258) \u00b7 [#226](https://github.com/foundlings/whippy/issues/226) \u00b7 `0470trpya`\n- [PR #259](https://github.com/foundlings/whippy/pull/259) \u00b7 [#227](https://github.com/foundlings/whippy/issues/227) \u00b7 `0470trpz7`\n- [PR #260](https://github.com/foundlings/whippy/pull/260) \u00b7 [#228](https://github.com/foundlings/whippy/issues/228) \u00b7 `0470trq3e`\n- [PR #261](https://github.com/foundlings/whippy/pull/261) \u00b7 [#229](https://github.com/foundlings/whippy/issues/229) \u00b7 `0470trq6f`\n- [PR #262](https://github.com/foundlings/whippy/pull/262) \u00b7 [#230](https://github.com/foundlings/whippy/issues/230) \u00b7 `0470trqd7`\n- [PR #263](https://github.com/foundlings/whippy/pull/263) \u00b7 [#231](https://github.com/foundlings/whippy/issues/231) \u00b7 `0470trqic`\n- [PR #264](https://github.com/foundlings/whippy/pull/264) \u00b7 [#232](https://github.com/foundlings/whippy/issues/232) \u00b7 `0470trqit`\n- [PR #265](https://github.com/foundlings/whippy/pull/265) \u00b7 [#233](https://github.com/foundlings/whippy/issues/233) \u00b7 `0470trqj0`\n- [PR #266](https://github.com/foundlings/whippy/pull/266) \u00b7 [#234](https://github.com/foundlings/whippy/issues/234) \u00b7 `0470trqqi`\n- [PR #267](https://github.com/foundlings/whippy/pull/267) \u00b7 [#235](https://github.com/foundlings/whippy/issues/235) \u00b7 `0470trqs0`\n- [PR #268](https://github.com/foundlings/whippy/pull/268) \u00b7 [#236](https://github.com/foundlings/whippy/issues/236) \u00b7 `0470trquj`\n- [PR #269](https://github.com/foundlings/whippy/pull/269) \u00b7 [#237](https://github.com/foundlings/whippy/issues/237) \u00b7 `0470trqzb`\n- [PR #270](https://github.com/foundlings/whippy/pull/270) \u00b7 [#238](https://github.com/foundlings/whippy/issues/238) \u00b7 `0470trr2v`\n- [PR #271](https://github.com/foundlings/whippy/pull/271) \u00b7 [#239](https://github.com/foundlings/whippy/issues/239) \u00b7 `0470trr37`",
+    "comments": [
+      "8152036094",
+      "8169233762",
+      "8169234104",
+      "8169234472",
+      "8169234807",
+      "8169235158",
+      "8169235522",
+      "8169235896",
+      "8169236218",
+      "8169236597",
+      "8169236941",
+      "8169237300",
+      "8169237644",
+      "8169238033",
+      "8169238420",
+      "8169238799",
+      "8169239173",
+      "8169239525",
+      "8169239919",
+      "8169240299",
+      "8169240685",
+      "8169240974",
+      "8169241402",
+      "8169241873",
+      "8169242244",
+      "8234819233",
+      "8239487636"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Review the next 20 rule families in separate pull requests",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:07Z",
+  "synced_event": "0475i8b85",
+  "synced_hash": ""
+}

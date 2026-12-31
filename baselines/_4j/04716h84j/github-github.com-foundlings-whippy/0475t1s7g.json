@@ -1,0 +1,34 @@
+{
+  "cmap": {
+    "8219870290": {
+      "ledger": "0474qdka8",
+      "sha": "8a89304f0b3110ee"
+    },
+    "8239440964": {
+      "ledger": "0475sq9m3",
+      "sha": "65fd08a39343e5d1"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "MSRV edits pass but check-version_policy.py reports warnings for package and workspace conflicts where the pinned driver emits errors at 14:1 and 18:1.\n\nOnly lint_groups_priority at package and workspace scope, retaining the inherited MSRV controls.\n\n- [ ] Run python3 scripts/check-version_policy.py with both profiles on BASE, LOWERED and restored BASE. Compare exact starts, levels and multiplicity with the pinned driver and retain the two MSRV level controls. Two errors at 14:1 and 18:1, zero lowered conflicts and two restored errors per profile, with unchanged served MSRV reversal.",
+    "comments": [
+      "8158907350",
+      "8219870290",
+      "8234852072",
+      "8239440964"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Match lint_groups_priority errors on manifest lines 14 and 18",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:29Z",
+  "synced_event": "0475i8w4h",
+  "synced_hash": ""
+}

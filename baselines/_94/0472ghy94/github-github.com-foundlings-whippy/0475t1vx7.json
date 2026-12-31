@@ -1,0 +1,29 @@
+{
+  "cmap": {
+    "8239444477": {
+      "ledger": "0475sihfm",
+      "sha": "57e4b394edd61aa4"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 25,
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The recovered 1940-diagnostic pair lacks three independent edited and reversed comparisons with isolated CPU and memory measurements.\n\nUse a pinned read-only snapshot of the available large workspace and the newest verified release build of Whippy. Keep identifying data, source and raw reports local. Measure cold and warm batch scans plus one private-body edit and reversal in an isolated copy, using four Cargo jobs and no project compilation. Exclude changes outside these named cases and unrelated rule expansion.\n\n- [ ] One repetition is a cold scan, warm repeat, one fixed private edit and its reversal on the same snapshot. Require three independent repetitions, twelve records and the same patch digest each time. Inspect a frozen large-workspace manifest with source and lock digests, package and file counts and binary hashes. Require three repetitions each of cold, warm, edited and reverted scans. Compare every result against clean output including gaps. Publish a redacted measurement table and reproducible invocation for each phase. Reject missing phases and any mismatched diagnostics. Record the workspace revision and measured package and file counts locally. Capture three isolated observations per phase with the command, elapsed time, CPU, peak RSS, cache size, scan outcome and configuration gaps. For the edited state compare the full served diagnostics and gaps with a fresh scan of the same input, and check reversal against baseline. Verify no inspected build products were generated. Publish only reviewed aggregate measurements and clearly label any failed or incomplete scan; do not infer lint parity or a replacement date. Every listed observation holds, with zero unexplained differences. Require zero failed controls.",
+    "comments": [
+      "8180184282",
+      "8234783578",
+      "8239444477"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Measure three cold, warm and reversed edit cycles on the large workspace",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:11:07Z",
+  "synced_event": "0475i7o2t",
+  "synced_hash": ""
+}

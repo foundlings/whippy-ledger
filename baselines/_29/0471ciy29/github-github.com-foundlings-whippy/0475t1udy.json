@@ -1,0 +1,30 @@
+{
+  "cmap": {
+    "8169236108": {
+      "ledger": "0471rod4u",
+      "sha": "875d491aba952e5a"
+    }
+  },
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "[Breadth epic #160](https://github.com/foundlings/whippy/issues/160) \u00b7 Qew `C` \u00b7 Found while verifying [#301](https://github.com/foundlings/whippy/issues/301)\n\n## Scope\n\nThe independent cast-demand driver reports four legitimate unnecessary_cast diagnostics on parameters, a suffixed local and a closure binding. Whippy asks for their types but suppresses every path operand.\n\nExtend unnecessary_cast to simple unadjusted named values with evidence for a parameter, a suffixed local binding or an explicit closure context. Exclude type-alias targets, uncertain shadowing, unknown adjustments, raw pointers and edits. Reuse the existing worker contract and preserve the current no-evidence control.\n\n## Acceptance criteria\n\nRun the direct local controls in both profiles against the pinned driver. Match the four positive locations and severities and the negative aliased and widening examples. Test missing adjustment evidence and local alias exclusions. Require unchanged number_types and policy controls, zero lost selected or broad replay matches and zero additional extras, plus both integration gates.\n\n## Progress\n\n- [x] Claim the reviewed Qew revision.\n- [x] Reproduce the issue in an independent control.\n- [x] Verify the corrected queries and existing comparisons.\n- [ ] Pass the selected profiles and both gates.\n- [ ] Verify the landed changes, ledger and issue.",
+    "comments": [
+      "8162130915",
+      "8169236108",
+      "8234862075",
+      "8239475399"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Report proven same-type casts of direct local values",
+    "type": ""
+  },
+  "synced_at": "2026-12-30T21:15:37Z",
+  "synced_event": "0475i921i",
+  "synced_hash": ""
+}
