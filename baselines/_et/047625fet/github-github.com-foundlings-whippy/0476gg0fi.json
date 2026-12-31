@@ -17,11 +17,11 @@
       "8248978777"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check raw pointer parameters used inside standard println arguments",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:06:40Z",
-  "synced_event": "0476fqo2w",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:35Z",
+  "synced_event": "0476gis2q",
+  "synced_hash": "ead5a264f292c995"
 }

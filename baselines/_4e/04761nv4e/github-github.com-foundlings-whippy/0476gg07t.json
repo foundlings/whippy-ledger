@@ -5,7 +5,7 @@
       "sha": "6e83b199fa89e13d"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248976997"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize guarded panicking unwraps of local fields",
     "type": ""
   },
-  "synced_at": "2026-12-31T03:41:08Z",
-  "synced_event": "0476fq6ff",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:33Z",
+  "synced_event": "0476gi460",
+  "synced_hash": "93656d0cba5d9cf8"
 }
