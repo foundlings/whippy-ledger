@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:25:15Z", "commits": ["c20c32b77a7d3e2bbbf1d1f00ae41678daef20a1"], "evidence_ref": "0476765a0", "results": [{"actual": "Against the pre-change binary, check-unit-assertions.py missed six pinned warnings on lines 6 through 11 at column 5 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "04766t8ho", "type": "observation"}
