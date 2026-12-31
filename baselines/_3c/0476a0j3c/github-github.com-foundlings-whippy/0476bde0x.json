@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Register clippy::checked_conversions and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:25:46Z",
+  "synced_at": "2026-12-31T06:51:18Z",
   "synced_event": "0476b9cjc",
-  "synced_hash": ""
+  "synced_hash": "38491286cf8a83ac"
 }
