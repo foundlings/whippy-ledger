@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8238750792"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve nine written manual_slice_size_calculation warnings and edits",
     "type": ""
   },
-  "synced_at": "2026-12-30T23:59:16Z",
-  "synced_event": "0475r76mx",
-  "synced_hash": "abab802c67dd61db"
+  "synced_at": "2026-12-31T00:02:29Z",
+  "synced_event": "0475rcmda",
+  "synced_hash": "0a06117cb1fd6da6"
 }
