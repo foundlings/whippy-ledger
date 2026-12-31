@@ -21,7 +21,7 @@
     "title": "Extend useless_attribute to direct lint levels on extern crate items and active cfg_attr(clippy, allow(dead_code)) on extern crate in Clippy compatibility mode",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:20:57Z",
-  "synced_event": "0476fwkac",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:45Z",
+  "synced_event": "0476ggd98",
+  "synced_hash": "99741b234e6f3791"
 }

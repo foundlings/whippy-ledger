@@ -1,5 +1,5 @@
 {
-  "column": "In progress",
+  "column": "Backlog",
   "linked": [],
   "parent_number": 25,
   "priority": "P1",
@@ -13,7 +13,7 @@
     "title": "Verify arithmetic exemptions and macro provenance",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:33:11Z",
+  "synced_at": "2026-12-31T08:36:49Z",
   "synced_event": "0475sidi9",
-  "synced_hash": ""
+  "synced_hash": "464e33bdaccabc93"
 }

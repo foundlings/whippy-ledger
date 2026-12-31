@@ -21,7 +21,7 @@
     "title": "Extend while_immutable_condition to simple local loop predicates with a same-named let binding in the body receiving the only mutable borrow",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:00:59Z",
-  "synced_event": "0476fvchc",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:43Z",
+  "synced_event": "0476ggctt",
+  "synced_hash": "5ae561ea57e56080"
 }
