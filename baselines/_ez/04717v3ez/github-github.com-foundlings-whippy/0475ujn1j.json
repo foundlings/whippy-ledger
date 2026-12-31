@@ -21,7 +21,7 @@
       "sha": "4c27c7f5a1388c0a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -36,14 +36,15 @@
       "8169222278",
       "8234854220",
       "8239441275",
-      "8239936828"
+      "8239936828",
+      "8240148598"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Remove 13 unrelated zero_sized_map_value requests from query reuse",
     "type": ""
   },
-  "synced_at": "2026-12-31T01:07:04Z",
-  "synced_event": "0475uitd3",
-  "synced_hash": "5f901aac5fbdfd76"
+  "synced_at": "2026-12-31T01:07:51Z",
+  "synced_event": "0475ujf3s",
+  "synced_hash": "90b70278784c8b1e"
 }

@@ -1,0 +1,42 @@
+{
+  "cmap": {
+    "8169234978": {
+      "ledger": "0471rodh3",
+      "sha": "5760ef766f32e97f"
+    },
+    "8239442001": {
+      "ledger": "0475sqdts",
+      "sha": "2c8b140f4f353c6e"
+    },
+    "8240148996": {
+      "ledger": "0475uitf7",
+      "sha": "c3cbc675cdfdc9d1"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The old combined census missed the normal graph. The test-only module adds five questions in test mode.\n\n- [x] Run python3 scripts/check-database.py for 23 scans. Verify shard sizes 4+5+5 normal and 4+5+5+5 test, stable keys on hit, partial reuse of five and ten and restoration on reversal.\n- [x] Run the unchanged query-reuse, mode-cache, unit-demand and unit_calls checks under scripts with python3. Retain four unknown calls and prune three known values.",
+    "comments": [
+      "8159721583",
+      "8169234978",
+      "8234855117",
+      "8239442001",
+      "8239968361",
+      "8240047483",
+      "8240054536",
+      "8240148996"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Verify 14 normal and 19 test answers across disk eviction",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:07:50Z",
+  "synced_event": "0475ujq5q",
+  "synced_hash": "703e2b736e4e4846"
+}

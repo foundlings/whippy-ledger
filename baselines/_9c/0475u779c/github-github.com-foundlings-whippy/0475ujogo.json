@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8240147179": {
+      "ledger": "0475uitj1",
+      "sha": "03a14d1ccc0f4a9d"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The signature mutation asked about self.0 and a primitive return unrelated to the receiver type.\n\n- [x] Run python3 scripts/check-query-reuse.py unchanged and compare expression, inherent signature and trait use_self controls with the pinned driver. Preserve aliases and self-qualified paths in focused Rust tests.",
+    "comments": [
+      "8240015520",
+      "8240147179"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Prune value self and primitive returns from inherent use_self requests",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:07:47Z",
+  "synced_event": "0475ujqfj",
+  "synced_hash": "897e74aa7c25e013"
+}
