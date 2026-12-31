@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish function items from pointers in integer casts",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T20:26:25Z",
+  "synced_event": "0477g8ih9",
+  "synced_hash": "b9723aac637be3c4"
+}
