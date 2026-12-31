@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Restore exhaustive evidence test helpers after UnsafeOperations",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T12:22:32Z",
+  "synced_event": "0476sm9gy",
+  "synced_hash": "39adb09c41cb9015"
+}
