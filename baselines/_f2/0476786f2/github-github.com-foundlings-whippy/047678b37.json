@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend suspicious_splitn to standard string splitn and rsplitn with block-local usize constant bounds and literal addition",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:26:31Z",
+  "synced_event": "0476786gm",
+  "synced_hash": "e5d665e994347a17"
+}
