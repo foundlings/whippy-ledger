@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-slicebytes",
+  "items": [
+    "0475r76f3"
+  ],
+  "kind": "pr",
+  "number": 777,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
