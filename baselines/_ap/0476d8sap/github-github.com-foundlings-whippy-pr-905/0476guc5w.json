@@ -1,7 +1,8 @@
 {
-  "draft": false,
+  "draft": true,
   "pr_url": "https://github.com/foundlings/whippy/pull/905",
+  "reviews_read": true,
   "reviews_seen": "2026-12-31T07:52:44Z",
-  "state": "merged",
+  "state": "open",
   "synced_at": "2026-12-31T07:52:45Z"
 }
