@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8265765961"
+      "8265765961",
+      "8266072310"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Emit pinned fill edits for verified whole-slice loops",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:39:40Z",
-  "synced_event": "0477jx31a",
-  "synced_hash": "0f3f67b8ec864d4d"
+  "synced_at": "2026-12-31T21:40:26Z",
+  "synced_event": "0477jxq48",
+  "synced_hash": "3acae90568d198d7"
 }
