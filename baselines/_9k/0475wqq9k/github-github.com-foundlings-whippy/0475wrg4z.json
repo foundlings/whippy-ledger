@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Clear 50 existing strict Clippy errors in whippy-syntax-rules",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:52:31Z",
+  "synced_event": "0475wqqfa",
+  "synced_hash": "b15305d44bf5428a"
+}

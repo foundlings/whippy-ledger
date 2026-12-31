@@ -13,7 +13,7 @@
       "sha": "7be508d78af02925"
     }
   },
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "parent_number": 143,
   "priority": "P1",
@@ -26,14 +26,15 @@
       "8220115392",
       "8220125206",
       "8234791296",
-      "8239448120"
+      "8239448120",
+      "8240856342"
     ],
     "labels": [],
     "open": true,
     "title": "Reject 100 ineligible calls before generic borrow lookup",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:37:29Z",
-  "synced_event": "0475t21kn",
-  "synced_hash": "02674fdfecc48455"
+  "synced_at": "2026-12-31T01:52:37Z",
+  "synced_event": "0475wdz8r",
+  "synced_hash": "79b8b2dff225892b"
 }
