@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8250789777"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish underscore local reads from writes",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:00:19Z",
-  "synced_event": "0476knkge",
-  "synced_hash": "e7025429c9bf083e"
+  "synced_at": "2026-12-31T10:00:50Z",
+  "synced_event": "0476koa61",
+  "synced_hash": "c51d17310f7ad62b"
 }
