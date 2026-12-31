@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:36:24Z", "commits": ["35b441593327ac4b001dbda15d82c620cb6ebb54"], "evidence_ref": "04767q97g", "results": [{"actual": "check-split-constants.py missed the two pinned warnings at 5:13 and 6:13 with no extra findings on the pre-change scanner.", "check": 1, "outcome": "fail"}], "revision": "0476786gm", "type": "observation"}
