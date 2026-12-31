@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:26:06Z", "key": "title", "new": "Honor arithmetic_side_effects exemptions on integer operators and methods", "old": "Check arithmetic method calls and remaining constant expressions", "type": "field"}
