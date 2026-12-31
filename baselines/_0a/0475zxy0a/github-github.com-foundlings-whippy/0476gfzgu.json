@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8248975299": {
+      "ledger": "0476gg9m7",
+      "sha": "dcbf0e4104297d9c"
+    }
+  },
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +16,11 @@
       "8242407600"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Recognize direct Result projections through match and if let",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:34:57Z",
-  "synced_event": "0476gg9m7",
-  "synced_hash": "d632db3e19dbb17e"
+  "synced_at": "2026-12-31T03:14:42Z",
+  "synced_event": "0476foreo",
+  "synced_hash": ""
 }
