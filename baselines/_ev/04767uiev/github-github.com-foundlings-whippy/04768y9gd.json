@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Extend erasing_op to overloaded multiplication with a literal integer zero on either side where the resolved output equals the other operand type after peeling references",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:40:20Z",
+  "synced_at": "2026-12-31T06:01:31Z",
   "synced_event": "04768p072",
-  "synced_hash": "d6e860aa98df1198"
+  "synced_hash": "dd71b66286aa66cb"
 }
