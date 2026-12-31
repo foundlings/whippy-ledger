@@ -5,7 +5,7 @@
       "sha": "3a4d5a541a9b7619"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8258231919"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Protect both diagnostics on the live block condition",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:32:12Z",
-  "synced_event": "04771vjh1",
-  "synced_hash": "9d6c191de7877a42"
+  "synced_at": "2026-12-31T15:33:43Z",
+  "synced_event": "04771yo4x",
+  "synced_hash": "e43a5c60f4a5b302"
 }
