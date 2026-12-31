@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Track constant inputs to repeated Vec pushes",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:29:22Z",
+  "synced_at": "2026-12-31T15:45:53Z",
   "synced_event": "04772hveo",
-  "synced_hash": "43fe0c6b8d936418"
+  "synced_hash": "0562b6431add591e"
 }
