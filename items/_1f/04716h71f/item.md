@@ -8,8 +8,6 @@ owner:
 priority: 2
 created: 2026-12-28T17:38:21Z
 ---
-The six existing trait controls pass but importing Hash instead of spelling std::hash::Hash loses impl_hash_borrow_with_str_and_bytes at 5:6.
+The scanner missed an imported Hash implementation when both qualified Borrow views were present. General alias resolution remains outside this check.
 
-Check the direct use std::hash::{Hasher,Hash} form with two qualified Borrow implementations, a single Borrow and an unrelated local Hash. Exclude general trait alias resolution.
-
-- [ ] Extend scripts/check-trait_contracts.py and run it against both profiles and pinned Clippy. Switch the Hash spelling and remove and restore the byte borrow through the server. One matching impl warning with both borrows for each spelling, none with only str or a local trait, six existing controls retained and identical served and clean reversals.
+- [x] Run python3 scripts/check-trait_contracts.py in both profiles against the pinned driver. Preserve six prior controls, compare both warning spellings at 4:6 with exact messages and require no warning for one borrow or a local trait. All six served reversals matched clean reports.
