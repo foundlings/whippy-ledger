@@ -5,7 +5,7 @@
       "sha": "86ef3dc525450ded"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248982368"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check cross-mode invalidation for arithmetic macro selection",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:39Z",
-  "synced_event": "0476ggbnj",
-  "synced_hash": "1eab37ea1d074a3e"
+  "synced_at": "2026-12-31T08:38:35Z",
+  "synced_event": "0476gndbr",
+  "synced_hash": "dcefb6ece9467b8e"
 }
