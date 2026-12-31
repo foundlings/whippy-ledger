@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8256799302"
+    ],
     "labels": [],
     "open": true,
     "title": "Restore the missing nonzero Empty pointer fixture",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:31:52Z",
-  "synced_event": "0476yy2h4",
-  "synced_hash": "8ee5997de2415991"
+  "synced_at": "2026-12-31T14:32:11Z",
+  "synced_event": "0476yyjfu",
+  "synced_hash": "8f76e4beaaa01d42"
 }
