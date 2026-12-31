@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8253423227"
+    ],
     "labels": [],
     "open": true,
     "title": "Check direct compound assignments on standard owned strings and wrapping integers",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:02:25Z",
-  "synced_event": "0476rmkmw",
-  "synced_hash": "92abd9dd776bfb0c"
+  "synced_at": "2026-12-31T12:02:52Z",
+  "synced_event": "0476rnk71",
+  "synced_hash": "5e7e14e1dabe5f3b"
 }
