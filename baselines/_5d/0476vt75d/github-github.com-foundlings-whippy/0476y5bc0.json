@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve direct Option conversions to empty or singleton slices",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:51:09Z",
+  "synced_at": "2026-12-31T14:15:41Z",
   "synced_event": "0476y1ccu",
-  "synced_hash": "8b7c89052c7feb9f"
+  "synced_hash": "0387a0b3fbc8df1f"
 }

@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check redundant iterator cloning before read-only callbacks",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:59:25Z",
+  "synced_at": "2026-12-31T14:15:40Z",
   "synced_event": "0476y2ne0",
-  "synced_hash": "973a45b0fb3e411c"
+  "synced_hash": "f8f43af1e5fd2a08"
 }

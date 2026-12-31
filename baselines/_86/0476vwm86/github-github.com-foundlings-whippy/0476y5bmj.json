@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Add the opt-in fn_to_numeric_cast_any restriction lint",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:54:59Z",
+  "synced_at": "2026-12-31T14:15:40Z",
   "synced_event": "0476y1zai",
-  "synced_hash": "c04cc5bbc3f3812e"
+  "synced_hash": "de614c632bdaa243"
 }
