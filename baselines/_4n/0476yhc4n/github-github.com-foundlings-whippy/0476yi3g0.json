@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Keep current coverage totals in the generated reports. Explain what is scored and where the selected suite needs separate controls.\n \n- [ ] Verify the README links, icon and removal of stale coverage claims.\n- [ ] Check the measurement descriptions against the three coverage routes.\n- [ ] Pass the coverage route test and default gate.",
-    "comments": [],
+    "comments": [
+      "8256528285"
+    ],
     "labels": [],
     "open": true,
     "title": "Keep public coverage guidance aligned with generated inventories",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:22:42Z",
-  "synced_event": "0476yhcgn",
-  "synced_hash": "1ef44e4382f432f2"
+  "synced_at": "2026-12-31T14:23:07Z",
+  "synced_event": "0476yi0fb",
+  "synced_hash": "a2e47aee426d0ac4"
 }
