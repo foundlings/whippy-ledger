@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Restore the missing nonzero Empty pointer fixture",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T14:31:52Z",
+  "synced_event": "0476yy2h4",
+  "synced_hash": "8ee5997de2415991"
+}
