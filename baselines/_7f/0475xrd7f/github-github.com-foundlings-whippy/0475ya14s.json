@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Restore strict workspace Clippy across resolved rules, worker and CLI",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:23:16Z",
+  "synced_at": "2026-12-31T02:23:48Z",
   "synced_event": "0475y86bo",
-  "synced_hash": "7e7816b97f254e0c"
+  "synced_hash": "58b626050ed42b43"
 }
