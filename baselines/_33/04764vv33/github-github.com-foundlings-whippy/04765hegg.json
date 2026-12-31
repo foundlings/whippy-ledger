@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report clippy::ip_constant on written Rust controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:39:31Z",
+  "synced_at": "2026-12-31T04:51:02Z",
   "synced_event": "04765h1as",
-  "synced_hash": "67b40b531bd20042"
+  "synced_hash": "919ece6802b42661"
 }
