@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve empty string comparisons in standard println arguments",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:03:18Z",
+  "synced_event": "047635ij7",
+  "synced_hash": "d142f5f8a1eb6b09"
+}
