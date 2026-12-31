@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:35:20Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "reason": "Both cast-demand profiles matched unnecessary_cast at 6:26, 7:42, 9:30 and 12:48 with aliased and widening negatives quiet.", "type": "completed"}
