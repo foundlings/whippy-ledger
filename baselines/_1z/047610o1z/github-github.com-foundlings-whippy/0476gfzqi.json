@@ -5,7 +5,7 @@
       "sha": "24d39836d59f3517"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8248975264"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check dangling pointer literals against resolved pointee alignment",
     "type": ""
   },
-  "synced_at": "2026-12-31T03:30:39Z",
-  "synced_event": "0476fpre4",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:30Z",
+  "synced_event": "0476ghmg9",
+  "synced_hash": "562bea5739f0a595"
 }
