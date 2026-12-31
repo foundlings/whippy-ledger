@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8244380018"
+    ],
     "labels": [],
     "open": true,
     "title": "Report clippy::manual_bit_width on written Rust controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:38:21Z",
-  "synced_event": "04764vokv",
-  "synced_hash": "070c955ae1e0bc93"
+  "synced_at": "2026-12-31T04:39:12Z",
+  "synced_event": "04764x23u",
+  "synced_hash": "ae2195c1236f2601"
 }
