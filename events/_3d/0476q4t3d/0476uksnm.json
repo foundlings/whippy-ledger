@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T13:02:57Z", "commits": ["0c14b553ab2ed9f823f5220a3172702e7dee9e36"], "evidence_ref": "0476uksf2", "results": [{"actual": "Seeded artifacts blocked the full replay. The child environment regression test observed 1 instead of 0 before the fix.", "check": 1, "outcome": "fail"}], "revision": "0476q4tdm", "type": "observation"}
