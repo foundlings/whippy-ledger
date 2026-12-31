@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check reserved out-of-line module names at a crate root",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:43:42Z",
+  "synced_at": "2026-12-31T18:01:29Z",
   "synced_event": "047796aj7",
-  "synced_hash": "875cce3f35d5bf0d"
+  "synced_hash": "9960753a91d9bf12"
 }
