@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8253821152": {
+      "ledger": "0476sieat",
+      "sha": "8544878e3a681473"
+    }
+  },
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -16,6 +21,6 @@
     "type": ""
   },
   "synced_at": "2026-12-31T12:20:17Z",
-  "synced_event": "0476se4ao",
+  "synced_event": "0476sieat",
   "synced_hash": "660261e0eef1fced"
 }
