@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-borrowed-allocations",
+  "items": [
+    "04760y415"
+  ],
+  "kind": "pr",
+  "number": 810,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
