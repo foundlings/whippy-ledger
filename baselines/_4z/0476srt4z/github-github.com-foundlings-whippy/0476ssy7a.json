@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8253933166"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish String addition and self-assignment diagnostics",
@@ -14,5 +17,5 @@
   },
   "synced_at": "2026-12-31T12:25:47Z",
   "synced_event": "0476srtde",
-  "synced_hash": "9834c3e005299812"
+  "synced_hash": ""
 }
