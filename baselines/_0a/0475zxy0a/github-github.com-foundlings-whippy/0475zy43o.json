@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize direct Result projections through match and if let",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T02:57:39Z",
+  "synced_event": "0475zxy4m",
+  "synced_hash": "d6fab84ecea47202"
+}
