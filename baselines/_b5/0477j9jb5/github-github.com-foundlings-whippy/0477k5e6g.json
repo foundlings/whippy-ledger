@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8266095483"
+    ],
     "labels": [],
     "open": true,
     "title": "Emit iterator loop header edits for proven owned and borrowed receivers",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:27:27Z",
-  "synced_event": "0477j9jc3",
-  "synced_hash": "3211b345885786b8"
+  "synced_at": "2026-12-31T21:45:07Z",
+  "synced_event": "0477jz5jm",
+  "synced_hash": "013aa4f57479dfef"
 }
