@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Restore three independent Clippy verification routes",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T14:25:03Z",
+  "synced_event": "0476yme4s",
+  "synced_hash": "1968a7ed2c98892f"
+}
