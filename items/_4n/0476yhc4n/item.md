@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2026-12-31T14:22:37Z
 discovered_from: 0476y9jez
+evidence: zkwvuspvpokw
 ---
 Keep current coverage totals in the generated reports. Explain what is scored and where the selected suite needs separate controls.
  
