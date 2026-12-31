@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The pinned ordinary replay misses useless_borrows_in_formatting diagnostics on written Rust.\n\nWritten positional width and precision using dollar indices and implicit star precision for standard formatting macros. Reuse typed Sized and Display or Debug evidence. Exclude expansion, pointer formatting and fixes.\n\n- [x] Compare the exact Rust 1.100 UI starts against the recorded baseline. Recover useless_borrows_in_formatting.rs starts 93:32 93:37 97:33 97:38 102:31 103:35.\n- [x] Compare original driver controls at warn and deny in native and Clippy modes. Check allow, expect, clean versus served edit and reversal. Keep prior value findings. Exclude ordinary unborrowed counts, unsized values and pointer placeholders. Require zero missing, extra, duplicate, severity or location differences and no stale served results.\n- [x] Regenerate coverage, compare the full ordinary replay and run sh scripts/gate.sh. Keep all previous matches with zero indexed extras, duplicates, severity mismatches or failed inputs. The gate exits zero.",
+    "comments": [
+      "8260021069"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check borrowed dynamic format counts",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T17:17:30Z",
+  "synced_event": "04777221p",
+  "synced_hash": "63ec8eb82a62e561"
+}
