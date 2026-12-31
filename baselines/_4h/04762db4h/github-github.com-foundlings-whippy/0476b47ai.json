@@ -5,7 +5,7 @@
       "sha": "3ac8737422803b3a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -17,11 +17,11 @@
       "8246744485"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Read the tracked Clippy configuration once under literal Git path handling",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:44:35Z",
-  "synced_event": "0476b15n4",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T06:45:55Z",
+  "synced_event": "0476b3be9",
+  "synced_hash": "8f30fdbb709b4333"
 }

@@ -5,7 +5,7 @@
       "sha": "ab178d4d0eb4a1fa"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -17,11 +17,11 @@
       "8246744601"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Verify profile switches across both target modes and differing defaults",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:44:35Z",
-  "synced_event": "0476b15ro",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T06:45:54Z",
+  "synced_event": "0476b3t15",
+  "synced_hash": "18b51509995101ba"
 }
