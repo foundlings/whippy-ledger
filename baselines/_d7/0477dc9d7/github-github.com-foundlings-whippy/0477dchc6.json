@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check zero-repeat vec initializers with observable calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T19:26:02Z",
+  "synced_event": "0477dc9dx",
+  "synced_hash": "ef41f6aa6eefe38f"
+}
