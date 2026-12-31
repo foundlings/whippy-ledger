@@ -17,11 +17,11 @@
       "8248984597"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend inverted_saturating_sub to repeated primitive arithmetic operands in reversed saturation branches",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:40Z",
-  "synced_event": "0476ggbnw",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:15Z",
+  "synced_event": "0476gns98",
+  "synced_hash": "cb9f00dd3332e550"
 }

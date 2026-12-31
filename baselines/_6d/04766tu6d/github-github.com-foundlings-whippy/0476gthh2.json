@@ -17,11 +17,11 @@
       "8248984190"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend infinite_iter to unbounded standard iterator adapters and consuming terminals including Vec and HashSet collection",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:41Z",
-  "synced_event": "0476ggc0u",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:15Z",
+  "synced_event": "0476goz7s",
+  "synced_hash": "9706b74c1b683fad"
 }

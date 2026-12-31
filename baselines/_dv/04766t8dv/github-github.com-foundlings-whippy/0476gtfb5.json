@@ -17,11 +17,11 @@
       "8248982426"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Extend unit_cmp to standard assert_eq, assert_ne and debug variants with unit operands including calls and blocks",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:39Z",
-  "synced_event": "0476ggbvm",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:42:15Z",
+  "synced_event": "0476goj7c",
+  "synced_hash": "fbf71e9e6ae4f1ee"
 }
