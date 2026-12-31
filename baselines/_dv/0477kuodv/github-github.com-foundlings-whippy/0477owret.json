@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8267535382": {
+      "ledger": "0477ovwj4",
+      "sha": "9c28ccfbe7982e51"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8267018762",
+      "8267535382"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Detect explicit iteration over standard containers",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T23:01:23Z",
+  "synced_event": "0477ow9ac",
+  "synced_hash": "c0eeaf3d81e6f6a3"
+}
