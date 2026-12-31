@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T16:04:06Z
+evidence: quqxyvsorunq vxkkrmvzylvm xmtqvnqmsvyn ozupvumkmmlw xkxlkmtvmlvt
 ---
 The pinned ordinary replay misses doc_suspicious_footnotes diagnostics on written Rust.
 
