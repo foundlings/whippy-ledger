@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-next-modglob",
+  "items": [
+    "0476d834c"
+  ],
+  "kind": "pr",
+  "number": 902,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
