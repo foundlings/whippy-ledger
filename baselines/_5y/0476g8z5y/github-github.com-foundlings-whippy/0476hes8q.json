@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Match inherent async method diagnostics in Clippy and nagz modes",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:30:42Z",
-  "synced_event": "0476g8z7f",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:54:35Z",
+  "synced_event": "0476hedeh",
+  "synced_hash": "b7b0d974d6cecf66"
 }
