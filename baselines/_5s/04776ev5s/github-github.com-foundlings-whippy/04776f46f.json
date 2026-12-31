@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8260412076"
+    ],
     "labels": [],
     "open": true,
     "title": "Check explicitly typed Result errors in closures",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:04:39Z",
-  "synced_event": "04776ev5z",
-  "synced_hash": "9e16a4a1429e6e18"
+  "synced_at": "2026-12-31T17:04:54Z",
+  "synced_event": "04776f664",
+  "synced_hash": "ffa9a3e36d318d24"
 }
