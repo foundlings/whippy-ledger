@@ -5,7 +5,7 @@
       "sha": "d941e6b49d26a38f"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8260095389"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect comparisons against primitive NaN constants",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:50:53Z",
-  "synced_event": "04775pqcs",
-  "synced_hash": "cc4841307b08ba34"
+  "synced_at": "2026-12-31T16:51:27Z",
+  "synced_event": "04775s05s",
+  "synced_hash": "ad6ea941dd7942dc"
 }
