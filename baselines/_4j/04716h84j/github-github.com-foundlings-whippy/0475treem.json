@@ -9,7 +9,7 @@
       "sha": "65fd08a39343e5d1"
     }
   },
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -21,14 +21,17 @@
       "8158907350",
       "8219870290",
       "8234852072",
-      "8239440964"
+      "8239440964",
+      "8239771502",
+      "8239786660",
+      "8239790849"
     ],
     "labels": [],
     "open": true,
     "title": "Match lint_groups_priority errors on manifest lines 14 and 18",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:37:22Z",
-  "synced_event": "0475t1zw9",
-  "synced_hash": "2f3348957d1360b8"
+  "synced_at": "2026-12-31T00:51:14Z",
+  "synced_event": "0475tqhc4",
+  "synced_hash": "2980981d0204da08"
 }
