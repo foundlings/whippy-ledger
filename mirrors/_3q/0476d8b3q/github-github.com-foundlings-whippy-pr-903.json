@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-next-receiver",
+  "items": [
+    "0476d8b3q"
+  ],
+  "kind": "pr",
+  "number": 903,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
