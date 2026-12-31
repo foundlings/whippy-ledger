@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T15:06:23Z", "commits": ["42abf702f41730fe170c45f2e7ddd1fcb83d699e"], "evidence_ref": "04770nd2f", "results": [{"actual": "Rust 1.100 reported eight original positives and seven after repair. The prior Whippy binary missed six starts with zero extras.", "check": 1, "outcome": "fail"}], "revision": "0476zy5mb", "type": "observation"}
