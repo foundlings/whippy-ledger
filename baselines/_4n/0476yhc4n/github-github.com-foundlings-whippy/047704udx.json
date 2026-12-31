@@ -5,7 +5,7 @@
       "sha": "68a984fb377288e1"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Keep current coverage totals in the generated reports. Explain what is scored and where the selected suite needs separate controls.\n \n- [x] Verify the README links, icon and removal of stale coverage claims.\n- [x] Check the measurement descriptions against the three coverage routes.\n- [x] Pass the coverage route test and default gate.",
     "comments": [
-      "8256528285"
+      "8256528285",
+      "8257336666"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep public coverage guidance aligned with generated inventories",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:54:43Z",
-  "synced_event": "047702bft",
-  "synced_hash": "53879b1b8e55f0e6"
+  "synced_at": "2026-12-31T14:56:13Z",
+  "synced_event": "047704h7s",
+  "synced_hash": "f5f4085aa5f6320a"
 }
