@@ -5,7 +5,7 @@
       "sha": "614549a60e44f9f5"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8258243793"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize identity forwarding through temporaries and tuples",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:30:58Z",
-  "synced_event": "04771vjf1",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T15:33:05Z",
+  "synced_event": "04771xccw",
+  "synced_hash": "9c7480d7d67b6da8"
 }
