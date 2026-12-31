@@ -3,6 +3,10 @@
     "8239446324": {
       "ledger": "0475si95n",
       "sha": "bf63df5efd93b3e7"
+    },
+    "8249016057": {
+      "ledger": "0476gg9wq",
+      "sha": "7ca445207f4a7cc5"
     }
   },
   "column": "In progress",
@@ -18,11 +22,11 @@
       "8241868200"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Compare arithmetic_side_effects spans in local and external macro calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:53Z",
+  "synced_at": "2026-12-31T08:35:53Z",
   "synced_event": "0476ggscd",
-  "synced_hash": "ab13d2ded7e95c62"
+  "synced_hash": ""
 }
