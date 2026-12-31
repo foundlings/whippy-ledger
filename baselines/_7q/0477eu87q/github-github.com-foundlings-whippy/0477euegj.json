@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check ineffective specs in marked formatting wrappers",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T19:56:19Z",
+  "synced_event": "0477eu8ai",
+  "synced_hash": "e0819812e61e5bc8"
+}
