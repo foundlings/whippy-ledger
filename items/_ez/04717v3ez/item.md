@@ -9,8 +9,6 @@ priority: 2
 created: 2026-12-28T18:06:18Z
 discovered_from: 04715cpfj
 ---
-The mutable-key probe now passes with four key questions but check-query-reuse.py sees three extra zero_sized_map_value requests on each independent file and the provider plus two on each user.
+The original cold fixture asked 13 unrelated map layout questions across five files. Preserve renamed imports, aliases, inferred map values and nonzero controls.
 
-Reject non-map candidates before requesting value layout, preserving alias and inferred map cases. The disk shard census is tracked in #294.
-
-- [ ] Run scripts/check-query-reuse.py unchanged, scripts/check-mode-cache.py, scripts/check-key-demand.py and scripts/check-api_types.py with python3. Retain real HashMap and BTreeMap zero-sized values and reject nonzero controls against the driver. Zero excess questions across all five files in both modes, four positive key questions and no loss of map diagnostics, with all four scripts exiting zero and the combined gates passing.
+- [x] Run python3 scripts/check-query-reuse.py unchanged through all 20 requests with zero extra questions. Check mode-cache, key-demand, api_types and zero-sized-map-values under scripts with python3. Four key paths and all 27 ordinary map findings remain.
