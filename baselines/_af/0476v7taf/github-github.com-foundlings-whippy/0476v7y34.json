@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Dispatch Result map_err identity checks",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T13:15:53Z",
+  "synced_event": "0476v7thb",
+  "synced_hash": "709ae16fef4c007c"
+}
