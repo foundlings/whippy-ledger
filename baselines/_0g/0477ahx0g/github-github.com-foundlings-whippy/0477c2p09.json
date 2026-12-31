@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8262902903": {
+      "ledger": "0477c13iy",
+      "sha": "6cb13ba954eae0c5"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8262273240",
+      "8262902903"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Check const-to-mut casts on standard as_ptr calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T18:59:51Z",
+  "synced_event": "0477c2a22",
+  "synced_hash": "793d5567b6e6d84e"
+}
