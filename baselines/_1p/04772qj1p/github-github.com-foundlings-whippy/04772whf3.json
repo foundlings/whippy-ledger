@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Restore live coverage for four compiler warnings",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:49:28Z",
+  "synced_at": "2026-12-31T15:52:36Z",
   "synced_event": "04772tucg",
-  "synced_hash": "7d609cfd697437dd"
+  "synced_hash": "614f946317ffaf1a"
 }
