@@ -17,11 +17,11 @@
       "8258229879"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve cloned and copied slice iterators collected into Vec",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:32:10Z",
-  "synced_event": "04771vjpy",
-  "synced_hash": "4fc6cc07e456024b"
+  "synced_at": "2026-12-31T15:32:27Z",
+  "synced_event": "04771wt3s",
+  "synced_hash": "1d6e1feafb879433"
 }
