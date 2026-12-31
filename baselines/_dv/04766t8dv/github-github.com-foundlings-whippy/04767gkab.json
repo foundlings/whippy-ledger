@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Extend unit_cmp to standard assert_eq, assert_ne and debug variants with unit operands including calls and blocks",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:18:36Z",
+  "synced_at": "2026-12-31T05:31:22Z",
   "synced_event": "0476765dp",
-  "synced_hash": "135d5736d2086ec9"
+  "synced_hash": "c57d5c218d6b702b"
 }
