@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect mutable calls in debug assertion operands",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T09:24:04Z",
+  "synced_event": "0476iveaj",
+  "synced_hash": "ec79dae321a801f2"
+}
