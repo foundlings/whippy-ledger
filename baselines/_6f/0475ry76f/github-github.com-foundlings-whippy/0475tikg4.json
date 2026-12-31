@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8239531259"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve ten unwrap_or_default warnings for map entries and Option fallbacks",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:14:28Z",
-  "synced_event": "0475ry7bm",
-  "synced_hash": "460c31931cb57987"
+  "synced_at": "2026-12-31T00:46:44Z",
+  "synced_event": "0475t5mfx",
+  "synced_hash": "240f0ab3cbdaf63b"
 }
