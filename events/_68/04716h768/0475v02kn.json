@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T01:16:42Z", "commits": ["6fdf1d040d179f255ee51ed832409c106e72abba"], "evidence_ref": "0475v02fp", "results": [{"actual": "Pinned driver warned at 4:5 for self == rhs. Whippy missed that warning and the syntax control returned zero instead of one.", "check": 1, "outcome": "fail"}], "revision": "0475syyfw", "type": "observation"}
