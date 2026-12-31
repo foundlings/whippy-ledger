@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T15:12:15Z", "commits": ["9df17f647e55bd25b47e0425cfba7312cbb21ec6"], "evidence_ref": "04770xf4t", "results": [{"actual": "Pinned UI missing six starts. Original controls against baseline missed six and added three false positives at MSRV 1.75.", "check": 1, "outcome": "fail"}], "revision": "0476zy5rk", "type": "observation"}
