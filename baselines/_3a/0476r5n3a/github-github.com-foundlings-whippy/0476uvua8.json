@@ -5,7 +5,7 @@
       "sha": "7c32f573a1b5ab2b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8253222049"
+      "8253222049",
+      "8254837508"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize redundant borrows of temporary strings passed to AsRef parameters",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:07:36Z",
-  "synced_event": "0476utvcm",
-  "synced_hash": "531adaf996f5b78b"
+  "synced_at": "2026-12-31T13:08:52Z",
+  "synced_event": "0476uvodf",
+  "synced_hash": "2ef97c6bdc0ac37e"
 }
