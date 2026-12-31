@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Catch returning Option and Result and_then closures",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:54:13Z",
+  "synced_at": "2026-12-31T22:17:01Z",
   "synced_event": "0477mosgn",
-  "synced_hash": "eab7403a267fc4df"
+  "synced_hash": "8cc6fd1113abf610"
 }
