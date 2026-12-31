@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Count resolved unsafe calls and pointer operations in written blocks",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:02:10Z",
+  "synced_at": "2026-12-31T12:20:17Z",
   "synced_event": "0476se4ao",
-  "synced_hash": "a8105f884260ee74"
+  "synced_hash": "660261e0eef1fced"
 }
