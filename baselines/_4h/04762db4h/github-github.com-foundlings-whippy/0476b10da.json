@@ -8,14 +8,14 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8244862187"
+      "8243401581"
     ],
     "labels": [],
     "open": true,
-    "title": "Verify profile switches across both target modes and differing defaults",
+    "title": "Read the tracked Clippy configuration once under literal Git path handling",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:08:35Z",
-  "synced_event": "04766dtfn",
-  "synced_hash": "96d5d9baa17ee9df"
+  "synced_at": "2026-12-31T03:54:01Z",
+  "synced_event": "04765ovgi",
+  "synced_hash": ""
 }
