@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8255016403"
+    ],
     "labels": [],
     "open": true,
     "title": "Dispatch Result map_err identity checks",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:15:53Z",
-  "synced_event": "0476v7thb",
-  "synced_hash": "709ae16fef4c007c"
+  "synced_at": "2026-12-31T13:16:10Z",
+  "synced_event": "0476v89j9",
+  "synced_hash": "c2d477bfbc409b42"
 }
