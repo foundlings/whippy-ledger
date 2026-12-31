@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check a written ceiling division with a local literal divisor macro",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:54:10Z",
+  "synced_at": "2026-12-31T18:23:55Z",
   "synced_event": "0477a7wc4",
-  "synced_hash": "2e2d72fd4d48e945"
+  "synced_hash": "07f8bdabab51c21b"
 }
