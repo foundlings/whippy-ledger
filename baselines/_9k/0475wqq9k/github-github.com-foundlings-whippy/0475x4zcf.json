@@ -1,12 +1,20 @@
 {
-  "column": "Ready",
+  "cmap": {
+    "8241278879": {
+      "ledger": "0475x4s9o",
+      "sha": "8d48814a6f308e5b"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8241124374"
+    ],
     "labels": [],
     "open": true,
     "title": "Clear 50 existing strict Clippy errors in whippy-syntax-rules",
@@ -14,5 +22,5 @@
   },
   "synced_at": "2026-12-31T01:52:31Z",
   "synced_event": "0475wqqfa",
-  "synced_hash": "b15305d44bf5428a"
+  "synced_hash": ""
 }
