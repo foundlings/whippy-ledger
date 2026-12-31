@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8260606352"
+    ],
     "labels": [],
     "open": true,
     "title": "Check unnecessary shared right operands with typed operator evidence",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:12:36Z",
-  "synced_event": "04776tgfi",
-  "synced_hash": "4c31a2a72930af7c"
+  "synced_at": "2026-12-31T17:13:28Z",
+  "synced_event": "04776ut88",
+  "synced_hash": "81b4f975251afa59"
 }
