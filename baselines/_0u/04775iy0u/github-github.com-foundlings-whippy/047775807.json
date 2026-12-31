@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check borrowed dynamic format counts",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:17:30Z",
+  "synced_at": "2026-12-31T17:19:21Z",
   "synced_event": "04777221p",
-  "synced_hash": "63ec8eb82a62e561"
+  "synced_hash": "f7300747dd160ae5"
 }
