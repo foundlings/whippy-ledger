@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect Option-producing if expressions",
     "type": ""
   },
-  "synced_at": "2026-12-31T22:47:19Z",
+  "synced_at": "2026-12-31T23:00:48Z",
   "synced_event": "0477ot1gj",
-  "synced_hash": ""
+  "synced_hash": "fec076545002e5f4"
 }

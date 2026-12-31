@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect explicit iteration over standard containers",
     "type": ""
   },
-  "synced_at": "2026-12-31T22:50:33Z",
+  "synced_at": "2026-12-31T23:00:48Z",
   "synced_event": "0477ot953",
-  "synced_hash": ""
+  "synced_hash": "6b125c8190ce8b50"
 }
