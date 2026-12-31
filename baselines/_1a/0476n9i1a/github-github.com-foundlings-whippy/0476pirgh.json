@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8251543903"
+      "8251543903",
+      "8252496341"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check authored Instant and Duration subtraction",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:19:03Z",
-  "synced_event": "0476php77",
-  "synced_hash": "87ff7fd955f5c3f4"
+  "synced_at": "2026-12-31T11:19:44Z",
+  "synced_event": "0476pimf4",
+  "synced_hash": "5777477c4339f823"
 }
