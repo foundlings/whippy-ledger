@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T04:18:41Z", "commits": ["c2b763f108e9e1bd1463c952c4f676768ef39a8e"], "evidence_ref": "04763x12x", "results": [{"actual": "Five missing original primary sites, no extras. The pinned driver reported four after polarity reversal and zero at default level.", "check": 1, "outcome": "fail"}], "revision": "04763euct", "type": "observation"}
