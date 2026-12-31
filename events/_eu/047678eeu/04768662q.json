@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:45:41Z", "commits": ["b03ec34312ea0b0cd1b49d5c934283fc7a6fa3c8"], "evidence_ref": "04768660e", "results": [{"actual": "check-null-constants.py missed six warnings on lines 11,12,14,15,16,17 with no extras on the baseline.", "check": 1, "outcome": "fail"}], "revision": "047678ef4", "type": "observation"}
