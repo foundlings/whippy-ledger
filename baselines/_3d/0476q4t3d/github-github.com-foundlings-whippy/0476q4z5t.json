@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve discarded futures and Tokio I/O amounts",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T11:32:04Z",
+  "synced_event": "0476q4tdm",
+  "synced_hash": "1e49a98369548ecb"
+}
