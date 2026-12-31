@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize bool_comparison on local macros returning boolean calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T02:56:16Z",
+  "synced_event": "0475zvnod",
+  "synced_hash": "82d4d3c3c3be30b5"
+}
