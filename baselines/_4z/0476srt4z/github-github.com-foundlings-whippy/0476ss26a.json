@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish String addition and self-assignment diagnostics",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T12:25:47Z",
+  "synced_event": "0476srtde",
+  "synced_hash": "9834c3e005299812"
+}
