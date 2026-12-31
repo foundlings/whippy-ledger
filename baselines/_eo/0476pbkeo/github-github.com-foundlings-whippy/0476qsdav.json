@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8253052313": {
+      "ledger": "0476qp9bb",
+      "sha": "01d367b9345c7e52"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8252432408",
+      "8253052313"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Check implicit returns at written function and closure tails",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T11:45:50Z",
+  "synced_event": "0476qqr1o",
+  "synced_hash": "616d2f6dfe37d3d7"
+}

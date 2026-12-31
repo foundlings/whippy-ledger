@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8253052299": {
+      "ledger": "0476qp95k",
+      "sha": "79fda838c5ad40c5"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8252011037",
+      "8253052299"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Detect duplicate resolved traits in a single bound list",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T11:45:50Z",
+  "synced_event": "0476qqf5w",
+  "synced_hash": "5de18d16da458719"
+}
