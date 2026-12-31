@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Register clippy::checked_conversions and compare original written controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T06:23:31Z",
+  "synced_event": "0476a0j48",
+  "synced_hash": "23118c71fc18eb13"
+}
