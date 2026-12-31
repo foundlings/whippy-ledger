@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In progress",
+  "cmap": {
+    "8250691866": {
+      "ledger": "0476k9pbi",
+      "sha": "023661eb71f01bfd"
+    }
+  },
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
