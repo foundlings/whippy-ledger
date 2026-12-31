@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check async methods in reachable public traits",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:57:40Z",
+  "synced_at": "2026-12-31T15:10:38Z",
   "synced_event": "04770tyhc",
-  "synced_hash": "05ebd99fed04283f"
+  "synced_hash": "058634ed04e1890b"
 }
