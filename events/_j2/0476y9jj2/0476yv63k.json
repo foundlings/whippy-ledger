@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T14:30:06Z", "commits": ["3458a37a17d982335a44cfcb8fbfbf681668e39c"], "evidence_ref": "0476yv62c", "results": [{"actual": "The main binary missed all six pinned-driver warning locations on the original typed fixture including both parenthesized starts. Zero extras.", "check": 1, "outcome": "fail"}], "revision": "0476y9k3r", "type": "observation"}
