@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Retain nested tail block locations for cast_slice_different_sizes",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:50:08Z",
+  "synced_event": "04768dqhi",
+  "synced_hash": "62fdda9bcf854b67"
+}
