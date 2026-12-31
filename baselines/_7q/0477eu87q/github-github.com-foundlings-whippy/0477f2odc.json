@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8264158659"
+    ],
     "labels": [],
     "open": true,
     "title": "Check ineffective specs in marked formatting wrappers",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:56:19Z",
-  "synced_event": "0477eu8ai",
-  "synced_hash": "e0819812e61e5bc8"
+  "synced_at": "2026-12-31T20:01:12Z",
+  "synced_event": "0477f2jg7",
+  "synced_hash": "cd83f32bcf0e744d"
 }
