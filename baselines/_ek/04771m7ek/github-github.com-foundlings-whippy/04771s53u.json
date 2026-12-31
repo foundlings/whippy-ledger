@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize redundant string byte access inside formatting arguments",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:26:15Z",
-  "synced_event": "04771m7tu",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T15:29:39Z",
+  "synced_event": "04771rt4z",
+  "synced_hash": "d26cb1357e24ca23"
 }
