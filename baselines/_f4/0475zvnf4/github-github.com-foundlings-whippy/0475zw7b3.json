@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8242381670"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize bool_comparison on local macros returning boolean calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:56:16Z",
-  "synced_event": "0475zvnod",
-  "synced_hash": "82d4d3c3c3be30b5"
+  "synced_at": "2026-12-31T02:56:35Z",
+  "synced_event": "0475zw4kj",
+  "synced_hash": "fe2b404191d3fe42"
 }
