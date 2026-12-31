@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:34:20Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "reason": "Nine text decisions matched and a second two-byte prefix slice warned while strip_prefix stayed quiet.", "type": "completed"}
