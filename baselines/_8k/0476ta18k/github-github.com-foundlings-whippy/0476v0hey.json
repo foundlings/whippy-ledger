@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Classify direct function pointer casts and isize destinations",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:36:58Z",
+  "synced_at": "2026-12-31T13:11:34Z",
   "synced_event": "0476u05gj",
-  "synced_hash": "067d18a7070bae55"
+  "synced_hash": "987337c22ec645bf"
 }
