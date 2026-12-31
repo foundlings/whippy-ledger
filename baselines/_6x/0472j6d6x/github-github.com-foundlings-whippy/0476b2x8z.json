@@ -21,7 +21,7 @@
       "sha": "cc02e5543ce5cb6b"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_number": 30,
   "priority": "P2",
@@ -40,11 +40,11 @@
       "8246755158"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match six redundant_test_prefix rename edits and reject invalid names",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:13:12Z",
-  "synced_event": "0476b1596",
-  "synced_hash": "c1940d6b75da0dc1"
+  "synced_at": "2026-12-31T06:45:11Z",
+  "synced_event": "0476b2u5z",
+  "synced_hash": "1d73dd5266d91fa2"
 }
