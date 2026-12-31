@@ -5,7 +5,7 @@
       "sha": "6cd333a552277128"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8249503123"
+      "8249503123",
+      "8249570413"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Center the Whippy icon above the README heading",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:03:17Z",
-  "synced_event": "0476hva8y",
-  "synced_hash": "dd9dc3ea198ec155"
+  "synced_at": "2026-12-31T09:03:55Z",
+  "synced_event": "0476hvp2h",
+  "synced_hash": "b3ecdefb8409da31"
 }
