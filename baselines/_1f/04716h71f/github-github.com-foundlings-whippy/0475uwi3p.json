@@ -7,6 +7,10 @@
     "8239516238": {
       "ledger": "0475syx0c",
       "sha": "37971480c6a43189"
+    },
+    "8240302647": {
+      "ledger": "0475uwe5j",
+      "sha": "fe74322cde836f76"
     }
   },
   "column": "In progress",
@@ -30,6 +34,6 @@
     "type": ""
   },
   "synced_at": "2026-12-31T01:14:24Z",
-  "synced_event": "0475usx2u",
+  "synced_event": "0475uwe5j",
   "synced_hash": "0446b9b2f0f39575"
 }
