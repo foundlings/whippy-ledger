@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check authored Instant and Duration subtraction",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T10:33:35Z",
+  "synced_event": "0476n9i56",
+  "synced_hash": "d7a6fdf1aff4fb74"
+}
