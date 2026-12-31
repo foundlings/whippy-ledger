@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Identify direct clone assignments with explicit clone_from support",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T11:20:33Z",
+  "synced_event": "0476pk3i1",
+  "synced_hash": "7d192b872d8bf53b"
+}
