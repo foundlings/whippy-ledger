@@ -9,7 +9,7 @@
       "sha": "37971480c6a43189"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -29,7 +29,7 @@
     "title": "Recognize imported Hash with both Borrow<str> and Borrow<[u8]>",
     "type": ""
   },
-  "synced_at": "2026-12-31T01:13:55Z",
+  "synced_at": "2026-12-31T01:14:24Z",
   "synced_event": "0475usx2u",
-  "synced_hash": "14848d70069ff2c7"
+  "synced_hash": "0446b9b2f0f39575"
 }
