@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-next-asyncimpl",
+  "items": [
+    "0476d8jb9"
+  ],
+  "kind": "pr",
+  "number": 904,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
