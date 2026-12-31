@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8252011037"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect duplicate resolved traits in a single bound list",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:56:37Z",
-  "synced_event": "0476od3em",
-  "synced_hash": "fc05905031acaaf4"
+  "synced_at": "2026-12-31T10:56:52Z",
+  "synced_event": "0476oef18",
+  "synced_hash": "146b83fab28f64b1"
 }
