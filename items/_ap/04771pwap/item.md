@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T15:28:16Z
+evidence: xowolwnlxvll tnkpnzmkuxon tsvuqqvtkloq ytqolxwyykwr wxpztuxtsqop pxtxozytkkpw yqlkszvvvtmw tvmkxrsknzky sxlsnxvryktp
 ---
 The rustc catalog lists deprecated_where_clause_location as an untracked default warning.
 
