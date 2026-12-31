@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Register clippy::verbose_bit_mask and compare original written controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T06:22:48Z",
+  "synced_event": "04769zom7",
+  "synced_hash": "c826006b3a56d9e1"
+}
