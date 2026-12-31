@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-inferred-widening",
+  "items": [
+    "047613x29"
+  ],
+  "kind": "pr",
+  "number": 811,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
