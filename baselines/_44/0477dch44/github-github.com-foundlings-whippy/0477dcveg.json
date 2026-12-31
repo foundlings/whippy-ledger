@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check wrapped boolean guard results",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T19:26:15Z",
+  "synced_event": "0477dch4t",
+  "synced_hash": "cefa90562a0a2c19"
+}
