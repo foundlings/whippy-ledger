@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2026-12-29T06:48:08Z
 discovered_from: 04729tfdm
+evidence: qupqyrllnrum
 ---
 The selected replay verified 1,210 blobs twice. Keep the scanner invocations isolated and share only fixture staging and the captured binaries.
 
