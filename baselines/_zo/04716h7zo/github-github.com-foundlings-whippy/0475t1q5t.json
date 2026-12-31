@@ -5,7 +5,7 @@
       "sha": "a93d57cf89123139"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239491346"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check macro scopes, assembly operands and C strings",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:27Z",
-  "synced_event": "0475i8v4b",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:19Z",
+  "synced_event": "0475t0fd1",
+  "synced_hash": "67834ad90ac8ae58"
 }

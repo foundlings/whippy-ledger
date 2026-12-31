@@ -5,7 +5,7 @@
       "sha": "fdb17110346891b5"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239470008"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check unhandled children, input and path operations",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:26Z",
-  "synced_event": "0475i8u7d",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:19Z",
+  "synced_event": "0475syq26",
+  "synced_hash": "d906c97f66c5fdf3"
 }

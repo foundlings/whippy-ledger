@@ -20,11 +20,11 @@
       "8239492893"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check invalid patterns and repeated regular expression construction",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:31Z",
-  "synced_event": "0475i8xco",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:23Z",
+  "synced_event": "0475t0kg4",
+  "synced_hash": "deab8aeb91f50414"
 }

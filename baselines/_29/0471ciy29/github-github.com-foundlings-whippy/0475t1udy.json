@@ -20,11 +20,11 @@
       "8239475399"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report proven same-type casts of direct local values",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:37Z",
-  "synced_event": "0475i921i",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:25Z",
+  "synced_event": "0475sz5fb",
+  "synced_hash": "a73946db5953c1ef"
 }

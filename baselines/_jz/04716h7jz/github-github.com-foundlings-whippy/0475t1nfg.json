@@ -5,7 +5,7 @@
       "sha": "91037c7da385526b"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -20,11 +20,11 @@
       "8239467000"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check nested futures and wake operations",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:23Z",
-  "synced_event": "0475i8tfb",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:37:15Z",
+  "synced_event": "0475syg7j",
+  "synced_hash": "e5e7b43b8152c226"
 }
