@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend inverted_saturating_sub to repeated primitive arithmetic operands in reversed saturation branches",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:18:35Z",
+  "synced_event": "04766tndd",
+  "synced_hash": "c529fbb77b6a3290"
+}

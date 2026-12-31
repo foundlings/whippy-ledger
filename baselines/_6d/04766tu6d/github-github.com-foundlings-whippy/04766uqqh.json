@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend infinite_iter to unbounded standard iterator adapters and consuming terminals including Vec and HashSet collection",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:18:35Z",
+  "synced_event": "04766tue5",
+  "synced_hash": "a2ebdd80469f1793"
+}
