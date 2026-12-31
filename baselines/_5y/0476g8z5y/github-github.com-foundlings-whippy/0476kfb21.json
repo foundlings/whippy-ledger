@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8249372857"
+      "8249372857",
+      "8250691866"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match inherent async method diagnostics in Clippy and nagz modes",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:52:20Z",
-  "synced_event": "0476k5kae",
-  "synced_hash": "b7b0d974d6cecf66"
+  "synced_at": "2026-12-31T09:56:12Z",
+  "synced_event": "0476kac66",
+  "synced_hash": "29e1036624645ce3"
 }

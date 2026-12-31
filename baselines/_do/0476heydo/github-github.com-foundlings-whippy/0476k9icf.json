@@ -5,7 +5,7 @@
       "sha": "e859b9bb2c614837"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8249396582"
+      "8249396582",
+      "8250691859"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Cover suspicious_operation_groupings in written Rust controls and UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:52:41Z",
-  "synced_event": "0476k5ub6",
-  "synced_hash": "f8a8266dfd5b453b"
+  "synced_at": "2026-12-31T09:56:12Z",
+  "synced_event": "0476kb27p",
+  "synced_hash": "cf1b0521bb5172fa"
 }

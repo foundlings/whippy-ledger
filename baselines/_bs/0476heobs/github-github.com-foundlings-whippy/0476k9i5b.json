@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8249392019"
+      "8249392019",
+      "8250691843"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Cover useless_conversion in written Rust controls and UI replay",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:52:41Z",
-  "synced_event": "0476k6bn4",
-  "synced_hash": "36fcbbdccde917e9"
+  "synced_at": "2026-12-31T09:56:12Z",
+  "synced_event": "0476kamcs",
+  "synced_hash": "2fd89d36a1b4884c"
 }
