@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report discarded calls returning a standard process Child",
     "type": ""
   },
-  "synced_at": "2026-12-31T17:36:21Z",
+  "synced_at": "2026-12-31T17:59:41Z",
   "synced_event": "0477937ko",
-  "synced_hash": "327e980cb22c92bc"
+  "synced_hash": "443b289effa8a4e6"
 }
