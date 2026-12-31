@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Cover needless_pass_by_ref_mut in written Rust controls and UI replay",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T08:55:24Z",
+  "synced_event": "0476hfaf8",
+  "synced_hash": "25813bf1786b3d81"
+}
