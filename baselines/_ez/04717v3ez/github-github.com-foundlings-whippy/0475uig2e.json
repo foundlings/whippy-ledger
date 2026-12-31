@@ -17,7 +17,7 @@
       "sha": "3fcf582db5fef466"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -39,7 +39,7 @@
     "title": "Remove 13 unrelated zero_sized_map_value requests from query reuse",
     "type": ""
   },
-  "synced_at": "2026-12-31T01:06:10Z",
+  "synced_at": "2026-12-31T01:07:04Z",
   "synced_event": "0475ufy26",
-  "synced_hash": "6a744d8ef1d40c5b"
+  "synced_hash": "5f901aac5fbdfd76"
 }
