@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T15:08:46Z", "commits": ["bb547e0e9066c09d5185678dc4e387eb0518fb5b"], "evidence_ref": "04770rg6m", "results": [{"actual": "scripts/check-negpair.py on baseline missed seven warning sites on lines 11 through 17 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "047706efu", "type": "observation"}
