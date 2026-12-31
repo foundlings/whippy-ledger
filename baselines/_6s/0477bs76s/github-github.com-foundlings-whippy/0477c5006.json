@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8262943715"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize matching unchecked methods in the same inherent impl",
     "type": ""
   },
-  "synced_at": "2026-12-31T18:53:55Z",
-  "synced_event": "0477c389w",
-  "synced_hash": "ef46d79a69af55d9"
+  "synced_at": "2026-12-31T19:01:19Z",
+  "synced_event": "0477c4s4t",
+  "synced_hash": "a5724001ca7e7b07"
 }
