@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8254165352"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize identity maps that reconstruct structs",
     "type": ""
   },
-  "synced_at": "2026-12-31T12:36:33Z",
-  "synced_event": "0476tae6x",
-  "synced_hash": "a3861b8abd8158e4"
+  "synced_at": "2026-12-31T12:37:07Z",
+  "synced_event": "0476tbab8",
+  "synced_hash": "dec5bdbe82e90434"
 }
