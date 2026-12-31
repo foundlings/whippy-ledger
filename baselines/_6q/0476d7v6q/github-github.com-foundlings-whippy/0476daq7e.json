@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8247653899"
+    ],
     "labels": [],
     "open": true,
     "title": "Register clippy::enum_glob_use and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:29:05Z",
-  "synced_event": "0476d7vff",
-  "synced_hash": "f22694cf95af02eb"
+  "synced_at": "2026-12-31T07:30:29Z",
+  "synced_event": "0476dadb5",
+  "synced_hash": "47e70802ec05499b"
 }
