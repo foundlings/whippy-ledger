@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Emit pinned fill edits for verified whole-slice loops",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T21:07:53Z",
+  "synced_event": "0477i9860",
+  "synced_hash": "68a037bc397909f8"
+}
