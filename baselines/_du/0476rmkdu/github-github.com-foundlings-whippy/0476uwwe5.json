@@ -5,7 +5,7 @@
       "sha": "7b6666e4dfb56c5d"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8254837470"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check direct compound assignments on standard owned strings and wrapping integers",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:07:36Z",
-  "synced_event": "0476utvmi",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T13:09:30Z",
+  "synced_event": "0476uwd9c",
+  "synced_hash": "0c951f0777153313"
 }

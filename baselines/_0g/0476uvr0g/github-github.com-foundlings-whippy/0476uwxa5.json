@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8254865300"
+    ],
     "labels": [],
     "open": true,
     "title": "Check 128-bit saturation literals and unsigned subtraction defaults",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:08:59Z",
-  "synced_event": "0476uvrc6",
-  "synced_hash": "bb2fdf087c056a88"
+  "synced_at": "2026-12-31T13:09:30Z",
+  "synced_event": "0476uwn7a",
+  "synced_hash": "78b739fe0a643514"
 }
