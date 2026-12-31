@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Distinguish Boolean values from borrowed receivers in obfuscated_if_else",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:43:37Z",
-  "synced_event": "0476y0q8q",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T14:15:44Z",
+  "synced_event": "0476y5iae",
+  "synced_hash": "be18c73a9ecf88b9"
 }
