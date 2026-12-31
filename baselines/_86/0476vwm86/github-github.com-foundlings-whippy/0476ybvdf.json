@@ -17,7 +17,7 @@
       "8256347670"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Add the opt-in fn_to_numeric_cast_any restriction lint",
     "type": ""
   },
