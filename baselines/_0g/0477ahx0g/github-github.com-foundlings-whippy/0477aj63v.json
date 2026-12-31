@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check const-to-mut casts on standard as_ptr calls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T18:28:41Z",
+  "synced_event": "0477ahxew",
+  "synced_hash": "94b1157bdf458ce8"
+}
