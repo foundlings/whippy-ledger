@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check omitted ABI strings in extern declarations",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:29:49Z",
+  "synced_at": "2026-12-31T15:37:34Z",
   "synced_event": "0477255aa",
-  "synced_hash": "96b53fae6a2c3593"
+  "synced_hash": "9f4f468fb61e47ba"
 }
