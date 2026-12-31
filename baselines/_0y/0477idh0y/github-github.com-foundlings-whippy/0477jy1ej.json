@@ -5,7 +5,7 @@
       "sha": "d54cd16148d3e913"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8265768972"
+      "8265768972",
+      "8266072312"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Emit the canonical PartialOrd body edit for verified Ord implementations",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:39:53Z",
-  "synced_event": "0477jx3fx",
-  "synced_hash": "dd8b069c23a36db1"
+  "synced_at": "2026-12-31T21:40:34Z",
+  "synced_event": "0477jxy2r",
+  "synced_hash": "763e8aca6ca08b0d"
 }
