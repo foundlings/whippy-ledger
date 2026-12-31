@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-next-repeatcall",
+  "items": [
+    "0476d8sap"
+  ],
+  "kind": "pr",
+  "number": 905,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
