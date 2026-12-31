@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T16:04:06Z
+evidence: tqkyorpmwrnp uvtlwvqtnkxn xkxlkmtvmlvt
 ---
 The pinned ordinary replay misses double_parens diagnostics on written Rust.
 
