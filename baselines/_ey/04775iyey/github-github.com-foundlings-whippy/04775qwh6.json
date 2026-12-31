@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Check emptiness through immutable written initializers",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:46:54Z",
-  "synced_event": "04775iyp3",
-  "synced_hash": "2be9f77bf04bec23"
+  "synced_at": "2026-12-31T16:50:31Z",
+  "synced_event": "04775koi2",
+  "synced_hash": "d18f35d130f23e05"
 }

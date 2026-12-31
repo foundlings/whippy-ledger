@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Check borrowed dynamic format counts",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:46:54Z",
-  "synced_event": "04775iym7",
-  "synced_hash": "2a1c3ea5bed1f138"
+  "synced_at": "2026-12-31T16:50:31Z",
+  "synced_event": "04775kaed",
+  "synced_hash": "4b7af4864c37b934"
 }
