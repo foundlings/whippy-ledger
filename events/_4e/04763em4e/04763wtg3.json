@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T04:18:33Z", "commits": ["4fc1efc675e23f824480dd83683f050ff159d71b"], "evidence_ref": "04763wtan", "results": [{"actual": "Six missing original primary sites, no extras. The pinned driver removed two test sites when the test exemption was enabled.", "check": 1, "outcome": "fail"}], "revision": "04763em51", "type": "observation"}
