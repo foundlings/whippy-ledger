@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "The pinned ordinary replay misses double_parens diagnostics on written Rust.\n\nStandard assert_eq arguments and substitution-free expressions in invoked same-file single-arm macro_rules templates. Check only unambiguous invocation identity. Exclude expansion, repeated template syntax, substitution-dependent expressions and fixes.\n\n- [ ] Compare the exact Rust 1.100 UI starts against the recorded baseline. Recover double_parens.rs starts 64:16 89:16 110:21 112:21 114:44.\n- [ ] Compare original driver controls at warn and deny in native and Clippy modes. Check allow, expect, clean versus served edit and reversal. Retain eight prior sites. Exclude unused templates, shadowed assertions, ordinary tuples, necessary delimiters and repetition syntax. Check invocation multiplicity against the driver. Require zero missing, extra, duplicate, severity or location differences and no stale served results.\n- [ ] Regenerate coverage, compare the full ordinary replay and run sh scripts/gate.sh. Keep all previous matches with zero indexed extras, duplicates, severity mismatches or failed inputs. The gate exits zero.",
-    "comments": [],
+    "comments": [
+      "8259039268"
+    ],
     "labels": [],
     "open": true,
     "title": "Check redundant parentheses in written macro arguments and templates",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:04:13Z",
-  "synced_event": "04773gbdp",
-  "synced_hash": "3ff19c69700121ba"
+  "synced_at": "2026-12-31T16:05:07Z",
+  "synced_event": "04773hhf1",
+  "synced_hash": "a5b8603b49d87294"
 }
