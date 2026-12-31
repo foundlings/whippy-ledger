@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Center the Whippy icon above the README heading",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:01:41Z",
+  "synced_at": "2026-12-31T09:03:17Z",
   "synced_event": "0476htg7m",
-  "synced_hash": "da71379a45e44aab"
+  "synced_hash": "dd9dc3ea198ec155"
 }
