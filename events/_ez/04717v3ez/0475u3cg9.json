@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:58:12Z", "commits": ["792b8e2f151bb90c45ab86def431567866ce3f84"], "evidence_ref": "0475u3c0b", "results": [{"actual": "Cold query reuse had 3+3+3+2+2 extra layout questions. Focused unrelated control requested four instead of zero.", "check": 1, "outcome": "fail"}], "revision": "0475sqa1o", "type": "observation"}
