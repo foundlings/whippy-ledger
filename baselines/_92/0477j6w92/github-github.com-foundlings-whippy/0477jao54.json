@@ -9,10 +9,10 @@
     "comments": [],
     "labels": [],
     "open": true,
-    "title": "Emit the canonical PartialOrd body edit for verified Ord implementations",
+    "title": "Emit the Clone clone_from removal for resolved Copy types",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:08:46Z",
-  "synced_event": "0477idhbg",
-  "synced_hash": "0be3137c84d758f7"
+  "synced_at": "2026-12-31T21:27:28Z",
+  "synced_event": "0477j6weg",
+  "synced_hash": "8577e39b320299a6"
 }

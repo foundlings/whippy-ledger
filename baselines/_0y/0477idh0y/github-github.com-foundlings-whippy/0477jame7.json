@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8265768972"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Emit the canonical PartialOrd body edit for verified Ord implementations",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T21:27:26Z",
+  "synced_event": "0477j4tej",
+  "synced_hash": "dd8b069c23a36db1"
+}

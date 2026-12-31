@@ -9,10 +9,10 @@
     "comments": [],
     "labels": [],
     "open": true,
-    "title": "Emit pinned fill edits for verified whole-slice loops",
+    "title": "Emit iterator loop header edits for proven owned and borrowed receivers",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:07:53Z",
-  "synced_event": "0477i9860",
-  "synced_hash": "68a037bc397909f8"
+  "synced_at": "2026-12-31T21:27:27Z",
+  "synced_event": "0477j9jc3",
+  "synced_hash": "3211b345885786b8"
 }
