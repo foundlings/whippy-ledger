@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Scan locked workspaces with default Cargo features disabled",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T23:36:48Z",
+  "synced_event": "0477qn4dg",
+  "synced_hash": "be7457b6f415ec21"
+}
