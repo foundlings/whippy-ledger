@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T13:41:11Z", "commits": ["9824a04b08a3c0e2b0fb83bfa0000a36f0586373"], "evidence_ref": "0476wgbah", "results": [{"actual": "Both then and then_some produced false positives at 3:13 and 7:13 and missed explicit dereferences at 6:13 and 10:13.", "check": 1, "outcome": "fail"}], "revision": "0476wd76t", "type": "observation"}
