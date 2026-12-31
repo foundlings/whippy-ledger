@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-semver-unreachable-item",
+  "items": [
+    "0477nrue1"
+  ],
+  "kind": "pr",
+  "number": 1107,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
