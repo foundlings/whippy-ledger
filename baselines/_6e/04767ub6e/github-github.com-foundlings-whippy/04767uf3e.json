@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Extend enum_clike_unportable_variant to 64-bit isize and usize fieldless enum discriminants with a cast of i32::MIN minus one or a qualified integer trait constant",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T05:38:50Z",
+  "synced_event": "04767ub7x",
+  "synced_hash": "6ed23f5098cfb537"
+}
