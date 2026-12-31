@@ -1,0 +1,26 @@
+{
+  "cmap": {
+    "8259187860": {
+      "ledger": "04773qffq",
+      "sha": "d2cc1a4af601b3a7"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The pinned ordinary replay misses unnecessary_result_map_or_else diagnostics on written Rust.\n\nStandard Result::map_or_else with temporary forwarding, flat tuple reconstruction and explicit tail returns. Reuse the Option evidence where applicable. Exclude fixes and general data flow.\n\n- [x] Compare the exact Rust 1.100 UI starts against the recorded baseline. Recover unnecessary_result_map_or_else.rs starts 23:5 35:5 87:5 92:5 104:5.\n- [x] Compare original driver controls at warn and deny in native and Clippy modes. Check allow, expect, clean versus served edit and reversal. Preserve two earlier starts and the Option controls. Exclude tuple reordering, changed values, side effects, coercion, shadowing and custom receivers. Require zero missing, extra, duplicate, severity or location differences and no stale served results.\n- [x] Regenerate coverage, compare the full ordinary replay and run sh scripts/gate.sh. Keep all previous matches with zero indexed extras, duplicates, severity mismatches or failed inputs. The gate exits zero.",
+    "comments": [
+      "8258134914"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Recognize forwarded Result success callbacks",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T16:03:06Z",
+  "synced_event": "04773hsf1",
+  "synced_hash": ""
+}
