@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Register clippy::unused_async_trait_impl and compare original written controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T07:29:20Z",
+  "synced_event": "0476d8jfz",
+  "synced_hash": "d7bf76e82c05fefc"
+}
