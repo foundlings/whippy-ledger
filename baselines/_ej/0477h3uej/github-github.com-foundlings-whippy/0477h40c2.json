@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check implicit borrowed iteration for standard slices and paths",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T20:42:45Z",
+  "synced_event": "0477h3uf4",
+  "synced_hash": "dc1f4f379f247cbc"
+}
