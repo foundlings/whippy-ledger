@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Protect live comparison of Drop and NaN warnings",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:13:47Z",
-  "synced_event": "04773xqg8",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:14:45Z",
+  "synced_event": "04773z0nf",
+  "synced_hash": "516022a0b1a103d1"
 }
