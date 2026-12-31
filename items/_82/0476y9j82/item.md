@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:18:04Z
+evidence: lrmqpzxqwqqy rqzqtszvqskm usrzsuszkoyz nwyxossxoypw
 ---
 The opt-in clone_on_ref_ptr restriction is untracked across 13 indexed starts.
 
