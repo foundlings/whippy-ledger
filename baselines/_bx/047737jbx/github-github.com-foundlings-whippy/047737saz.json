@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8258908048"
+    ],
     "labels": [],
     "open": true,
     "title": "Compare arrayvec library and test diagnostics separately",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:59:07Z",
-  "synced_event": "047737jey",
-  "synced_hash": "c331233ceb402101"
+  "synced_at": "2026-12-31T15:59:22Z",
+  "synced_event": "047737u2p",
+  "synced_hash": "0cce1d1273ec0ae3"
 }
