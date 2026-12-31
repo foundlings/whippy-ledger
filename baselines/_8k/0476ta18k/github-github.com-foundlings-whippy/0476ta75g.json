@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Classify direct function pointer casts and isize destinations",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T12:36:22Z",
+  "synced_event": "0476ta1fo",
+  "synced_hash": "d1b95069903f01f5"
+}
