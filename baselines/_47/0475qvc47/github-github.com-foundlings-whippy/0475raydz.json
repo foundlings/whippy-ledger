@@ -5,7 +5,7 @@
       "sha": "56b399901c570082"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8238718586"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve ten needless_nonzero_get operator warnings and removal edits",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:00:41Z",
-  "synced_event": "0475rak4y",
-  "synced_hash": "9c62418a72aef516"
+  "synced_at": "2026-12-31T00:01:27Z",
+  "synced_event": "0475rav7s",
+  "synced_hash": "31001cd1f9ce6e38"
 }
