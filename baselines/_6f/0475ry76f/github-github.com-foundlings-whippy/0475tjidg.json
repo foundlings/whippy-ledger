@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve ten unwrap_or_default warnings for map entries and Option fallbacks",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:46:44Z",
+  "synced_at": "2026-12-31T00:47:16Z",
   "synced_event": "0475t5mfx",
-  "synced_hash": "240f0ab3cbdaf63b"
+  "synced_hash": "89120a84e64c6231"
 }
