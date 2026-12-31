@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "The pinned ordinary replay misses doc_suspicious_footnotes diagnostics on written Rust.\n\nDirect raw doc attributes and source-mapped references in cooked doc strings with newline and backslash escapes. Collect definitions across fragments. Exclude conditional docs, expansion, unsupported escapes and fixes.\n\n- [ ] Compare the exact Rust 1.100 UI starts against the recorded baseline. Recover doc_suspicious_footnotes.rs starts 39:13 56:13 91:9.\n- [ ] Compare original driver controls at warn and deny in native and Clippy modes. Check allow, expect, clean versus served edit and reversal. Retain eight previous sites. Exclude references defined in another attribute or after escaped newlines, escaped labels, oversized numeric labels and code spans. Require zero missing, extra, duplicate, severity or location differences and no stale served results.\n- [ ] Regenerate coverage, compare the full ordinary replay and run sh scripts/gate.sh. Keep all previous matches with zero indexed extras, duplicates, severity mismatches or failed inputs. The gate exits zero.",
-    "comments": [],
+    "comments": [
+      "8259034250"
+    ],
     "labels": [],
     "open": true,
     "title": "Check footnotes across written documentation attributes",
@@ -14,5 +17,5 @@
   },
   "synced_at": "2026-12-31T16:04:13Z",
   "synced_event": "04773gbc6",
-  "synced_hash": "87f961c1f8238a82"
+  "synced_hash": ""
 }
