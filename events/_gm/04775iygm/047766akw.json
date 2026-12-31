@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T16:59:30Z", "commits": ["6c56c08080791fb240760e9acaea1c847cba3785"], "evidence_ref": "047766aeg", "results": [{"actual": "The baseline lacks the shared-reference diagnostic at 114:13. The implementation retained 45 sites and recovered this one with zero extras.", "check": 1, "outcome": "fail"}], "revision": "04775iyui", "type": "observation"}
