@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8262269722"
+    ],
     "labels": [],
     "open": true,
     "title": "Check explicitly inferred cast targets",
     "type": ""
   },
-  "synced_at": "2026-12-31T18:28:41Z",
-  "synced_event": "0477ahofe",
-  "synced_hash": "115be0e353e3aaef"
+  "synced_at": "2026-12-31T18:29:57Z",
+  "synced_event": "0477ajn9r",
+  "synced_hash": "3481ff13f71fd6a1"
 }
