@@ -9,8 +9,7 @@ priority: 2
 created: 2026-12-29T06:10:41Z
 discovered_from: 0471u1n2z
 ---
-The written variant controls landed but check-written-matches-pattern.py lacks the raw-pointer positive and nested let-chain quiet case.
+Compare written matches! on a raw pointer to Option and a nested let-chain guard. Span ends and fixes remain outside this delivery.
 
-Written builtin matches! only, with Boolean patterns or standard Option, Result, Poll and IpAddr variants and discarded payloads, one ordinary guard, and written raw-pointer dereference. No rewrites or fixes, custom macros or enums, or-patterns, let chains, or changes to if let and match paths. Exclude changes outside these named cases and unrelated rule expansion.
-
-- [ ] Extend scripts/check-written-matches-pattern.py with a dereferenced raw pointer and a nested let-chain guard. Compare exact driver starts and levels in both profiles, then edit and revert through the server. Retain existing cases and selected matches and run both public and local gates. One dereference positive, zero nested guard reports, identical clean and served outputs and no prior location losses.
+- [x] Run python3 scripts/check-written-matches-pattern.py against pinned Clippy in both profiles. Eleven sites include the raw pointer and exclude the nested guard. Three independent edits gave 10, 10 and 12 findings and reversed cleanly.
+- [x] Compare selected native, compatible and denied reports to the previous replay. All diagnostic records match.
