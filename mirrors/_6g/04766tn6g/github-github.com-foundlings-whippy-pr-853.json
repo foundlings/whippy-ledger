@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-deny-math",
+  "items": [
+    "04766tn6g"
+  ],
+  "kind": "pr",
+  "number": 853,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
