@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect unused mutable reference parameters beyond Vec",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:07:02Z",
+  "synced_at": "2026-12-31T11:19:03Z",
   "synced_event": "0476pf0cm",
-  "synced_hash": "c9d0619c7843e552"
+  "synced_hash": "40927e5d824b4d74"
 }

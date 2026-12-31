@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check authored Instant and Duration subtraction",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:01:42Z",
+  "synced_at": "2026-12-31T11:19:03Z",
   "synced_event": "0476pebbk",
-  "synced_hash": "e8bf98514e8153ea"
+  "synced_hash": "87ff7fd955f5c3f4"
 }
