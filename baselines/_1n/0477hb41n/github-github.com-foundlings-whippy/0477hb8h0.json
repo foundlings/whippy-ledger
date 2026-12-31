@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check function item references formatted as pointers",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T20:46:58Z",
+  "synced_event": "0477hb495",
+  "synced_hash": "7c6be6080df9e0db"
+}
