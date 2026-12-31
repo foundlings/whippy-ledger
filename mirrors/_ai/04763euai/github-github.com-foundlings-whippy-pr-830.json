@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-negative-test-cfg",
+  "items": [
+    "04763euai"
+  ],
+  "kind": "pr",
+  "number": 830,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
