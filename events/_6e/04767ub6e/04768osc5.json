@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:55:57Z", "commits": ["7165c53137fb2a698136f1e4963b9c9178f71228"], "evidence_ref": "04768osc1", "results": [{"actual": "Baseline compared with Rust 1.100, zero extras, missing enum discriminant warnings at 5:5 and 11:5.", "check": 1, "outcome": "fail"}], "revision": "04767ub7x", "type": "observation"}
