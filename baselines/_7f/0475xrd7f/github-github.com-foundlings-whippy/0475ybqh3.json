@@ -5,7 +5,7 @@
       "sha": "d57c2a31aa908e0c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8241754085"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Restore strict workspace Clippy across resolved rules, worker and CLI",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:23:48Z",
-  "synced_event": "0475yb9fv",
-  "synced_hash": "58b626050ed42b43"
+  "synced_at": "2026-12-31T02:24:48Z",
+  "synced_event": "0475ybmc3",
+  "synced_hash": "09ae54cb179a240d"
 }
