@@ -17,11 +17,11 @@
       "8258229830"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize constant chunk sizes without evaluating inspected code",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:32:10Z",
-  "synced_event": "04771vjsp",
-  "synced_hash": "49bad44d855bad10"
+  "synced_at": "2026-12-31T15:33:24Z",
+  "synced_event": "04771xpdd",
+  "synced_hash": "d9de72bb4dd7b1dc"
 }

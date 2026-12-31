@@ -17,11 +17,11 @@
       "8258229874"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check consecutive unary negations against rustc",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:32:12Z",
-  "synced_event": "04771vjid",
-  "synced_hash": "afe0bd7006854bf3"
+  "synced_at": "2026-12-31T15:33:24Z",
+  "synced_event": "04771y16f",
+  "synced_hash": "776e314ad24d9ed8"
 }
