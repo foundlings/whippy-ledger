@@ -5,7 +5,7 @@
       "sha": "72b772393e9b56e1"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8254837498"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Prove active Cell initializers in associated constants",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:07:36Z",
-  "synced_event": "0476utvix",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T13:09:09Z",
+  "synced_event": "0476uw2cn",
+  "synced_hash": "98d6bc665afd21c7"
 }

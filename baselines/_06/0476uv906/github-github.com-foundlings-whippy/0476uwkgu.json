@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8254861698"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize repeated sums, literals, Duration and references in manual_abs_diff",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:08:34Z",
-  "synced_event": "0476uv9h2",
-  "synced_hash": "e81ab815ff722834"
+  "synced_at": "2026-12-31T13:09:17Z",
+  "synced_event": "0476uwcay",
+  "synced_hash": "da56af2aac1aa7ad"
 }
