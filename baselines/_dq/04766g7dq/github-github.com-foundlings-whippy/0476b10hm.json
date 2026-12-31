@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8246744475": {
+      "ledger": "0476b15uc",
+      "sha": "65f13e62ee4d95fc"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -8,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8244976799"
+      "8244976799",
+      "8246744475"
     ],
     "labels": [],
     "open": true,
     "title": "Check semantic cache access in both modes during severity switches",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:12:17Z",
-  "synced_event": "04766kjdo",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T06:44:35Z",
+  "synced_event": "0476b15uc",
+  "synced_hash": "43961f53f79c1835"
 }
