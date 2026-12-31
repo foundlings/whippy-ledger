@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:23:38Z", "note": "Binding and reachability work moved to #239 and the completed private function, parameter and cfg checks under #29.", "reason": "superseded", "superseded_by": "0470trr37", "type": "closed"}
