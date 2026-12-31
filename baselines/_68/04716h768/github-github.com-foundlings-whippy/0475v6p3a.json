@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8219920945": {
+      "ledger": "0474qh9cj",
+      "sha": "52e1fbd4421c7cbe"
+    },
+    "8239516384": {
+      "ledger": "0475syz2j",
+      "sha": "7e454b3a521b2c09"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "A direct recursive PartialEq comparison was missed when the method operand was named rhs.\n\n- [x] Run python3 scripts/check-recursive_calls.py against pinned Clippy in both profiles. Each spelling matched one warning at 4:5 with the same message. Pointer equality stayed quiet, four served reversals matched clean reports and all six original controls passed.",
+    "comments": [
+      "8158871048",
+      "8219920945",
+      "8234840558",
+      "8239516384",
+      "8240330424"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Detect recursive PartialEq::eq with rhs as the parameter",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:20:38Z",
+  "synced_event": "0475v4f4w",
+  "synced_hash": "ab41e84800d48101"
+}
