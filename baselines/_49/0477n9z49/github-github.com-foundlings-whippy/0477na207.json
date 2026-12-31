@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect written for loops over unordered standard hash types",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T22:28:22Z",
+  "synced_event": "0477n9z5h",
+  "synced_hash": "aecfd3acde62f44c"
+}
