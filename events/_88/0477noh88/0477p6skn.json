@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T23:07:17Z", "commits": ["5896fa08549378b3a73280cb5c55d5e6ea114fa9"], "evidence_ref": "0477p6sfn", "results": [{"actual": "Pinned control at package Rust 1.72 reports no lint at 3:5, while baseline Whippy emits an extra; the scoped positive at 11:5 remains present.", "check": 1, "outcome": "fail"}], "revision": "0477nohgp", "type": "observation"}
