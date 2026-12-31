@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T16:24:39Z", "commits": ["615e2d49aba1ed4fc1980db4ebf708e1afa36480"], "evidence_ref": "04774gj86", "results": [{"actual": "Pinned replay missed 39:13, 56:13 and 91:9. Baseline Whippy also missed all three direct raw and cooked control sites.", "check": 1, "outcome": "fail"}], "revision": "04773gbc6", "type": "observation"}
