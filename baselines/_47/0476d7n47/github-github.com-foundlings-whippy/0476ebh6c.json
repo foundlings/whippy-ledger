@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Register clippy::undocumented_unsafe_blocks and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:30:15Z",
+  "synced_at": "2026-12-31T07:51:25Z",
   "synced_event": "0476da4fg",
-  "synced_hash": ""
+  "synced_hash": "0c1ab09a8dbc4668"
 }
