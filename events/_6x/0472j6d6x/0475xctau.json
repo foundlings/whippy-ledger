@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T02:04:58Z", "commits": ["9f31432e35bf59f5a97a2d4b3c83547302fb2d9b"], "evidence_ref": "0475xct8p", "results": [{"actual": "Seven primary warnings matched but all six tentative rename edits were missing from the JSON report.", "check": 1, "outcome": "fail"}], "revision": "0475i931o", "type": "observation"}
