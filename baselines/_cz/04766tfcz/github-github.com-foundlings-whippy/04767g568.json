@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Extend mut_from_ref to elided shared receiver or single shared input lifetime returning mutable references including trait declarations and unsafe functions",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:20:52Z",
+  "synced_at": "2026-12-31T05:31:07Z",
   "synced_event": "047675y8u",
-  "synced_hash": "720736cbf3efa53f"
+  "synced_hash": "09d93a7ba72fe3d2"
 }
