@@ -5,7 +5,7 @@
       "sha": "e42163f0818a9251"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
