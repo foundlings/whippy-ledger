@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize active must-use attributes and ControlFlow payloads",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:19:07Z",
-  "synced_event": "0476y9k9o",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T14:20:25Z",
+  "synced_event": "0476ydagw",
+  "synced_hash": "d1031ee109a04ca3"
 }
