@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T14:57:04Z
+evidence: kkvmvztnrszv zuywwqquurkp nqwspunrnouz yoqloontxxwu mntyqmlrwmlu rnoqvklsvryx pztunlkzwtrp lnqzpmntolsw vozxpskrvstz
 ---
 The rustc catalog lists async_fn_in_trait as an untracked default warning.
 
