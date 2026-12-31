@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Honor the enum Default derivation minimum Rust version",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T23:39:54Z",
+  "synced_event": "0477qsg2b",
+  "synced_hash": "2a939e569d8d70e8"
+}
