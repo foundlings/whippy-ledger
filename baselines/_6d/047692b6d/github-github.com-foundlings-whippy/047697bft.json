@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8245975202"
+    ],
     "labels": [],
     "open": true,
     "title": "Extend manual_split_once to adjacent let bindings consuming a standard splitn or rsplitn iterator with limit two via two next calls using matching unwrap or question mark",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:04:36Z",
-  "synced_event": "047692b9k",
-  "synced_hash": "a2af032ad0359b8c"
+  "synced_at": "2026-12-31T06:06:46Z",
+  "synced_event": "047693y64",
+  "synced_hash": "0c07fcdc15d7e6c2"
 }
