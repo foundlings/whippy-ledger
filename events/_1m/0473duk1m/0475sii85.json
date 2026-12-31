@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:26:13Z", "author": "887", "key": "review-main-53f1cc7e", "text": "Direct generic calls and Command args still collect file facts before rejecting calls without an immutable borrow, and the zero-lookup trace is absent.", "type": "commented"}
