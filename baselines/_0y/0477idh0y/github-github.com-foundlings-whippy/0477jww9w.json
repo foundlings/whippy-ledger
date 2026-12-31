@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Emit the canonical PartialOrd body edit for verified Ord implementations",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:33:41Z",
+  "synced_at": "2026-12-31T21:39:53Z",
   "synced_event": "0477jv6q2",
-  "synced_hash": "92a45c4367cd7e77"
+  "synced_hash": "dd8b069c23a36db1"
 }
