@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check redundant crate visibility inside non-exported inline modules",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:46:06Z",
+  "synced_at": "2026-12-31T11:11:38Z",
   "synced_event": "0476ozd55",
-  "synced_hash": "ae7b412180222335"
+  "synced_hash": "445a41e969cf270b"
 }
