@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve ten field_reassign_with_default misses across statement lists",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T00:07:24Z",
+  "synced_event": "0475rm4jx",
+  "synced_hash": "e88bd76fe5db17bd"
+}
