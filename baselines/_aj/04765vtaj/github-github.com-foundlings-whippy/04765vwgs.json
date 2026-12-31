@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check cross-mode invalidation for arithmetic macro selection",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:58:51Z",
+  "synced_event": "04765vtfz",
+  "synced_hash": "14d140e7b5e70ef8"
+}
