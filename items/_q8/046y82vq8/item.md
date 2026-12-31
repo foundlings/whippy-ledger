@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-27T06:27:05Z
+evidence: rrpxozyy yunmroou ylrrqtkm
 ---
 The 131 pinned locations now match but source_policy still treats configured arithmetic exemptions as unhandled.
 
