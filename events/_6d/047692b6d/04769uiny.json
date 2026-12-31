@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T06:19:43Z", "commits": ["524cf8d3b80ea43998bdf28318e7bad2c5fab9f8"], "evidence_ref": "04769uifg", "results": [{"actual": "check-indirect-split.py on the baseline missed six Rust 1.100 warnings at column 5 of lines 4, 7, 10, 13, 19 and 22 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "047692b9k", "type": "observation"}
