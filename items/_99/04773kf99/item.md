@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T16:06:30Z
+evidence: zwzskuxquqry xkkotutumsso orxpspzovqko ookqryuzotxr xkxlkmtvmlvt
 ---
 The rustc catalog lists drop_bounds and dyn_drop as untracked.
 
