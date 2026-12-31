@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8242044797"
+    ],
     "labels": [],
     "open": true,
     "title": "Regenerate the Clippy catalog for zero_sized_map_values",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:38:40Z",
-  "synced_event": "0475yzzie",
-  "synced_hash": "1ed11dd340cfaa14"
+  "synced_at": "2026-12-31T02:43:05Z",
+  "synced_event": "0475z1adi",
+  "synced_hash": "e0482e38eb724b72"
 }
