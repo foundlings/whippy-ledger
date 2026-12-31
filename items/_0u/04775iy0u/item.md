@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T16:46:28Z
+evidence: xtzumzrsqsoy smlksytszuqo rqlpovlopolq rnqxqnmnxvsl
 ---
 The pinned ordinary replay misses useless_borrows_in_formatting diagnostics on written Rust.
 
