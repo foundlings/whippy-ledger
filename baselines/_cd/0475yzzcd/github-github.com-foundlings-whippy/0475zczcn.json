@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8242183536": {
+      "ledger": "0475zd3cb",
+      "sha": "953349d3ac40807e"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +20,7 @@
     "title": "Regenerate the Clippy catalog for zero_sized_map_values",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:43:05Z",
-  "synced_event": "0475z1adi",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T02:45:59Z",
+  "synced_event": "0475zd3cb",
+  "synced_hash": "603704560b419f7d"
 }
