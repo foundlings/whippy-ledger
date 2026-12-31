@@ -1,8 +1,8 @@
 {
   "cmap": {
-    "8246744601": {
-      "ledger": "0476b15ro",
-      "sha": "ab178d4d0eb4a1fa"
+    "8246744485": {
+      "ledger": "0476b15n4",
+      "sha": "3ac8737422803b3a"
     }
   },
   "column": "In progress",
@@ -13,15 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8244862187",
-      "8246744601"
+      "8243401581",
+      "8246744485"
     ],
     "labels": [],
     "open": true,
-    "title": "Verify profile switches across both target modes and differing defaults",
+    "title": "Read the tracked Clippy configuration once under literal Git path handling",
     "type": ""
   },
   "synced_at": "2026-12-31T06:44:35Z",
-  "synced_event": "0476b15ro",
-  "synced_hash": "34e210d99545b53d"
+  "synced_event": "0476b15n4",
+  "synced_hash": ""
 }
