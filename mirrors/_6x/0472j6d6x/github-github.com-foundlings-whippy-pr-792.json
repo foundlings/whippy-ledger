@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "whippy-test-rename-groups",
+  "items": [
+    "0472j6d6x"
+  ],
+  "kind": "pr",
+  "number": 792,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
