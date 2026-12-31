@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8266339940"
+    ],
     "labels": [],
     "open": true,
     "title": "Catch returning Option and Result and_then closures",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:50:52Z",
-  "synced_event": "0477kb1gr",
-  "synced_hash": "85a61e0725a6764a"
+  "synced_at": "2026-12-31T21:54:13Z",
+  "synced_event": "0477km7da",
+  "synced_hash": "eab7403a267fc4df"
 }
