@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2026-12-29T06:10:41Z
 discovered_from: 0471u1n2z
+evidence: kqyuvpyttmrt
 ---
 Compare written matches! on a raw pointer to Option and a nested let-chain guard. Span ends and fixes remain outside this delivery.
 
