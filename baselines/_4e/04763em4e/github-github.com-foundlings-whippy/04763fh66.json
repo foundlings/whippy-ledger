@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8243807263"
+    ],
     "labels": [],
     "open": true,
     "title": "Report direct standard dbg macro calls with test configuration",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:08:36Z",
-  "synced_event": "04763em51",
-  "synced_hash": "b1d46d37bf02820d"
+  "synced_at": "2026-12-31T04:09:04Z",
+  "synced_event": "04763feq7",
+  "synced_hash": "d90368a20428fb12"
 }
