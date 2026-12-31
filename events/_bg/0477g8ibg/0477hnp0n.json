@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T20:53:39Z", "commits": ["e4f90fb70ba09c0191d0df4bdf1ea46d26803d7b"], "evidence_ref": "0477hnp01", "results": [{"actual": "Both pinned Rust drivers found the three original full spans. Public main 48bedcade0bb omitted those three starts at 7:18, 8:25 and 10:18.", "check": 1, "outcome": "fail"}], "revision": "0477g8ih9", "type": "observation"}
