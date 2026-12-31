@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Verify profile switches across both target modes and differing defaults",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:05:05Z",
+  "synced_at": "2026-12-31T05:08:35Z",
   "synced_event": "0476682bu",
-  "synced_hash": "34e210d99545b53d"
+  "synced_hash": "96d5d9baa17ee9df"
 }
