@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T16:06:30Z
+evidence: tqpnzslymxlr tvlyxruwrvus mpvurwrzpuvz tsykvlovssop roxyrlnkpuvn zqwsommtkqun xkxlkmtvmlvt
 ---
 The rustc catalog lists invalid_nan_comparisons as untracked.
 
