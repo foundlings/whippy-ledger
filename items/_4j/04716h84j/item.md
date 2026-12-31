@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-28T17:38:21Z
+evidence: nyyzmnzwnzly
 ---
 MSRV edits pass but check-version_policy.py reports warnings for package and workspace conflicts where the pinned driver emits errors at 14:1 and 18:1.
 
