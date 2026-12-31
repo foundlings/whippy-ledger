@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish live boxed places from moved or shadowed bindings",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T19:56:29Z",
+  "synced_event": "0477eugd2",
+  "synced_hash": "0149c57634e344d1"
+}
