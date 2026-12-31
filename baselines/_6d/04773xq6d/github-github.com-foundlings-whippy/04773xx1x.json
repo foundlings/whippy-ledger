@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Protect live comparison of Drop and NaN warnings",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T16:13:47Z",
+  "synced_event": "04773xqg8",
+  "synced_hash": "6f087cdc8c9c4ce4"
+}
