@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8265034112"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish function items from pointers in integer casts",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:26:25Z",
-  "synced_event": "0477g8ih9",
-  "synced_hash": "b9723aac637be3c4"
+  "synced_at": "2026-12-31T20:45:34Z",
+  "synced_event": "0477h8n5h",
+  "synced_hash": "ce4712482908a31b"
 }
