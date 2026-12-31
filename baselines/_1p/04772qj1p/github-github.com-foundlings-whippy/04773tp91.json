@@ -3,6 +3,10 @@
     "8259190132": {
       "ledger": "04773qfsy",
       "sha": "eb107e1299df462e"
+    },
+    "8259190203": {
+      "ledger": "04773qfsy",
+      "sha": "eb107e1299df462e"
     }
   },
   "column": "Done",
@@ -13,14 +17,16 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8258681340"
+      "8258681340",
+      "8259190132",
+      "8259190203"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Restore live coverage for four compiler warnings",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:52:36Z",
-  "synced_event": "04772tucg",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:11:23Z",
+  "synced_event": "04773sh4y",
+  "synced_hash": "8dca02e7e6282cbc"
 }

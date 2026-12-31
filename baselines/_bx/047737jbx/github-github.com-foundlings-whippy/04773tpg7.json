@@ -3,6 +3,10 @@
     "8259190058": {
       "ledger": "04773qft3",
       "sha": "38f4b698985a4794"
+    },
+    "8259190318": {
+      "ledger": "04773qft3",
+      "sha": "38f4b698985a4794"
     }
   },
   "column": "Done",
@@ -13,14 +17,16 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8258908048"
+      "8258908048",
+      "8259190058",
+      "8259190318"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare arrayvec library and test diagnostics separately",
     "type": ""
   },
-  "synced_at": "2026-12-31T16:02:01Z",
-  "synced_event": "047738oin",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T16:11:23Z",
+  "synced_event": "04773sra8",
+  "synced_hash": "828b9b9f7ce1dd62"
 }
