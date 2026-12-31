@@ -5,7 +5,7 @@
       "sha": "5bb047cc2e5837e7"
     }
   },
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 28,
   "priority": "P2",
@@ -22,7 +22,7 @@
     "title": "Honor arithmetic_side_effects exemptions on integer operators and methods",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:31:15Z",
+  "synced_at": "2026-12-31T03:15:11Z",
   "synced_event": "0475zkfdv",
-  "synced_hash": "3132834e95f9abba"
+  "synced_hash": "af15aef70c311248"
 }
