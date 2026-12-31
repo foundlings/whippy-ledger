@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Register clippy::elidable_lifetime_names and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:31:38Z",
+  "synced_at": "2026-12-31T07:53:18Z",
   "synced_event": "0476dbwg6",
-  "synced_hash": "67e18d4a376c1b06"
+  "synced_hash": "b2e3eb5a48adad15"
 }
