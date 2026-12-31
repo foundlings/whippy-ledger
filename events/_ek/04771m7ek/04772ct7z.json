@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T15:41:38Z", "previous_owner": "887", "reason": "Resolve an inconsistency between the custom receiver exclusion and the required String extension trait positive at 37:8.", "type": "released"}
