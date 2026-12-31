@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T04:18:25Z", "commits": ["81acc4ba551c6db6fe0f548622ec949b5f14d361"], "evidence_ref": "04763wk6a", "results": [{"actual": "Clippy emitted eleven original and ten edited warnings. The baseline missed eleven original primary sites with no extras.", "check": 1, "outcome": "fail"}], "revision": "047635r9g", "type": "observation"}
