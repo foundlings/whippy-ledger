@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check never-returning calls in short-circuit expressions",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:01:07Z",
+  "synced_at": "2026-12-31T19:12:18Z",
   "synced_event": "0477co29n",
-  "synced_hash": "59408007c032395f"
+  "synced_hash": "b15b868ec14e0a63"
 }
