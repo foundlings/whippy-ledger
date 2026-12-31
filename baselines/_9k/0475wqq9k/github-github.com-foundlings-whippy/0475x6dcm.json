@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8241278879": {
+      "ledger": "0475x4s9o",
+      "sha": "8d48814a6f308e5b"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Rust 1.100 reported 48 library errors and two test casts. The separate syntax cleanup retains local, reasoned fallback arms and leaves the workspace lint policy unchanged.\n\n- [x] Pass strict syntax Clippy and all 340 syntax unit tests.\n- [x] Verify unchanged ordinary UI records and 9,341 diagnostic rows.",
+    "comments": [
+      "8241124374",
+      "8241278879"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Clear 50 existing strict Clippy errors in whippy-syntax-rules",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T02:01:18Z",
+  "synced_event": "0475x6f04",
+  "synced_hash": "0890d02aedcc450e"
+}
