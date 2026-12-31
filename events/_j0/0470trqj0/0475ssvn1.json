@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:31:40Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "prs": [265], "reason": "Nine fallback cases matched including the two map_or_else receiver kinds, with lazy calls and transformed values distinguished.", "type": "completed"}
