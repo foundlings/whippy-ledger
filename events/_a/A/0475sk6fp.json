@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:27:11Z", "key": "title", "new": "Validate non-compiling diagnostics and large-workspace scan costs", "old": "Build a fast independent Rust linter without compiling inspected projects", "type": "field"}
