@@ -9,7 +9,7 @@
       "sha": "e0b4f779d617b1d5"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -22,11 +22,11 @@
       "8248991642"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::checked_conversions and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:46Z",
-  "synced_event": "0476ggdsm",
-  "synced_hash": "c43bc073b055a60e"
+  "synced_at": "2026-12-31T08:43:48Z",
+  "synced_event": "0476gva5o",
+  "synced_hash": "98b1a5bd337e924f"
 }

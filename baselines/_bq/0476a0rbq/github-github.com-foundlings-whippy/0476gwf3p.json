@@ -9,7 +9,7 @@
       "sha": "569cbce0900cfa6b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -22,11 +22,11 @@
       "8248992853"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::manual_assert and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:47Z",
-  "synced_event": "0476ggdwr",
-  "synced_hash": "a04731e4120e7e1a"
+  "synced_at": "2026-12-31T08:43:48Z",
+  "synced_event": "0476gvo1x",
+  "synced_hash": "62ec6a72de7f8fa5"
 }
