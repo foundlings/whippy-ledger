@@ -17,7 +17,7 @@
       "sha": "21b1c3981d1251fd"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -35,11 +35,11 @@
       "8240645244"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check matches! on raw-pointer dereferences and nested let-chain guards",
     "type": ""
   },
-  "synced_at": "2026-12-31T01:29:48Z",
-  "synced_event": "0475vp9ez",
-  "synced_hash": "3aed613d91935f57"
+  "synced_at": "2026-12-31T01:31:07Z",
+  "synced_event": "0475vpjba",
+  "synced_hash": "0ea19dbb61986ddd"
 }
