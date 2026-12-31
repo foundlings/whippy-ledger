@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Protect both diagnostics on the live block condition",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:00:17Z",
+  "synced_at": "2026-12-31T15:02:01Z",
   "synced_event": "04770ebme",
-  "synced_hash": "9d6c191de7877a42"
+  "synced_hash": "9ec5a0d777604dd3"
 }
