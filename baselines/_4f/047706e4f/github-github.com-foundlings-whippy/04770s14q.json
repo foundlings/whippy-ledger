@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check consecutive unary negations against rustc",
     "type": ""
   },
-  "synced_at": "2026-12-31T14:57:32Z",
+  "synced_at": "2026-12-31T15:09:08Z",
   "synced_event": "04770rgfr",
-  "synced_hash": "9aaf8f9fdce539f2"
+  "synced_hash": "5aead49bab44982c"
 }
