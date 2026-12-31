@@ -9,7 +9,7 @@
       "sha": "58ed1f80e2481a58"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239398726"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check bounds, exported results and allocations",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:03Z",
-  "synced_event": "0475i8583",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:27Z",
+  "synced_event": "0475st01z",
+  "synced_hash": "8ce91f23cea1983e"
 }

@@ -9,7 +9,7 @@
       "sha": "b674cf5dab8ec486"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239405937"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check forgotten and discarded Rust values",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:07Z",
-  "synced_event": "0475i892f",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:32Z",
+  "synced_event": "0475stm3x",
+  "synced_hash": "3673635d7839eb62"
 }

@@ -9,7 +9,7 @@
       "sha": "3790cca58b3892ea"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239395516"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check Option and Result control flow",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:00Z",
-  "synced_event": "0475i8344",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:27Z",
+  "synced_event": "0475ssr5a",
+  "synced_hash": "f03fed7cc294f843"
 }

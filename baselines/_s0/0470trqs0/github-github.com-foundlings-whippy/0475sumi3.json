@@ -9,7 +9,7 @@
       "sha": "89fb098e087c1012"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239400716"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check collection and field initialization patterns",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:03Z",
-  "synced_event": "0475i868x",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:28Z",
+  "synced_event": "0475st504",
+  "synced_hash": "69e2e247f922e976"
 }

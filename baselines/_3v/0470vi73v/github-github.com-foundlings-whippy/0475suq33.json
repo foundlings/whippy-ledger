@@ -9,7 +9,7 @@
       "sha": "a910c4c2347c41b1"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239354242"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report distinct diagnostic sites alongside strict occurrence counts",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:08Z",
-  "synced_event": "0475i8c0n",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:35Z",
+  "synced_event": "0475spfjs",
+  "synced_hash": "e3f5cbc579ab1bec"
 }

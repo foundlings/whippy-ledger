@@ -9,7 +9,7 @@
       "sha": "7ddbd02154dce3ea"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239408871"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check reachability and redundant bindings",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:07Z",
-  "synced_event": "0475i8a6u",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:32Z",
+  "synced_event": "0475stt8n",
+  "synced_hash": "ce1f8d8249f8d603"
 }

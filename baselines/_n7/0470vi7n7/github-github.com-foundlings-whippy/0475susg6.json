@@ -20,11 +20,11 @@
       "8239304547"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect stable sorting of primitive slices",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:10Z",
-  "synced_event": "0475i8ggz",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:37Z",
+  "synced_event": "0475ske5j",
+  "synced_hash": "1c9af541127803d0"
 }

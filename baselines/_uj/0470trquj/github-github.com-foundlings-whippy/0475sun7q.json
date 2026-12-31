@@ -9,7 +9,7 @@
       "sha": "4fabe333b90b74bf"
     }
   },
-  "column": "Ready",
+  "column": "Done",
   "linked": [],
   "parent_number": 160,
   "priority": "P2",
@@ -25,11 +25,11 @@
       "8239402445"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check built-in naming conventions",
     "type": ""
   },
-  "synced_at": "2026-12-30T21:15:04Z",
-  "synced_event": "0475i87go",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T00:33:31Z",
+  "synced_event": "0475sta36",
+  "synced_hash": "23ed48ff542f2dcc"
 }
