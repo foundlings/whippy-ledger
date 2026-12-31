@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8267550780"
+      "8267550780",
+      "8267796212"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize the docsrs condition Cargo declares for checked targets",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:15:50Z",
-  "synced_event": "0477pmjgk",
-  "synced_hash": "bf01a4598a33d2ab"
+  "synced_at": "2026-12-31T23:16:33Z",
+  "synced_event": "0477pnf4d",
+  "synced_hash": "bf41747188517bb1"
 }
