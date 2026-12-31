@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Emit the Clone clone_from removal for resolved Copy types",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:41:08Z",
-  "synced_event": "0477jyw3n",
-  "synced_hash": "074c9ae19e459ffc"
+  "synced_at": "2026-12-31T21:52:01Z",
+  "synced_event": "0477kb4ew",
+  "synced_hash": "50bdec47eee84d2f"
 }
