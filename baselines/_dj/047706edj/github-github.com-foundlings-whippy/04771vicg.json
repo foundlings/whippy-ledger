@@ -5,7 +5,7 @@
       "sha": "43ac9d195211ec18"
     }
   },
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "The rustc catalog lists async_fn_in_trait as an untracked default warning.\n\nStable written trait methods at crate root and in directly public inline modules. Require explicit public visibility on the trait and each enclosing module. Exclude re-export reachability, generated items, nightly return-type notation, external modules and fixes.\n\n- [x] Check original controls with the pinned driver and Whippy. Compare required and provided async trait methods and public inline modules at the exact async token against rustc 1.100. Include negatives for private and restricted traits, inaccessible modules, inherent and trait impl methods, synchronous methods and free functions.\n- [x] Compare native and Clippy modes at warn and deny with local allow and expect. Exercise edit and reversal. No missing, extra, repeated, wrong-level or displaced sites in the controls. Served reports equal clean reports before and after each edit.\n- [x] Regenerate the lint status and rustc catalog. Run the focused Rust tests, ordinary Clippy replay and sh scripts/gate.sh. Register async_fn_in_trait as partial with explicit gaps. Keep all previously matched indexed Clippy sites with no extra sites, level differences or failed inputs. Tests and gate pass.",
     "comments": [
-      "8257393688"
+      "8257393688",
+      "8258231934"
     ],
     "labels": [],
     "open": true,
     "title": "Check async methods in reachable public traits",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:27:36Z",
-  "synced_event": "04771swa6",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T15:32:12Z",
+  "synced_event": "04771vjn3",
+  "synced_hash": "14f2467a66588092"
 }

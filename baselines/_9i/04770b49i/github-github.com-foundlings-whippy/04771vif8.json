@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8257452226"
+      "8257452226",
+      "8258231919"
     ],
     "labels": [],
     "open": true,
     "title": "Protect both diagnostics on the live block condition",
     "type": ""
   },
-  "synced_at": "2026-12-31T15:02:01Z",
-  "synced_event": "04770ebme",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T15:32:12Z",
+  "synced_event": "04771vjh1",
+  "synced_hash": "9d6c191de7877a42"
 }
