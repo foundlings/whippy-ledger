@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8250761811"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect unnecessary trailing commas on direct println calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:59:06Z",
-  "synced_event": "0476kkh5q",
-  "synced_hash": "dd1c156df4607b9e"
+  "synced_at": "2026-12-31T09:59:30Z",
+  "synced_event": "0476km4kw",
+  "synced_hash": "59b8609536a47b35"
 }
