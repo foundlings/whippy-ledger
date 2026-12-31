@@ -1,0 +1,40 @@
+{
+  "cmap": {
+    "8220113222": {
+      "ledger": "0474qu3qj",
+      "sha": "cd51322843329eb3"
+    },
+    "8220123889": {
+      "ledger": "0474qwhqn",
+      "sha": "847e8cad71f79617"
+    },
+    "8239443725": {
+      "ledger": "0475sikf6",
+      "sha": "6d44718702e0f58e"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "parent_capped": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Compare written matches! on a raw pointer to Option and a nested let-chain guard. Span ends and fixes remain outside this delivery.\n\n- [x] Run python3 scripts/check-written-matches-pattern.py against pinned Clippy in both profiles. Eleven sites include the raw pointer and exclude the nested guard. Three independent edits gave 10, 10 and 12 findings and reversed cleanly.\n- [x] Compare selected native, compatible and denied reports to the previous replay. All diagnostic records match.",
+    "comments": [
+      "8176362707",
+      "8220113222",
+      "8220123889",
+      "8234863165",
+      "8239443725",
+      "8240581001"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Check matches! on raw-pointer dereferences and nested let-chain guards",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:29:48Z",
+  "synced_event": "0475vmr55",
+  "synced_hash": "3aed613d91935f57"
+}
