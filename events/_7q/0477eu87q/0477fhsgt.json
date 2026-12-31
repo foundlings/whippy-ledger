@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T20:09:57Z", "commits": ["4d86cf3353514c4fbcff2451cb4fddd5a6dae39a"], "evidence_ref": "0477fhsfp", "results": [{"actual": "Public main 7562d4e2c182 missed all three original marked-wrapper starts at 9:24, 10:24 and 12:24, and all three scoped pinned starts.", "check": 1, "outcome": "fail"}], "revision": "0477eu8ai", "type": "observation"}
