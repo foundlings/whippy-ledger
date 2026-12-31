@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8245707113"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Retain nested tail block locations for cast_slice_different_sizes",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T06:00:21Z",
+  "synced_event": "0476fux65",
+  "synced_hash": "8e0f5682895e65c7"
+}
