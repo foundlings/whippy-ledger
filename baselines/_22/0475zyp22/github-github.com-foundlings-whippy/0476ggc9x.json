@@ -13,10 +13,11 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8242414589"
+      "8242414589",
+      "8248975288"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match primitive float interval conjunctions and the range contains MSRV",
     "type": ""
   },

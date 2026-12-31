@@ -13,10 +13,11 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8242407600"
+      "8242407600",
+      "8248975299"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize direct Result projections through match and if let",
     "type": ""
   },
