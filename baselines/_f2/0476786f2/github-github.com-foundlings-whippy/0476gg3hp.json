@@ -21,7 +21,7 @@
     "title": "Extend suspicious_splitn to standard string splitn and rsplitn with block-local usize constant bounds and literal addition",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:45:13Z",
-  "synced_event": "0476ftzdy",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:41Z",
+  "synced_event": "0476ggc8j",
+  "synced_hash": "89b4b2a7b3d71d3a"
 }

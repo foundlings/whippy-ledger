@@ -21,7 +21,7 @@
     "title": "Extend enum_clike_unportable_variant to 64-bit isize and usize fieldless enum discriminants with a cast of i32::MIN minus one or a qualified integer trait constant",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:01:48Z",
-  "synced_event": "0476fvyd6",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:42Z",
+  "synced_event": "0476ggd15",
+  "synced_hash": "7ca56a77cb725789"
 }

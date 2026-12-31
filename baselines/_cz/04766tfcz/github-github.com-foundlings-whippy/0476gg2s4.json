@@ -21,7 +21,7 @@
     "title": "Extend mut_from_ref to elided shared receiver or single shared input lifetime returning mutable references including trait declarations and unsafe functions",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:31:07Z",
-  "synced_event": "0476ftchc",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:39Z",
+  "synced_event": "0476ggbuf",
+  "synced_hash": "720736cbf3efa53f"
 }

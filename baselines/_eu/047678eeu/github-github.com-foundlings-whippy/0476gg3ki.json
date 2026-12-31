@@ -21,7 +21,7 @@
     "title": "Extend transmuting_null and transmute_null_to_fn to standard transmute with named null pointer constants, casts and inline unsigned MIN pointer constants to references or function pointers",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:46:00Z",
-  "synced_event": "0476fuhdg",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:36:41Z",
+  "synced_event": "0476ggcck",
+  "synced_hash": "a5443b648157827c"
 }
