@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8243705856"
+    ],
     "labels": [],
     "open": true,
     "title": "Check stable floating remainder signs for modulo_arithmetic",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:03:26Z",
-  "synced_event": "047635r9g",
-  "synced_hash": "196a4d2caf1ca921"
+  "synced_at": "2026-12-31T04:06:40Z",
+  "synced_event": "047636jn8",
+  "synced_hash": "79b5199b801ee03c"
 }
