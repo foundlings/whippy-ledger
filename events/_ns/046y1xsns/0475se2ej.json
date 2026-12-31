@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:23:37Z", "note": "The expansion provenance controls for arithmetic belong to #28 alongside operator cases, while #301 guards direct casts and expanded casts remain outside the migration scope.", "reason": "superseded", "superseded_by": "046y82veb", "type": "closed"}
