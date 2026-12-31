@@ -1,0 +1,35 @@
+{
+  "cmap": {
+    "8219934254": {
+      "ledger": "0474qi49e",
+      "sha": "fa383fcd0088dddc"
+    },
+    "8239516238": {
+      "ledger": "0475syx0c",
+      "sha": "37971480c6a43189"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "parent_number": 160,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The scanner missed an imported Hash implementation when both qualified Borrow views were present. General alias resolution remains outside this check.\n\n- [x] Run python3 scripts/check-trait_contracts.py in both profiles against the pinned driver. Preserve six prior controls, compare both warning spellings at 4:6 with exact messages and require no warning for one borrow or a local trait. All six served reversals matched clean reports.",
+    "comments": [
+      "8158862481",
+      "8219934254",
+      "8234838133",
+      "8239516238",
+      "8240174319"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Recognize imported Hash with both Borrow<str> and Borrow<[u8]>",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T01:13:55Z",
+  "synced_event": "0475usx2u",
+  "synced_hash": "14848d70069ff2c7"
+}
