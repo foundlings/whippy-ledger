@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:26:30Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "reason": "A shared line produced normal and test warnings, the test-only line one, and the 84 normal plus 121 test frozen occurrences collapse to 121 compact starts with served reversal intact.", "type": "completed"}
