@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish Boolean values from borrowed receivers in obfuscated_if_else",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T13:39:26Z",
+  "synced_event": "0476wd76t",
+  "synced_hash": "ab3b5a97bbec7399"
+}
