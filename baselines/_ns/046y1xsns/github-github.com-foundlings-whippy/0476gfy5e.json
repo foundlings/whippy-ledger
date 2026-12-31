@@ -18,11 +18,11 @@
       "8241868200"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare arithmetic_side_effects spans in local and external macro calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:35:53Z",
+  "synced_at": "2026-12-31T08:36:53Z",
   "synced_event": "0476ggscd",
-  "synced_hash": ""
+  "synced_hash": "ab13d2ded7e95c62"
 }
