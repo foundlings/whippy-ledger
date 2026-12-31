@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_capped": 160,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Resolve nine written manual_slice_size_calculation warnings and edits",
     "type": ""
   },
-  "synced_at": "2026-12-31T00:02:29Z",
+  "synced_at": "2026-12-31T00:08:10Z",
   "synced_event": "0475rjjei",
-  "synced_hash": "0a06117cb1fd6da6"
+  "synced_hash": "aa38494cb662c4a3"
 }
