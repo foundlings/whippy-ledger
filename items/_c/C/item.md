@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 1
 created: 2026-12-28T10:36:38Z
+evidence_absent: children: all 239 children completed
 ---
 Check the imported Hash and recursive PartialEq misses, policy settings, manifest levels, query and shard reuse, guarded matches, shared UI preparation and entry defaults. This batch does not certify replacement for every project.
 
