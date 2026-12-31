@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check explicitly inferred cast targets",
     "type": ""
   },
-  "synced_at": "2026-12-31T18:41:28Z",
+  "synced_at": "2026-12-31T18:58:38Z",
   "synced_event": "0477byo9d",
-  "synced_hash": "0a3f3243f4a19333"
+  "synced_hash": "3481ff13f71fd6a1"
 }
