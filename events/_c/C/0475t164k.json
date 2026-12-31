@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:36:31Z", "key": "title", "new": "Verify nine migration and cache cases on Rust 1.100", "old": "Cover enough active Rust checks to retire expensive Clippy runs on large projects", "type": "field"}
