@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8244862187"
+    ],
     "labels": [],
     "open": true,
     "title": "Verify profile switches across both target modes and differing defaults",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:04:44Z",
-  "synced_event": "047665vfv",
-  "synced_hash": "f672c8c365436f1f"
+  "synced_at": "2026-12-31T05:05:05Z",
+  "synced_event": "047666f4x",
+  "synced_hash": "34e210d99545b53d"
 }
