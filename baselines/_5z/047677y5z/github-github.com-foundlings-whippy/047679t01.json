@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8245282532"
+    ],
     "labels": [],
     "open": true,
     "title": "Extend recursive_format_impl to Display formatting self through balanced borrow and dereference chains in write!",
     "type": ""
   },
-  "synced_at": "2026-12-31T05:26:24Z",
-  "synced_event": "047677y8e",
-  "synced_hash": "9de1238f8093290e"
+  "synced_at": "2026-12-31T05:27:26Z",
+  "synced_event": "047679qew",
+  "synced_hash": "f7d7090f0f1b857a"
 }
