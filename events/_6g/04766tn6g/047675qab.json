@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T05:25:00Z", "commits": ["1bc4f257dd39ff42207c23d4d3c20837328c0137"], "evidence_ref": "047675q5k", "results": [{"actual": "Against the pre-change binary, check-inverted-arithmetic.py missed three pinned warnings at 11:22, 12:18 and 13:22 with zero extras.", "check": 1, "outcome": "fail"}], "revision": "04766tndd", "type": "observation"}
