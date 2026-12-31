@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check implicit returns at written function and closure tails",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:16:16Z",
+  "synced_at": "2026-12-31T11:35:01Z",
   "synced_event": "0476q2a7h",
-  "synced_hash": "323fd20fe7709323"
+  "synced_hash": "945331ee2fe474c1"
 }
