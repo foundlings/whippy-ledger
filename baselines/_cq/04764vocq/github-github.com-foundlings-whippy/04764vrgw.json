@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report clippy::manual_bit_width on written Rust controls",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T04:38:21Z",
+  "synced_event": "04764vokv",
+  "synced_hash": "070c955ae1e0bc93"
+}
