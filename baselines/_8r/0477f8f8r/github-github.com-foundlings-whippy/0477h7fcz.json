@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8264573099"
+      "8264573099",
+      "8265012944"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check edition-sensitive array and boxed slice iteration",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:43:57Z",
-  "synced_event": "0477h6ig2",
-  "synced_hash": "254547ced8826857"
+  "synced_at": "2026-12-31T20:44:48Z",
+  "synced_event": "0477h795x",
+  "synced_hash": "0e11ba9956113031"
 }
