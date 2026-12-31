@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2026-12-31T16:46:28Z
+evidence: zvymyommswvq zlxppxusmunl srmvqkzyxrrt rnqxqnmnxvsl
 ---
 The pinned ordinary replay misses const_is_empty diagnostics on written Rust.
 
