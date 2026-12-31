@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check direct c_void return types in written Rust signatures",
     "type": ""
   },
-  "synced_at": "2026-12-31T21:13:53Z",
+  "synced_at": "2026-12-31T21:22:38Z",
   "synced_event": "0477j0kjf",
-  "synced_hash": "6755115cc440796c"
+  "synced_hash": "3f12a33bd3a077d1"
 }
