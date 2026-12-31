@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8251837331"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect unused mutable reference parameters beyond Vec",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:48:50Z",
-  "synced_event": "0476o0mhm",
-  "synced_hash": "06efb5b1660fadcf"
+  "synced_at": "2026-12-31T10:49:25Z",
+  "synced_event": "0476o1gce",
+  "synced_hash": "40927e5d824b4d74"
 }
