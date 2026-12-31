@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize direct Result projections through match and if let",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:57:59Z",
+  "synced_at": "2026-12-31T03:14:42Z",
   "synced_event": "04760kcos",
-  "synced_hash": "d3ba85f5bf3f4639"
+  "synced_hash": "452045accda8bf85"
 }
