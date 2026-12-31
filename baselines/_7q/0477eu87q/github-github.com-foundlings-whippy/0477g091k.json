@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check ineffective specs in marked formatting wrappers",
     "type": ""
   },
-  "synced_at": "2026-12-31T20:13:27Z",
+  "synced_at": "2026-12-31T20:20:12Z",
   "synced_event": "0477fyrd0",
-  "synced_hash": "8925e56828eb6e8f"
+  "synced_hash": "cd83f32bcf0e744d"
 }
