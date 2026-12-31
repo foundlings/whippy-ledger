@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Register clippy::exit and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:25:42Z",
+  "synced_at": "2026-12-31T06:50:49Z",
   "synced_event": "0476b8zdf",
-  "synced_hash": ""
+  "synced_hash": "cd813bcb305e316f"
 }
