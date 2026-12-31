@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Identify eager direct fallback calls on Option and Result",
     "type": ""
   },
-  "synced_at": "2026-12-31T10:04:52Z",
+  "synced_at": "2026-12-31T10:40:12Z",
   "synced_event": "0476nj4eh",
-  "synced_hash": "e73d8aacb4b54fea"
+  "synced_hash": "b485c91a75d9a1ca"
 }
