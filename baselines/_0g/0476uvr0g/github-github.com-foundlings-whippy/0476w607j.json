@@ -5,7 +5,7 @@
       "sha": "e252aae27c08e238"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8255419242"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check 128-bit saturation literals and unsigned subtraction defaults",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:34:13Z",
-  "synced_event": "0476w4ipa",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T13:35:13Z",
+  "synced_event": "0476w5sag",
+  "synced_hash": "8432e29bd741a96f"
 }

@@ -5,7 +5,7 @@
       "sha": "6b89c0b4a02fafbb"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8255016403"
+      "8255016403",
+      "8255419954"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Dispatch Result map_err identity checks",
     "type": ""
   },
-  "synced_at": "2026-12-31T13:34:13Z",
-  "synced_event": "0476w4is7",
-  "synced_hash": "c2d477bfbc409b42"
+  "synced_at": "2026-12-31T13:35:21Z",
+  "synced_event": "0476w60g5",
+  "synced_hash": "873e1fa810a602d4"
 }
