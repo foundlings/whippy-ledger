@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check reserved out-of-line module names at a crate root",
+    "type": ""
+  },
+  "synced_at": "2026-12-31T17:42:45Z",
+  "synced_event": "04778a4fp",
+  "synced_hash": "072aca12f8dbae1c"
+}
