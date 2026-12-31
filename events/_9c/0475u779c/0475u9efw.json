@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T01:01:44Z", "commits": ["0d5317f1da13e9b615048497975847b629db84ef"], "evidence_ref": "0475u9e53", "results": [{"actual": "Two instead of zero on the focused receiver control, matching both excess signature edit requests.", "check": 1, "outcome": "fail"}], "revision": "0475u77dx", "type": "observation"}
