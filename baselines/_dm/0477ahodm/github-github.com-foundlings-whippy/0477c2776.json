@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8262269722"
+      "8262269722",
+      "8262902909"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check explicitly inferred cast targets",
     "type": ""
   },
-  "synced_at": "2026-12-31T18:58:38Z",
-  "synced_event": "0477c13bz",
-  "synced_hash": "3481ff13f71fd6a1"
+  "synced_at": "2026-12-31T18:59:41Z",
+  "synced_event": "0477c2262",
+  "synced_hash": "9116e9fa8d2ae103"
 }
