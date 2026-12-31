@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T18:00:45Z", "commits": ["04692765cb011963286f2e69b4082dd79f5d4044"], "evidence_ref": "047796agb", "results": [{"actual": "Pinned Rust 2021 and 2024 drivers agree on both root starts. Baseline Whippy misses both with zero extras.", "check": 1, "outcome": "fail"}], "revision": "04778a4fp", "type": "observation"}
