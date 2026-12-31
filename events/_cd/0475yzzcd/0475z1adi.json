@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T02:39:05Z", "commits": ["07df36b1f05719cee7894306b3bcc3c6c8c6afc6"], "evidence_ref": "0475z1abw", "results": [{"actual": "The full gate stopped at clippy_catalog.py --check. Regeneration changed only zero_sized_map_values and the partial and untracked totals.", "check": 1, "outcome": "fail"}], "revision": "0475yzzie", "type": "observation"}
