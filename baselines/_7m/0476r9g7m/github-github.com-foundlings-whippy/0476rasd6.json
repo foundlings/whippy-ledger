@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8253266408"
+    ],
     "labels": [],
     "open": true,
     "title": "Prove active Cell initializers in associated constants",
     "type": ""
   },
-  "synced_at": "2026-12-31T11:55:16Z",
-  "synced_event": "0476r9gdc",
-  "synced_hash": "5a943c2065d2bd39"
+  "synced_at": "2026-12-31T11:55:58Z",
+  "synced_event": "0476rafk7",
+  "synced_hash": "7fa77325b72d8771"
 }
