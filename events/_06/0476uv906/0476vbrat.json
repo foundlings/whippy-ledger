@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T13:18:06Z", "commits": ["9c53a95eb2f59953bbb75a1ee347ea904866bb53"], "evidence_ref": "0476vbr6a", "results": [{"actual": "Pinned Clippy reported six originals and five after editing. Whippy missed all six at lines 16, 17, 18, 23, 31 and 72 before the change.", "check": 1, "outcome": "fail"}], "revision": "0476uv9h2", "type": "observation"}
