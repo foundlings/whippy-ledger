@@ -5,7 +5,7 @@
       "sha": "65f13e62ee4d95fc"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -17,11 +17,11 @@
       "8246744475"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check semantic cache access in both modes during severity switches",
     "type": ""
   },
-  "synced_at": "2026-12-31T06:44:35Z",
-  "synced_event": "0476b15uc",
-  "synced_hash": "43961f53f79c1835"
+  "synced_at": "2026-12-31T06:46:16Z",
+  "synced_event": "0476b4601",
+  "synced_hash": "1bffb97f96fd2f24"
 }
