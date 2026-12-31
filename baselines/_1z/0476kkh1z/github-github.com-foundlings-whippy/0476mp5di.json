@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect unnecessary trailing commas on direct println calls",
     "type": ""
   },
-  "synced_at": "2026-12-31T09:59:30Z",
+  "synced_at": "2026-12-31T10:21:39Z",
   "synced_event": "0476mf0dw",
-  "synced_hash": "59b8609536a47b35"
+  "synced_hash": "907f71bced630952"
 }
