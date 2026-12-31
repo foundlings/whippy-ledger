@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:23:39Z", "note": "docs/lint-status.md already tracks each partial row and #160 selects the actionable cases without a duplicate umbrella.", "reason": "superseded", "superseded_by": "C", "type": "closed"}
