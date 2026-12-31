@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:30:02Z", "branch": "main", "commits": ["53f1cc7efe7130b2e67d12e84d10631dd5341948"], "evidence": ["yxqrxnpoornt"], "prs": [303], "reason": "Known module constructors skipped requests while cfg, shadow, constant and re-export cases retained them, and module-files and unit_calls passed.", "type": "completed"}
