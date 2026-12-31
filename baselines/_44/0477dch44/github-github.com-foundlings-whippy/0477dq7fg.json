@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8263596478"
+    ],
     "labels": [],
     "open": true,
     "title": "Check wrapped boolean guard results",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:26:15Z",
-  "synced_event": "0477de4dg",
-  "synced_hash": "cefa90562a0a2c19"
+  "synced_at": "2026-12-31T19:33:27Z",
+  "synced_event": "0477dovha",
+  "synced_hash": "e0b2c0b12ae84a7a"
 }

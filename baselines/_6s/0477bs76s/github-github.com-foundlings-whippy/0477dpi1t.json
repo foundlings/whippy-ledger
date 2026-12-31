@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8262943715"
+      "8262943715",
+      "8263576428"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize matching unchecked methods in the same inherent impl",
     "type": ""
   },
-  "synced_at": "2026-12-31T19:14:04Z",
-  "synced_event": "0477d3tfx",
-  "synced_hash": "84bf58c10d7cdf35"
+  "synced_at": "2026-12-31T19:33:25Z",
+  "synced_event": "0477dmq7s",
+  "synced_hash": "14a49c068414a397"
 }
