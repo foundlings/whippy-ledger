@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247653899"
+      "8247653899",
+      "8249138221"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::enum_glob_use and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:51:43Z",
-  "synced_event": "0476gj39u",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:43:34Z",
+  "synced_event": "0476gtrb3",
+  "synced_hash": "2a1f4fc77f07ec72"
 }

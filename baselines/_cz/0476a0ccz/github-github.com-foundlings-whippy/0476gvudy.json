@@ -9,7 +9,7 @@
       "sha": "49a675225c618619"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -22,11 +22,11 @@
       "8248991137"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::exit and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T08:36:46Z",
-  "synced_event": "0476ggdsf",
-  "synced_hash": "c9be84467fd22646"
+  "synced_at": "2026-12-31T08:43:35Z",
+  "synced_event": "0476guw96",
+  "synced_hash": "3a930e3d7cf90662"
 }

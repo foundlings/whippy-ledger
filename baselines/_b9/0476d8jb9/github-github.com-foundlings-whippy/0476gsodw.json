@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247663830"
+      "8247663830",
+      "8249138579"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::unused_async_trait_impl and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:52:41Z",
-  "synced_event": "0476gk4n9",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:43:36Z",
+  "synced_event": "0476guzf5",
+  "synced_hash": "5fee0f8045fee3d2"
 }

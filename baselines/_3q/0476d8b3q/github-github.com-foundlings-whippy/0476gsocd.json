@@ -5,7 +5,7 @@
       "sha": "3c79532a0a879a2f"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247660423"
+      "8247660423",
+      "8249138202"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::unused_self and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:52:22Z",
-  "synced_event": "0476gjrfr",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:43:36Z",
+  "synced_event": "0476gug5f",
+  "synced_hash": "33128ed5155bc7cb"
 }

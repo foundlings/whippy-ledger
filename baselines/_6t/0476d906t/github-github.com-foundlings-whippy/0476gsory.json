@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247671035"
+      "8247671035",
+      "8249139469"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::elidable_lifetime_names and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:53:18Z",
-  "synced_event": "0476gkwgk",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:43:38Z",
+  "synced_event": "0476gvr3o",
+  "synced_hash": "8059917be8c9398f"
 }

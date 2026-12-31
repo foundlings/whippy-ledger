@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8247650425"
+      "8247650425",
+      "8249137197"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Register clippy::undocumented_unsafe_blocks and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:51:25Z",
-  "synced_event": "0476gipmm",
-  "synced_hash": ""
+  "synced_at": "2026-12-31T08:43:34Z",
+  "synced_event": "0476gt916",
+  "synced_hash": "1117282b6665f0c8"
 }
