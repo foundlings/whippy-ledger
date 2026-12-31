@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8247660423"
+    ],
     "labels": [],
     "open": true,
     "title": "Register clippy::unused_self and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:29:20Z",
-  "synced_event": "0476d8bgh",
-  "synced_hash": "818c6b2236f1f77d"
+  "synced_at": "2026-12-31T07:30:49Z",
+  "synced_event": "0476daz7c",
+  "synced_hash": "6e42056dbbacc080"
 }

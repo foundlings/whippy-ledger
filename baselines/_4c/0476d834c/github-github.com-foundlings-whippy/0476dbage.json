@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8247657110"
+    ],
     "labels": [],
     "open": true,
     "title": "Register clippy::wildcard_imports and compare original written controls",
     "type": ""
   },
-  "synced_at": "2026-12-31T07:29:05Z",
-  "synced_event": "0476d838e",
-  "synced_hash": "2e4817582508aea5"
+  "synced_at": "2026-12-31T07:30:49Z",
+  "synced_event": "0476daodh",
+  "synced_hash": "fc0b582d170d8087"
 }
