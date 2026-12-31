@@ -5,7 +5,7 @@
       "sha": "37eaff366dfbf429"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8241897514"
+      "8241897514",
+      "8242183551"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Persist parallel Luna work and Qew PR union for gates over one minute",
     "type": ""
   },
-  "synced_at": "2026-12-31T02:45:39Z",
-  "synced_event": "0475zd3bj",
-  "synced_hash": "ca7b9ab1985b7e19"
+  "synced_at": "2026-12-31T02:46:55Z",
+  "synced_event": "0475ze47t",
+  "synced_hash": "66f3309cadbdfa02"
 }
