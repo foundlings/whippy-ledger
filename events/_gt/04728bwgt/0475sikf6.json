@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-31T00:26:15Z", "author": "887", "key": "review-main-53f1cc7e", "text": "The written variant controls landed but check-written-matches-pattern.py lacks the raw-pointer positive and nested let-chain quiet case.", "type": "commented"}
