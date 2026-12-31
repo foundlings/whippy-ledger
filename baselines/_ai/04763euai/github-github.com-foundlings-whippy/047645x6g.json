@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report active cfg attributes with a negated test predicate",
     "type": ""
   },
-  "synced_at": "2026-12-31T04:09:20Z",
+  "synced_at": "2026-12-31T04:23:54Z",
   "synced_event": "04763x1aw",
-  "synced_hash": "cb0293c38d9134ac"
+  "synced_hash": "fc5c41727dc6d491"
 }
