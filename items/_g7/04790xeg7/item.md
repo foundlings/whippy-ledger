@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:01:24Z
+evidence: qymrumuw
 ---
 Four indexed error_impl_error declarations are missing. Written structs, unions, enums and aliases named Error implementing the standard Error trait. Exclude macro definitions.
 
