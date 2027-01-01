@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T05:29:56Z
+evidence: qkvktxnm
 ---
 Whippy misses 14 indexed used_underscore_binding diagnostics. Written field accesses on local structs in ui/used_underscore_binding.rs. Exclude expansion-only sites and item names.
 
