@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T14:32:34Z", "commits": ["a726a7cf92834564572e376e505871637d05410a"], "evidence_ref": "0478zhz2e", "results": [{"actual": "check-grouped-unsafe.py on 29895dc7 missed 3 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "0478zcbhv", "type": "observation"}
