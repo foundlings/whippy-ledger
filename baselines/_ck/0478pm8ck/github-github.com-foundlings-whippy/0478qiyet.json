@@ -5,7 +5,7 @@
       "sha": "999a01e951c290cd"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Eight indexed cloned_instead_of_copied sites are missing. Written zero-argument cloned calls on standard Option and Iterator with reference items, including Box adjustments and Copy payloads. Exclude macro-generated calls and Result.\n\n- [ ] Recover all eight cloned_instead_of_copied.rs sites. Compare six or more original identifier-only MachineApplicable edits, levels, messages and primary ranges with pinned Clippy. Cover Box, user Copy payloads and separate Option 1.35 and Iterator 1.36 MSRVs. Reject Clone-only payloads, custom methods and older MSRVs.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8279634597"
+      "8279634597",
+      "8279984961"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest copied for Copy payloads",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:28:49Z",
-  "synced_event": "0478qi4dj",
-  "synced_hash": "0b00f659621cc481"
+  "synced_at": "2027-01-01T11:29:25Z",
+  "synced_event": "0478qit7z",
+  "synced_hash": "a9781473bd8de993"
 }
