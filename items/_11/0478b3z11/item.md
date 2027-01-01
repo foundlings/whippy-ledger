@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T06:34:49Z
+evidence: nwlspkkn
 ---
 Whippy misses 22 indexed iter_filter_is_some and iter_filter_is_ok diagnostics. Written Iterator::filter with standard Option or Result items and associated predicates, direct closures or single-expression closure blocks. Include ref patterns. Exclude comments, side effects, custom methods, references as iterator items, following map and macro-generated filter calls.
 
