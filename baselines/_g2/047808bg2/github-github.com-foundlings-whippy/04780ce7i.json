@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Report consecutive written mutable borrows and references",
     "type": ""
   },
-  "synced_at": "2027-01-01T02:53:02Z",
-  "synced_event": "047808bme",
-  "synced_hash": "461c9e63c1213060"
+  "synced_at": "2027-01-01T02:55:09Z",
+  "synced_event": "04780956d",
+  "synced_hash": "252a9de9be6b424e"
 }

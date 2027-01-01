@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Move written function inline bounds into where clauses",
     "type": ""
   },
-  "synced_at": "2027-01-01T02:52:25Z",
-  "synced_event": "04780708j",
-  "synced_hash": "719e7d677ea58638"
+  "synced_at": "2027-01-01T02:55:09Z",
+  "synced_event": "0478084ou",
+  "synced_hash": "de1d4110350a5306"
 }
