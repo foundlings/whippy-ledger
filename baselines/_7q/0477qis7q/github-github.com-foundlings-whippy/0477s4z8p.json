@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8268661317"
+    ],
     "labels": [],
     "open": true,
     "title": "Report consecutive lazy documentation list continuations",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:34:48Z",
-  "synced_event": "0477qisbw",
-  "synced_hash": "8873352c4cb84a19"
+  "synced_at": "2027-01-01T00:07:32Z",
+  "synced_event": "0477s4v7c",
+  "synced_hash": "6eb7fde248718465"
 }
