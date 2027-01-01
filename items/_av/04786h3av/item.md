@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T05:00:23Z
+evidence: tzsukzns
 ---
 Whippy misses 13 indexed tuple_array_conversions diagnostics. Written tuple and array conversions through indexing, projections and destructuring in ui/tuple_array_conversions.rs and original controls. Exclude generated expressions, unresolved types and arbitrary dataflow.
 
