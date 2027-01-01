@@ -5,7 +5,7 @@
       "sha": "c3df62e287751e90"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8272147165"
+      "8272147165",
+      "8272498629"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report written primitive floating-point arithmetic",
     "type": ""
   },
-  "synced_at": "2027-01-01T03:53:31Z",
-  "synced_event": "0478381ej",
-  "synced_hash": "2d977e6452aa4216"
+  "synced_at": "2027-01-01T03:54:11Z",
+  "synced_event": "047838f1y",
+  "synced_hash": "563fdcf53b2e346a"
 }
