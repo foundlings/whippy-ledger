@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T07:18:48Z
+evidence: ownkptyz
 ---
 Two indexed single bindings in struct field array lengths and both direct and block-wrapped authored examples are missing. Only written matches in array lengths with one unguarded irrefutable identifier binding. Require binding evidence that excludes constants and unit constructors. Preserve existing behavior outside array lengths. No macro expansion.
 
