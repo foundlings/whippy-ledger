@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Round excessive decimal precision in standard macro arguments",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:48:01Z",
+  "synced_at": "2027-01-01T23:57:30Z",
   "synced_event": "0479rzjbt",
-  "synced_hash": "8f9f9d2fcad28d67"
+  "synced_hash": "35700ce7445115b8"
 }
