@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T07:23:58Z
+evidence: zltqxnrk
 ---
 Four mut_key.rs sites and four original HashMap and HashSet key controls are missing. Only direct fields of local nongeneric structs containing standard atomic integers, Cell or RefCell in written standard collection keys, including tuple elements. Exclude deeper nesting, pointers, generic structs and unresolved field identities. Preserve direct standard key detection.
 
