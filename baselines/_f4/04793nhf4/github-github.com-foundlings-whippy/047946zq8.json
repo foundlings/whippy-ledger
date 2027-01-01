@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize ASCII checks through local aliases",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:04:53Z",
+  "synced_at": "2027-01-01T16:08:16Z",
   "synced_event": "047944hf3",
-  "synced_hash": "d185ae774cd95971"
+  "synced_hash": "d3dcc0ac36c2b5b8"
 }
