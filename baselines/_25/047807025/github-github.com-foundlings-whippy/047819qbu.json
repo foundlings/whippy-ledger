@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8271525334"
+      "8271525334",
+      "8271865199"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Move written function inline bounds into where clauses",
     "type": ""
   },
-  "synced_at": "2027-01-01T03:13:12Z",
-  "synced_event": "047818y6x",
-  "synced_hash": "de1d4110350a5306"
+  "synced_at": "2027-01-01T03:14:03Z",
+  "synced_event": "047819kdv",
+  "synced_hash": "83ce0ff9f6c1e4c0"
 }
