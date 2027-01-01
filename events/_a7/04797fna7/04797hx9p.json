@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T17:15:52Z", "commits": ["7d9003558fdde21e6cedb2d9c13268514f659cd5"], "evidence_ref": "04797hx2s", "results": [{"actual": "Direct control missed local same-named receiver on line 18.", "check": 1, "outcome": "fail"}], "revision": "04797fngp", "type": "observation"}
