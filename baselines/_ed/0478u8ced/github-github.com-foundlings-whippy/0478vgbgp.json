@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Identify forgotten values needing drop",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:03:05Z",
+  "synced_at": "2027-01-01T13:09:59Z",
   "synced_event": "0478ve0cf",
-  "synced_hash": "0e1471b2c378c9f0"
+  "synced_hash": "d6e86feaa07c199d"
 }
