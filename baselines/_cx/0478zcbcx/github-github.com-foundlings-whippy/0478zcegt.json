@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Two same-span unsafe_removed_from_name warnings are missing. Written grouped and nested use trees, preserving direct imports. Exclude generated imports.\n\n- [ ] Match both indexed line 30 diagnostics and at least three original grouped aliases with full import spans. Exclude underscore aliases, retained unsafe names and allowed imports. Require no edits.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check unsafe names in grouped imports",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T14:29:19Z",
+  "synced_event": "0478zcbhv",
+  "synced_hash": "f0f421ffe790a1cc"
+}
