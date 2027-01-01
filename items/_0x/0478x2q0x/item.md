@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:42:50Z
+evidence: toosztpk
 ---
 Seven indexed suspicious_xor_used_as_pow sites are absent. Written integer literal XOR with decimal right operand. Exclude macro bodies and expansions.
 
