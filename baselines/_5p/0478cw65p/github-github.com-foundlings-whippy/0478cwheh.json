@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Twenty indexed collection_is_never_read sites are missing, including containers only modified via discarded standard calls. Only simple local mut bindings of standard maps, sets, BinaryHeap, Vec, String, LinkedList and VecDeque. Require one or more resolved push, push_front, clear or insert statements and no other access for that binding. Exclude assignments, destructuring, closures, macros, unresolved calls, nested uses and Option.\n\n- [ ] Recover collection_is_never_read.rs lines 21,79,86,140,193,198,203,208,213,218,228,233,239 with no additional sites on this fixture. Match original controls for each supported standard type on code, message, primary range, level and no edits.\n- [ ] Exclude no use, read before or after mutation, borrowed arguments, formatting capture, consumed insert result, extension methods, custom collections and closure reads. Verify shadowing by local identity. Compare served insertion and removal of a read with clean scans.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize write-only local standard collections",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T07:11:17Z",
+  "synced_event": "0478cw688",
+  "synced_hash": "a16117c290e26c18"
+}
