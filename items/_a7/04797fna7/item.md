@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T17:14:32Z
+evidence: vxykprpk
 ---
 The direct diagnostic differs in wording and omits its primary range. Same-named local declarative macros are missed. Direct unqualified option_env! receiver with unwrap or expect. Include same-named local declarative macros. Exclude qualified names, aliases, stored values, procedural and wrapper macros.
 
