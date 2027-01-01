@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "same_length_and_capacity misses 2 indexed diagnostics. Written Vec and String from_raw_parts calls with repeated local paths, integer literals or simple arithmetic. Exclude generated calls and arbitrary expression equivalence.\n\n- [ ] Recover ui/same_length_and_capacity.rs lines 9 and 22. Check type-specific messages, aliased Vec, literals and repeated addition. Reject distinct locals, repeated function calls, unrelated constructors and suppression. No edits.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9826 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8292377210"
+      "8292377210",
+      "8292656071"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Flag matching length and capacity in raw constructors",
     "type": ""
   },
-  "synced_at": "2027-01-01T22:33:09Z",
-  "synced_event": "0479nv8bm",
-  "synced_hash": "0f71d717c20f6079"
+  "synced_at": "2027-01-01T22:41:13Z",
+  "synced_event": "0479o9ze4",
+  "synced_hash": "9d27936f0207e92d"
 }

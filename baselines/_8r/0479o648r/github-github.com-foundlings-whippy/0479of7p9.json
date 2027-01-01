@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "mixed_read_write_in_expression misses 4 indexed diagnostics. Direct local assignments inside written blocks with sibling reads in arithmetic, compound assignments and struct updates. Exclude general control flow and macro expansions.\n\n- [ ] Recover ui/mixed_read_write_in_expression.rs lines 14, 18, 33 and 43. Verify exact read locations, local names and closure-internal diagnostics without fixes. Reject shadowed locals, short circuit operators, write-only destinations, address-taking, closure crossings and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9831 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8292667668"
+    ],
     "labels": [],
     "open": true,
     "title": "Check unsequenced local reads alongside block writes",
     "type": ""
   },
-  "synced_at": "2027-01-01T22:35:55Z",
-  "synced_event": "0479o64gk",
-  "synced_hash": "d1cf616def5a4a21"
+  "synced_at": "2027-01-01T22:41:14Z",
+  "synced_event": "0479of7gh",
+  "synced_hash": "709417fafd5ef93c"
 }

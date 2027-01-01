@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "single_option_map misses 3 indexed diagnostics. Written functions and methods with an explicit return type and a tail map on a standard Option parameter, including nested empty blocks. Exclude expansions and arbitrary control flow.\n\n- [ ] Recover ui/single_option_map.rs lines 8, 14 and 24. Verify aliases, arithmetic in a mapped call and a nested method body. Reject path callbacks, forwarding closures, nonargument receivers, Result, preceding statements and suppression. No edits.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9826 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8292380026"
+      "8292380026",
+      "8292660594"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Flag functions that only map an Option argument",
     "type": ""
   },
-  "synced_at": "2027-01-01T22:33:23Z",
-  "synced_event": "0479nvfgn",
-  "synced_hash": "7b589175d7401503"
+  "synced_at": "2027-01-01T22:41:13Z",
+  "synced_event": "0479oa702",
+  "synced_hash": "b0a2a9b44072dec3"
 }
