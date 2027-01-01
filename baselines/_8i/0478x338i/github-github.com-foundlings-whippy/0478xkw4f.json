@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report anonymous types in public parameters",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:50:13Z",
+  "synced_at": "2027-01-01T13:53:29Z",
   "synced_event": "0478xj8bf",
-  "synced_hash": "a9e66ac8f715c7b0"
+  "synced_hash": "998d5e1ac77dd237"
 }
