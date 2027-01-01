@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:19:22Z
+evidence: ulkkxzkr
 ---
 Sixteen indexed mutex diagnostics are missed. Written local and static standard Mutex::new initializers. Include direct primitive payloads, constants, inferred and ascribed integers, mutable raw pointers. Exclude reassignment and macro arguments.
 
