@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T08:00:31Z
 discovered_from: 0478dif5h
+evidence: zltqxnrk
 ---
 The first discarded-call candidate hides io_other_error for two standard Error constructors. Only compose the discarded-child and existing system-call candidates independently. Keep existing identity, MSRV and level checks. No new lint or broader flow analysis.
 
