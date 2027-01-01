@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect rooted literals passed to PathBuf push",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:57:43Z",
+  "synced_at": "2027-01-01T22:08:23Z",
   "synced_event": "0479mgyjp",
-  "synced_hash": "e2a02bf00e5362c2"
+  "synced_hash": "5ed4d73298d46715"
 }
