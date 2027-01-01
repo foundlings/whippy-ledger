@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T11:31:30Z
+evidence: knoszzkn
 ---
 13 explicit_deref_methods sites missing. Written standard Deref and DerefMut methods and qualified calls, including written arguments in format, println and local macros. Exclude generated code, general forwarding and complex chains.
 
