@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T07:01:30Z
 discovered_from: 0478byy0k
+evidence: oxvrmwux
 ---
 Whippy still reports iter_cloned_collect with allow(style) and suppresses it with allow(perf), opposite to the pinned driver. Only the iter_cloned_collect declaration and independent selection controls. Preserve detection and replacements.
 
