@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "The ordinary UI harness drops three active diagnostics because it treats --cfg test as an ordinary binary.\n\n- [ ] Both disposable UI workspace generators select a test target for standalone --cfg test or --cfg=test and retain existing --test and #[test] behavior. Negative controls include unrelated cfg, test-like names and flags embedded in source strings.\n- [ ] Measure all indexed inputs before and after. Only ui/multiple_inherent_impl_cfg.rs may change target. Keep the additional-flag approximation visible, verify five primary sites against pinned Clippy under --cfg test and retain every previous match with zero extras, wrong levels or failed inputs.\n- [ ] Run focused Python tests, default gate and fresh clone gate.",
     "comments": [
-      "8273561184"
+      "8273561184",
+      "8273972549"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Honor explicit test cfg in disposable UI targets",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:21:33Z",
-  "synced_event": "047873aej",
-  "synced_hash": "91410157a1e06883"
+  "synced_at": "2027-01-01T05:30:36Z",
+  "synced_event": "04787vn7f",
+  "synced_hash": "36939ce95e4a0660"
 }
