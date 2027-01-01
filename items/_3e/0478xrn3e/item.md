@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:56:47Z
+evidence: xnryqoyw
 ---
 Three indexed option_as_ref_cloned sites are missing. Written as_ref and as_mut chains ending in cloned on Option values or references. Exclude generated chains.
 
