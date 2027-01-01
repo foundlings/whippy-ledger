@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Match two-sided primitive conversion guards",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:39:42Z",
-  "synced_event": "0478k4zkb",
-  "synced_hash": "795bc040ccd3f271"
+  "synced_at": "2027-01-01T09:43:49Z",
+  "synced_event": "0478k71do",
+  "synced_hash": "ae717ff8c23fb7a7"
 }
