@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T23:53:22Z", "commits": ["1ff7cbb0a3490e86a1bdc9330a6e8bb1bcc7f77c"], "evidence_ref": "0479rzc01", "results": [{"actual": "Original pinned generic control failed on missing default warning locations before wiring with no extras.", "check": 1, "outcome": "fail"}], "revision": "0479rom5w", "type": "observation"}
