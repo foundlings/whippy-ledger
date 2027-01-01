@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T08:25:06Z", "commits": ["c80702cb71fafd9911a0b27df84caa3d74180689"], "evidence_ref": "0478gi135", "results": [{"actual": "Main bbb5fb8f missed lines 255 and 260. The original controls missed owned and borrowed lengths and explicit Some arithmetic at 3, 6, 9.", "check": 1, "outcome": "fail"}], "revision": "0478fof7x", "type": "observation"}
