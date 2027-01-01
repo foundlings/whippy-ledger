@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "suspicious_map misses a pure local closure argument. Written Iterator map then count with one immutable local closure binding in ui/suspicious_map.rs. Exclude macros, function pointers and indirect binding chains.\n\n- [ ] Recover indexed line 9. Match two original pure local closure uses. Reject effectful and shadowed impure closures, custom methods and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8284940558"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve a local closure passed to map before count",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:57:04Z",
-  "synced_event": "04793nph1",
-  "synced_hash": "225637478f5c304b"
+  "synced_at": "2027-01-01T16:03:09Z",
+  "synced_event": "04793qcgn",
+  "synced_hash": "66464d815638d6e6"
 }
