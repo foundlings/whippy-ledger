@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:44:52Z
+evidence: nuvpsqoy
 ---
 Four mem_forget sites absent. Resolved standard forget calls on concrete drop types and aggregates with drop fields. Exclude unknown generic drop behavior and generated calls.
 
