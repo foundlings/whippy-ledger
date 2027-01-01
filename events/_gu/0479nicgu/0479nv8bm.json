@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T22:29:18Z", "commits": ["ff40de13fbb970cdb71ba1b73f6258fd92130323"], "evidence_ref": "0479nv88r", "results": [{"actual": "Original raw control missed 4 pinned warnings and had no extras before registration.", "check": 1, "outcome": "fail"}], "revision": "0479nicjt", "type": "observation"}
