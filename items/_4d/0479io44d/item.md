@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:03:29Z
+evidence: zoossvok
 ---
 maybe_infinite_iter misses 7 indexed diagnostics. Standard iterator searches and short circuit consumers over open ranges, plus scan, take_while, chain and zip on open ranges or repeat. Exclude macro wrappers and arbitrary user iterator bodies.
 
