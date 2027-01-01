@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T20:22:17Z
+evidence: rykyvpvo
 ---
 nonnull_unchecked_on_box_ptr misses 4 indexed diagnostics. Written standard Box::into_raw and NonNull::new_unchecked wrapped in local declarative expression identity macros, including surrounding unsafe blocks. Exclude procedural macros and arbitrary transformations.
 
