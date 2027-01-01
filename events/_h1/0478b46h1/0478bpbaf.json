@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T06:46:41Z", "commits": ["0173a2dec426427f4eb431bec8f0b47f84139851"], "evidence_ref": "0478bpb9q", "results": [{"actual": "The stub produced no spans for five generic declarations. The baseline release missed five indexed and three authored declarations.", "check": 1, "outcome": "fail"}], "revision": "0478b46ir", "type": "observation"}
