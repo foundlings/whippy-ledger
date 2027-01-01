@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T22:35:39Z
+evidence: yumqzvkq
 ---
 mixed_read_write_in_expression misses 4 indexed diagnostics. Direct local assignments inside written blocks with sibling reads in arithmetic, compound assignments and struct updates. Exclude general control flow and macro expansions.
 
