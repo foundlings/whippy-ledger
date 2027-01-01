@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check assertions on Result states",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:01:27Z",
+  "synced_at": "2027-01-01T12:04:45Z",
   "synced_event": "0478s732x",
-  "synced_hash": "a9378685c9abbe38"
+  "synced_hash": "c32d85dffef0d113"
 }
