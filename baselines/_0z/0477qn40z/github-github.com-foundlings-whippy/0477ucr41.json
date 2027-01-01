@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Scan locked workspaces with default Cargo features disabled",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:29:30Z",
+  "synced_at": "2027-01-01T00:52:56Z",
   "synced_event": "0477u19e8",
-  "synced_hash": "f1f5e0cc7db29c01"
+  "synced_hash": "7cfafe4b6fce76be"
 }
