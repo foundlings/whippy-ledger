@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T05:50:26Z
+evidence: pyxrmwmy
 ---
 Whippy misses 28 indexed needless_collect diagnostics. Direct collect calls used as arguments of functions or methods accepting the standard IntoIterator bound. Exclude indirect uses, macros and ambiguous resolution.
 
