@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T23:30:16Z
+evidence: sptnvkmr
 ---
 transmute_undefined_repr misses 6 scoped indexed diagnostics. Written standard transmute calls between concrete two-field Rust and repr(C) structs or distinct instantiations of the same Rust pair. Include matching reference layers and single-field wrappers. Exclude raw pointers, Box, opaque generic parameters and aggregates beyond pairs.
 
