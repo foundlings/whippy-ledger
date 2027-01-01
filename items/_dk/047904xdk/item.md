@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T14:45:22Z
+evidence: tuqrvkru
 ---
 Four indexed filter_map_next uses are missing. Direct written Iterator chains on MSRV 1.30 and later. Exclude generated chains.
 
