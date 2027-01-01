@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T22:10:23Z
+evidence: kyulkzrk
 ---
 verbose_file_reads misses 2 indexed diagnostics. Written read_to_end and read_to_string on path receivers resolving to std::fs::File through std::io::Read. Exclude generated and indirect receiver expressions.
 
