@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Flag panics inside Result functions",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:19:02Z",
+  "synced_at": "2027-01-01T13:24:02Z",
   "synced_event": "0478vwhc8",
-  "synced_hash": "960b96e36e187bf5"
+  "synced_hash": "6523f402e2f49b91"
 }
