@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T18:18:32Z", "commits": ["e81169e5eb2c8bd9bc9f6c173bf3b8130219c10a"], "evidence_ref": "0479akc8h", "results": [{"actual": "Rechecked isolated red control vsmlzmzs superseding zwvskutr. Six pinned warnings at lines 10 through 15 missing on baseline, no extras.", "check": 1, "outcome": "fail"}], "revision": "0479a3mce", "type": "observation"}
