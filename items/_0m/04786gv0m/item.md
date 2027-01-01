@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T05:00:15Z
+evidence: tzsukzns
 ---
 Whippy misses 15 indexed multiple_inherent_impl diagnostics. Written, same-file local ADTs and inline modules under default scope. Include generic arguments, local lint attributes and test partitions. Exclude generated blocks, multi-file resolution and nondefault scope settings.
 
