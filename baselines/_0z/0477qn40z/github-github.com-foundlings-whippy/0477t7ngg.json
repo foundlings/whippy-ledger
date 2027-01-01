@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8269071100"
+    ],
     "labels": [],
     "open": true,
     "title": "Scan locked workspaces with default Cargo features disabled",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:36:48Z",
-  "synced_event": "0477qn4dg",
-  "synced_hash": "be7457b6f415ec21"
+  "synced_at": "2027-01-01T00:29:30Z",
+  "synced_event": "0477t7hce",
+  "synced_hash": "f1f5e0cc7db29c01"
 }
