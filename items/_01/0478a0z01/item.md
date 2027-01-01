@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T06:12:39Z
+evidence: ossmytqw
 ---
 Whippy misses 33 indexed missing_const_for_fn diagnostics. Written free Rust functions with no inputs and simple integer or unit results, a returned initial literal binding, or a single parameter returned unchanged. Exclude ABI changes, calls, traits, methods, entrypoints, test functions, cfg(test), const generics, complex bounds and macros.
 
