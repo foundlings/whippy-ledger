@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:00:25Z
+evidence: sqqzosus
 ---
 Ten original and seventeen indexed annotations have no finding. Written let bindings initialized with direct free, inherent associated or method calls with fixed primitive or non-generic nominal returns, including borrowed method returns. Include primitive associated bounds, suffixed numbers, bool, str and borrowed byte arrays. Exclude expansion, inferred or generic returns, projections, aliases and arbitrary expressions.
 
