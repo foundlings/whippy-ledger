@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T23:30:08Z
+evidence: sptnvkmr
 ---
 significant_drop_tightening misses 4 scoped indexed diagnostics. Written local bindings to standard Mutex lock unwrap results followed by direct scalar method uses, unit mutation or repeated dereference copies and a trailing call. Exclude control flow, borrowed results, indirect uses and other guard types.
 
