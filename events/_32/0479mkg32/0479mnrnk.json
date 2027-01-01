@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T22:04:31Z", "commits": ["d7a50d3e36095b81207d25e6d4c12c3ce4e61cd9"], "evidence_ref": "0479mnree", "results": [{"actual": "Whippy dropped the closing parenthesis for one layer and emitted an extra warning for a custom join on line 16.", "check": 1, "outcome": "fail"}], "revision": "0479mkg6y", "type": "observation"}
