@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check unsafe names in grouped imports",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:34:31Z",
+  "synced_at": "2027-01-01T14:39:05Z",
   "synced_event": "0478zhzch",
-  "synced_hash": "858fba3c4f6a9eda"
+  "synced_hash": "b9ea188158b317e9"
 }
