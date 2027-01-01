@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T13:33:45Z", "commits": ["4398fcfeb013fb8ca62dd95d648aafc27dbb33c7"], "evidence_ref": "0478wn5de", "results": [{"actual": "check-untyped-lets.py on 98d13c5f missed 5 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "0478wffbq", "type": "observation"}
