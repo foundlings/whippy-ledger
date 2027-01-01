@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Distinguish same, reused and unrelated local shadowing",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:24:04Z",
+  "synced_at": "2027-01-01T09:38:44Z",
   "synced_event": "0478jd530",
-  "synced_hash": "711f357dde50631f"
+  "synced_hash": "4112937d301abb06"
 }
