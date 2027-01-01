@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Three indexed needless_match expressions are missing. Written identity matches with simple boolean path guards or an at-binding and explicit constructor arguments. Exclude generated expressions and effectful guards.\n\n- [ ] Recover lines 261, 268 and 371. Match three original MachineApplicable scrutinee edits. Exclude effectful guards, changed branches, early returns and allowed uses.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8284128472"
+      "8284128472",
+      "8284407546"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check identity matches with simple guards and bound variants",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:31:38Z",
-  "synced_event": "04792edg4",
-  "synced_hash": "b61557eb1c6b678d"
+  "synced_at": "2027-01-01T15:32:12Z",
+  "synced_event": "04792f1g4",
+  "synced_hash": "70a6d6f0de081e74"
 }
