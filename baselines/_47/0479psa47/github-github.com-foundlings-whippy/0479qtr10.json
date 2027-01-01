@@ -5,7 +5,7 @@
       "sha": "ab88684cc3396c3c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "missing_fields_in_debug misses 3 scoped indexed diagnostics. Written manual Debug implementations for named structs using debug_struct with direct self-field accesses. Include chained and split builders. Exclude macros and tuple structs.\n\n- [ ] Recover ui/missing_fields_in_debug.rs lines 13, 33, 96. Check one whole-impl diagnostic per incomplete builder with no edits. Reject complete, opaque and non-exhaustive implementations and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9855 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8293221784"
+      "8293221784",
+      "8293588211"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check omitted fields in manual Debug builders",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:28:42Z",
-  "synced_event": "0479qsq9v",
-  "synced_hash": "7f0b9da41ab7a49d"
+  "synced_at": "2027-01-01T23:29:43Z",
+  "synced_event": "0479qtm66",
+  "synced_hash": "8098d9369d8d7f19"
 }
