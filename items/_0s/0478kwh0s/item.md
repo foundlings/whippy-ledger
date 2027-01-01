@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:54:37Z
+evidence: vxmqxzkr
 ---
 Eleven reference casts are missing from ref_as_ptr.rs. Named reference locals, parameters and tuple fields with primitive, str and slice pointees, inferred or written pointer targets and chained casts. Exclude macros and aliases.
 
