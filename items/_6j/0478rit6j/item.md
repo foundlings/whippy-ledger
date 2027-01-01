@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T11:49:43Z
+evidence: llokqtsz
 ---
 Eleven indexed try_err sites missing. Direct standard Err propagation in Result functions, inferred closures, Poll of Result and Poll of optional Result. Exclude generated expressions, procedural macro inputs and unstable try blocks.
 
