@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Elide a single lifetime on a borrowed trait implementation",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:29:21Z",
+  "synced_at": "2027-01-01T00:52:42Z",
   "synced_event": "0477u11g5",
-  "synced_hash": ""
+  "synced_hash": "6e81e54e7e84106c"
 }
