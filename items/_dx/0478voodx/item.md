@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:14:13Z
+evidence: mlvyoluu
 ---
 Six panic_in_result_fn sites are missing. Written functions and methods returning standard Result, direct panic and assertion calls including closures. Exclude generated functions and secondary notes.
 
