@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8271525334"
+    ],
     "labels": [],
     "open": true,
     "title": "Move written function inline bounds into where clauses",
