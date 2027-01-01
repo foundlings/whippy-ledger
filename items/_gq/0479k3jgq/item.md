@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:32:54Z
+evidence: ymnvllqy
 ---
 ref_patterns misses 3 indexed diagnostics. Written immutable ref bindings in let, match and parameter patterns. Exclude macro expansions and derived implementations.
 
