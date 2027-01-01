@@ -5,7 +5,7 @@
       "sha": "b956cf689688e770"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8270806744"
+      "8270806744",
+      "8272110121"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report explicit standard IntoIterator calls in written for loops",
     "type": ""
   },
-  "synced_at": "2027-01-01T03:28:53Z",
-  "synced_event": "047820g2d",
-  "synced_hash": "34b9ff0bed1b4ed4"
+  "synced_at": "2027-01-01T03:29:52Z",
+  "synced_event": "047821kcb",
+  "synced_hash": "4688af9217ffc180"
 }
