@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Honor explicit test cfg in disposable UI targets",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:02:55Z",
+  "synced_at": "2027-01-01T05:21:33Z",
   "synced_event": "047873aej",
-  "synced_hash": "5e24859f0fa7f5c0"
+  "synced_hash": "91410157a1e06883"
 }
