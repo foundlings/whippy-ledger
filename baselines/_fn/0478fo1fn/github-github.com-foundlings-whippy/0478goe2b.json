@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize explicit diverging panic branches in redundant else checks",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:14:02Z",
+  "synced_at": "2027-01-01T08:28:16Z",
   "synced_event": "0478ghvh6",
-  "synced_hash": "9d2ac86b678212e5"
+  "synced_hash": "1fe06629c7b7610f"
 }
