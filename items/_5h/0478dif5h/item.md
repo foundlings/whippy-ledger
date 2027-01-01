@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T07:24:05Z
+evidence: zltqxnrk
 ---
 Whippy misses all four indexed partial-wait cases when it sees a wait elsewhere in the same block. Only simple local standard Command spawn results with direct if branches and explicit returns. Preserve typed Child and spawn identity checks, unknown uses and unconditional exit guards. Exclude loops, closures, aliases and general control-flow analysis.
 
