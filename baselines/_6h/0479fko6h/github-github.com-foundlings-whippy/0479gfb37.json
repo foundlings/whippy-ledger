@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check small boxed function returns",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:01:52Z",
+  "synced_at": "2027-01-01T20:18:10Z",
   "synced_event": "0479g7afb",
-  "synced_hash": "6d0b939b22aac3ea"
+  "synced_hash": "99dc5b6656c27c00"
 }
