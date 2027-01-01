@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check inline annotations on exported callables",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:17:17Z",
+  "synced_at": "2027-01-01T14:23:11Z",
   "synced_event": "0478yre62",
-  "synced_hash": "43785760bc34bc62"
+  "synced_hash": "963f8a23b5f61186"
 }
