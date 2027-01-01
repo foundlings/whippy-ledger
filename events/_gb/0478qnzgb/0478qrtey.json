@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T11:33:58Z", "commits": ["66a7e4ddb1c2c2b72d69a8a82e3cf47666aebf44"], "evidence_ref": "0478qrt3x", "results": [{"actual": "check-decimal-masks.py missed five pinned driver findings on lines 3 through 7.", "check": 1, "outcome": "fail"}], "revision": "0478qnzkk", "type": "observation"}
