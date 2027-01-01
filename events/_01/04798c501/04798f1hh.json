@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T17:34:36Z", "commits": ["a606d614aaf68461cf9abb1755dcb83ba8a79423"], "evidence_ref": "04798f1bx", "results": [{"actual": "Pinned Clippy reports lines 6,7,8. Whippy missed all three.", "check": 1, "outcome": "fail"}], "revision": "04798c50t", "type": "observation"}
