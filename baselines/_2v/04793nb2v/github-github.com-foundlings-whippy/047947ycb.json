@@ -5,7 +5,7 @@
       "sha": "92e0e51bf4d9ccd8"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "no_effect_replace misses character and string literals with equal values. Written string receiver calls with character, escaped and raw string literals in ui/no_effect_replace.rs. Exclude macro expansion and constant folding.\n\n- [ ] Recover indexed lines 4 and 13. Compare four original literal matches including escapes and Unicode. Reject changed values, multi-character replacements, custom receivers and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8284935349"
+      "8284935349",
+      "8285145933"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare decoded literals in replace and replacen",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:08:16Z",
-  "synced_event": "0479476fn",
-  "synced_hash": "405e6679ef077e26"
+  "synced_at": "2027-01-01T16:08:51Z",
+  "synced_event": "047947v66",
+  "synced_hash": "a35c2acdfc672ccd"
 }
