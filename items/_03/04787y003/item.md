@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T05:30:05Z
+evidence: qkvktxnm
 ---
 Whippy misses 18 indexed redundant_else diagnostics. Plain nested blocks ending in explicit exits in statement-position if expressions. Exclude macro expansion, typed divergence, matches, and suggestion changes.
 
