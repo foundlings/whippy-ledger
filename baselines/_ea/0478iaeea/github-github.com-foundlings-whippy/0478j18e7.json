@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check public PartialEq derives on simple Eq-capable fields",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:03:15Z",
+  "synced_at": "2027-01-01T09:16:35Z",
   "synced_event": "0478iiyod",
-  "synced_hash": "1e22dbfe788f6e3b"
+  "synced_hash": "f45aea79f846b2b2"
 }
