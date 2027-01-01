@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T20:59:25Z", "commits": ["bf4a3d82c3aae2d460fa831f77d0468b2a7dd7e1"], "evidence_ref": "0479ig5a1", "results": [{"actual": "Enabled cfg on push produced one extra finding. Isolated AST control failed on CfgMeta.", "check": 1, "outcome": "fail"}], "revision": "0479i21b9", "type": "observation"}
