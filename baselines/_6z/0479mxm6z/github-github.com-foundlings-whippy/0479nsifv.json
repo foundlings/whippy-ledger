@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "use_debug misses 3 indexed diagnostics. Written standard print, eprint and write family macros with literal templates. Exclude expanded wrappers and computed templates.\n\n- [ ] Recover ui/use_debug.rs lines 9, 22 and 25. Verify Display impl, two separate captures on one line, alternate and hex debug placeholders. Reject standard Debug impl, escaped braces, Display placeholders, format!, local print and suppression. No fixes.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9821 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8292149812"
+      "8292149812",
+      "8292408725"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Flag debug placeholders in print and write macros",
     "type": ""
   },
-  "synced_at": "2027-01-01T22:20:24Z",
-  "synced_event": "0479n8vhg",
-  "synced_hash": "7a3f66631b5630b4"
+  "synced_at": "2027-01-01T22:28:02Z",
+  "synced_event": "0479nn33a",
+  "synced_hash": "a992a82054778c8b"
 }
