@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T16:48:55Z
+evidence: rpvqqoxq
 ---
 Three allocator cases are missed by vec_box. ui/vec_box_sized.rs lines 41,45,49. Explicit Global in either position and equal concrete allocators. Exclude general alias normalization, custom thresholds and generated types.
 
