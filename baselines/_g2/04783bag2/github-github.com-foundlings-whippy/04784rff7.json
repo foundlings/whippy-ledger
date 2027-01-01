@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8272992006": {
+      "ledger": "04784rqav",
+      "sha": "d1b04758d4d93e7e"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +20,7 @@
     "title": "Suggest loops for written standard Iterator for_each closures",
     "type": ""
   },
-  "synced_at": "2027-01-01T04:21:14Z",
-  "synced_event": "04784og96",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T04:25:13Z",
+  "synced_event": "04784rqav",
+  "synced_hash": "46615b50c5574a2c"
 }

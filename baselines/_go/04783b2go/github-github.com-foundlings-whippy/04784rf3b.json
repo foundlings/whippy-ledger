@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8272992022": {
+      "ledger": "04784rq92",
+      "sha": "a66110c696256771"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +20,7 @@
     "title": "Report case-sensitive written file extension comparisons",
     "type": ""
   },
-  "synced_at": "2027-01-01T04:21:01Z",
-  "synced_event": "04784o8i9",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T04:25:13Z",
+  "synced_event": "04784rq92",
+  "synced_hash": "f6ae3796f0ed15f5"
 }
