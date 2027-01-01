@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Eight unused_peekable sites missing. Standard Peekable local bindings including mutable aliases and function returns. Exclude generated bindings, complex patterns and interprocedural escape analysis.\n\n- [ ] Recover all eight unused_peekable.rs findings. Compare at least five original diagnostics, messages, primary ranges, levels and absence of edits with pinned Clippy. Reject peek, peek_mut, next_if, ownership transfers, mutable escapes, custom lookalikes and suppression.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect unneeded Peekable bindings",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T12:06:45Z",
+  "synced_event": "0478scx64",
+  "synced_hash": "4104f82e7d383770"
+}
