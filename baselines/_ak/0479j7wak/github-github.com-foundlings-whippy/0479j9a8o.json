@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check iterator method return types",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:15:06Z",
-  "synced_event": "0479j7wbo",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T21:15:53Z",
+  "synced_event": "0479j90at",
+  "synced_hash": "8ec2f1ced361c585"
 }
