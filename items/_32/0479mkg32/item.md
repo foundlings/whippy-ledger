@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T22:03:11Z
 discovered_from: 0479m1e98
+evidence: qtztupou
 ---
 An empty join can yield an invalid automatic edit when parentheses wrap collect or a custom join consumes a Vec.
 
