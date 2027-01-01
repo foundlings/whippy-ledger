@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:16:10Z
+evidence: zkzywrxr
 ---
 Two indexed manual_swap sequences are missing. Written temporary swaps of Vec indices and disjoint fields behind tuple-held mutable references. Exclude macro expansions, overloaded indexing and implicit custom dereference.
 
