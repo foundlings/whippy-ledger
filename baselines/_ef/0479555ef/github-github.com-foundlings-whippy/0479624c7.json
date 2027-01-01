@@ -5,7 +5,7 @@
       "sha": "6ba62ef991e549a7"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "unnecessary_rest_pattern is absent from the registry. Local record patterns with explicit fields, empty variants, local non-exhaustive records and unit aliases in ui/unnecessary_rest_pattern.rs. Exclude generated and external definitions.\n\n- [ ] Recover all six indexed sites and four original findings with exact machine removal of only the dots. Exclude omitted fields, incomplete resolution and allowed patterns. Register restriction allow-by-default as partial.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8285572818"
+      "8285572818",
+      "8285900432"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Remove redundant rest in fully matched records",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:45:04Z",
-  "synced_event": "047960v0x",
-  "synced_hash": "c4abed1889a2f988"
+  "synced_at": "2027-01-01T16:46:17Z",
+  "synced_event": "047961zf2",
+  "synced_hash": "e3a405d7a378c528"
 }
