@@ -5,7 +5,7 @@
       "sha": "da15b563466c5ab7"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "default_constructed_unit_structs misses a bracketed type qualifier. Written <Name>::default() for a directly visible derived unit struct in ui/default_constructed_unit_structs.rs. Exclude type inference, explicit trait paths and macro expansion.\n\n- [ ] Recover indexed line 171 and one original case with exact two-part machine removal. Reject inferred types, explicit trait paths, tuple structs, inherent defaults and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8285236257"
+      "8285236257",
+      "8285500469"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Remove qualified default calls for derived unit structs",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:24:16Z",
-  "synced_event": "04795023f",
-  "synced_hash": "3d853a9e120a32ba"
+  "synced_at": "2027-01-01T16:25:25Z",
+  "synced_event": "04795186z",
+  "synced_hash": "2c26209f370ded7c"
 }
