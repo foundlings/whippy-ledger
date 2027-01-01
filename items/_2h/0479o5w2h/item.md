@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T22:35:31Z
+evidence: yumqzvkq
 ---
 coerce_container_to_any misses 5 indexed diagnostics. Written direct borrows and simple local references to Box<dyn Any> coerced to shared or mutable dyn Any. Exclude custom dereference chains and generated expressions.
 
