@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T06:12:32Z
+evidence: ossmytqw
 ---
 Whippy misses 22 indexed needless_type_cast diagnostics. Written integer locals initialized with unsuffixed literals and explicitly annotated with a primitive integer type. Require resolved local uses all cast to one different representable integer target. Exclude pointers, macro uses, unsafe and generic initializers.
 
