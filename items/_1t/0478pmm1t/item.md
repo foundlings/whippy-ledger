@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T11:10:31Z
+evidence: zsyoszuk
 ---
 Thirty indexed redundant_clone sites are missing. Owned standard String, PathBuf and OsString temporaries and immediately preceding simple String bindings with no other uses, cloned into another let. Exclude general control flow, borrowed sources, projections, user types and macro expansion.
 
