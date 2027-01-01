@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Six comparison_chain sites absent. Written integer if chains, fixed and transposed operands, literals and arithmetic. Exclude generated code and arbitrary expression equivalence.\n\n- [ ] Recover six comparison_chain.rs sites and match three original HasPlaceholders edits, ranges, messages and levels against pinned Clippy. Reject floats, changed operands, unsupported comparisons, const and absent else.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8280917692"
+    ],
     "labels": [],
     "open": true,
     "title": "Suggest match for ordered comparison chains",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:23:19Z",
-  "synced_event": "0478t5oh1",
-  "synced_hash": "222679cbc6d2e551"
+  "synced_at": "2027-01-01T12:24:34Z",
+  "synced_event": "0478t7yga",
+  "synced_hash": "cfd2e5f9f48fef4b"
 }

@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Six iter_with_drain sites absent. Owned local Vec and VecDeque full drains, zero starts and matching len endpoints. Exclude generated calls and arbitrary constant evaluation.\n\n- [ ] Recover six iter_with_drain.rs sites and match four original MaybeIncorrect edits, ranges, messages and levels against pinned Clippy. Reject borrowed, partial, inclusive, unrelated length and custom drains.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8280920561"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect full drains of owned sequences",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:23:40Z",
-  "synced_event": "0478t5xbc",
-  "synced_hash": "ad1249a31cfc221f"
+  "synced_at": "2027-01-01T12:24:55Z",
+  "synced_event": "0478t888i",
+  "synced_hash": "9f53a5f855161a80"
 }
