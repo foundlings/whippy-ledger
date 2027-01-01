@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T19:06:16Z", "commits": ["366e2b6f13e7cff0d19b039fd61b0f2c29f6b044"], "evidence_ref": "0479cx60a", "results": [{"actual": "Nine original written safety comment warnings missing against pinned Clippy. Baseline replay missed all nine written sites.", "check": 1, "outcome": "fail"}], "revision": "0479cf0es", "type": "observation"}
