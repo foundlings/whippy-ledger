@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Compare standard set membership followed by insertion",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:03:00Z",
+  "synced_at": "2027-01-01T09:16:23Z",
   "synced_event": "0478iiq70",
-  "synced_hash": "67ae9ad4a1b52f62"
+  "synced_hash": "889911e345edca56"
 }
