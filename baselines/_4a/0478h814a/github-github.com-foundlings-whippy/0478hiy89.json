@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Detect written degree and radian conversions",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:40:05Z",
-  "synced_event": "0478h81f4",
-  "synced_hash": "81ba4c3a6ee9be89"
+  "synced_at": "2027-01-01T08:46:03Z",
+  "synced_event": "0478hdoak",
+  "synced_hash": "088e81ccad1095c7"
 }
