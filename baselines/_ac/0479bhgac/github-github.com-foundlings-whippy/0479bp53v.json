@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Detect pointer exposure in format placeholders",
     "type": ""
   },
-  "synced_at": "2027-01-01T18:37:43Z",
-  "synced_event": "0479bhgeq",
-  "synced_hash": "2851dd6f71eb02c8"
+  "synced_at": "2027-01-01T18:41:10Z",
+  "synced_event": "0479bj45f",
+  "synced_hash": "b85f790167107845"
 }
