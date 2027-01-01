@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T11:10:24Z
+evidence: zsyoszuk
 ---
 Nine indexed non_zero_suggestions sites are missing. Primitive From calls on standard NonZero get results outside binary operations or as unsigned division and remainder divisors. Exclude macro expansion and arbitrary conversion functions.
 
