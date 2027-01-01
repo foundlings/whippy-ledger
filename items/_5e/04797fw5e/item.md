@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T17:14:41Z
+evidence: vxykprpk
 ---
 Whippy misses forwarded option_env! unwrap and expect calls and cannot infer from tokens alone whether the argument is used. A single expression argument forwarded by a locally defined macro_rules wrapper. Exclude procedural macros, nested wrappers and generated receivers.
 
