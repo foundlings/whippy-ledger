@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:13:58Z
+evidence: mlvyoluu
 ---
 Eight panicking_macros.rs diagnostics are missing. Direct standard unimplemented and unreachable invocations including aliases and qualified calls. Exclude generated calls and macro bodies.
 
