@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8270039834"
+      "8270039834",
+      "8270515177"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report scoped visibility on written struct fields",
     "type": ""
   },
-  "synced_at": "2027-01-01T01:51:02Z",
-  "synced_event": "0477x85ee",
-  "synced_hash": "bd1dc03b08f90107"
+  "synced_at": "2027-01-01T01:51:59Z",
+  "synced_event": "0477x8x24",
+  "synced_hash": "2fdcb1e37551bffd"
 }
