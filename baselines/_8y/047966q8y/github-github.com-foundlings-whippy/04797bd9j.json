@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Match explicit allocators in vec_box",
     "type": ""
   },
-  "synced_at": "2027-01-01T17:01:51Z",
+  "synced_at": "2027-01-01T17:12:05Z",
   "synced_event": "047979c8j",
-  "synced_hash": "4b3945798f16613f"
+  "synced_hash": "c753d2ac2305c198"
 }
