@@ -5,7 +5,7 @@
       "sha": "16eb1af391a98be1"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Seven scalar equality checks are missing from float_cmp_const.rs. Written scalar f32 and f64 == and != against a resolved constant with a literal initializer. Exclude assertion macros, arrays and arbitrary constant evaluation.\n\n- [ ] Recover float_cmp_const.rs lines 15,18,21,24,28,32,35. Compare six or more originals with pinned Clippy including both widths, arithmetic and cast operands for spans, levels, messages and placeholder edits. Reject zero and infinity comparisons, eq-prefixed functions, local shadowing and ordered comparisons.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8278403948"
+      "8278403948",
+      "8278887169"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare scalars against named float constants",
     "type": ""
   },
-  "synced_at": "2027-01-01T10:25:06Z",
-  "synced_event": "0478ne91f",
-  "synced_hash": "cd75e2f5384e8c3d"
+  "synced_at": "2027-01-01T10:26:15Z",
+  "synced_event": "0478nf62i",
+  "synced_hash": "df0d3c31d456028e"
 }
