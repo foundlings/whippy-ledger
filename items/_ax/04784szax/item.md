@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T04:25:54Z
+evidence: smolpqsq
 ---
 Whippy misses 13 indexed manual_midpoint diagnostics. Cover written primitive arithmetic with proven types and the effective MSRV. Exclude generated operations and unknown types.
 
