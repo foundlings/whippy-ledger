@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T22:22:29Z
+evidence: tkrlsmuw
 ---
 single_option_map misses 3 indexed diagnostics. Written functions and methods with an explicit return type and a tail map on a standard Option parameter, including nested empty blocks. Exclude expansions and arbitrary control flow.
 
