@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8292197549": {
+      "ledger": "0479n1mjy",
+      "sha": "e3e6ed6fecfc72cb"
+    }
+  },
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
