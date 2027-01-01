@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize eager Option fallbacks inside blocks and sums",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:51:34Z",
+  "synced_at": "2027-01-01T15:54:23Z",
   "synced_event": "04793fmbx",
-  "synced_hash": "af0f5f9352f9b363"
+  "synced_hash": "5dda8b0782994259"
 }

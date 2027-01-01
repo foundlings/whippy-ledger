@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Simplify negated comparisons with integer casts",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:51:21Z",
+  "synced_at": "2027-01-01T15:54:23Z",
   "synced_event": "04793fea8",
-  "synced_hash": "a66f1aff1c09d8fa"
+  "synced_hash": "29470c05df323fae"
 }
