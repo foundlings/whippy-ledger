@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Keep resolved-rule test stubs exhaustive for dormant items",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T02:32:14Z",
+  "synced_event": "0477z7zah",
+  "synced_hash": "f4bd486fddf38d28"
+}
