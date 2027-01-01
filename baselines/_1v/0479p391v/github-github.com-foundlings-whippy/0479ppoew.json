@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check references to empty enums",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:03:56Z",
+  "synced_at": "2027-01-01T23:06:57Z",
   "synced_event": "0479pocav",
-  "synced_hash": "c3ca9ed9d1bdca72"
+  "synced_hash": "be76175ea0b775f6"
 }
