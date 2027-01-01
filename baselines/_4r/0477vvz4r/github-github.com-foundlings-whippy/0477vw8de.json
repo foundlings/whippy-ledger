@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report scoped visibility on written struct fields",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T01:24:03Z",
+  "synced_event": "0477vvzbo",
+  "synced_hash": "04e2ef2eed7db62e"
+}
