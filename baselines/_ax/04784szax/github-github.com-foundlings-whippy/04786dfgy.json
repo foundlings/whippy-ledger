@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written manual_midpoint cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T04:53:29Z",
+  "synced_at": "2027-01-01T04:58:18Z",
   "synced_event": "04786bg6j",
-  "synced_hash": "85db5bace3587344"
+  "synced_hash": "1c30ca5aae2b460b"
 }
