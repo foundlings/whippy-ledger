@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T07:05:42Z
 discovered_from: 0478c1i7j
+evidence: oxvrmwux
 ---
 The current worker misses all three indexed enum accesses, including a repr(C) sum type. Only local nongeneric enums with at least two variants, plain fieldless enums without fixed repr and payload enums with or without repr(C). Exclude fixed-repr fieldless, single-variant, generic, transparent, external and unresolved cases. Preserve struct behavior.
 
