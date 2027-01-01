@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T14:29:22Z
+evidence: uzkownuw
 ---
 Three indexed partialeq_to_none reference cases are missing. Written equality and inequality against referenced None, including reversed operands and shared references. Exclude macro expansions and custom deref rewrites.
 
