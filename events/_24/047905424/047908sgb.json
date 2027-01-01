@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T14:47:37Z", "commits": ["32620cd0ce19e97e2e72b79b724526a9b266902f"], "evidence_ref": "047908sd4", "results": [{"actual": "check-literal-any.py on 5d97227f missed 3 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "0479054gg", "type": "observation"}
