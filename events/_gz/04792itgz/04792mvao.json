@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T15:36:05Z", "commits": ["88436f9ed52112ebc1dae8db48ff5fbcde506f31"], "evidence_ref": "04792mv1o", "results": [{"actual": "check-nested-fallback.py on 0418c71f missed 4 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "04792ith1", "type": "observation"}
