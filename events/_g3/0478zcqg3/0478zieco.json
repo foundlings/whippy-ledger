@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T14:32:49Z", "commits": ["0a277dd2850e6e8c758b9f73ce7bbc97e4483d27"], "evidence_ref": "0478ziebs", "results": [{"actual": "check-empty-drop.py on 29895dc7 missed 2 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "0478zcqn9", "type": "observation"}
