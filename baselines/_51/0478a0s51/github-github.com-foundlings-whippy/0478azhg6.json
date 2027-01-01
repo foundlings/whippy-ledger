@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written needless_type_cast cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T06:17:01Z",
+  "synced_at": "2027-01-01T06:32:15Z",
   "synced_event": "0478anu6r",
-  "synced_hash": "4fc232ad3069f86f"
+  "synced_hash": "81e0095dd7ea2eb9"
 }
