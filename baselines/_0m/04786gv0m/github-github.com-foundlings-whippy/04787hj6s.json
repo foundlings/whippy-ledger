@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written multiple_inherent_impl cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:00:54Z",
+  "synced_at": "2027-01-01T05:21:07Z",
   "synced_event": "047872w7f",
-  "synced_hash": "6b8ffc504a92e2d3"
+  "synced_hash": "f38e7e3290336c4e"
 }
