@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Seven str_to_string sites missing. Standard str method calls and function items where the selected input is a string slice, including local macro receivers. Exclude generated methods and complex coercions.\n\n- [ ] Recover all seven str_to_string.rs sites. Compare at least five original MachineApplicable replacements against pinned Clippy including methods and function items with exact messages, primary ranges and levels. Reject non-string inputs, doubly borrowed mapper inputs, inherent methods and suppressed calls.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8280638482"
+    ],
     "labels": [],
     "open": true,
     "title": "Use owned strings for str conversion",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:07:27Z",
-  "synced_event": "0478sdbdb",
-  "synced_hash": "745d38fa9a76c4cc"
+  "synced_at": "2027-01-01T12:11:39Z",
+  "synced_event": "0478sh3fv",
+  "synced_hash": "250ab0054ba8d3f2"
 }
