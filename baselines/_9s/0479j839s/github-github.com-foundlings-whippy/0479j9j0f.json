@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "return_self_not_must_use misses 3 indexed diagnostics. Written public inherent methods and public trait declarations on exported types with explicit Self returns. Exclude indirect exports, generated methods and type aliases.\n\n- [ ] Recover ui/return_self_not_must_use.rs lines 8, 20 and 25. Compare owned and borrowed receivers, trait signatures and no replacement. Reject private methods, constructors, reference returns, trait impls, annotated methods and types, and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9801 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8291115628"
+    ],
     "labels": [],
     "open": true,
     "title": "Check must_use on methods returning Self",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:15:15Z",
-  "synced_event": "0479j83gf",
-  "synced_hash": "ccea9965f02c6bc8"
+  "synced_at": "2027-01-01T21:16:02Z",
+  "synced_event": "0479j9a5q",
+  "synced_hash": "b2d2ef25f9e69438"
 }
