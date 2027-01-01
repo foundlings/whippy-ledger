@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8272149883"
+    ],
     "labels": [],
     "open": true,
     "title": "Report written integer division and remainder including assignments",
     "type": ""
   },
-  "synced_at": "2027-01-01T03:31:14Z",
-  "synced_event": "047823wbg",
-  "synced_hash": "0618a7875b867659"
+  "synced_at": "2027-01-01T03:31:56Z",
+  "synced_event": "0478250fr",
+  "synced_hash": "7c9d68c8b2ea7885"
 }
