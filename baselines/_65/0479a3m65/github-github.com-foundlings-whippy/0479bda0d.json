@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect iterator calls on singleton collections",
     "type": ""
   },
-  "synced_at": "2027-01-01T18:25:56Z",
+  "synced_at": "2027-01-01T18:34:53Z",
   "synced_event": "0479bbyjd",
-  "synced_hash": "f27a25ba107fd116"
+  "synced_hash": "4ad80fe5d9aa0f4f"
 }
