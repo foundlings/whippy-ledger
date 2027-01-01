@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check unsequenced local reads alongside block writes",
     "type": ""
   },
-  "synced_at": "2027-01-01T22:48:46Z",
+  "synced_at": "2027-01-01T22:51:30Z",
   "synced_event": "0479owwh3",
-  "synced_hash": "f4dc065caa0ef033"
+  "synced_hash": "709417fafd5ef93c"
 }
