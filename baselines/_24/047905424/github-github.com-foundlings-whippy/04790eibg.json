@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "Five indexed string_lit_chars_any uses are missing. Written literal strings, local binding comparisons in either order and empty wrapper blocks. Exclude generated calls.\n\n- [ ] Match five indexed and three original calls with MachineApplicable matches edits preserving escapes. Exclude self comparison, nonliteral receivers, side effects, constants, old MSRV and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8283519967"
+    ],
     "labels": [],
     "open": true,
     "title": "Replace literal chars any equality with matches",
