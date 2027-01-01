@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:51:57Z
+evidence: qtztupou
 ---
 flat_map_option misses 2 indexed diagnostics. Written Iterator::flat_map with a resolved closure, function, function pointer or Option constructor. Exclude generated chains and unresolved callables.
 
