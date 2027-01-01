@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Replace manual empty String construction",
     "type": ""
   },
-  "synced_at": "2027-01-01T10:27:41Z",
-  "synced_event": "0478nhidz",
-  "synced_hash": "5963e5dd7711e3dc"
+  "synced_at": "2027-01-01T10:30:41Z",
+  "synced_event": "0478njseq",
+  "synced_hash": "b6a94e72f3c94e6f"
 }

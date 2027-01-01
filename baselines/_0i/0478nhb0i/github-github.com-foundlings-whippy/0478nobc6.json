@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Check mismatched type parameter positions in impls",
     "type": ""
   },
-  "synced_at": "2027-01-01T10:27:28Z",
-  "synced_event": "0478nhbh3",
-  "synced_hash": "7ea97d3a3188e41c"
+  "synced_at": "2027-01-01T10:30:41Z",
+  "synced_event": "0478njjk8",
+  "synced_hash": "5f6adef6f94795d0"
 }
