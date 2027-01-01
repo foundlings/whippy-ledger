@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:15:56Z
+evidence: zkzywrxr
 ---
 Three indexed needless_match expressions are missing. Written identity matches with simple boolean path guards or an at-binding and explicit constructor arguments. Exclude generated expressions and effectful guards.
 
