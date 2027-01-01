@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:22:44Z
+evidence: uunmzrpx
 ---
 Eight missing_trait_methods findings absent. Explicit local impls of local traits, standard PartialEq and Ord with scoped MSRV. Exclude generated impls and help text.
 
