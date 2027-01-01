@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect borrowed boxed Any coercions",
     "type": ""
   },
-  "synced_at": "2027-01-01T22:48:32Z",
+  "synced_at": "2027-01-01T22:51:48Z",
   "synced_event": "0479owpe1",
-  "synced_hash": "028afef5be62dd32"
+  "synced_hash": "620ce1274557a60f"
 }
