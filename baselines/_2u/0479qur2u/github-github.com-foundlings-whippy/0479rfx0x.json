@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Diagnose transmuted unordered structs",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:31:13Z",
+  "synced_at": "2027-01-01T23:42:40Z",
   "synced_event": "0479r61eu",
-  "synced_hash": "7577b58fe7561663"
+  "synced_hash": "c5b3713a0a32611d"
 }
