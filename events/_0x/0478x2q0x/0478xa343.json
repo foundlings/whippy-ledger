@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T13:47:08Z", "commits": ["8d6f1a6f98d27d9f653b74eb1272dc2e38f3f33c"], "evidence_ref": "0478xa33y", "results": [{"actual": "check-literal-xor.py on 85b6993b missed 4 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "0478x2qan", "type": "observation"}
