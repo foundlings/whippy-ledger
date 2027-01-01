@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Four mem_forget sites absent. Resolved standard forget calls on concrete drop types and aggregates with drop fields. Exclude unknown generic drop behavior and generated calls.\n\n- [ ] Recover four mem_forget.rs sites. Compare at least four original exact messages, ranges and levels without edits against pinned Clippy including direct destructors, drop fields and aliases. Reject custom functions, references, Copy and plain non-drop types.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8281308025"
+    ],
     "labels": [],
     "open": true,
     "title": "Identify forgotten values needing drop",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:45:48Z",
-  "synced_event": "0478u8cmb",
-  "synced_hash": "273c96dd77938208"
+  "synced_at": "2027-01-01T12:47:14Z",
+  "synced_event": "0478ub4f8",
+  "synced_hash": "d6e86feaa07c199d"
 }

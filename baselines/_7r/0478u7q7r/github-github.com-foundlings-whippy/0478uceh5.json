@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Twelve f16 and f128 method identifiers missed across three byte orders. Written primitive conversion methods and associated functions. Exclude procedural expansion, help prose and external macro spans.\n\n- [ ] Recover lines 26, 29, 45 and 48 in each endian UI fixture. Compare twelve original feature-enabled conversions with pinned Clippy including messages, levels and identifier ranges. Preserve 114 stable sites and reject custom and allowed calls.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8281300734"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize extended float endian conversions",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:45:03Z",
-  "synced_event": "0478u7qcf",
-  "synced_hash": "a74cdbceb2432532"
+  "synced_at": "2027-01-01T12:47:14Z",
+  "synced_event": "0478uaehx",
+  "synced_hash": "0c6a09ca9743b125"
 }

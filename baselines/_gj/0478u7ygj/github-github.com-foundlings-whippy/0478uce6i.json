@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Two while_float sites absent. Direct written binary while conditions with two floating point operands. Exclude expansions and compound boolean conditions.\n\n- [ ] Recover both while_float.rs errors. Compare three original float conditions and exact primary ranges, messages, levels and absence of fixes with pinned Clippy. Reject integers, non-loop comparisons, compound conditions and allowed uses.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8281303221"
+    ],
     "labels": [],
     "open": true,
     "title": "Check floating point while comparisons",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:45:18Z",
-  "synced_event": "0478u7yhp",
-  "synced_hash": "3b416cf6dd010534"
+  "synced_at": "2027-01-01T12:47:14Z",
+  "synced_event": "0478uaoba",
+  "synced_hash": "0e058e5e1fec63ce"
 }
