@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T17:48:58Z
+evidence: wntkylox
 ---
 iter_without_into_iter is untracked. Written inherent iter and iter_mut on exported local ADTs with resolved slice iterator returns. Exclude generated methods and fix synthesis.
 
