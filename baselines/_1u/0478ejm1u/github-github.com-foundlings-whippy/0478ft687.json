@@ -5,7 +5,7 @@
       "sha": "b5a9ff22f09b07f7"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "The arithmetic test fixture omits CollectionWriteOnly, so its exhaustive Want match no longer compiles. Only the test evidence match in crates/arithmetic-rules/src/tests/arithmetic_side_effects.rs. No production changes or wildcard arms.\n\n- [ ] Reproduce E0004 for CollectionWriteOnly in arithmetic_side_effects.rs on main 965ab3e1 with cargo test --locked -p whippy-arithmetic-rules --lib.\n- [ ] List CollectionWriteOnly explicitly as unavailable in the arithmetic fixture, keep the match exhaustive and pass all arithmetic library tests. Run cargo check --locked --workspace --tests with no missing evidence variants and pass local and fresh-clone gates.",
     "comments": [
-      "8276240607"
+      "8276240607",
+      "8276672179"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Restore exhaustive arithmetic test evidence after collection queries",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:08:51Z",
-  "synced_event": "0478fqc5q",
-  "synced_hash": "a13e5f9fbb10b824"
+  "synced_at": "2027-01-01T08:10:39Z",
+  "synced_event": "0478frk5a",
+  "synced_hash": "2c26b3ccd0ed2aef"
 }
