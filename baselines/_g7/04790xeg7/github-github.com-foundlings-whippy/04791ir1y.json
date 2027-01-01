@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Four indexed error_impl_error declarations are missing. Written structs, unions, enums and aliases named Error implementing the standard Error trait. Exclude macro definitions.\n\n- [ ] Match all four indexed sites and two original declarations with exact identifier spans and no edits. Reject private, pub(self), custom traits, unrelated aliases and allowed items.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8283816182"
+      "8283816182",
+      "8284058317"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check visible Error types and aliases",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:13:10Z",
-  "synced_event": "04791hr8s",
-  "synced_hash": "f3fc6cfb057d31e8"
+  "synced_at": "2027-01-01T15:13:53Z",
+  "synced_event": "04791inh3",
+  "synced_hash": "4b66afa067cdff12"
 }
