@@ -5,7 +5,7 @@
       "sha": "d484ab373435d068"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Four default_union_representation diagnostics are absent. Written unions with scalar fields, arrays of known length and unit. Exclude macro expansion, unknown layouts and help notes.\n\n- [ ] Match four indexed and at least three original sites with pinned Clippy including packed unions. Exclude C representation, single payload fields, zero length arrays and suppressed unions.\n- [ ] Compare original messages, primary ranges, severity and absence of edits. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8282085298"
+      "8282085298",
+      "8282266674"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check union representation and zero sized fields",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:40:23Z",
-  "synced_event": "0478wypjr",
-  "synced_hash": "12b9a9c4e67f9e9d"
+  "synced_at": "2027-01-01T13:41:06Z",
+  "synced_event": "0478wzk3x",
+  "synced_hash": "5abd128e1f587bb5"
 }
