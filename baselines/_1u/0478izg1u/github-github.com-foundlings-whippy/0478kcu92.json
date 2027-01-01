@@ -13,7 +13,8 @@
     "assignees": [],
     "body": "Ten indexed trimmed string splits are missing. Written trim().split(literal) on str, String and deref to str. Exclude macro receivers and arbitrary constant folding.\n\n- [ ] Recover str_split.rs 58,61,63,67,70,72,77,80,82. Compare at least three original diagnoses including LF char, LF string and CRLF with pinned Clippy for ranges, level, message and exact MaybeIncorrect lines() edit. Reject untrimmed receivers, literals, custom methods, other delimiters and variable patterns.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8277760201"
+      "8277760201",
+      "8278203784"
     ],
     "labels": [],
     "open": false,
