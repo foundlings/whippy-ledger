@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check single-use collected locals",
     "type": ""
   },
-  "synced_at": "2027-01-01T10:46:09Z",
+  "synced_at": "2027-01-01T11:06:10Z",
   "synced_event": "0478og88k",
-  "synced_hash": "37e42dda7751fe18"
+  "synced_hash": "cd2d46b923c69b98"
 }
