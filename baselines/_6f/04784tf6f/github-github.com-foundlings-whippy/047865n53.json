@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written literal_string_with_formatting_args cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T04:31:00Z",
+  "synced_at": "2027-01-01T04:53:46Z",
   "synced_event": "04785ggb2",
-  "synced_hash": "7e2548b2b90879e3"
+  "synced_hash": "922802c858af8421"
 }
