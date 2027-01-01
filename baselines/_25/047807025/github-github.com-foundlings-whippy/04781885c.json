@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Move written function inline bounds into where clauses",
     "type": ""
   },
-  "synced_at": "2027-01-01T03:09:16Z",
+  "synced_at": "2027-01-01T03:13:12Z",
   "synced_event": "047817cau",
-  "synced_hash": "907e799cfa55af63"
+  "synced_hash": "de1d4110350a5306"
 }
