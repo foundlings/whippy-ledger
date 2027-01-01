@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T22:54:16Z
+evidence: vutqoyms
 ---
 significant_drop_in_scrutinee misses 13 scoped indexed diagnostics. Written match expressions with scalar method results on unwrapped standard Mutex or RwLock guards, including field receivers, tuple elements and comparison operands. Exclude wrappers, borrowed results, macros and other control flow.
 
