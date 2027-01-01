@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T16:27:21Z
+evidence: rzyzrqrn
 ---
 used_underscore_items is absent from the registry. Written local functions, constants, statics, unit constructors, variants and methods in ui/used_underscore_items.rs. Exclude macro expansion, external definitions and foreign declarations.
 
