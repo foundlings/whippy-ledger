@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P1",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8269068039"
+    ],
     "labels": [],
     "open": true,
     "title": "Elide a single lifetime on a borrowed trait implementation",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:23:01Z",
-  "synced_event": "0477swe56",
-  "synced_hash": "3336b6a8b031b6bb"
+  "synced_at": "2027-01-01T00:29:21Z",
+  "synced_event": "0477t77hn",
+  "synced_hash": "e832173804389c1f"
 }
