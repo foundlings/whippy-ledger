@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T19:35:42Z
+evidence: yuxoqpnp
 ---
 needless_range_loop misses 3 indexed diagnostics. Extend bounded range-loop evidence for direct named const and static arrays, and tuple-field arrays on local values. Exclude generated loops, general nested projections and arbitrary Index implementations.
 
