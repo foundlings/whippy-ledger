@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8281350930"
+    ],
     "labels": [],
     "open": true,
     "title": "Preserve permitted byte-order alternatives",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:48:40Z",
-  "synced_event": "0478uejda",
-  "synced_hash": "eef1ce582236e2d0"
+  "synced_at": "2027-01-01T12:49:21Z",
+  "synced_event": "0478ufda7",
+  "synced_hash": "40c382fdda9d546b"
 }
