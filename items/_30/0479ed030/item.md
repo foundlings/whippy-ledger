@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T19:35:55Z
+evidence: yuxoqpnp
 ---
 useless_let_if_seq misses 6 indexed diagnostics. Adjacent written let and if statements with primitive scalar bindings, including generated condition or value expressions from local declarative macros. Exclude generated statements and general custom-type freeze analysis.
 
