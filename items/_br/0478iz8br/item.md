@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:15:23Z
+evidence: ulkkxzkr
 ---
 Ten indexed unsigned power checks are missing. Direct unsigned primitive count_ones method and associated calls and equivalent bitwise syntax, including casts and const MSRV. Exclude macro receivers and expanded operations.
 
