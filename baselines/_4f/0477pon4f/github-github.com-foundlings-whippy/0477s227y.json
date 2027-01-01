@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect equality assertions in written test code",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:58:20Z",
+  "synced_at": "2027-01-01T00:05:50Z",
   "synced_event": "0477s01gs",
-  "synced_hash": "cbdacebe87962879"
+  "synced_hash": "4424be6540c5841c"
 }
