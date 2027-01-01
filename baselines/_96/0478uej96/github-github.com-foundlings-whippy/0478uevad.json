@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Preserve permitted byte-order alternatives",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T12:48:40Z",
+  "synced_event": "0478uejda",
+  "synced_hash": "eef1ce582236e2d0"
+}
