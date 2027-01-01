@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8269930240"
+    ],
     "labels": [],
     "open": true,
     "title": "Update mode reply test control for builtin type questions",
     "type": ""
   },
-  "synced_at": "2027-01-01T01:17:36Z",
-  "synced_event": "0477vk2gu",
-  "synced_hash": "9b6f9ee4a04bcb8c"
+  "synced_at": "2027-01-01T01:18:22Z",
+  "synced_event": "0477vm444",
+  "synced_hash": "8749f8b71ae3462e"
 }
