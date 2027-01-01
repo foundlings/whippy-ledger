@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize written literal_string_with_formatting_args cases",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T04:26:35Z",
+  "synced_event": "04784tf6t",
+  "synced_hash": "de8c1a57bfa00db5"
+}
