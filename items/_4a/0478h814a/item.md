@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T08:39:41Z
+evidence: rpywsunn
 ---
 Three authored angle conversions and nine indexed sites are missed. Handle float locals, literals and primitive casts times standard explicit PI divided by 180 or times 180 divided by PI. Exclude aliases, arbitrary constant evaluation, macros and overloaded operators.
 
