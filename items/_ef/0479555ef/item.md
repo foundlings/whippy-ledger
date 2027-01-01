@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T16:27:35Z
+evidence: rzyzrqrn
 ---
 unnecessary_rest_pattern is absent from the registry. Local record patterns with explicit fields, empty variants, local non-exhaustive records and unit aliases in ui/unnecessary_rest_pattern.rs. Exclude generated and external definitions.
 
