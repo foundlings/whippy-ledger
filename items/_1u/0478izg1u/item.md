@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:15:31Z
+evidence: ulkkxzkr
 ---
 Ten indexed trimmed string splits are missing. Written trim().split(literal) on str, String and deref to str. Exclude macro receivers and arbitrary constant folding.
 
