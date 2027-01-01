@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "An empty join can yield an invalid automatic edit when parentheses wrap collect or a custom join consumes a Vec.\n\n- [ ] Compare both parenthesized spans and severity with pinned Clippy. Apply each Whippy fix and verify balanced grouping and valid Rust using the pinned driver on original controls. Document the intentional replacement difference. Reject a by-value custom join on Vec<String>. Retain the direct and raw separator edits. Pass the combined fresh gate.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Protect automatic collect edits for grouped receivers and custom join",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T22:03:16Z",
+  "synced_event": "0479mkg6y",
+  "synced_hash": "b2f77de3a687a354"
+}
