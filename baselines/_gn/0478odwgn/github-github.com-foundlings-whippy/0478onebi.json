@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Six borrowed or mutable Option branches are missing. Written if let Some with path receivers and shared, mutable or dereferenced scrutinees, ref and mut bindings, literal or borrowed literal fallbacks and binding-only updates. Exclude arbitrary captures, match rewrites and expansion.\n\n- [ ] Recover option_if_let_else.rs lines 29,31,33,40,42,49 retaining all eight prior cases. Compare six original forms including len on a dereferenced Option and mutation through a borrowed payload with pinned Clippy for exact MaybeIncorrect edit text, span, level and message. Reject custom Some, return branches and nested patterns. Preserve Result controls.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8279223431"
+    ],
     "labels": [],
     "open": true,
     "title": "Handle borrowed Option branches in map_or suggestions",
     "type": ""
   },
-  "synced_at": "2027-01-01T10:45:44Z",
-  "synced_event": "0478odwpx",
-  "synced_hash": "e3e7d676bb4a6342"
+  "synced_at": "2027-01-01T10:50:54Z",
+  "synced_event": "0478ogfeg",
+  "synced_hash": "ebbeb36cb08e0a8f"
 }
