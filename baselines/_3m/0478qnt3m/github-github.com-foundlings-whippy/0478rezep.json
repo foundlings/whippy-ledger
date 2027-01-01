@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest recursive directory creation",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:43:48Z",
+  "synced_at": "2027-01-01T11:47:31Z",
   "synced_event": "0478rcbbn",
-  "synced_hash": "5d2016f39c7cfebf"
+  "synced_hash": "9da75e4f27754c6a"
 }

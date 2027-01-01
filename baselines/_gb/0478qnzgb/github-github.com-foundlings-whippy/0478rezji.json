@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize decimal masks",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:44:03Z",
+  "synced_at": "2027-01-01T11:47:32Z",
   "synced_event": "0478rciap",
-  "synced_hash": "26ad6b16dbf2b859"
+  "synced_hash": "e7039a7d158c7f70"
 }
