@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "nonminimal_bool misses negated ordered comparisons containing integer casts. Written primitive integer casts with grouped or direct operands in ui/nonminimal_bool_methods.rs. Exclude macro expansions and float comparisons.\n\n- [ ] Recover lines 126,128,130. Compare three original examples including both operators. Reject float order, custom partial ordering and allowed code.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8284471916"
+    ],
     "labels": [],
     "open": true,
     "title": "Simplify negated comparisons with integer casts",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:34:19Z",
-  "synced_event": "04792ijav",
-  "synced_hash": "1222a3929eff71ba"
+  "synced_at": "2027-01-01T15:35:20Z",
+  "synced_event": "04792kegb",
+  "synced_hash": "29470c05df323fae"
 }
