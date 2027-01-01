@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Remove redundant copies of owned strings and paths",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:15:06Z",
+  "synced_at": "2027-01-01T11:25:36Z",
   "synced_event": "0478ppjgv",
-  "synced_hash": "08eb5415366f9f44"
+  "synced_hash": "09620ef2afd73b87"
 }
