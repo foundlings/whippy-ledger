@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T10:28:37Z", "commits": ["620651fc6b15562ac37545636d26cb04cf731f27"], "evidence_ref": "0478njs6d", "results": [{"actual": "Baseline missed nine conversions. Pinned Clippy returned nine MachineApplicable replacements and eight after the first edit.", "check": 1, "outcome": "fail"}], "revision": "0478nhidz", "type": "observation"}
