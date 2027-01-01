@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report written empty enums when enabled",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T01:05:52Z",
+  "synced_event": "0477uyz2v",
+  "synced_hash": "9bd9b005f187ab45"
+}
