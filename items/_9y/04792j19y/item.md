@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:34:26Z
+evidence: mmyumsqx
 ---
 ptr_cast_constness misses conversions of standard null pointers. Written standard null and null_mut with explicit pointees and as or cast_mut or cast_const in ui/ptr_cast_constness.rs. Exclude macro expansion and address-of expressions.
 
