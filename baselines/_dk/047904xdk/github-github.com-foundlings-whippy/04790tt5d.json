@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Four indexed filter_map_next uses are missing. Direct written Iterator chains on MSRV 1.30 and later. Exclude generated chains.\n\n- [ ] Match indexed lines 6,11,25,45 and two originals including multiline closures with MachineApplicable find_map edits. Exclude pre-1.30, custom methods and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8283517453"
+      "8283517453",
+      "8283746577"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest find_map on filter_map followed by next",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:58:46Z",
-  "synced_event": "04790t1gu",
-  "synced_hash": "d8b0dc979865bca8"
+  "synced_at": "2027-01-01T14:59:21Z",
+  "synced_event": "04790tq4d",
+  "synced_hash": "ec404e6f4208a243"
 }
