@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest map_or for two simple Option match forms",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:14:03Z",
+  "synced_at": "2027-01-01T08:28:27Z",
   "synced_event": "0478gi14d",
-  "synced_hash": "16836d40a866c024"
+  "synced_hash": "83242cbc1a9823ae"
 }
