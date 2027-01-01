@@ -17,11 +17,11 @@
       "8277089743"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize explicit diverging panic branches in redundant else checks",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:28:16Z",
-  "synced_event": "0478gtna3",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T08:36:48Z",
+  "synced_event": "0478gym1q",
+  "synced_hash": "cfa0e65b287c45f7"
 }

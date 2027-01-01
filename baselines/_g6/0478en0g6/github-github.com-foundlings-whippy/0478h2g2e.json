@@ -17,11 +17,11 @@
       "8277098268"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check large errors behind return aliases and explicit Ok constructors",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:28:39Z",
-  "synced_event": "0478gu1du",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T08:36:48Z",
+  "synced_event": "0478gz038",
+  "synced_hash": "aacff3fde5649f9f"
 }

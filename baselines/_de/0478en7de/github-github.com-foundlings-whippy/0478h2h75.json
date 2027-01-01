@@ -17,11 +17,11 @@
       "8277085739"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Remove redundant borrows of string literals passed to Path join",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:28:01Z",
-  "synced_event": "0478gtfi9",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T08:36:48Z",
+  "synced_event": "0478gydbq",
+  "synced_hash": "116f4a16e091a2ae"
 }
