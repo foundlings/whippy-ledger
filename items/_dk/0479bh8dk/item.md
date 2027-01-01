@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T18:37:08Z
+evidence: srtummws
 ---
 float_cmp is untracked. Written f32 and f64 equality and inequality involving scalars, casts, calls, array variables and indexed arrays. Exclude macro output and general constant evaluation.
 
