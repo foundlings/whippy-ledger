@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T01:39:40Z", "commits": ["811e700b3a3a68871dda7ca501a85bbec657bd08"], "evidence_ref": "0477wo0gy", "results": [{"actual": "Pinned Clippy reported six original named and tuple field warning sites. The previous Whippy binary missed all six and produced no extras.", "check": 1, "outcome": "fail"}], "revision": "0477vvzbo", "type": "observation"}
