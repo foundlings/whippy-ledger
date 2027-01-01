@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8271211989"
+    ],
     "labels": [],
     "open": true,
     "title": "Keep resolved-rule test stubs exhaustive for dormant items",
     "type": ""
   },
-  "synced_at": "2027-01-01T02:32:14Z",
-  "synced_event": "0477z7zah",
-  "synced_hash": "f4bd486fddf38d28"
+  "synced_at": "2027-01-01T02:33:21Z",
+  "synced_event": "0477z9vf1",
+  "synced_hash": "8c8424dd9390d704"
 }
