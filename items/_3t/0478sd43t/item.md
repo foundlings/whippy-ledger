@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:06:49Z
+evidence: wwzuvnkq
 ---
 Seven iter_on_empty_collections sites missing. Empty array and standard None iterator methods in written calls and written assert_eq arguments, including chain. Exclude generated code and arbitrary generic constraints.
 
