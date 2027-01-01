@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Three authored derives and twelve indexed simple type cases are missed. Public written structs and enums with unit, primitive Eq, standard String or bare type parameters as direct fields. Include tuple structs, private modules containing public types and existing generic bounds. Exclude associated projections, imported custom derives, expansion and arbitrary trait solving.\n\n- [ ] Recover derive_partial_eq_without_eq.rs 10,69,76,83,87,94,101,115,119,127,131,201. Match three original structs and enums with pinned Clippy for exact PartialEq token ranges, level, message, replacement and MachineApplicable applicability.\n- [ ] Reject private types, floats, non_exhaustive, allow, expect, manual PartialEq, existing manual or derived Eq and unknown fields. Verify served fixes and reversals against clean scans. Regenerate partial catalog and status.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8277542881"
+    ],
     "labels": [],
     "open": true,
     "title": "Check public PartialEq derives on simple Eq-capable fields",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:01:36Z",
-  "synced_event": "0478iaef0",
-  "synced_hash": "de266b82ca990111"
+  "synced_at": "2027-01-01T09:03:15Z",
+  "synced_event": "0478id9ac",
+  "synced_hash": "1e22dbfe788f6e3b"
 }
