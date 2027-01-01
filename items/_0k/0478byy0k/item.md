@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T06:52:18Z
 discovered_from: 0478b3z11
+evidence: sulokvzs
 ---
 The pinned driver emits no needless_collect warning by default or with clippy::all. Whippy emits one for both on a direct Vec length control. Only needless_collect level and group settings plus the differential controls for that lint. No consumer or suggestion changes.
 
