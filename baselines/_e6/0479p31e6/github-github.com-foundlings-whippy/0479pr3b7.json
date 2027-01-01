@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "significant_drop_in_scrutinee misses 13 scoped indexed diagnostics. Written match expressions with scalar method results on unwrapped standard Mutex or RwLock guards, including field receivers, tuple elements and comparison operands. Exclude wrappers, borrowed results, macros and other control flow.\n\n- [ ] Recover 13 indexed occurrences on lines 54,236,246,257 twice,310,318,337 twice,350 twice,648,829. Require distinct diagnostics for both operands and exact two-part MaybeIncorrect suggestions. Reject named guards, borrowed results, direct guards and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9840 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8292958285"
+      "8292958285",
+      "8293187933"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect temporary lock guards in match scrutinees",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:07:11Z",
-  "synced_event": "0479pqbb5",
-  "synced_hash": "b06b44ac601cbc36"
+  "synced_at": "2027-01-01T23:07:45Z",
+  "synced_event": "0479pqz3m",
+  "synced_hash": "eeb9fa2e70438f77"
 }
