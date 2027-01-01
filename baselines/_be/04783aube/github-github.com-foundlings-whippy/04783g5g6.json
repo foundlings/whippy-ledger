@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8272532978"
+    ],
     "labels": [],
     "open": true,
     "title": "Suggest precise replacements for written raw pointer literal offsets",
     "type": ""
   },
-  "synced_at": "2027-01-01T03:56:00Z",
-  "synced_event": "04783auc6",
-  "synced_hash": "827ee077dc73f672"
+  "synced_at": "2027-01-01T03:58:35Z",
+  "synced_event": "04783c2im",
+  "synced_hash": "45994ad388d25676"
 }

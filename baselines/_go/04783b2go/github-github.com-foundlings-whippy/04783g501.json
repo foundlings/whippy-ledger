@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8272535108"
+    ],
     "labels": [],
     "open": true,
     "title": "Report case-sensitive written file extension comparisons",
     "type": ""
   },
-  "synced_at": "2027-01-01T03:56:00Z",
-  "synced_event": "04783b2hd",
-  "synced_hash": "032ee621c9d0693f"
+  "synced_at": "2027-01-01T03:58:35Z",
+  "synced_event": "04783caoa",
+  "synced_hash": "f6ae3796f0ed15f5"
 }
