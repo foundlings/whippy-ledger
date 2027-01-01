@@ -5,7 +5,7 @@
       "sha": "bd82d2a862bc102f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "same_name_method is untracked. Written inherent methods on local named types and explicit trait impls including defaults and derived Clone. Exclude secondary notes and other generated methods.\n\n- [ ] Recover ui/same_name_method.rs lines 20,35,46,61 and line 74 twice, once for each trait. Check original shared names, multiple traits and default methods. Exclude unrelated types, associated types, trait-only pairs and allowed methods.\n- [ ] Compare original positives and negatives with pinned Clippy for primary spans, messages, multiplicity and levels. Verify default silence and served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve all 9689 matches with zero extras, failed inputs or wrong levels. Pass local and fresh gates.",
     "comments": [
-      "8287554392"
+      "8287554392",
+      "8288063362"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect inherent methods sharing a trait method name",
     "type": ""
   },
-  "synced_at": "2027-01-01T18:35:07Z",
-  "synced_event": "0479bdxfd",
-  "synced_hash": "0653b1d0523f630b"
+  "synced_at": "2027-01-01T18:35:40Z",
+  "synced_event": "0479bej0n",
+  "synced_hash": "21a5c329dfc79842"
 }
