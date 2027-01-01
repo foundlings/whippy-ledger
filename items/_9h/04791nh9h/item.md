@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:16:02Z
+evidence: zkzywrxr
 ---
 Standard From calls and borrowed char comparisons miss cmp_owned. Written String and PathBuf From calls with borrowed str and char references using ToOwned. Exclude macro code and unrelated conversion families.
 
