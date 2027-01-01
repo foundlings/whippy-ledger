@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T21:21:40Z", "commits": ["12653f20e4d3b1ba08c3ad8aa235cf37487b7e52"], "evidence_ref": "0479jja4r", "results": [{"actual": "Baseline missed iterator and mutable iterator signatures and associated return on lines 4, 5 and 9.", "check": 1, "outcome": "fail"}], "revision": "0479j7wbo", "type": "observation"}
