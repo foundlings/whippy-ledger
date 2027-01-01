@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T07:46:42Z
+evidence: pzvntqrz
 ---
 Whippy misses the extra references to a string literal at needless_borrows_for_generic_args.rs:18 and on an original Path::join example. Only single or repeated direct shared borrows of string literals passed to the resolved standard Path::join method. Exclude custom methods, comments between borrow and literal, mutable borrows, macros and generic call inference. Preserve existing temporary String coverage.
 
