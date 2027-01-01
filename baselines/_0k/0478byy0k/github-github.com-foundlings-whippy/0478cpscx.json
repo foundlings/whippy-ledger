@@ -5,7 +5,7 @@
       "sha": "73c7eadf6ea68550"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "The pinned driver emits no needless_collect warning by default or with clippy::all. Whippy emits one for both on a direct Vec length control. Only needless_collect level and group settings plus the differential controls for that lint. No consumer or suggestion changes.\n\n- [ ] On the same authored collect-to-Vec length program compare Whippy Clippy mode against the pinned driver for default, all, nursery, explicit allow, warn and deny. Require zero warnings for default, all and allow, one warning for nursery and warn and one error for deny.\n- [ ] Preserve the existing explicit immediate and argument consumer comparisons, no new indexed misses, extras, failed inputs or wrong levels, pass local and fresh-clone gates.",
     "comments": [
-      "8275382841"
+      "8275382841",
+      "8275560331"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Correct needless_collect defaults and group membership",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:06:37Z",
-  "synced_event": "0478cojf9",
-  "synced_hash": "fdb30598cfe49d20"
+  "synced_at": "2027-01-01T07:07:25Z",
+  "synced_event": "0478cpjga",
+  "synced_hash": "6a5b364b42dbe42c"
 }
