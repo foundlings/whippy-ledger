@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T08:07:36Z
+evidence: pzvntqrz
 ---
 Whippy misses eight indexed redundant_else sites involving panic, match arms and nested branches. The original branch probe also misses six warnings. Only written unshadowed panic calls, ordinary nested blocks, if branches with complete exits and unguarded matches with every arm exiting. Keep current explicit exits. Exclude typed divergence, macro-generated branches and complex suggestion reconstruction. Compare edits on simple one-statement else blocks.
 
