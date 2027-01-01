@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written needless_collect cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:54:56Z",
+  "synced_at": "2027-01-01T06:06:02Z",
   "synced_event": "04789egg0",
-  "synced_hash": "b0e70be714b06531"
+  "synced_hash": "f766fa44dbb91e34"
 }
