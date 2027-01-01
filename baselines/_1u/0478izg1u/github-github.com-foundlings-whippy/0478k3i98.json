@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect newline splitting on trimmed strings",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:16:23Z",
+  "synced_at": "2027-01-01T09:38:20Z",
   "synced_event": "0478jcqk8",
-  "synced_hash": "e40cdabcd9f42870"
+  "synced_hash": "fcf9134662a2f1bb"
 }
