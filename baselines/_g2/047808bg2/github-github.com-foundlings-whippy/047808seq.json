@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report consecutive written mutable borrows and references",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T02:53:02Z",
+  "synced_event": "047808bme",
+  "synced_hash": "461c9e63c1213060"
+}
