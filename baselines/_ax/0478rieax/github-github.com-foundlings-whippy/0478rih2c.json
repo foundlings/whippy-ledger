@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Nine unwrap_in_result sites missing. Written standard Option and Result unwrap and expect methods or associated calls inside matching function bodies. Exclude generated calls and closure bodies.\n\n- [ ] Recover all nine unwrap_in_result.rs sites. Compare at least five original findings with pinned Clippy including both container types, method and associated calls, exact primary ranges, messages, levels and no edits. Reject mismatched return kinds, closure and const boundaries, custom methods and suppressed calls.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8280343765"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect matching unwraps in fallible functions",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:49:32Z",
-  "synced_event": "0478riebq",
-  "synced_hash": "354473f3c4345dfb"
+  "synced_at": "2027-01-01T11:54:21Z",
+  "synced_event": "0478rn1c0",
+  "synced_hash": "3bc57b3a24c3dd9e"
 }

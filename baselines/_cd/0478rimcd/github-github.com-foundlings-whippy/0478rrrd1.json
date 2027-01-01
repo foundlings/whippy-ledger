@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Eight assertions_on_result_states sites missing. Written standard assert invocations on Result is_ok and is_err in statements, tails and match arms, including direct local macro operands. Exclude generated assertions and arbitrary projections.\n\n- [ ] Recover all eight assertions_on_result_states.rs sites. Compare at least five original MachineApplicable replacements against pinned Clippy with exact messages, levels and primary ranges. Verify semicolons and match blocks. Reject debug assertions, messages, unit or non-Debug opposite types and later uses of non-Copy values.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8280345893"
+    ],
     "labels": [],
     "open": true,
     "title": "Check assertions on Result states",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:50:01Z",
-  "synced_event": "0478rime1",
-  "synced_hash": "2084ad2fd1d76331"
+  "synced_at": "2027-01-01T11:54:21Z",
+  "synced_event": "0478rn8c6",
+  "synced_hash": "c32d85dffef0d113"
 }
