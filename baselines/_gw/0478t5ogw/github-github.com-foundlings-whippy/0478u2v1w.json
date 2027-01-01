@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest match for ordered comparison chains",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:38:07Z",
+  "synced_at": "2027-01-01T12:41:42Z",
   "synced_event": "0478u0fnv",
-  "synced_hash": "655fc18f1c2c3f3a"
+  "synced_hash": "cfd2e5f9f48fef4b"
 }
