@@ -5,7 +5,7 @@
       "sha": "ef5ab1a05dace397"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "The first discarded-call candidate hides io_other_error for two standard Error constructors. Only compose the discarded-child and existing system-call candidates independently. Keep existing identity, MSRV and level checks. No new lint or broader flow analysis.\n\n- [ ] Reproduce both missing denied io_other_error findings with python3 scripts/check-system_calls.py. Add a failing focused test proving discarded Error::new(ErrorKind::Other, ...) retains both the type-dependent child candidate and the IO candidate before semantic filtering.\n- [ ] Pass that unit test, check-system_calls.py and check-child-branches.py for both profiles, retain all prior indexed matches with no extras, wrong levels or failures, and pass local and fresh gates.",
     "comments": [
-      "8276536134"
+      "8276536134",
+      "8276672168"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep IO diagnostics when discarded calls also need Child checks",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:00:55Z",
-  "synced_event": "0478fqc49",
-  "synced_hash": "ffa0179b40edeaf6"
+  "synced_at": "2027-01-01T08:10:55Z",
+  "synced_event": "0478fry6b",
+  "synced_hash": "ac62935a2a9fe557"
 }
