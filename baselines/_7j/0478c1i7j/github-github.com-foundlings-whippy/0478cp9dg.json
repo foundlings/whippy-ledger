@@ -5,7 +5,7 @@
       "sha": "52703f7432919c06"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8275560329"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize volatile operations on concrete multi-field records",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:06:23Z",
-  "synced_event": "0478cojb6",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T07:07:07Z",
+  "synced_event": "0478cp69q",
+  "synced_hash": "837a12370fb0d5a2"
 }
