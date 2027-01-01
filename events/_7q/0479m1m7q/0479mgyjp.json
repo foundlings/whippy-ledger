@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T22:01:08Z", "commits": ["33176439177a5a2d264a16d0c07d44d3ab60a565"], "evidence_ref": "0479mgycv", "results": [{"actual": "Original rooted control against main 7c9aec08 missed 3 pinned warnings with no extras before registration.", "check": 1, "outcome": "fail"}], "revision": "0479m1mgp", "type": "observation"}
