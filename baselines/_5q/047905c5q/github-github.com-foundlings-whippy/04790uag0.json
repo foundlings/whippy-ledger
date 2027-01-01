@@ -5,7 +5,7 @@
       "sha": "908855c7e7ecb889"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Five indexed unused_rounding uses are missing. Written float literals with ceil, floor and round. Exclude generated expressions.\n\n- [ ] Match five indexed and three original calls with MachineApplicable receiver edits preserving spelling. Exclude fractional, variable, custom, other method and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8283522442"
+      "8283522442",
+      "8283746585"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect whole float literal rounding",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:58:26Z",
-  "synced_event": "04790t142",
-  "synced_hash": "4804fce3d7b5bf42"
+  "synced_at": "2027-01-01T14:59:37Z",
+  "synced_event": "04790u60d",
+  "synced_hash": "f983b7fcb43ec00e"
 }
