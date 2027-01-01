@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "One indexed question_mark_used finding is absent. Try expressions in written Rust including chains and nested operands. Exclude generated expressions and help notes.\n\n- [ ] Match the indexed site and at least four original sites with pinned Clippy. Exclude optional bounds, explicit matches and allowed sites.\n- [ ] Compare original messages, primary ranges, severity and absence of edits. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report written question mark operators",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T13:30:00Z",
+  "synced_event": "0478wf2g3",
+  "synced_hash": "4227a89b08ba1f49"
+}
