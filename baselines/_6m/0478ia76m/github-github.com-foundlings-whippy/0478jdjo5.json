@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Three authored and fifteen indexed standard set pairs are missed. Direct written if conditions on resolved HashSet and BTreeSet, with or without repeated negation. Same binding and value through grouping, borrows and dereferences, then-arm insert after optional read-only access. Exclude expansions, complex control flow and unknown mutations.\n\n- [ ] Recover set_contains_or_insert.rs 10,16,22,27,33,39,45,84,90,96,101,107,113,119,174. Compare three original cases with pinned Clippy for both ordered ranges, level, exact message and no edits.\n- [ ] Reject changed receiver or value, else-only inserts, replace, custom methods, clear or intervening mutable calls. Compare served edits and reversal with clean scans. Regenerate partial catalog and status.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8277538196"
+      "8277538196",
+      "8277847839"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare standard set membership followed by insertion",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:16:23Z",
-  "synced_event": "0478j4ygg",
-  "synced_hash": "889911e345edca56"
+  "synced_at": "2027-01-01T09:24:02Z",
+  "synced_event": "0478j8x9o",
+  "synced_hash": "2f0cbbe3db6223ac"
 }

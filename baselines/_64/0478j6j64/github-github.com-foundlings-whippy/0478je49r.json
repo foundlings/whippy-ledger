@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Distinguish same, reused and unrelated local shadowing",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:20:10Z",
-  "synced_event": "0478j6jbn",
-  "synced_hash": "0dbf5ea161f25e34"
+  "synced_at": "2027-01-01T09:24:04Z",
+  "synced_event": "0478jd530",
+  "synced_hash": "711f357dde50631f"
 }
