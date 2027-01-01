@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T20:00:57Z
+evidence: zqqosnns
 ---
 ref_binding_to_reference misses 5 indexed diagnostics. Written shared ref bindings in double reference parameters, closures and Some match arms with direct uses or local macro arguments. Exclude generated bindings and general macro expansion.
 
