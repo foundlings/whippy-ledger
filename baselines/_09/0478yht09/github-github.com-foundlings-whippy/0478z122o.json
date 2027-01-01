@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect mixed struct field visibility",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:17:17Z",
+  "synced_at": "2027-01-01T14:22:44Z",
   "synced_event": "0478yqzer",
-  "synced_hash": "e2f15a090be20417"
+  "synced_hash": "061b5240edfcdb43"
 }
