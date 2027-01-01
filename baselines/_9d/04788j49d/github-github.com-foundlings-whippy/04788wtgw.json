@@ -5,7 +5,7 @@
       "sha": "b5e649ec1199d78c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "The new TupleArrayConversion evidence variant breaks exhaustive test doubles in resolved rules. The arithmetic test double also lists the older variants.\n\n- [ ] Reproduce E0004 for TupleArrayConversion before repair. Explicitly map that query to unavailable in all three unsupported evidence fixtures. Compile and run the option_transform, forget_non_drop and arithmetic_side_effects tests, with no wildcard match or removed assertion.",
     "comments": [
-      "8274180369"
+      "8274180369",
+      "8274271072"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Restore exhaustive tuple conversion test doubles",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:43:10Z",
-  "synced_event": "04788vngd",
-  "synced_hash": "5501a49177a94de7"
+  "synced_at": "2027-01-01T05:49:50Z",
+  "synced_event": "04788wp4e",
+  "synced_hash": "9f695dabbb6017af"
 }
