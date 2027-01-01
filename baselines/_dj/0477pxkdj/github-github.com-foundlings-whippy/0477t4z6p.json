@@ -5,7 +5,7 @@
       "sha": "c9516cbbd564ff5a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8268667659"
+      "8268667659",
+      "8269032328"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve NonNull and Box before linting unchecked pointer conversions",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:27:03Z",
-  "synced_event": "0477t3okj",
-  "synced_hash": "8f14a654349f87fc"
+  "synced_at": "2027-01-01T00:27:57Z",
+  "synced_event": "0477t4ubg",
+  "synced_hash": "133f7f8f55b6262c"
 }
