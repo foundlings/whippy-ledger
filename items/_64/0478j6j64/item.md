@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:19:39Z
+evidence: ulkkxzkr
 ---
 Twenty-six indexed shadowing diagnostics are missed. Written let bindings inside function bodies including direct function parameters as previous bindings, borrows, dereferences, array patterns and closure captures in initializers. Exclude macro-generated bindings, match-arm, conditional and closure parameters as new bindings, and record destructuring.
 
