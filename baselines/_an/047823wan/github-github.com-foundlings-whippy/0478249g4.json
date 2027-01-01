@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report written integer division and remainder including assignments",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T03:31:14Z",
+  "synced_event": "047823wbg",
+  "synced_hash": "0618a7875b867659"
+}
