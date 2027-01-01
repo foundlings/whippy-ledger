@@ -5,7 +5,7 @@
       "sha": "8e6cfddf0344266b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Six panic_in_result_fn sites are missing. Written functions and methods returning standard Result, direct panic and assertion calls including closures. Exclude generated functions and secondary notes.\n\n- [ ] Recover all six indexed findings in both panic_in_result_fn fixtures. Verify at least four original function ranges, messages, severity and no edits with pinned Clippy. Reject non-Result, custom Result, todo, unimplemented, unreachable, debug assertions and inline const panic. Require one finding per function.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8281814154"
+      "8281814154",
+      "8282022745"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Flag panics inside Result functions",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:26:50Z",
-  "synced_event": "0478wb1cp",
-  "synced_hash": "960b96e36e187bf5"
+  "synced_at": "2027-01-01T13:28:28Z",
+  "synced_event": "0478wc6bq",
+  "synced_hash": "00ba88e1f716f879"
 }
