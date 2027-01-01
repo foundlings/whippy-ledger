@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8267823449"
+      "8267823449",
+      "8268634954"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report unknown inner cfg on loaded test modules",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:05:34Z",
-  "synced_event": "0477s2a0n",
-  "synced_hash": "a462672bb2a61f7e"
+  "synced_at": "2027-01-01T00:06:32Z",
+  "synced_event": "0477s325j",
+  "synced_hash": "dc653571359b2ded"
 }
