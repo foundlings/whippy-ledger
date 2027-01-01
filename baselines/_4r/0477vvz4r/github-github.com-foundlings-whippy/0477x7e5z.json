@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report scoped visibility on written struct fields",
     "type": ""
   },
-  "synced_at": "2027-01-01T01:44:58Z",
+  "synced_at": "2027-01-01T01:51:02Z",
   "synced_event": "0477x5sgy",
-  "synced_hash": "f0f27514afe213c3"
+  "synced_hash": "bd1dc03b08f90107"
 }
