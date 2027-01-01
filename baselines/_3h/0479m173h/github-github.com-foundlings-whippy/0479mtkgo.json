@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest filter_map for Option-producing flat_map",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:57:43Z",
+  "synced_at": "2027-01-01T22:07:59Z",
   "synced_event": "0479mgifp",
-  "synced_hash": "2b8a5321e99bc622"
+  "synced_hash": "240b64bc8797f03c"
 }
