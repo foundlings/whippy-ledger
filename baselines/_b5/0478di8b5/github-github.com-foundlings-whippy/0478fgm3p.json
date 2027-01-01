@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve local atomic fields in mutable collection keys",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:42:38Z",
+  "synced_at": "2027-01-01T08:03:54Z",
   "synced_event": "0478f4xc8",
-  "synced_hash": "7f097954c6d5cc8e"
+  "synced_hash": "f3e24fd53aa7ba15"
 }
