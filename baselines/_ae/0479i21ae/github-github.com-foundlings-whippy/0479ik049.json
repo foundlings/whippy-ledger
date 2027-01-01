@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check PathBuf initialization followed by push",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:52:00Z",
+  "synced_at": "2027-01-01T21:01:44Z",
   "synced_event": "0479ig5h3",
-  "synced_hash": "0565d75a6e439683"
+  "synced_hash": "1acfb33e9314f59c"
 }
