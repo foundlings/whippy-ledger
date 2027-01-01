@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T23:08:17Z
+evidence: nrsxlpqo
 ---
 implicit_hasher misses 4 scoped indexed diagnostics. Written top-level public function parameters using standard HashMap or HashSet with omitted hasher. Include borrowed inputs, async functions, generic bounds and matching direct new constructors. Exclude impls, macro expansions and nested functions.
 
