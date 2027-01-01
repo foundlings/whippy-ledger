@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Correct needless_collect defaults and group membership",
     "type": ""
   },
-  "synced_at": "2027-01-01T06:58:12Z",
-  "synced_event": "0478cbbji",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T07:06:00Z",
+  "synced_event": "0478cm4ah",
+  "synced_hash": "3e25720c6946eea5"
 }
