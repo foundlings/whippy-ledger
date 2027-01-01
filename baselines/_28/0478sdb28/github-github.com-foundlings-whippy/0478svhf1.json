@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Use owned strings for str conversion",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:11:39Z",
+  "synced_at": "2027-01-01T12:16:59Z",
   "synced_event": "0478sh3fv",
-  "synced_hash": "250ab0054ba8d3f2"
+  "synced_hash": "48a1e0fa344832c1"
 }
