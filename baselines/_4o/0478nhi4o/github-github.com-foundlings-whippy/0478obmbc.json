@@ -5,7 +5,7 @@
       "sha": "91ad693a5fb4eb52"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "All nine manual_string_new sites are missing. Written empty str literals converted to standard String via to_string, to_owned, into, String or From constructors and TryFrom with unwrap or expect. Exclude expansion and aliases.\n\n- [ ] Recover all nine indexed manual_string_new.rs sites. Compare at least nine original full spans, levels, messages and MachineApplicable String::new() replacements with pinned Clippy, including raw strings, qualified angle syntax and inferred conversions. Reject nonempty strings, custom result types, macro output and unwrapped Result values.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8278926069"
+      "8278926069",
+      "8279184479"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Replace manual empty String construction",
     "type": ""
   },
-  "synced_at": "2027-01-01T10:43:20Z",
-  "synced_event": "0478oandq",
-  "synced_hash": "b6a94e72f3c94e6f"
+  "synced_at": "2027-01-01T10:44:19Z",
+  "synced_event": "0478obhgm",
+  "synced_hash": "34aa252e3bc301cb"
 }
