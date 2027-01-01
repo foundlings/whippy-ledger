@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T17:51:49Z", "commits": ["c174e5aaeef2e794b52c22f18c9c123ad49a1aa6"], "evidence_ref": "047999je8", "results": [{"actual": "Pinned original warns at 5:1 and 12:1. Both missing from Whippy with no extras. Targeted UI replay missed all five written implementations.", "check": 1, "outcome": "fail"}], "revision": "047994w86", "type": "observation"}
