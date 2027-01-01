@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Four manual_instant_elapsed sites absent. Standard Instant now subtraction and Sub method including written local macro operands. Exclude generated operators and complex coercions.\n\n- [ ] Recover all four manual_instant_elapsed.rs sites. Compare three original machine edits with exact ranges, levels and messages against pinned Clippy. Reject Duration subtraction, lookalikes and non-current left operands.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Prefer elapsed on standard instants",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T12:45:33Z",
+  "synced_event": "0478u85cf",
+  "synced_hash": "9067d0fd52322042"
+}
