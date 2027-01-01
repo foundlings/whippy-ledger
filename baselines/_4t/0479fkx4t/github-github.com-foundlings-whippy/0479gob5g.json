@@ -5,7 +5,7 @@
       "sha": "3db00ba2e0aaa9b3"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "ref_binding_to_reference misses 5 indexed diagnostics. Written shared ref bindings in double reference parameters, closures and Some match arms with direct uses or local macro arguments. Exclude generated bindings and general macro expansion.\n\n- [ ] Recover ui/ref_binding_to_reference.rs lines [52, 58, 66, 75, 85]. Compare all multipart primary ranges and edits. Reject always-dereferenced bindings, single references, shadows and allowed or expected cases.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9752 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8289718177"
+      "8289718177",
+      "8290107510"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check reference bindings that add a reference",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:21:35Z",
-  "synced_event": "0479gmt1c",
-  "synced_hash": "81b73b419322924f"
+  "synced_at": "2027-01-01T20:22:49Z",
+  "synced_event": "0479go245",
+  "synced_hash": "44f9f80f78d28438"
 }

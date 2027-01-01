@@ -5,7 +5,7 @@
       "sha": "c549c6460e63f26f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8290107524"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check small boxed function returns",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:21:53Z",
-  "synced_event": "0479gmtgj",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T20:22:41Z",
+  "synced_event": "0479gnu82",
+  "synced_hash": "b09e66d5828e9695"
 }
