@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T04:18:31Z", "commits": ["c4d1c705246707d37480907f982f35b82a2173a3"], "evidence_ref": "04784fb4v", "results": [{"actual": "Baseline missed all 15 indexed sites and all 15 authored controls where the pinned driver emitted diagnostics.", "check": 1, "outcome": "fail"}], "revision": "04783bamj", "type": "observation"}
