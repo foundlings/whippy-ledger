@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Identify omitted default trait methods",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:22:57Z",
-  "synced_event": "0478t5efy",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T12:24:15Z",
+  "synced_event": "0478t7pfh",
+  "synced_hash": "f2c025c8a5b8bec3"
 }
