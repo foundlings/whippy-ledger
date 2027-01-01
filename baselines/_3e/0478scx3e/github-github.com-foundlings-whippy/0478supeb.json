@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect unneeded Peekable bindings",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:11:39Z",
+  "synced_at": "2027-01-01T12:16:31Z",
   "synced_event": "0478sgp6m",
-  "synced_hash": "7322530b6331430a"
+  "synced_hash": "86779e3e19db3680"
 }
