@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:29:44Z
+evidence: nyztynmy
 ---
 Four default_union_representation diagnostics are absent. Written unions with scalar fields, arrays of known length and unit. Exclude macro expansion, unknown layouts and help notes.
 
