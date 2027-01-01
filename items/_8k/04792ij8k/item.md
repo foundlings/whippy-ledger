@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:34:09Z
+evidence: mmyumsqx
 ---
 nonminimal_bool misses negated ordered comparisons containing integer casts. Written primitive integer casts with grouped or direct operands in ui/nonminimal_bool_methods.rs. Exclude macro expansions and float comparisons.
 
