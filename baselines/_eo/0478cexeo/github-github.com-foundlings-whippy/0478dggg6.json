@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "A declaration survey found 68 pinned default members listed under all but missing default. On u8::from(n), allow(clippy::default) leaves a Whippy warning where Clippy is quiet. Only selector matching for clippy::default and all, keeping explicit lint precedence and profile restrictions. No detection changes.\n\n- [ ] Verify every one of the 68 identified declarations has pinned default membership and explicit all. Match both selectors in both directions on default members and neither on nursery-only members. Verify unrelated non-Clippy groups are unaffected.\n- [ ] Compare pinned driver and Whippy on useless_conversion and a nursery control under default, allow(default), deny(default), allow(all), deny(all) and explicit allow overriding deny(default). Run existing level and group tests.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8275569052"
+      "8275569052",
+      "8275786707"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Honor clippy::default on all-only lint declarations",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:15:05Z",
-  "synced_event": "0478d84ir",
-  "synced_hash": "7f5379f4be9aed19"
+  "synced_at": "2027-01-01T07:23:16Z",
+  "synced_event": "0478dbp2b",
+  "synced_hash": "6863b4b56740a14a"
 }

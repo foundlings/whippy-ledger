@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Whippy still reports iter_cloned_collect with allow(style) and suppresses it with allow(perf), opposite to the pinned driver. Only the iter_cloned_collect declaration and independent selection controls. Preserve detection and replacements.\n\n- [ ] On a slice collected into Vec, compare default, allow(style), allow(perf), deny(style), allow(all) and explicit warn after allow(style) with pinned Clippy. Require silence for allow(style) and allow(all), an error for deny(style) and one warning for each other case.\n- [ ] Run the existing slice-vec controls and ensure perf and style controls exercise distinct outcomes.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8275565679"
+      "8275565679",
+      "8275790481"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Match the style selector for iter_cloned_collect",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:14:50Z",
-  "synced_event": "0478d7xkc",
-  "synced_hash": "ce85136a64da1806"
+  "synced_at": "2027-01-01T07:23:16Z",
+  "synced_event": "0478dc2dv",
+  "synced_hash": "4895a1f4c2ce0b42"
 }
