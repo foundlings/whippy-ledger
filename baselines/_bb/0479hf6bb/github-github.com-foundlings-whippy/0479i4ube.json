@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check wildcard Result error arms that panic",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:49:14Z",
+  "synced_at": "2027-01-01T20:52:53Z",
   "synced_event": "0479i3ako",
-  "synced_hash": "c291841d6d4acf13"
+  "synced_hash": "14a3c81a21f51bc7"
 }
