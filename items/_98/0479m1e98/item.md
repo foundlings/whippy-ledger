@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:52:04Z
+evidence: qtztupou
 ---
 unnecessary_join misses 2 indexed diagnostics. Written collect into Vec<String> followed by join on a literal empty string. Exclude generated chains and computed separators.
 
