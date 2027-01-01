@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:43:03Z
+evidence: toosztpk
 ---
 Six indexed impl_trait_in_params sites are absent. Public free functions and inherent methods with direct impl Trait parameters, default configuration. Exclude nested generic bindings, generated code and trait declarations.
 
