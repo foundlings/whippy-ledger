@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written redundant_else cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:45:19Z",
+  "synced_at": "2027-01-01T05:49:02Z",
   "synced_event": "04788tmfb",
-  "synced_hash": "0d96fb84d2d5bfa5"
+  "synced_hash": "cbc789d2a7c40e01"
 }
