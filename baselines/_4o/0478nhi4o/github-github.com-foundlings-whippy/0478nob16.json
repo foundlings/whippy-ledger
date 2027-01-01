@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "All nine manual_string_new sites are missing. Written empty str literals converted to standard String via to_string, to_owned, into, String or From constructors and TryFrom with unwrap or expect. Exclude expansion and aliases.\n\n- [ ] Recover all nine indexed manual_string_new.rs sites. Compare at least nine original full spans, levels, messages and MachineApplicable String::new() replacements with pinned Clippy, including raw strings, qualified angle syntax and inferred conversions. Reject nonempty strings, custom result types, macro output and unwrapped Result values.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8278926069"
+    ],
     "labels": [],
     "open": true,
     "title": "Replace manual empty String construction",
