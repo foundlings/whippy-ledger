@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:32:38Z
+evidence: ymnvllqy
 ---
 naive_bytecount misses 3 indexed diagnostics. Written slice iterator filter/count expressions on u8 with simple closure bindings and equality. Exclude generated chains and custom iterator bodies.
 
