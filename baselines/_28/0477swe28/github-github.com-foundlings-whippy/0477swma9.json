@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Elide a single lifetime on a borrowed trait implementation",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T00:23:01Z",
+  "synced_event": "0477swe56",
+  "synced_hash": "3336b6a8b031b6bb"
+}
