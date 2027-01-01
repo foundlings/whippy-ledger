@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T17:33:03Z
+evidence: klkupqvv
 ---
 rest_pattern_accessible_field is untracked. Written local struct and enum patterns, destructuring assignment and visible fields of external non-exhaustive structs. Exclude generated patterns and unresolved definitions.
 
