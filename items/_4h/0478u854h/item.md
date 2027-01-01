@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:44:45Z
+evidence: nuvpsqoy
 ---
 Four manual_instant_elapsed sites absent. Standard Instant now subtraction and Sub method including written local macro operands. Exclude generated operators and complex coercions.
 
