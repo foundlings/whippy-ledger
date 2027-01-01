@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T10:45:36Z
+evidence: mvnukmnr
 ---
 Six borrowed or mutable Option branches are missing. Written if let Some with path receivers and shared, mutable or dereferenced scrutinees, ref and mut bindings, literal or borrowed literal fallbacks and binding-only updates. Exclude arbitrary captures, match rewrites and expansion.
 
