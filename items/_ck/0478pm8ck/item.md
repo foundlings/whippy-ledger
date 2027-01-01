@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T11:10:18Z
+evidence: zsyoszuk
 ---
 Eight indexed cloned_instead_of_copied sites are missing. Written zero-argument cloned calls on standard Option and Iterator with reference items, including Box adjustments and Copy payloads. Exclude macro-generated calls and Result.
 
