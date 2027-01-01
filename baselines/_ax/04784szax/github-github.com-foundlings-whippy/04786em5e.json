@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Whippy misses 13 indexed manual_midpoint diagnostics. Cover written primitive arithmetic with proven types and the effective MSRV. Exclude generated operations and unknown types.\n\n- [ ] Compare division, shifts, float products, signed MSRV boundaries, exact spans and edits against pinned Clippy. Reject chains, wrong constants, overloaded operators and low MSRV.\n- [ ] Compare served edits and reversals with clean scans. Recover at least 12 of 13 sites and identify any uncovered macro operands.\n- [ ] Retain all previous indexed matches with zero extras, level errors or failed inputs. Verify the default and fresh-clone gates.",
     "comments": [
-      "8273013920"
+      "8273013920",
+      "8273495030"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize written manual_midpoint cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T04:58:18Z",
-  "synced_event": "04786do9u",
-  "synced_hash": "1c30ca5aae2b460b"
+  "synced_at": "2027-01-01T04:58:59Z",
+  "synced_event": "04786eh8x",
+  "synced_hash": "84cb42f172949473"
 }
