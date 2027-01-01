@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T08:47:49Z
+evidence: rpywsunn
 ---
 Three authored cases and three indexed cases with raw field addresses are missed. Only written raw addresses through plain named struct fields with an explicit raw pointer dereference or a resolved mutable static as base. Include nested fields. Exclude unions, implicit adjustments, macro expansions and inline assembly.
 
