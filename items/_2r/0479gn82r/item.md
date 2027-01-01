@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T20:22:08Z
+evidence: rykyvpvo
 ---
 declare_interior_mutable_const misses 4 indexed diagnostics. Resolve written union types containing Cell and active enum constructors reached via associated constant paths, including nested generic wrappers. Exclude full const evaluation and general macro expansion.
 
