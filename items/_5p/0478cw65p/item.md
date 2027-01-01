@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T07:11:06Z
+evidence: ownkptyz
 ---
 Twenty indexed collection_is_never_read sites are missing, including containers only modified via discarded standard calls. Only simple local mut bindings of standard maps, sets, BinaryHeap, Vec, String, LinkedList and VecDeque. Require one or more resolved push, push_front, clear or insert statements and no other access for that binding. Exclude assignments, destructuring, closures, macros, unresolved calls, nested uses and Option.
 
