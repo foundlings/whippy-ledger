@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Compare borrowed Options to referenced None",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:34:31Z",
+  "synced_at": "2027-01-01T14:39:19Z",
   "synced_event": "0478zi7oo",
-  "synced_hash": "c00db58cf259aa4b"
+  "synced_hash": "2818a4b90c18fc8d"
 }
