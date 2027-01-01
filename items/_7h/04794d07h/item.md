@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T16:11:45Z
+evidence: ruqrxzzx
 ---
 default_constructed_unit_structs misses a bracketed type qualifier. Written <Name>::default() for a directly visible derived unit struct in ui/default_constructed_unit_structs.rs. Exclude type inference, explicit trait paths and macro expansion.
 
