@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check nested string references before Rust 1.82",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:06:36Z",
+  "synced_at": "2027-01-01T15:09:47Z",
   "synced_event": "047911rcy",
-  "synced_hash": "fe31800dabda8139"
+  "synced_hash": "00cff4a688fb9e60"
 }
