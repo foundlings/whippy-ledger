@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T18:08:38Z
+evidence: xnvsmvos
 ---
 same_name_method is untracked. Written inherent methods on local named types and explicit trait impls including defaults and derived Clone. Exclude secondary notes and other generated methods.
 
