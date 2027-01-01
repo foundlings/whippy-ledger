@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T11:49:36Z
+evidence: llokqtsz
 ---
 Eight assertions_on_result_states sites missing. Written standard assert invocations on Result is_ok and is_err in statements, tails and match arms, including direct local macro operands. Exclude generated assertions and arbitrary projections.
 
