@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report explicit standard IntoIterator calls in written for loops",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T02:08:24Z",
+  "synced_event": "0477y1ug9",
+  "synced_hash": "6a8a99b47d302893"
+}
