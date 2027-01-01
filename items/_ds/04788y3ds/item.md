@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T05:50:33Z
+evidence: pyxrmwmy
 ---
 Whippy misses 29 indexed option_if_let_else diagnostics. Written if let Some(binding) on resolved standard Option values, with noncapturing tuple and arithmetic bodies and literal or tuple fallbacks. Exclude matches, Result, ref adjustments and expansion-only bodies.
 
