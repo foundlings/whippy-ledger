@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T04:44:29Z", "commits": ["31f84121362ac42f23ae08a0baa13f6ef43a5af6"], "evidence_ref": "04785puch", "results": [{"actual": "The release on main missed 13 of 13 indexed midpoint diagnostics and their 13 pinned machine suggestions.", "check": 1, "outcome": "fail"}], "revision": "04784szbn", "type": "observation"}
