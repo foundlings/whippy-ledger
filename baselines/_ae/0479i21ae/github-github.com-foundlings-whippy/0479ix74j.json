@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "pathbuf_init_then_push misses 4 indexed diagnostics. Adjacent written mutable local declarations and plain reassignments followed by a push on the same standard PathBuf. Exclude generated statements and complex destructuring.\n\n- [ ] Recover ui/pathbuf_init_then_push.rs lines 6, 10, 15 and 19. Compare HasPlaceholders replacements including typed declarations, string literals and variable arguments. Reject unrelated receivers, intervening statements, cfg boundaries, custom types and allowed cases.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9782 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8290666313"
+      "8290666313",
+      "8290927884"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check PathBuf initialization followed by push",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:01:44Z",
-  "synced_event": "0479ig5h3",
-  "synced_hash": "1acfb33e9314f59c"
+  "synced_at": "2027-01-01T21:09:08Z",
+  "synced_event": "0479irne5",
+  "synced_hash": "35f7dcf536dbc412"
 }

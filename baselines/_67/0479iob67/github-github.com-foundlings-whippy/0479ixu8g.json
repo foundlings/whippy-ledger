@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "cast_ptr_alignment misses 4 indexed diagnostics. Written raw pointer as casts and explicit pointer cast methods with resolved layouts. Exclude arbitrary expansions and cfg-dependent aliases.\n\n- [ ] Recover ui/cast_alignment.rs lines 11, 14, 18 and 21. Compare const and mutable pointer messages with exact source and target types and alignment byte values, no edits. Exclude equal or decreasing alignment, unit, c_void, unaligned reads and writes via methods or functions, and allowed cases.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9790 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8290904399"
+    ],
     "labels": [],
     "open": true,
     "title": "Check raw pointer casts that increase required alignment",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:03:59Z",
-  "synced_event": "0479iob9m",
-  "synced_hash": "50236ad3b9cb7c8d"
+  "synced_at": "2027-01-01T21:09:09Z",
+  "synced_event": "0479iq4ej",
+  "synced_hash": "899037cd7496317b"
 }

@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "fallible_impl_from misses 4 indexed diagnostics. Written standard From impls with direct standard panic macros and Option or Result unwrap calls. Exclude generated impls and macro wrappers.\n\n- [ ] Recover ui/fallible_impl_from.rs lines 5, 28, 39 and 59. Emit one diagnostic per impl even with multiple failures, with no replacement. Reject custom From, custom unwrap and panic, unreachable, safe conversions and allowed cases.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9782 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8290670252"
+      "8290670252",
+      "8290932785"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check fallible conversions in From implementations",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:01:58Z",
-  "synced_event": "0479igd8r",
-  "synced_hash": "bc4d129816451b95"
+  "synced_at": "2027-01-01T21:09:07Z",
+  "synced_event": "0479irv3h",
+  "synced_hash": "befb9358b148773a"
 }
