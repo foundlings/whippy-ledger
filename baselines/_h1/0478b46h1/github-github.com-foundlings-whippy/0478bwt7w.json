@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written single_char_lifetime_names cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T06:39:20Z",
+  "synced_at": "2027-01-01T06:51:06Z",
   "synced_event": "0478bpbaf",
-  "synced_hash": "f5839cceed7c1a54"
+  "synced_hash": "e7b2eb392fc25005"
 }
