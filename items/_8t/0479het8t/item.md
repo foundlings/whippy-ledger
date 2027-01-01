@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T20:38:13Z
+evidence: zosluwsl
 ---
 large_types_passed_by_value misses 8 indexed diagnostics. Written immutable parameters of private functions, inherent methods and private trait declarations. Use resolved Copy and known layout with the default limit. Exclude custom limits, general expansions and indirect exports.
 
