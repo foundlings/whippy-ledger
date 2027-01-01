@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T07:01:37Z
 discovered_from: 0478byy0k
+evidence: oxvrmwux
 ---
 A declaration survey found 68 pinned default members listed under all but missing default. On u8::from(n), allow(clippy::default) leaves a Whippy warning where Clippy is quiet. Only selector matching for clippy::default and all, keeping explicit lint precedence and profile restrictions. No detection changes.
 
