@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect unused underscore bindings without side effects",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:41:41Z",
+  "synced_at": "2027-01-01T16:45:24Z",
   "synced_event": "04795y77z",
-  "synced_hash": "aff4479fa1eac6ee"
+  "synced_hash": "442baeea43a893ef"
 }

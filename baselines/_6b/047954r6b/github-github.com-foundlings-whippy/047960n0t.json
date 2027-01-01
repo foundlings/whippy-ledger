@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect uses of local underscore-prefixed items",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:41:28Z",
+  "synced_at": "2027-01-01T16:45:24Z",
   "synced_event": "04795y0h3",
-  "synced_hash": "1e68b5961688672a"
+  "synced_hash": "33d7e5ae53c29fc4"
 }
