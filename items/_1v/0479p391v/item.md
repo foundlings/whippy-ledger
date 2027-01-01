@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T22:54:24Z
+evidence: vutqoyms
 ---
 uninhabited_references misses 2 scoped indexed diagnostics. Written return references and explicit dereferences of empty enums including aliases and Infallible. Exclude macros and recursively uninhabited aggregates.
 
