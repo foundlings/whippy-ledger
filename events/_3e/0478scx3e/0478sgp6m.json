@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T12:08:54Z", "commits": ["273fb2f9810b9ff98307010e21f678925fdf57b4"], "evidence_ref": "0478sgp0f", "results": [{"actual": "check-peek-bindings.py missed five bindings on original pinned driver controls.", "check": 1, "outcome": "fail"}], "revision": "0478scx64", "type": "observation"}
