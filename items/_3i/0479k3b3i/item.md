@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:32:46Z
+evidence: ymnvllqy
 ---
 format_collect misses 3 indexed diagnostics. Written map closure with direct standard format macro as final value and collect into String. Exclude wrapper macros and expanded chains.
 
