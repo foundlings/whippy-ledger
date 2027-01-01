@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Four indexed rc_mutex uses are missing. Written standard Rc of standard Mutex in fields and function parameters with default API protection. Exclude macro types and nondefault configuration.\n\n- [ ] Match all four indexed sites and at least two original uses with no edits. Reject public API fields and parameters, custom wrappers, Arc, RefCell and allowed types.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8283813299"
+    ],
     "labels": [],
     "open": true,
     "title": "Check private Rc Mutex types",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:01:21Z",
-  "synced_event": "04790x76u",
-  "synced_hash": "b14c4134c6754c5a"
+  "synced_at": "2027-01-01T15:06:36Z",
+  "synced_event": "047911c8s",
+  "synced_hash": "84515c5d11e78d85"
 }
