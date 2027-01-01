@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check raw pointer arguments to standard Arc constructors",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:21:45Z",
+  "synced_at": "2027-01-01T16:24:33Z",
   "synced_event": "04794xcgu",
-  "synced_hash": "eefe274f56241c86"
+  "synced_hash": "83233baf786c109c"
 }

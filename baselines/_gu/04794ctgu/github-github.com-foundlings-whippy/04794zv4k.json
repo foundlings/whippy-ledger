@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Replace manual character comparisons with a delimiter binding",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:21:59Z",
+  "synced_at": "2027-01-01T16:24:33Z",
   "synced_event": "04794xjdj",
-  "synced_hash": "fb2005f83d9670fc"
+  "synced_hash": "241ae8219e47931a"
 }
