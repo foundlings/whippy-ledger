@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Four indexed unused_result_ok diagnostics are missing. Written semicolon statements with direct Result receivers. Exclude macro bodies, macro receivers and generated statements.\n\n- [ ] Match both direct indexed parse sites and at least three original sites including unusual whitespace. Require MaybeIncorrect let wildcard replacements. Exclude custom receivers, references, tail values, bindings and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report discarded Result ok calls",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T13:57:13Z",
+  "synced_event": "0478xrvm7",
+  "synced_hash": "c1c91b599927d5c4"
+}
