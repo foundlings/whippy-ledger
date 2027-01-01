@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T07:45:11Z
 discovered_from: 0478cw65p
+evidence: zltqxnrk
 ---
 The arithmetic test fixture omits CollectionWriteOnly, so its exhaustive Want match no longer compiles. Only the test evidence match in crates/arithmetic-rules/src/tests/arithmetic_side_effects.rs. No production changes or wildcard arms.
 
