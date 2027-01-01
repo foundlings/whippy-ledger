@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect missing borrowed IntoIterator implementations",
     "type": ""
   },
-  "synced_at": "2027-01-01T18:02:04Z",
+  "synced_at": "2027-01-01T18:06:13Z",
   "synced_event": "04799wvg9",
-  "synced_hash": "1d2172962b39fdfa"
+  "synced_hash": "81c389c049afcf37"
 }
