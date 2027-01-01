@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8268664474"
+      "8268664474",
+      "8269032324"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Honor the enum Default derivation minimum Rust version",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:27:03Z",
-  "synced_event": "0477t3og2",
-  "synced_hash": "40e91e133f1e2c45"
+  "synced_at": "2027-01-01T00:27:49Z",
+  "synced_event": "0477t4kat",
+  "synced_hash": "22d98581248d367c"
 }
