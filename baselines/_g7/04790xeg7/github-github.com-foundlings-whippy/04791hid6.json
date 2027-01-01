@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check visible Error types and aliases",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:09:37Z",
+  "synced_at": "2027-01-01T15:13:10Z",
   "synced_event": "04791f4an",
-  "synced_hash": "95cfe6c593bbb78e"
+  "synced_hash": "f3fc6cfb057d31e8"
 }
