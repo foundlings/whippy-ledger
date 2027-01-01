@@ -17,7 +17,7 @@
       "8276672168"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Keep IO diagnostics when discarded calls also need Child checks",
     "type": ""
   },

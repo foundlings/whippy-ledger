@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Remove redundant borrows of string literals passed to Path join",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:46:58Z",
-  "synced_event": "0478en7dq",
-  "synced_hash": "972c25fdbd625e9a"
+  "synced_at": "2027-01-01T08:14:02Z",
+  "synced_event": "0478frwbe",
+  "synced_hash": "bae3ffeea6a13755"
 }
