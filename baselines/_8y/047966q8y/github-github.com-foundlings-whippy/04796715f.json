@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Three allocator cases are missed by vec_box. ui/vec_box_sized.rs lines 41,45,49. Explicit Global in either position and equal concrete allocators. Exclude general alias normalization, custom thresholds and generated types.\n\n- [ ] Recover the three indexed cases and three original cases with the exact Unspecified Vec payload edits. Reject mismatched allocators, oversized payloads and allowed items. Preserve existing vec_box findings.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Match explicit allocators in vec_box",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T16:49:06Z",
+  "synced_event": "047966qa2",
+  "synced_hash": "d6a75e8024edcaa0"
+}
