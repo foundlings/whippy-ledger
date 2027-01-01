@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Three indexed option_as_ref_cloned sites are missing. Written as_ref and as_mut chains ending in cloned on Option values or references. Exclude generated chains.\n\n- [ ] Match all three indexed sites and four original sites including a borrowed Option. Require MachineApplicable clone edits on the method names and intervening tokens only. Exclude custom receivers, copied and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8282576897"
+      "8282576897",
+      "8282803773"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Simplify borrowed Option clones",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:09:31Z",
-  "synced_event": "0478ydmax",
-  "synced_hash": "da2b7205730193f7"
+  "synced_at": "2027-01-01T14:10:16Z",
+  "synced_event": "0478yek64",
+  "synced_hash": "e6f0b0718bcc3c99"
 }
