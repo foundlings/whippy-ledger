@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:01:22Z
+evidence: sqqzosus
 ---
 Three authored and fifteen indexed standard set pairs are missed. Direct written if conditions on resolved HashSet and BTreeSet, with or without repeated negation. Same binding and value through grouping, borrows and dereferences, then-arm insert after optional read-only access. Exclude expansions, complex control flow and unknown mutations.
 
