@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T17:32:55Z
+evidence: klkupqvv
 ---
 rest_pat_in_fully_bound_structs is untracked. Written exhaustive struct patterns with all fields present. Exclude generated patterns, non-exhaustive structs and enum variants.
 
