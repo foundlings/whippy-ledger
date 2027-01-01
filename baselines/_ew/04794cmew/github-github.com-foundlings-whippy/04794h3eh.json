@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Check raw pointer arguments to standard Arc constructors",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:11:56Z",
-  "synced_event": "04794cmm7",
-  "synced_hash": "39d348493363885f"
+  "synced_at": "2027-01-01T16:14:08Z",
+  "synced_event": "04794fqb0",
+  "synced_hash": "83233baf786c109c"
 }
