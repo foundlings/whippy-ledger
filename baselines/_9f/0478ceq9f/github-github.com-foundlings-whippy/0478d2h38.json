@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Match the style selector for iter_cloned_collect",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:07:17Z",
+  "synced_at": "2027-01-01T07:14:50Z",
   "synced_event": "0478czcgq",
-  "synced_hash": "a8760aea7e1e5e1a"
+  "synced_hash": "ce85136a64da1806"
 }
