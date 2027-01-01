@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Six indexed inefficient_to_string calls are missing. Written calls on shared references to str, String and Cow<str> under explicit MSRV. Exclude generated calls and mutable references.\n\n- [ ] Match all six indexed and at least three original sites with exact messages and MachineApplicable dereference edits. Reject single references, custom methods, nonstrings, Rust 1.82 and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check nested string references before Rust 1.82",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T15:02:00Z",
+  "synced_event": "04790xm8f",
+  "synced_hash": "e5bdc06700fa8ba0"
+}
