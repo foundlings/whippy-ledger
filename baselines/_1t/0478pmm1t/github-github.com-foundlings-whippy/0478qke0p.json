@@ -5,7 +5,7 @@
       "sha": "a04f1f81a6f58962"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Thirty indexed redundant_clone sites are missing. Owned standard String, PathBuf and OsString temporaries and immediately preceding simple String bindings with no other uses, cloned into another let. Exclude general control flow, borrowed sources, projections, user types and macro expansion.\n\n- [ ] Recover redundant_clone.rs lines 15,19,23,27,30,33,36,39. Match at least seven original suffix-only removal edits, primary ranges, levels, messages and MachineApplicable status with pinned Clippy. Reject borrowed sources, later uses including macro arguments, custom methods and Copy values. Preserve lint suppression.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8279641356"
+      "8279641356",
+      "8279984951"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Remove redundant copies of owned strings and paths",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:28:27Z",
-  "synced_event": "0478qi46f",
-  "synced_hash": "08eb5415366f9f44"
+  "synced_at": "2027-01-01T11:30:19Z",
+  "synced_event": "0478qjd7w",
+  "synced_hash": "996dd8add4388c76"
 }
