@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "Three indexed filetype_is_file sites are missing. Direct written calls on FileType values including negation and chains. Exclude expansions and help notes.\n\n- [ ] Match three indexed sites and three original sites including direct negation and a negated chain. Require no edits. Exclude references, custom types and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8282574300"
+    ],
     "labels": [],
     "open": true,
     "title": "Check regular file predicates on standard FileType",
@@ -14,5 +17,5 @@
   },
   "synced_at": "2027-01-01T13:56:46Z",
   "synced_event": "0478xrejp",
-  "synced_hash": "a4f05aa37db31ce0"
+  "synced_hash": ""
 }
