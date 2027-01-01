@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Emit the three-part fix for plain nested if statements",
     "type": ""
   },
-  "synced_at": "2027-01-01T02:04:26Z",
-  "synced_event": "0477xvc9f",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T02:08:47Z",
+  "synced_event": "0477y2nfm",
+  "synced_hash": "c6474a551fd18df4"
 }
