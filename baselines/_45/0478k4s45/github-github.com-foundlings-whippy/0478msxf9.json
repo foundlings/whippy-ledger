@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect same-source record reconstruction",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:59:36Z",
+  "synced_at": "2027-01-01T10:13:00Z",
   "synced_event": "0478mqhgj",
-  "synced_hash": "c2c3c9bc6c7e0389"
+  "synced_hash": "dfc04df83f72162c"
 }

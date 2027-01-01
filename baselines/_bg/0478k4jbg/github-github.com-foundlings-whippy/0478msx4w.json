@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check full-range dereferences and slice reborrows",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:59:20Z",
+  "synced_at": "2027-01-01T10:13:00Z",
   "synced_event": "0478mq9cb",
-  "synced_hash": "ba0997a86de694ce"
+  "synced_hash": "caef89ae47545df7"
 }
