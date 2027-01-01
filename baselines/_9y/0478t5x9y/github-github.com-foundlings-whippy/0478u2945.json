@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect full drains of owned sequences",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:38:18Z",
+  "synced_at": "2027-01-01T12:41:22Z",
   "synced_event": "0478u0nfa",
-  "synced_hash": "bc3d91b6f1c30181"
+  "synced_hash": "9f53a5f855161a80"
 }
