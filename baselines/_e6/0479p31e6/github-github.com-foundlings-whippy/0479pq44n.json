@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect temporary lock guards in match scrutinees",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:03:43Z",
+  "synced_at": "2027-01-01T23:07:11Z",
   "synced_event": "0479po5b6",
-  "synced_hash": "e48bdc110d3d62db"
+  "synced_hash": "b06b44ac601cbc36"
 }
