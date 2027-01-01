@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T17:07:28Z", "commits": ["2120069c57aacb7fcaa2818a0fc72aa011c8b453"], "evidence_ref": "047973ibw", "results": [{"actual": "First replay lost ui/vec_box_sized.rs line 38. The nested_payload_uses test reproduced Vec<(u32)> instead of Vec<u32>.", "check": 1, "outcome": "fail"}], "revision": "047966qa2", "type": "observation"}
