@@ -13,7 +13,8 @@
     "assignees": [],
     "body": "needless_range_loop misses 3 indexed diagnostics. Extend bounded range-loop evidence for direct named const and static arrays, and tuple-field arrays on local values. Exclude generated loops, general nested projections and arbitrary Index implementations.\n\n- [ ] Recover ui/needless_range_loop.rs lines 29, 35 and 275. Compare multipart HasPlaceholders edits for the three read-only forms. Keep shadowed indices, multiple collections, custom indexing, direct copies and allowed loops quiet. Preserve all existing range-loop controls.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default warning and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9743 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8289238958"
+      "8289238958",
+      "8289677352"
     ],
     "labels": [],
     "open": true,
@@ -22,5 +23,5 @@
   },
   "synced_at": "2027-01-01T19:59:32Z",
   "synced_event": "0479fihmw",
-  "synced_hash": "2add364471f41f83"
+  "synced_hash": ""
 }
