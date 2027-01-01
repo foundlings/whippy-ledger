@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T19:42:48Z", "commits": ["eb8a17166bd3e9128ed1b1035bf8c6bb9dca7b4d"], "evidence_ref": "0479eptfy", "results": [{"actual": "Three original and three indexed range sites missed before integration.", "check": 1, "outcome": "fail"}], "revision": "0479ecnbe", "type": "observation"}
