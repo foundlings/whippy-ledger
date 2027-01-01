@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve a local closure passed to map before count",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:05:06Z",
+  "synced_at": "2027-01-01T16:07:55Z",
   "synced_event": "047944p7o",
-  "synced_hash": "feaa2b50acb2bd15"
+  "synced_hash": "66464d815638d6e6"
 }
