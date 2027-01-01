@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8278208105": {
+      "ledger": "0478ka7it",
+      "sha": "18a3591c37b7d620"
+    }
+  },
+  "column": "In review",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Sixteen indexed mutex diagnostics are missed. Written local and static standard Mutex::new initializers. Include direct primitive payloads, constants, inferred and ascribed integers, mutable raw pointers. Exclude reassignment and macro arguments.\n\n- [ ] Recover mutex_atomic.rs 7,10,13,20,23,26,30,33,36,40,52,55,64 and mutex_atomic_unfixable.rs 7. Compare original bool, usize, isize, mutable pointer, fixed integers, typed local and static cases with pinned Clippy for lint, full ranges, level, message, MaybeIncorrect replacements and multipart edits. Reject const pointers, floats, 128-bit integers, custom Mutex and lock uses.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
+    "comments": [
+      "8277822519",
+      "8278208105"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Classify standard Mutex constructor payloads for atomic suggestions",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T09:38:32Z",
+  "synced_event": "0478jcyfi",
+  "synced_hash": ""
+}
