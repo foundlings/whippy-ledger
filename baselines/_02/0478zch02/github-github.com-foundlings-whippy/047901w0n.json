@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Three indexed partialeq_to_none reference cases are missing. Written equality and inequality against referenced None, including reversed operands and shared references. Exclude macro expansions and custom deref rewrites.\n\n- [ ] Match all three indexed misses and four original cases with MachineApplicable is_none or is_some edits. Reject shadowed None, custom comparisons, ordering and allowed uses. Preserve original direct findings.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8283226682"
+      "8283226682",
+      "8283458626"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare borrowed Options to referenced None",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:42:56Z",
-  "synced_event": "047900xb3",
-  "synced_hash": "c00db58cf259aa4b"
+  "synced_at": "2027-01-01T14:43:38Z",
+  "synced_event": "047901s46",
+  "synced_hash": "0dd288e07ecdad4c"
 }
