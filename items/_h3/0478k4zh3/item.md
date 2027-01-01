@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:39:09Z
+evidence: vymwmzwm
 ---
 Twelve indexed conversion checks are missing. Signed primitive parameters and locals tested against widened integer limits with &&, via casts and From. Preserve current unsigned cases. Exclude macro operands and complex computed expressions.
 
