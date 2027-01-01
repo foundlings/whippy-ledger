@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written used_underscore_binding cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:30:57Z",
+  "synced_at": "2027-01-01T05:31:20Z",
   "synced_event": "04787zb5y",
-  "synced_hash": ""
+  "synced_hash": "c13366602224e0c9"
 }
