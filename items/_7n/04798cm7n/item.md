@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T17:33:11Z
+evidence: klkupqvv
 ---
 The offline UI replay drops non-exhaustive-struct.rs, preventing semantic checks of external fields. Only exact aux-build directives for the non-exhaustive struct helper. Exclude procedural macros, compiling fixtures and general auxiliary discovery.
 
