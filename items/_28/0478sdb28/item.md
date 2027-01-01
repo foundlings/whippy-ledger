@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:06:56Z
+evidence: wwzuvnkq
 ---
 Seven str_to_string sites missing. Standard str method calls and function items where the selected input is a string slice, including local macro receivers. Exclude generated methods and complex coercions.
 
