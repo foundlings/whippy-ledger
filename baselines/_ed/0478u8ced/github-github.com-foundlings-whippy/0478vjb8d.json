@@ -5,7 +5,7 @@
       "sha": "69a4b71195daf058"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8281729190"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Identify forgotten values needing drop",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:09:59Z",
-  "synced_event": "0478vhb6h",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T13:11:44Z",
+  "synced_event": "0478vj22u",
+  "synced_hash": "7bba522cf6096cc4"
 }
