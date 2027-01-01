@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T17:49:06Z
+evidence: wntkylox
 ---
 into_iter_without_iter is untracked. Written standard IntoIterator implementations for references to exported local ADTs. Exclude generated impls and fix synthesis.
 
