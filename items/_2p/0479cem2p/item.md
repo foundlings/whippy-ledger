@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T18:56:01Z
+evidence: nysxutks
 ---
 index_refutable_slice is untracked. Written if-let slice bindings with standard indexing and type evidence. Exclude generated code and custom Index implementations.
 
