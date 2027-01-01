@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T11:12:07Z", "commits": ["6643a903fbb9f4b84b02083842ba5c70b78b34ac"], "evidence_ref": "0478ppcep", "results": [{"actual": "First comparison missed three unsigned divisors. Driver separately confirmed three MachineApplicable and three MaybeIncorrect originals.", "check": 1, "outcome": "fail"}], "revision": "0478pmeao", "type": "observation"}
