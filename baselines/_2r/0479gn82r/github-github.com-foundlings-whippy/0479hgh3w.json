@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Follow active cell variants through associated constants",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:35:08Z",
+  "synced_at": "2027-01-01T20:39:15Z",
   "synced_event": "0479he87b",
-  "synced_hash": "a54cd822bbc69ed9"
+  "synced_hash": "a346acde9e27aab9"
 }
