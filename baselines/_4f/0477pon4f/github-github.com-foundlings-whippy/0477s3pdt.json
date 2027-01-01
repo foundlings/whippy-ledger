@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8268634951": {
+      "ledger": "0477s2a3d",
+      "sha": "4b2a5d358ede99f7"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8267820950",
+      "8268634951"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Detect equality assertions in written test code",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T00:06:41Z",
+  "synced_event": "0477s3c7q",
+  "synced_hash": "8fd1203f100a6e94"
+}
