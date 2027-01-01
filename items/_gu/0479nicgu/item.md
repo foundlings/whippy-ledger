@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T22:22:22Z
+evidence: tkrlsmuw
 ---
 same_length_and_capacity misses 2 indexed diagnostics. Written Vec and String from_raw_parts calls with repeated local paths, integer literals or simple arithmetic. Exclude generated calls and arbitrary expression equivalence.
 
