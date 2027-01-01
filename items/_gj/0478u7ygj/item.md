@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:44:38Z
+evidence: nuvpsqoy
 ---
 Two while_float sites absent. Direct written binary while conditions with two floating point operands. Exclude expansions and compound boolean conditions.
 
