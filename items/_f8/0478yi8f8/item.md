@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T14:12:18Z
+evidence: xtkztolo
 ---
 Seven indexed missing_inline_in_public_items diagnostics are absent. Written functions, provided trait methods and impls on local types. Exclude generated methods and foreign trait reachability.
 
