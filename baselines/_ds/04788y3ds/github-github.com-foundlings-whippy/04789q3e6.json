@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize written option_if_let_else cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:54:56Z",
+  "synced_at": "2027-01-01T06:06:24Z",
   "synced_event": "04789erfn",
-  "synced_hash": "220c6630ba3b54b6"
+  "synced_hash": "48bdf89651b3884f"
 }
