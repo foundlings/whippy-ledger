@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:14:06Z
+evidence: mlvyoluu
 ---
 The six standard assertion macros lack missing_assert_message checks. Written direct assertion and debug assertion invocations outside test scopes. Exclude generated invocations and custom wrappers.
 
