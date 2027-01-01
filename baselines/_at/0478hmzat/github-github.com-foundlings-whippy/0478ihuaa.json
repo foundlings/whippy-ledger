@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Three authored cases and three indexed cases with raw field addresses are missed. Only written raw addresses through plain named struct fields with an explicit raw pointer dereference or a resolved mutable static as base. Include nested fields. Exclude unions, implicit adjustments, macro expansions and inline assembly.\n\n- [ ] Recover multiple_unsafe_ops_per_block.rs lines 475,497,506. Compare original direct and nested fields with pinned Clippy for full block spans, count in the message, severity and absence of edits. Test mut and const addresses.\n- [ ] Reject double counting a nested projection, a safe local projection, direct raw reborrow and direct static address with one other unsafe operation. Compare served edits and reversal with clean scans. Pass check-multiple-unsafe-ops-per-block.py.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8277305170"
+      "8277305170",
+      "8277576289"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Count raw pointer and mutable static field projections in unsafe blocks",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:04:57Z",
-  "synced_event": "0478ighmo",
-  "synced_hash": "823eb7d2a2eb0f6c"
+  "synced_at": "2027-01-01T09:05:52Z",
+  "synced_event": "0478ihp6d",
+  "synced_hash": "c6ab108042b42cd9"
 }
