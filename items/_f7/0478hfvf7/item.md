@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T08:44:15Z
+evidence: rpywsunn
 ---
 The pinned driver reports seven authored cases and fifteen indexed sites missing from Whippy. Only straight-line bodies using named borrowed slice parameters, a preceding standard assert comparison with len and a literal in either order, assert_eq or debug_assert_eq, and written literal indexes or literal-ended ranges. Exclude expansion, computed indexes, fields, unguarded accesses and general control flow.
 
