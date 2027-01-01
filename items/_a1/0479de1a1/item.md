@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T19:16:06Z
+evidence: orvxuwzu
 ---
 expl_impl_clone_on_copy is untracked in the Clippy catalog. Written local Clone impls on structs and enums with resolved standard trait identity, including lifetime and bounded type parameters. Exclude generated implementations and general cross-crate reasoning.
 
