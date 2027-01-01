@@ -5,7 +5,7 @@
       "sha": "1a6e48e7010b25ef"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Seven indexed missing_inline_in_public_items diagnostics are absent. Written functions, provided trait methods and impls on local types. Exclude generated methods and foreign trait reachability.\n\n- [ ] Match all seven indexed cases and at least four originals including trait defaults, trait implementations and inherent methods. Exclude hidden owners, required methods, inline attributes, external linkage, procedural macro targets and allowed cases. Require no edits.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8282907054"
+      "8282907054",
+      "8283153726"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check inline annotations on exported callables",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:26:04Z",
-  "synced_event": "0478z7j5k",
-  "synced_hash": "43785760bc34bc62"
+  "synced_at": "2027-01-01T14:27:13Z",
+  "synced_event": "0478z8ngt",
+  "synced_hash": "07add93629ac99aa"
 }
