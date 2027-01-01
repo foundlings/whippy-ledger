@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T15:03:56Z", "commits": ["d7305cb913b4d370db008e6b5b3cdda9178048b5"], "evidence_ref": "047911r8w", "results": [{"actual": "check-string-refs.py on a892be4b missed 3 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "04790xm8f", "type": "observation"}
