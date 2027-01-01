@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T20:00:48Z
+evidence: zqqosnns
 ---
 unnecessary_box_returns misses 5 indexed diagnostics. Written standard Box returns on private free functions, trait declarations and inherent methods with known small payload layouts. Exclude arbitrary aliases and custom thresholds.
 
