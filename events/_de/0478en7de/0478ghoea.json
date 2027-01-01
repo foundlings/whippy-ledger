@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T08:24:53Z", "commits": ["fe203ef720dbf61d3a20786f74ffe3863194b058"], "evidence_ref": "0478gho9c", "results": [{"actual": "Main bbb5fb8f missed needless_borrows_for_generic_args.rs line 18 and both original single and double borrow controls.", "check": 1, "outcome": "fail"}], "revision": "0478en7dq", "type": "observation"}
