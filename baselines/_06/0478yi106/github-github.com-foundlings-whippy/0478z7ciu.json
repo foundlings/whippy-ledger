@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check exported exhaustive structs and enums",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:23:00Z",
+  "synced_at": "2027-01-01T14:26:24Z",
   "synced_event": "0478z4xbi",
-  "synced_hash": "933741d3fc0fe9ec"
+  "synced_hash": "52b7934ee2f4be2a"
 }
