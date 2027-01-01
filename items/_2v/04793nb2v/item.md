@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:56:46Z
+evidence: klmykyqn
 ---
 no_effect_replace misses character and string literals with equal values. Written string receiver calls with character, escaped and raw string literals in ui/no_effect_replace.rs. Exclude macro expansion and constant folding.
 
