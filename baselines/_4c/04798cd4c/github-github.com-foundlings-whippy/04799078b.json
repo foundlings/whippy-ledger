@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Name omitted accessible fields in record patterns",
     "type": ""
   },
-  "synced_at": "2027-01-01T17:42:16Z",
+  "synced_at": "2027-01-01T17:46:27Z",
   "synced_event": "04798yi6q",
-  "synced_hash": "012617f840fd104a"
+  "synced_hash": "8829cdc8625ad367"
 }
