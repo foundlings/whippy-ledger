@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "arc_with_non_send_sync misses a raw pointer passed to Arc::new. Standard Arc::new with written raw pointer arguments in ui/arc_with_non_send_sync.rs. Exclude custom smart pointers and general auto trait inference.\n\n- [ ] Recover indexed line 41 and two original const and mutable pointer warnings without fixes. Reject shared integer references, custom Arc constructors and allowed calls.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8285230597"
+      "8285230597",
+      "8285500470"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check raw pointer arguments to standard Arc constructors",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:24:33Z",
-  "synced_event": "047950259",
-  "synced_hash": "83233baf786c109c"
+  "synced_at": "2027-01-01T16:25:09Z",
+  "synced_event": "047950s3y",
+  "synced_hash": "1180e8ba492f36b3"
 }
