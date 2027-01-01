@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Whippy misses 13 indexed tuple_array_conversions diagnostics. Written tuple and array conversions through indexing, projections and destructuring in ui/tuple_array_conversions.rs and original controls. Exclude generated expressions, unresolved types and arbitrary dataflow.\n\n- [ ] Match pinned spans, levels, messages and no fixes on direct, borrowed and destructured inputs. Reject reorderings, repeated or mixed inputs, Vec, wrong lengths, coercions and MSRV below 1.71.\n- [ ] Recover all 13 written indexed tuple_array_conversions sites, including closure patterns and the final single-use destructuring.\n- [ ] Compare served edits and reversal to clean scans. Preserve all 9023 prior indexed matches with zero extras, wrong levels or failed inputs. Pass default and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8273531836"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize written tuple_array_conversions cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:00:33Z",
-  "synced_event": "04786h3i4",
-  "synced_hash": "03de1967f1a6e52d"
+  "synced_at": "2027-01-01T05:01:05Z",
+  "synced_event": "04786i093",
+  "synced_hash": "49425fd990b6a752"
 }
