@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T04:18:13Z", "commits": ["b649d8273b7992f837a3f7befa3ae4113d83759f"], "evidence_ref": "04784et3k", "results": [{"actual": "Baseline missed all 12 indexed diagnostics and all 12 authored pinned pointer offset controls.", "check": 1, "outcome": "fail"}], "revision": "04783auc6", "type": "observation"}
