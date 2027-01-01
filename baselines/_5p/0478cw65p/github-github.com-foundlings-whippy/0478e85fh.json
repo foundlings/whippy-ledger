@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize write-only local standard collections",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:23:16Z",
+  "synced_at": "2027-01-01T07:38:33Z",
   "synced_event": "0478e0smd",
-  "synced_hash": "dc4b1e850ff4b712"
+  "synced_hash": "52455e02d525fb39"
 }
