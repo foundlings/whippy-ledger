@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T16:49:04Z
+evidence: rpvqqoxq
 ---
 assign_op_pattern misses ui/assign_ops.rs line 40. Direct primitive integer Vec elements with repeated identical literal target index and distinct literal source index on the same local. Exclude dynamic indices, other operators, generic and const implementations.
 
