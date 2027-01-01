@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T18:37:16Z
+evidence: srtummws
 ---
 pointer_format is untracked. Written standard formatting macros with pointer specifiers and Debug captures of raw pointers, function pointers and nested derived Debug records. Exclude generated macros and general cross-crate Debug analysis.
 
