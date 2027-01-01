@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T22:01:01Z", "commits": ["3096e42bab819c91912c27cc153986f2bc2f0b09"], "evidence_ref": "0479mgr2u", "results": [{"actual": "Original join control against main 7c9aec08 missed 2 pinned warnings with no extras before registration.", "check": 1, "outcome": "fail"}], "revision": "0479m1egq", "type": "observation"}
