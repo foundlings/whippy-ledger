@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T09:23:23Z", "commits": ["734bce1e756f4c0aeb54ae334c8672fa7e82f7e4"], "evidence_ref": "0478jcy18", "results": [{"actual": "Pinned driver emitted twelve constructor diagnostics. Applying all groups produced zero remaining. Baseline missed all twelve.", "check": 1, "outcome": "fail"}], "revision": "0478j62fc", "type": "observation"}
