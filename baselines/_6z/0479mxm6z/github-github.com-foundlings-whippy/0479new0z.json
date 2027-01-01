@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Flag debug placeholders in print and write macros",
     "type": ""
   },
-  "synced_at": "2027-01-01T22:15:58Z",
+  "synced_at": "2027-01-01T22:20:24Z",
   "synced_event": "0479n8vhg",
-  "synced_hash": "d92f0060972d0af2"
+  "synced_hash": "7a3f66631b5630b4"
 }
