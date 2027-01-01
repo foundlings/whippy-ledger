@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Five create_dir cases missing. Direct standard fs::create_dir calls with full, module or bare imports. Exclude aliases, indirect calls and expansions.\n\n- [ ] Recover all five create_dir.rs sites. Compare at least three original findings against pinned Clippy including ordered two-part bare import edits, MaybeIncorrect applicability, messages, levels and primary ranges. Reject custom functions, create_dir_all and allowed calls.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8280047172"
+      "8280047172",
+      "8280295894"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest recursive directory creation",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:47:31Z",
-  "synced_event": "0478rf79a",
-  "synced_hash": "9da75e4f27754c6a"
+  "synced_at": "2027-01-01T11:48:06Z",
+  "synced_event": "0478rfua7",
+  "synced_hash": "fa4beb3c5dd5b22c"
 }
