@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize volatile operations on concrete multi-field records",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:06:00Z",
+  "synced_at": "2027-01-01T07:06:23Z",
   "synced_event": "0478cmbet",
-  "synced_hash": ""
+  "synced_hash": "bc952f1ef910046c"
 }
