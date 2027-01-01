@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Prefer elapsed on standard instants",
     "type": ""
   },
-  "synced_at": "2027-01-01T12:47:14Z",
+  "synced_at": "2027-01-01T13:02:53Z",
   "synced_event": "0478uixd6",
-  "synced_hash": ""
+  "synced_hash": "7f8295f3a943f218"
 }
