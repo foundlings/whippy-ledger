@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:42:56Z
+evidence: toosztpk
 ---
 Seven indexed string_lit_as_bytes sites are absent. Written string literals with as_bytes or owned into_bytes. Exclude macro inputs including include_str and generated expressions.
 
