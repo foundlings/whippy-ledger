@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Three authored angle conversions and nine indexed sites are missed. Handle float locals, literals and primitive casts times standard explicit PI divided by 180 or times 180 divided by PI. Exclude aliases, arbitrary constant evaluation, macros and overloaded operators.\n\n- [ ] Recover floating_point_rad.rs lines 6,17,19,25,27,29,31,33,35. Compare both directions, casts and literal formatting against pinned Clippy including full spans, level, messages and MachineApplicable edits.\n- [ ] Reject E, 90, custom PI, overloaded arithmetic and const MSRV 1.84. Accept const 1.85. Check served edits and reversal against clean scans.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect written degree and radian conversions",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T08:40:05Z",
+  "synced_event": "0478h81f4",
+  "synced_hash": "81ba4c3a6ee9be89"
+}
