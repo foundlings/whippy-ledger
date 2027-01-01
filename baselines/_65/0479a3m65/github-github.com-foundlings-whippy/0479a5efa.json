@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "iter_on_single_items is untracked. Written single element arrays and standard Some receivers in unconstrained statements and next chains including standard assert_eq arguments. Exclude arbitrary macro expansions and general argument unification.\n\n- [ ] Recover ui/iter_on_single_items.rs lines 5,7,9,11,13,15. Compare original iter, iter_mut and into_iter method spans and MaybeIncorrect once replacements. Reject custom Some, empty and multi-element arrays, unrelated methods, typed assignments, branches and allowed cases. Retain empty collection controls.\n- [ ] Compare original positives and negatives with pinned Clippy for primary spans, messages, multiplicity and levels. Verify default silence and served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve all 9689 matches with zero extras, failed inputs or wrong levels. Pass local and fresh gates.",
-    "comments": [],
+    "comments": [
+      "8287557408"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect iterator calls on singleton collections",
     "type": ""
   },
-  "synced_at": "2027-01-01T18:08:57Z",
-  "synced_event": "0479a3mce",
-  "synced_hash": "54a91e5ca5c7065d"
+  "synced_at": "2027-01-01T18:09:53Z",
+  "synced_event": "0479a50b2",
+  "synced_hash": "4ad80fe5d9aa0f4f"
 }

@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect inherent methods sharing a trait method name",
     "type": ""
   },
-  "synced_at": "2027-01-01T18:08:46Z",
-  "synced_event": "0479a3d89",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T18:09:38Z",
+  "synced_event": "0479a4rgr",
+  "synced_hash": "0653b1d0523f630b"
 }
