@@ -5,7 +5,7 @@
       "sha": "f3cbb9546e9bcf7b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8276187063"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check single binding matches in array lengths",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:41:49Z",
-  "synced_event": "0478edzam",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T07:42:30Z",
+  "synced_event": "0478eeu5w",
+  "synced_hash": "bfd81af581ef60e9"
 }
