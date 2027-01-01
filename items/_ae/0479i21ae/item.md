@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T20:51:11Z
+evidence: ytwytklz
 ---
 pathbuf_init_then_push misses 4 indexed diagnostics. Adjacent written mutable local declarations and plain reassignments followed by a push on the same standard PathBuf. Exclude generated statements and complex destructuring.
 
