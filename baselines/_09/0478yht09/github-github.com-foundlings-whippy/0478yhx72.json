@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Four indexed partial_pub_fields diagnostics are absent. Written named and tuple structs, including restricted visibility. Exclude generated and conditional fields and secondary help.\n\n- [ ] Match all four indexed cases and four originals including a zero-width private field span. Exclude homogeneous, empty and allowed structs. Require one finding at the first difference and no edits.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8282899481"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect mixed struct field visibility",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:12:07Z",
-  "synced_event": "0478yhtfg",
-  "synced_hash": "54255ed47e95e8d8"
+  "synced_at": "2027-01-01T14:17:17Z",
+  "synced_event": "0478yqzer",
+  "synced_hash": "e2f15a090be20417"
 }
