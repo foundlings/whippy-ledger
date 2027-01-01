@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T14:32:42Z", "commits": ["0fc530cd057c0178a560022683b43463d39238f4"], "evidence_ref": "0478zi7gt", "results": [{"actual": "check-borrowed-none.py on 29895dc7 missed 4 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "0478zch0b", "type": "observation"}
