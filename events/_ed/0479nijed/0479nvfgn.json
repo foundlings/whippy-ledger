@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T22:29:25Z", "commits": ["4a3359de95b355164bb4a13b113c283b8ef32e88"], "evidence_ref": "0479nvf8c", "results": [{"actual": "Original option control missed 3 pinned warnings and had no extras before registration.", "check": 1, "outcome": "fail"}], "revision": "0479nijiu", "type": "observation"}
