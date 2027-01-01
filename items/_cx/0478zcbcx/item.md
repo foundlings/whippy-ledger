@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T14:29:16Z
+evidence: uzkownuw
 ---
 Two same-span unsafe_removed_from_name warnings are missing. Written grouped and nested use trees, preserving direct imports. Exclude generated imports.
 
