@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Keep resolved-rule test stubs exhaustive for dormant items",
     "type": ""
   },
-  "synced_at": "2027-01-01T02:35:38Z",
+  "synced_at": "2027-01-01T02:49:21Z",
   "synced_event": "0477zbhia",
-  "synced_hash": "a0882bcaf2e14849"
+  "synced_hash": "8c8424dd9390d704"
 }
