@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T08:32:10Z
+evidence: xslrxwom
 ---
 Three original and three indexed Result branches have no map_or diagnostic. Only written standard Result path scrutinees, Ok(simple binding) with arithmetic on that binding and an integer literal, and literal fallback via wildcard, Err(_) or if-let else. Include both match orders. Exclude captures, complex patterns, errors used as values, expansion and general inference.
 
