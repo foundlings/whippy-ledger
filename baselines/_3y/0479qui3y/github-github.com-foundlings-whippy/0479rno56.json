@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "significant_drop_tightening misses 4 scoped indexed diagnostics. Written local bindings to standard Mutex lock unwrap results followed by direct scalar method uses, unit mutation or repeated dereference copies and a trailing call. Exclude control flow, borrowed results, indirect uses and other guard types.\n\n- [ ] Recover ui/significant_drop_tightening.rs lines 10,105,127,134. Verify exact MaybeIncorrect drop insertions for repeated uses and two-part suggestions for a single method use. Reject explicit drops, end-of-block uses and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9862 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8293618027"
+      "8293618027",
+      "8293893430"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Tighten temporary mutex guard lifetimes",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:46:02Z",
-  "synced_event": "0479rmxc0",
-  "synced_hash": "2f765cf09685e340"
+  "synced_at": "2027-01-01T23:46:36Z",
+  "synced_event": "0479rnjgt",
+  "synced_hash": "4de8422f14a0a248"
 }
