@@ -5,7 +5,7 @@
       "sha": "8b46bd2a4c3fec52"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8270804281"
+      "8270804281",
+      "8271476901"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest removing multiplication by one on integer constants",
     "type": ""
   },
-  "synced_at": "2027-01-01T02:49:21Z",
-  "synced_event": "047802mcj",
-  "synced_hash": "eaad0572b6f05cd8"
+  "synced_at": "2027-01-01T02:50:59Z",
+  "synced_event": "0478045ak",
+  "synced_hash": "886184b07a375a94"
 }

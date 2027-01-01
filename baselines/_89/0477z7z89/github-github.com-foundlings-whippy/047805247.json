@@ -5,7 +5,7 @@
       "sha": "86230afcaeb7b759"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8271211989"
+      "8271211989",
+      "8271476914"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep resolved-rule test stubs exhaustive for dormant items",
     "type": ""
   },
-  "synced_at": "2027-01-01T02:49:21Z",
-  "synced_event": "047802mcv",
-  "synced_hash": "8c8424dd9390d704"
+  "synced_at": "2027-01-01T02:50:59Z",
+  "synced_event": "047804ifo",
+  "synced_hash": "138923b5eaf4506c"
 }
