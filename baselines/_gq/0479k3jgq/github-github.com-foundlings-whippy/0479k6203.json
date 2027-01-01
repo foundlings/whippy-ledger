@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "ref_patterns misses 3 indexed diagnostics. Written immutable ref bindings in let, match and parameter patterns. Exclude macro expansions and derived implementations.\n\n- [ ] Recover ui/ref_patterns.rs lines 7, 14 and 18. Verify exact parameter and local binding spans and no fixes. Reject generated bindings, mutable ref bindings, ordinary borrows, derived impls and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9807 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8291461716"
+    ],
     "labels": [],
     "open": true,
     "title": "Check immutable ref patterns",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:33:05Z",
-  "synced_event": "0479k3jm1",
-  "synced_hash": "2b1f828968c81697"
+  "synced_at": "2027-01-01T21:34:25Z",
+  "synced_event": "0479k5sdp",
+  "synced_hash": "2e4ecbb0ed5a38bd"
 }
