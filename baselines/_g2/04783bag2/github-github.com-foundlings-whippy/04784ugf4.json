@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8272537181"
+      "8272537181",
+      "8272992006"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest loops for written standard Iterator for_each closures",
     "type": ""
   },
-  "synced_at": "2027-01-01T04:25:13Z",
-  "synced_event": "04784rqav",
-  "synced_hash": "46615b50c5574a2c"
+  "synced_at": "2027-01-01T04:26:50Z",
+  "synced_event": "04784sw8b",
+  "synced_hash": "50cd78099a731f07"
 }
