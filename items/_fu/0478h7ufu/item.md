@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T08:39:34Z
+evidence: rpywsunn
 ---
 Two authored absolute value branches and nine indexed sites are missed. Compare zero with typed f32/f64 parameter or direct named field in a two-tail if/else, either order and both signs. Exclude calls, macros, inferred complex types and arbitrary expressions.
 
