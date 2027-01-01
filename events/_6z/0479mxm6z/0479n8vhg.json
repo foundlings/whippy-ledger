@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T22:16:50Z", "commits": ["b4b8daae5ae4cf4c5f448d2c1b1942b43ddfb0ba"], "evidence_ref": "0479n8vgb", "results": [{"actual": "Original debug control missed 4 pinned warnings and had no extras before registration.", "check": 1, "outcome": "fail"}], "revision": "0479mxmb5", "type": "observation"}
