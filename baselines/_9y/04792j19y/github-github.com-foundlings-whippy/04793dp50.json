@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest direct null constructors for pointer mutability changes",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:35:39Z",
+  "synced_at": "2027-01-01T15:51:46Z",
   "synced_event": "04792n2cx",
-  "synced_hash": "344dad2d726d2871"
+  "synced_hash": "ed807be367717d4d"
 }
