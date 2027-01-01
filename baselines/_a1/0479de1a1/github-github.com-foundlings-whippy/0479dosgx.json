@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "expl_impl_clone_on_copy is untracked in the Clippy catalog. Written local Clone impls on structs and enums with resolved standard trait identity, including lifetime and bounded type parameters. Exclude generated implementations and general cross-crate reasoning.\n\n- [ ] Recover ui/derive.rs lines 13, 39, 52, 65 and 87. Check no edits. Reject union, non-Copy, unrelated Clone, insufficient bounds, packed generic and unsafe-field cases. Respect allow and expect on the type and impl.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9733 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8288863509"
+    ],
     "labels": [],
     "open": true,
     "title": "Check explicit Clone implementations on Copy types",
     "type": ""
   },
-  "synced_at": "2027-01-01T19:16:10Z",
-  "synced_event": "0479de1dr",
-  "synced_hash": "050614a77b293bd7"
+  "synced_at": "2027-01-01T19:22:06Z",
+  "synced_event": "0479df7o9",
+  "synced_hash": "21107effeecfdc97"
 }

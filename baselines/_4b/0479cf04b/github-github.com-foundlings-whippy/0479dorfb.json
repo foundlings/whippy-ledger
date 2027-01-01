@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "unnecessary_safety_comment is untracked. Written safe items, statements and tail expressions. Exclude macro expansions and macro definition bodies.\n\n- [ ] Recover the eight non-macro sites in ui/unnecessary_safety_comment.rs and the written site in ui/crashes/ice-15684.rs. Reject documentation examples, ordinary comments, unsafe impls, nested unsafe operations and allowed cases. Document the macro gap.\n- [ ] Compare original positive and negative controls with pinned Clippy for primary spans, messages, severity and suggestions. Verify default silence and served edits and reversals against clean scans. Regenerate catalog and status with limitations. Preserve 9714 matches with zero extras, wrong levels or failed inputs. Pass local and fresh gates.",
     "comments": [
-      "8288482868"
+      "8288482868",
+      "8288891574"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Identify redundant safety comments",
     "type": ""
   },
-  "synced_at": "2027-01-01T19:12:35Z",
-  "synced_event": "0479ddrg0",
-  "synced_hash": "58fb89d501f9b512"
+  "synced_at": "2027-01-01T19:22:05Z",
+  "synced_event": "0479dgx3m",
+  "synced_hash": "66260d854d2b112c"
 }
