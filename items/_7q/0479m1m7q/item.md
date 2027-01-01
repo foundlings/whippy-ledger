@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:52:11Z
+evidence: qtztupou
 ---
 path_buf_push_overwrite misses one indexed diagnostic. Written standard PathBuf push with a literal rooted Unix path. Exclude Windows targets, computed arguments and macro expansions.
 
