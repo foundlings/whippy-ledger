@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Remove rest from fully bound struct patterns",
     "type": ""
   },
-  "synced_at": "2027-01-01T17:34:11Z",
+  "synced_at": "2027-01-01T17:41:49Z",
   "synced_event": "04798f1hh",
-  "synced_hash": "c4b8e7c93ac812e3"
+  "synced_hash": "af3d47fd5d4bef7b"
 }
