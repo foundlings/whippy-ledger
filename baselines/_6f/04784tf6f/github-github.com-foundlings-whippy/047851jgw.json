@@ -1,0 +1,21 @@
+{
+  "cmap": {},
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Whippy misses 13 indexed literal_string_with_formatting_args diagnostics. Cover written strings with format specifiers or local captures. Exclude generated strings.\n\n- [ ] Compare Unicode, raw strings, debug formats and shadowing against pinned Clippy including ordered primary spans, levels and edits. Check missing names, escaped braces, positional integers and real format macros.\n- [ ] Compare served edits and reversals with clean scans. Recover all 13 indexed sites.\n- [ ] Retain all previous indexed matches with zero extras, level errors or failed inputs. Verify the default and fresh-clone gates.",
+    "comments": [
+      "8273016579"
+    ],
+    "labels": [],
+    "open": true,
+    "title": "Recognize written literal_string_with_formatting_args cases",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T04:31:00Z",
+  "synced_event": "0478512ff",
+  "synced_hash": "7e2548b2b90879e3"
+}
