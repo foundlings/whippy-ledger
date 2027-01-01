@@ -5,7 +5,7 @@
       "sha": "30ade475a4eb1c57"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8271535033"
+      "8271535033",
+      "8271865183"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report consecutive written mutable borrows and references",
     "type": ""
   },
-  "synced_at": "2027-01-01T03:13:28Z",
-  "synced_event": "047818yeg",
-  "synced_hash": "252a9de9be6b424e"
+  "synced_at": "2027-01-01T03:14:14Z",
+  "synced_event": "047819u0v",
+  "synced_hash": "358076b4a41858d3"
 }
