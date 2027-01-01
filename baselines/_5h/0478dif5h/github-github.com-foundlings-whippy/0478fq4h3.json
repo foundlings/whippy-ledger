@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check incomplete child waits across simple branches",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:03:42Z",
+  "synced_at": "2027-01-01T08:08:51Z",
   "synced_event": "0478fn643",
-  "synced_hash": "f32c663fb814d257"
+  "synced_hash": "ccaf47be66f53f7f"
 }

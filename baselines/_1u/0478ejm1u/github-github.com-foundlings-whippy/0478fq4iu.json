@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Restore exhaustive arithmetic test evidence after collection queries",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:03:25Z",
+  "synced_at": "2027-01-01T08:08:51Z",
   "synced_event": "0478fmzgr",
-  "synced_hash": "ba9ebc5d5a9b76cc"
+  "synced_hash": "a13e5f9fbb10b824"
 }
