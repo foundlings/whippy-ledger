@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T20:59:33Z", "commits": ["bf4a3d82c3aae2d460fa831f77d0468b2a7dd7e1"], "evidence_ref": "0479igd79", "results": [{"actual": "Combined build missed direct panic on line 5. MacroCall node was considered its own nested item.", "check": 1, "outcome": "fail"}], "revision": "0479i29d0", "type": "observation"}
