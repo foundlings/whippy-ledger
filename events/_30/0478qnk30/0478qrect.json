@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T11:33:44Z", "commits": ["7e01f809968ac3466c15170b0ef44c4583ea23f4"], "evidence_ref": "0478qreb4", "results": [{"actual": "check-deref-methods.py missed eight pinned driver findings, including both format arguments.", "check": 1, "outcome": "fail"}], "revision": "0478qnk36", "type": "observation"}
