@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize unsigned power-of-two expressions",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:16:08Z",
+  "synced_at": "2027-01-01T09:38:07Z",
   "synced_event": "0478jchav",
-  "synced_hash": "53b3abe7e712b4f1"
+  "synced_hash": "27b624a358612f24"
 }
