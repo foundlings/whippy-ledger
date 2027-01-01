@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Emit the three-part fix for plain nested if statements",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T02:04:26Z",
+  "synced_event": "0477xvc9f",
+  "synced_hash": "3e7b268b4ff3f405"
+}
