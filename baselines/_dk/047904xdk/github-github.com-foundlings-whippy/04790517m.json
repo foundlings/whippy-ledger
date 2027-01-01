@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Suggest find_map on filter_map followed by next",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:45:26Z",
-  "synced_event": "047904xm3",
-  "synced_hash": "f56b679edcaaa9d7"
+  "synced_at": "2027-01-01T14:50:46Z",
+  "synced_event": "047908i7x",
+  "synced_hash": "d8b0dc979865bca8"
 }

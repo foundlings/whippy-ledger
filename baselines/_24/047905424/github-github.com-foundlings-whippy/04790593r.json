@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Replace literal chars any equality with matches",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:45:34Z",
-  "synced_event": "0479054gg",
-  "synced_hash": "10d73a58e9fca72a"
+  "synced_at": "2027-01-01T14:50:46Z",
+  "synced_event": "047908sgb",
+  "synced_hash": "7993412a7b9d03d8"
 }
