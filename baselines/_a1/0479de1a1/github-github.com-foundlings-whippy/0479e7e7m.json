@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check explicit Clone implementations on Copy types",
     "type": ""
   },
-  "synced_at": "2027-01-01T19:22:06Z",
+  "synced_at": "2027-01-01T19:32:42Z",
   "synced_event": "0479dy5bk",
-  "synced_hash": "21107effeecfdc97"
+  "synced_hash": "5cd536985068ad67"
 }
