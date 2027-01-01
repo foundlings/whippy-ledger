@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Remove redundant borrows of string literals passed to Path join",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:14:02Z",
+  "synced_at": "2027-01-01T08:28:01Z",
   "synced_event": "0478ghoea",
-  "synced_hash": "bae3ffeea6a13755"
+  "synced_hash": "a827ba69f83e8e50"
 }
