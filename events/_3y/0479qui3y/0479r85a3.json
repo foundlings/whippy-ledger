@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T23:38:05Z", "commits": ["d92adb12e35629453fd364a405ca7ed78c0db069"], "evidence_ref": "0479r857z", "results": [{"actual": "Focused Rust test rejected a proposed drop after the guard was shadowed by a scalar. Five passed, one failed before the fix.", "check": 1, "outcome": "fail"}], "revision": "0479quibj", "type": "observation"}
