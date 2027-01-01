@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T14:12:03Z
+evidence: xtkztolo
 ---
 Four indexed partial_pub_fields diagnostics are absent. Written named and tuple structs, including restricted visibility. Exclude generated and conditional fields and secondary help.
 
