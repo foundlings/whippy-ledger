@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect missing inherent iterator methods",
     "type": ""
   },
-  "synced_at": "2027-01-01T17:49:12Z",
-  "synced_event": "047994w86",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T17:55:17Z",
+  "synced_event": "04799eegq",
+  "synced_hash": "58bed93386ab7544"
 }
