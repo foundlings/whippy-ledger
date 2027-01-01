@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "manual_ilog2 is untracked in the Clippy catalog. Written integral ilog calls and unsigned fixed-width leading-zero subtraction including local declarative receiver macros. Exclude generated operators and procedural expansions.\n\n- [ ] Recover ui/manual_ilog2.rs lines 8, 9, 11, 45 and 47. Match replacements and applicability. Reject wrong widths, signed subtraction, custom methods, other bases, macro constants and allowed sites. Check the subtraction MSRV threshold separately from ilog.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9733 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check manual integer base-two logarithms",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T19:15:57Z",
+  "synced_event": "0479ddpfk",
+  "synced_hash": "3ee319904f406fe4"
+}
