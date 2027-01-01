@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T18:08:46Z
+evidence: xnvsmvos
 ---
 iter_on_single_items is untracked. Written single element arrays and standard Some receivers in unconstrained statements and next chains including standard assert_eq arguments. Exclude arbitrary macro expansions and general argument unification.
 
