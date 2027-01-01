@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "unnecessary_join misses 2 indexed diagnostics. Written collect into Vec<String> followed by join on a literal empty string. Exclude generated chains and computed separators.\n\n- [ ] Recover ui/unnecessary_join.rs lines 10 and 20. Verify MachineApplicable collect::<String>() spanning collect through join, raw and ordinary empty separators, inferred and explicit String. Reject borrowed strings, nonempty separators, standalone join and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9816 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8291820263"
+    ],
     "labels": [],
     "open": true,
     "title": "Collect strings directly instead of joining with an empty separator",
     "type": ""
   },
-  "synced_at": "2027-01-01T21:52:37Z",
-  "synced_event": "0479m1egq",
-  "synced_hash": "1fc8dc3849150f6c"
+  "synced_at": "2027-01-01T21:57:43Z",
+  "synced_event": "0479m3uf6",
+  "synced_hash": "ae30baf3cda0af74"
 }
