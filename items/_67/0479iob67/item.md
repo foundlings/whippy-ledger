@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:03:36Z
+evidence: zoossvok
 ---
 cast_ptr_alignment misses 4 indexed diagnostics. Written raw pointer as casts and explicit pointer cast methods with resolved layouts. Exclude arbitrary expansions and cfg-dependent aliases.
 
