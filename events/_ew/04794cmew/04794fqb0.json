@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T16:13:20Z", "commits": ["fdecb6da6600c5e04dd8f3b8c00a0768196e2bca"], "evidence_ref": "04794fqaa", "results": [{"actual": "check-arc-pointer.py on 373b2fc1 missed 2 original pinned driver findings.", "check": 1, "outcome": "fail"}], "revision": "04794cmm7", "type": "observation"}
