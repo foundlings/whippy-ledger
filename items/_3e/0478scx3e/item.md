@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:06:42Z
+evidence: wwzuvnkq
 ---
 Eight unused_peekable sites missing. Standard Peekable local bindings including mutable aliases and function returns. Exclude generated bindings, complex patterns and interprocedural escape analysis.
 
