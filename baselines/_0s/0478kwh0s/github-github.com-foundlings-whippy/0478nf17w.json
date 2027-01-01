@@ -5,7 +5,7 @@
       "sha": "968d69f8cc767d38"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Eleven reference casts are missing from ref_as_ptr.rs. Named reference locals, parameters and tuple fields with primitive, str and slice pointees, inferred or written pointer targets and chained casts. Exclude macros and aliases.\n\n- [ ] Recover all eleven missing sites at lines 124 through 172 and retain all earlier ref_as_ptr sites. Compare at least six original shared and mutable cases against pinned Clippy for spans, level, message and suggestions including target inference. Reject raw pointers, integer operands and MSRV 1.75. Preserve borrow_as_ptr precedence.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8278401173"
+      "8278401173",
+      "8278887197"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize reference-valued pointer casts",
     "type": ""
   },
-  "synced_at": "2027-01-01T10:25:19Z",
-  "synced_event": "0478ne922",
-  "synced_hash": "0f6036fdaaafe4e5"
+  "synced_at": "2027-01-01T10:25:54Z",
+  "synced_event": "0478ney1y",
+  "synced_hash": "77b540ccccece6f0"
 }
