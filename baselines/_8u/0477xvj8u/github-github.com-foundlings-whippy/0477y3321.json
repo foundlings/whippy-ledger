@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8270804281"
+    ],
     "labels": [],
     "open": true,
     "title": "Suggest removing multiplication by one on integer constants",
@@ -14,5 +17,5 @@
   },
   "synced_at": "2027-01-01T02:04:57Z",
   "synced_event": "0477xvjdm",
-  "synced_hash": "d6d7393d3ee52b53"
+  "synced_hash": ""
 }
