@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest precise replacements for written raw pointer literal offsets",
     "type": ""
   },
-  "synced_at": "2027-01-01T04:20:42Z",
+  "synced_at": "2027-01-01T04:24:36Z",
   "synced_event": "04784o1ck",
-  "synced_hash": "e91d34571bd60c9f"
+  "synced_hash": "45994ad388d25676"
 }
