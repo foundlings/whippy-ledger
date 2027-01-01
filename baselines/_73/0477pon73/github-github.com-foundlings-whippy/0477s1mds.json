@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report unknown inner cfg on loaded test modules",
     "type": ""
   },
-  "synced_at": "2026-12-31T23:55:17Z",
+  "synced_at": "2027-01-01T00:05:34Z",
   "synced_event": "0477rzt73",
-  "synced_hash": "48c7fce0480e25ff"
+  "synced_hash": "a462672bb2a61f7e"
 }
