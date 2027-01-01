@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Whippy misses 14 indexed used_underscore_binding diagnostics. Written field accesses on local structs in ui/used_underscore_binding.rs. Exclude expansion-only sites and item names.\n\n- [ ] Recover the six complete projection spans at lines 56 through 61 including writes. Match pinned driver ranges, levels, messages and absence of fixes on original controls. Exclude double underscores, PhantomData, foreign fields, unresolved types and allowed definitions. Preserve local assignment behavior.\n- [ ] Compare served edits and reversal to clean scans. Preserve all 9051 prior indexed matches with zero extras, wrong levels or failed inputs. Pass default and fresh-clone gates.",
     "comments": [
-      "8273991960"
+      "8273991960",
+      "8274271090"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize written used_underscore_binding cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:48:47Z",
-  "synced_event": "04788vner",
-  "synced_hash": "c13366602224e0c9"
+  "synced_at": "2027-01-01T05:49:35Z",
+  "synced_event": "04788w9aw",
+  "synced_hash": "737c5a6c0077db87"
 }
