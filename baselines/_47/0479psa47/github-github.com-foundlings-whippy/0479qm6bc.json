@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check omitted fields in manual Debug builders",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:09:22Z",
+  "synced_at": "2027-01-01T23:25:19Z",
   "synced_event": "0479qcv9d",
-  "synced_hash": "7f0b9da41ab7a49d"
+  "synced_hash": "13208342633341a3"
 }
