@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Count raw pointer and mutable static field projections in unsafe blocks",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:59:20Z",
+  "synced_at": "2027-01-01T09:04:57Z",
   "synced_event": "0478idkcc",
-  "synced_hash": "7f6196db69011f72"
+  "synced_hash": "823eb7d2a2eb0f6c"
 }
