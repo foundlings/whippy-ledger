@@ -5,7 +5,7 @@
       "sha": "f3e4b888c3e19582"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "transmute_undefined_repr misses 6 scoped indexed diagnostics. Written standard transmute calls between concrete two-field Rust and repr(C) structs or distinct instantiations of the same Rust pair. Include matching reference layers and single-field wrappers. Exclude raw pointers, Box, opaque generic parameters and aggregates beyond pairs.\n\n- [ ] Recover ui/transmute_undefined_repr.rs lines 29,33,42,46,53,57. Check directional and both-undefined messages with original types, no edits. Reject equivalent wrapped types, two ordered structs and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9862 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8293620928"
+      "8293620928",
+      "8293893421"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose transmuted unordered structs",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:45:43Z",
-  "synced_event": "0479rmx5w",
-  "synced_hash": "7577b58fe7561663"
+  "synced_at": "2027-01-01T23:46:44Z",
+  "synced_event": "0479rns43",
+  "synced_hash": "3c9867c86116c575"
 }
