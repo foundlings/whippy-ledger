@@ -5,7 +5,7 @@
       "sha": "08b4f30beff59a8b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "nonnull_unchecked_on_box_ptr misses 4 indexed diagnostics. Written standard Box::into_raw and NonNull::new_unchecked wrapped in local declarative expression identity macros, including surrounding unsafe blocks. Exclude procedural macros and arbitrary transformations.\n\n- [ ] Recover ui/nonnull_unchecked_on_box_ptr.rs lines 83, 89, 95 and 101. Verify unsafe primary spans and suggestions for wrapped expressions. Reject custom APIs, discarded or transformed expressions, and allowed cases. Preserve existing NonNull controls.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default warnings and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9762 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8290130484"
+      "8290130484",
+      "8290433125"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize standard NonNull conversions through identity macros",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:38:56Z",
-  "synced_event": "0479hgq65",
-  "synced_hash": "a1213efc69ae29ea"
+  "synced_at": "2027-01-01T20:39:59Z",
+  "synced_event": "0479hhmgi",
+  "synced_hash": "6a5a21d59ce1a820"
 }
