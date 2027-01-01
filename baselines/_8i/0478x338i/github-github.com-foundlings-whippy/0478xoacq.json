@@ -5,7 +5,7 @@
       "sha": "9c69900b552a4676"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Six indexed impl_trait_in_params sites are absent. Public free functions and inherent methods with direct impl Trait parameters, default configuration. Exclude nested generic bindings, generated code and trait declarations.\n\n- [ ] Match four direct indexed sites and four originals including an existing generic parameter. Exclude private, restricted, test, trait and return-only uses. Require HasPlaceholders edits.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8282334926"
+      "8282334926",
+      "8282508376"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report anonymous types in public parameters",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:53:29Z",
-  "synced_event": "0478xmnex",
-  "synced_hash": "998d5e1ac77dd237"
+  "synced_at": "2027-01-01T13:54:54Z",
+  "synced_event": "0478xo00h",
+  "synced_hash": "6db4214cb325d254"
 }

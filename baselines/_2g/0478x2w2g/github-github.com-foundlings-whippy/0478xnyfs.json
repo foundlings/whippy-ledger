@@ -5,7 +5,7 @@
       "sha": "4f998b0e88f85001"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8282508388"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest byte literals for short string conversions",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:53:48Z",
-  "synced_event": "0478xmnjd",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T13:54:42Z",
+  "synced_event": "0478xnq1g",
+  "synced_hash": "9137349ff49e8c0e"
 }
