@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:56:55Z
+evidence: xnryqoyw
 ---
 Four indexed unused_result_ok diagnostics are missing. Written semicolon statements with direct Result receivers. Exclude macro bodies, macro receivers and generated statements.
 
