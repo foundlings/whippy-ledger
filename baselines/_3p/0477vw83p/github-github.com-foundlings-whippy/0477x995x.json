@@ -5,7 +5,7 @@
       "sha": "8ea30d66ae179ee1"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8270042409"
+      "8270042409",
+      "8270515167"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report standard Iterator implementations for Copy types",
     "type": ""
   },
-  "synced_at": "2027-01-01T01:51:21Z",
-  "synced_event": "0477x85jm",
-  "synced_hash": "48a46046787f2ce4"
+  "synced_at": "2027-01-01T01:52:07Z",
+  "synced_event": "0477x964d",
+  "synced_hash": "ee1bc7a8100bfcf0"
 }
