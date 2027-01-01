@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Identify redundant safety comments",
     "type": ""
   },
-  "synced_at": "2027-01-01T19:02:26Z",
+  "synced_at": "2027-01-01T19:12:35Z",
   "synced_event": "0479cx61f",
-  "synced_hash": "03b20e9bff3a6bd6"
+  "synced_hash": "58fb89d501f9b512"
 }
