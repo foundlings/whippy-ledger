@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:34:18Z
+evidence: mmyumsqx
 ---
 or_fun_call misses eager calls nested inside ordinary blocks and additions. Option unwrap_or and map_or with ordinary written blocks and arithmetic in ui/or_fun_call.rs. Exclude unsafe blocks, aggregate constructors and macros.
 
