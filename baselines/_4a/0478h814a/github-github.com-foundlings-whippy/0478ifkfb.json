@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect written degree and radian conversions",
     "type": ""
   },
-  "synced_at": "2027-01-01T08:59:44Z",
+  "synced_at": "2027-01-01T09:04:32Z",
   "synced_event": "0478id1pc",
-  "synced_hash": "80c35160da720379"
+  "synced_hash": "088e81ccad1095c7"
 }
