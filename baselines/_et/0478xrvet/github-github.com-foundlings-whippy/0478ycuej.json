@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report discarded Result ok calls",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:06:31Z",
+  "synced_at": "2027-01-01T14:09:11Z",
   "synced_event": "0478yb492",
-  "synced_hash": "954a1ce3e78c9c07"
+  "synced_hash": "3f7dc8dd7b9d2567"
 }
