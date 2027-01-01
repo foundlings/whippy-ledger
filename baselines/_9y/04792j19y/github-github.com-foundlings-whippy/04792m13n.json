@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "ptr_cast_constness misses conversions of standard null pointers. Written standard null and null_mut with explicit pointees and as or cast_mut or cast_const in ui/ptr_cast_constness.rs. Exclude macro expansion and address-of expressions.\n\n- [ ] Recover lines 79,81,83,85. Compare four original examples across both directions and forms. Reject custom null functions from this new rule path, changing pointee and allowed code.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8284477692"
+    ],
     "labels": [],
     "open": true,
     "title": "Suggest direct null constructors for pointer mutability changes",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:34:50Z",
-  "synced_event": "04792j1e7",
-  "synced_hash": "f547afe00feb12a7"
+  "synced_at": "2027-01-01T15:35:39Z",
+  "synced_event": "04792kx4a",
+  "synced_hash": "344dad2d726d2871"
 }
