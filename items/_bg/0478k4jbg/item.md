@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:38:54Z
+evidence: vymwmzwm
 ---
 Ten indexed full-range borrows are missing. Direct full-range borrows on Vec, String, references to these and slices including a mutable method receiver. Exclude custom Deref and macro expansion.
 
