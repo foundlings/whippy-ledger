@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T05:02:27Z
 discovered_from: 04786gv0m
+evidence: tzsukzns
 ---
 The ordinary UI harness drops three active diagnostics because it treats --cfg test as an ordinary binary.
 
