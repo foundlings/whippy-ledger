@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T20:38:26Z
+evidence: zosluwsl
 ---
 match_wild_err_arm misses 4 indexed diagnostics. Written match expressions on standard Result using unqualified Err and a standard panic macro. Exclude generated matches and arbitrary macro wrappers.
 
