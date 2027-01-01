@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T04:26:10Z
+evidence: smolpqsq
 ---
 Whippy misses 13 indexed literal_string_with_formatting_args diagnostics. Cover written strings with format specifiers or local captures. Exclude generated strings.
 
