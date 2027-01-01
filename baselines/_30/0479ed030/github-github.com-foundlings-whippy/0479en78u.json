@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Check let bindings followed by conditional assignment",
     "type": ""
   },
-  "synced_at": "2027-01-01T19:36:14Z",
-  "synced_event": "0479ed0c3",
-  "synced_hash": "7030ef00ad97144b"
+  "synced_at": "2027-01-01T19:41:17Z",
+  "synced_event": "0479eehp3",
+  "synced_hash": "233263e40b45dc3b"
 }

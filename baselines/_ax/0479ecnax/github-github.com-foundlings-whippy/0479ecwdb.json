@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Check bounded loops indexing constants, statics and tuple fields",
     "type": ""
   },
-  "synced_at": "2027-01-01T19:35:51Z",
-  "synced_event": "0479ecnbe",
-  "synced_hash": "8bcf443a853b393c"
+  "synced_at": "2027-01-01T19:41:16Z",
+  "synced_event": "0479ee8p7",
+  "synced_hash": "2add364471f41f83"
 }
