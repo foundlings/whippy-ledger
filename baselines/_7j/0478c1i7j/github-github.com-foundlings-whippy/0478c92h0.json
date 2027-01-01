@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Whippy misses all 14 indexed volatile_composites diagnostics. Standard raw pointer methods, std/core ptr functions and standard NonNull methods acting on concrete repr(C) structs with at least two nonzero primitive integer fields. Exclude other layouts, generic, transparent, SIMD, zero-size and uncertain types, custom APIs and macros.\n\n- [ ] Recover volatile_composites.rs lines 39, 47, 56, 64, 73, 81, 89 and 92. Match eight independent pinned driver diagnostics across the four access forms, including code, level, message, range and absence of edits.\n- [ ] Verify silence for scalars, thin pointers, zero-sized, transparent, generic and lookalike types, user functions and custom NonNull. Compare served changes to a primitive type and reversal with clean scans. Preserve all 9109 prior matches, zero extras, wrong levels or failed inputs, pass default and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8275386569"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize volatile operations on concrete multi-field records",
     "type": ""
   },
-  "synced_at": "2027-01-01T06:54:04Z",
-  "synced_event": "0478c1igd",
-  "synced_hash": "2e8769ff562692a5"
+  "synced_at": "2027-01-01T06:58:12Z",
+  "synced_event": "0478c5kmz",
+  "synced_hash": "bc952f1ef910046c"
 }
