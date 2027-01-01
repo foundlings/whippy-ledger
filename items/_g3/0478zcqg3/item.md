@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T14:29:30Z
+evidence: uzkownuw
 ---
 Two indexed empty_drop sites are missing. Written standard Drop implementations with a single method and empty body or empty tail blocks. Exclude generated implementations.
 
