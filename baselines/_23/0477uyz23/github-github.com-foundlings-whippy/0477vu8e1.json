@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8269723489"
+      "8269723489",
+      "8269979150"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report written empty enums when enabled",
     "type": ""
   },
-  "synced_at": "2027-01-01T01:15:31Z",
-  "synced_event": "0477vnad5",
-  "synced_hash": "e6c442fda0abacc4"
+  "synced_at": "2027-01-01T01:23:10Z",
+  "synced_event": "0477vqf3z",
+  "synced_hash": "1203ed32f88c9aea"
 }
