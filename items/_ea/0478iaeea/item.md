@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:01:29Z
+evidence: sqqzosus
 ---
 Three authored derives and twelve indexed simple type cases are missed. Public written structs and enums with unit, primitive Eq, standard String or bare type parameters as direct fields. Include tuple structs, private modules containing public types and existing generic bounds. Exclude associated projections, imported custom derives, expansion and arbitrary trait solving.
 
