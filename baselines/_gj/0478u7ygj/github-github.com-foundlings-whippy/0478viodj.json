@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Two while_float sites absent. Direct written binary while conditions with two floating point operands. Exclude expansions and compound boolean conditions.\n\n- [ ] Recover both while_float.rs errors. Compare three original float conditions and exact primary ranges, messages, levels and absence of fixes with pinned Clippy. Reject integers, non-loop comparisons, compound conditions and allowed uses.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8281303221"
+      "8281303221",
+      "8281728986"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check floating point while comparisons",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:10:27Z",
-  "synced_event": "0478vhbjv",
-  "synced_hash": "0e058e5e1fec63ce"
+  "synced_at": "2027-01-01T13:11:22Z",
+  "synced_event": "0478vij6y",
+  "synced_hash": "a8e6009ed01ce328"
 }
