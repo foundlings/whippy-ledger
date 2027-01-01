@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:15:08Z
+evidence: zzkstzmp
 ---
 return_self_not_must_use misses 3 indexed diagnostics. Written public inherent methods and public trait declarations on exported types with explicit Self returns. Exclude indirect exports, generated methods and type aliases.
 
