@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Whippy misses 33 indexed missing_const_for_fn diagnostics. Written free Rust functions with no inputs and simple integer or unit results, a returned initial literal binding, or a single parameter returned unchanged. Exclude ABI changes, calls, traits, methods, entrypoints, test functions, cfg(test), const generics, complex bounds and macros.\n\n- [ ] Recover could_be_const.rs lines 25, 31, 44 and 50. Match six authored full spans, levels and machine const insertion positions including after visibility and before unsafe. Reject already const, dynamic calls, trait bodies, entrypoint, test functions, const parameters, unsatisfied bounds and MSRV before 1.46.\n- [ ] Compare served edits and reversal to clean scans. Preserve all 9065 prior indexed matches with zero extras, wrong levels or failed inputs. Pass default and fresh-clone gates.",
     "comments": [
-      "8274693296"
+      "8274693296",
+      "8275009941"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize written missing_const_for_fn cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T06:32:31Z",
-  "synced_event": "0478b3q62",
-  "synced_hash": "09407aa333f7ee2d"
+  "synced_at": "2027-01-01T06:39:19Z",
+  "synced_event": "0478b6kd8",
+  "synced_hash": "ecb2b142c29ddf09"
 }
