@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Stage non-exhaustive record helpers for UI replay",
     "type": ""
   },
-  "synced_at": "2027-01-01T17:34:33Z",
+  "synced_at": "2027-01-01T17:42:02Z",
   "synced_event": "04798fgg4",
-  "synced_hash": "6a7a10374595c060"
+  "synced_hash": "2d30369629638f09"
 }
