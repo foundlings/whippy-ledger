@@ -5,7 +5,7 @@
       "sha": "32f934f29d41e326"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "13 explicit_deref_methods sites missing. Written standard Deref and DerefMut methods and qualified calls, including written arguments in format, println and local macros. Exclude generated code, general forwarding and complex chains.\n\n- [ ] Recover all 13 indexed explicit_deref_methods.rs findings including both columns on line 60. Match at least six original MachineApplicable edits with pinned Clippy, messages, primary ranges and levels. Preserve mutability and reference depth. Reject inherent methods, index receivers, chained calls and calls in Deref implementations.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8280044500"
+      "8280044500",
+      "8280295841"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve explicit dereference calls",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:47:11Z",
-  "synced_event": "0478rf77f",
-  "synced_hash": "07fbd0be099436b9"
+  "synced_at": "2027-01-01T11:48:22Z",
+  "synced_event": "0478rg9c2",
+  "synced_hash": "b686f9491f681d8f"
 }
