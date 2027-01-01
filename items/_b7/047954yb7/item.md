@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T16:27:28Z
+evidence: rzyzrqrn
 ---
 no_effect_underscore_binding is absent from the registry. Written single bindings with literal, deferred closure, simple record and in-bounds array literal initialization in ui/no_effect.rs and ui/no_effect_async_fn.rs. Exclude generated expressions, general effect analysis and destructuring.
 
