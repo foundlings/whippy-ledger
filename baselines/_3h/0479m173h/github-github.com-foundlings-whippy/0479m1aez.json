@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "flat_map_option misses 2 indexed diagnostics. Written Iterator::flat_map with a resolved closure, function, function pointer or Option constructor. Exclude generated chains and unresolved callables.\n\n- [ ] Recover ui/flat_map_option.rs lines 6 and 8. Verify MachineApplicable filter_map at just the method identifier for inline and bound closures, Some, functions and function pointers. Reject borrowed Option, arrays, Result, local flat_map and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9816 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Suggest filter_map for Option-producing flat_map",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T21:52:00Z",
+  "synced_event": "0479m178p",
+  "synced_hash": "3cb49fb2aa1fc04a"
+}
