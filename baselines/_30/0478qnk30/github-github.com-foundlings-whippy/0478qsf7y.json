@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Resolve explicit dereference calls",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:31:55Z",
-  "synced_event": "0478qnk36",
-  "synced_hash": "78bcf3792dfa17b7"
+  "synced_at": "2027-01-01T11:34:20Z",
+  "synced_event": "0478qrect",
+  "synced_hash": "07fbd0be099436b9"
 }
