@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:23:02Z
+evidence: uunmzrpx
 ---
 Six iter_with_drain sites absent. Owned local Vec and VecDeque full drains, zero starts and matching len endpoints. Exclude generated calls and arbitrary constant evaluation.
 
