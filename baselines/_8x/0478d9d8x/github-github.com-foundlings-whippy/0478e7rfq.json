@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check single binding matches in array lengths",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:23:17Z",
+  "synced_at": "2027-01-01T07:38:19Z",
   "synced_event": "0478e10gc",
-  "synced_hash": "c39e0fbe286de8fc"
+  "synced_hash": "95c832fd06ffaec2"
 }
