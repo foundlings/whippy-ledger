@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:56:52Z
+evidence: klmykyqn
 ---
 needless_character_iteration misses predicates forwarding the closure parameter. Written chars all and any predicates with a single immutable local alias in ui/needless_character_iteration.rs. Exclude macro expansion, mutation and multi-step bindings.
 
