@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Generalize hashers on exported function inputs",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:25:04Z",
+  "synced_at": "2027-01-01T23:29:00Z",
   "synced_event": "0479qqf39",
-  "synced_hash": "3a0d1b8a5a99e9ba"
+  "synced_hash": "52d47be57fead995"
 }
