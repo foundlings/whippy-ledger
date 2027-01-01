@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Standard From calls and borrowed char comparisons miss cmp_owned. Written String and PathBuf From calls with borrowed str and char references using ToOwned. Exclude macro code and unrelated conversion families.\n\n- [ ] Recover indexed comparison lines 19, 27 and 156. Match four original MachineApplicable operand edits including reversed String, PathBuf and char. Reject custom constructors, incompatible values and allowed comparisons.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8284131135"
+      "8284131135",
+      "8284407562"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Compare borrowed values without standard ownership conversions",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:31:39Z",
-  "synced_event": "04792edh9",
-  "synced_hash": "c18f9e88aff92582"
+  "synced_at": "2027-01-01T15:32:21Z",
+  "synced_event": "04792f972",
+  "synced_hash": "7d894678f3f8d873"
 }
