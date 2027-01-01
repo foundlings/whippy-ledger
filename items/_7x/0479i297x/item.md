@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T20:51:19Z
+evidence: ytwytklz
 ---
 fallible_impl_from misses 4 indexed diagnostics. Written standard From impls with direct standard panic macros and Option or Result unwrap calls. Exclude generated impls and macro wrappers.
 
