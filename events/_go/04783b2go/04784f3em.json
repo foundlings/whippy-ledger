@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T04:18:23Z", "commits": ["cb0eeeed116dfc327ddeb6bcb86b5247344902b1"], "evidence_ref": "04784f37p", "results": [{"actual": "Baseline missed all seven indexed diagnostics and all seven authored pinned extension controls.", "check": 1, "outcome": "fail"}], "revision": "04783b2hd", "type": "observation"}
