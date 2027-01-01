@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check fallible conversions in From implementations",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:52:13Z",
+  "synced_at": "2027-01-01T21:01:58Z",
   "synced_event": "0479igd8r",
-  "synced_hash": "3e2ecc8066a237be"
+  "synced_hash": "bc4d129816451b95"
 }
