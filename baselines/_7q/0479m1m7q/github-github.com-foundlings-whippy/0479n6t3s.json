@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "path_buf_push_overwrite misses one indexed diagnostic. Written standard PathBuf push with a literal rooted Unix path. Exclude Windows targets, computed arguments and macro expansions.\n\n- [ ] Recover ui/path_buf_push_overwrite.rs line 7. Verify MaybeIncorrect replacement of only the literal including repeated leading separators, raw strings and root alone. Reject relative strings, variables, unrelated push methods and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9816 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8291822844"
+      "8291822844",
+      "8292207288"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect rooted literals passed to PathBuf push",
     "type": ""
   },
-  "synced_at": "2027-01-01T22:08:23Z",
-  "synced_event": "0479mgyjp",
-  "synced_hash": "5ed4d73298d46715"
+  "synced_at": "2027-01-01T22:15:57Z",
+  "synced_event": "0479n2qfw",
+  "synced_hash": "a9d367381be59b6e"
 }
