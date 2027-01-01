@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Two indexed empty_drop sites are missing. Written standard Drop implementations with a single method and empty body or empty tail blocks. Exclude generated implementations.\n\n- [ ] Match both indexed sites and at least two originals with MaybeIncorrect deletion edits. Reject custom traits, side effects, nonempty blocks and allowed implementations.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8283229632"
+    ],
     "labels": [],
     "open": true,
     "title": "Check empty standard Drop implementations",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:30:02Z",
-  "synced_event": "0478zcqn9",
-  "synced_hash": "947a8cb8b0d4182b"
+  "synced_at": "2027-01-01T14:34:31Z",
+  "synced_event": "0478zieco",
+  "synced_hash": "b34e57723087458f"
 }
