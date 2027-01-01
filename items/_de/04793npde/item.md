@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:56:59Z
+evidence: klmykyqn
 ---
 suspicious_map misses a pure local closure argument. Written Iterator map then count with one immutable local closure binding in ui/suspicious_map.rs. Exclude macros, function pointers and indirect binding chains.
 
