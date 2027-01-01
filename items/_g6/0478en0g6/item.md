@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T07:46:35Z
+evidence: pzvntqrz
 ---
 The worker misses an aliased Result return at result_large_err.rs:37 and a closure with explicit Ok type arguments at line 150. Both also fail on an original 256-byte array. Only free function returns through local single-parameter aliases that resolve to standard Result with concrete error layout, and non-async closures returning a direct standard Ok expression with two explicit type arguments. Keep the 128-byte default threshold. No general type inference, generic error layouts or configuration work.
 
