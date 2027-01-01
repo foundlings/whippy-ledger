@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T16:11:31Z
+evidence: ruqrxzzx
 ---
 arc_with_non_send_sync misses a raw pointer passed to Arc::new. Standard Arc::new with written raw pointer arguments in ui/arc_with_non_send_sync.rs. Exclude custom smart pointers and general auto trait inference.
 
