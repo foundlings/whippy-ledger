@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8270017150": {
+      "ledger": "0477vu46z",
+      "sha": "2bbe3900c653924a"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8269930240",
+      "8270017150"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Update mode reply test control for builtin type questions",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T01:23:28Z",
+  "synced_event": "0477vv0gf",
+  "synced_hash": "bb6229627e69986c"
+}
