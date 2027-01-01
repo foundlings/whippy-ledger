@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T12:22:53Z
+evidence: uunmzrpx
 ---
 Six comparison_chain sites absent. Written integer if chains, fixed and transposed operands, literals and arithmetic. Exclude generated code and arbitrary expression equivalence.
 
