@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T23:36:51Z", "commits": ["1bf30e0a42090677a4270e9a942f977195d427da"], "evidence_ref": "0479r6183", "results": [{"actual": "Pinned layout driver comparison failed on missing primary locations before integration with no extras.", "check": 1, "outcome": "fail"}], "revision": "0479qurar", "type": "observation"}
