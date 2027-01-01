@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:39:02Z
+evidence: vymwmzwm
 ---
 Eleven indexed reconstructions are missing. Nonempty matching local struct types rebuilt from a simple owned local with no fields, identical named projections or both. Include borrowed non-Copy locals with matching mutability. Exclude temporaries, references as sources, range desugaring and macros.
 
