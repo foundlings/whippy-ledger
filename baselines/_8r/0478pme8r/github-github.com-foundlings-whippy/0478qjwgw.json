@@ -5,7 +5,7 @@
       "sha": "50a5c3e8d21c30a7"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Nine indexed non_zero_suggestions sites are missing. Primitive From calls on standard NonZero get results outside binary operations or as unsigned division and remainder divisors. Exclude macro expansion and arbitrary conversion functions.\n\n- [ ] Recover six non_zero_suggestions.rs and three non_zero_suggestions_unfixable.rs sites. Compare at least six original exact messages, primary ranges, levels and fixes with pinned Clippy. Require MachineApplicable for unsigned divisors and MaybeIncorrect for standalone signed and unsigned conversions. Reject custom get, signed divisors, numerators and addition.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8279638007"
+      "8279638007",
+      "8279984956"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Preserve NonZero through integer conversions",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:28:49Z",
-  "synced_event": "0478qi4eq",
-  "synced_hash": "7bf42790b4aa3b7d"
+  "synced_at": "2027-01-01T11:30:00Z",
+  "synced_event": "0478qj3bx",
+  "synced_hash": "a44ecdc8c3581e54"
 }
