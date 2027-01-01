@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T11:49:29Z
+evidence: llokqtsz
 ---
 Nine unwrap_in_result sites missing. Written standard Option and Result unwrap and expect methods or associated calls inside matching function bodies. Exclude generated calls and closure bodies.
 
