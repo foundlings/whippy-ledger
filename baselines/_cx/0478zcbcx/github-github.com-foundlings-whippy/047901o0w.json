@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Two same-span unsafe_removed_from_name warnings are missing. Written grouped and nested use trees, preserving direct imports. Exclude generated imports.\n\n- [ ] Match both indexed line 30 diagnostics and at least three original grouped aliases with full import spans. Exclude underscore aliases, retained unsafe names and allowed imports. Require no edits.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8283223488"
+      "8283223488",
+      "8283458616"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check unsafe names in grouped imports",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:42:56Z",
-  "synced_event": "047900x5q",
-  "synced_hash": "858fba3c4f6a9eda"
+  "synced_at": "2027-01-01T14:43:31Z",
+  "synced_event": "047901k7c",
+  "synced_hash": "0d4b127ace7e68f7"
 }
