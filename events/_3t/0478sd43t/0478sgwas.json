@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T12:09:01Z", "commits": ["af9432432037d8a5c3bffef1a3ba887ee3105242"], "evidence_ref": "0478sgw65", "results": [{"actual": "check-empty-iterators.py missed six empty iterator edits on original pinned driver controls.", "check": 1, "outcome": "fail"}], "revision": "0478sd4a1", "type": "observation"}
