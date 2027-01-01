@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Whippy misses 18 indexed redundant_else diagnostics. Plain nested blocks ending in explicit exits in statement-position if expressions. Exclude macro expansion, typed divergence, matches, and suggestion changes.\n\n- [ ] Recover ui/redundant_else.rs line 206. Match pinned primary spans, messages and levels for nested return, break and continue. Reject fallthrough, async blocks, closures, labeled break targets and expression contexts. Record suggestion differences.\n- [ ] Compare served edits and reversal to clean scans. Preserve all 9051 prior indexed matches with zero extras, wrong levels or failed inputs. Pass default and fresh-clone gates.",
     "comments": [
-      "8273998690"
+      "8273998690",
+      "8274271103"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize written redundant_else cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T05:49:02Z",
-  "synced_event": "04788vnoh",
-  "synced_hash": "cbc789d2a7c40e01"
+  "synced_at": "2027-01-01T05:49:43Z",
+  "synced_event": "04788wgat",
+  "synced_hash": "cc37e46a63fa185d"
 }
