@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T03:45:11Z", "commits": ["94f85b342b3502c92d94cb0f9e5ae519ee3ac6be"], "evidence_ref": "04782t69t", "results": [{"actual": "Baseline missed all 17 indexed sites and all 18 findings from an authored pinned control.", "check": 1, "outcome": "fail"}], "revision": "047823ohc", "type": "observation"}
