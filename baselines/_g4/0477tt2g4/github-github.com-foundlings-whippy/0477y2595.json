@@ -17,11 +17,11 @@
       "8270789078"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect dormant crate-local tuple structs and methods",
     "type": ""
   },
-  "synced_at": "2027-01-01T02:01:06Z",
-  "synced_event": "0477vc186",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T02:08:40Z",
+  "synced_event": "0477y0x6c",
+  "synced_hash": "9cc776605c7e067a"
 }
