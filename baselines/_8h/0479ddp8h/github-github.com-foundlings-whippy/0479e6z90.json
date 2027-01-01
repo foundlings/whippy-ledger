@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check manual integer base-two logarithms",
     "type": ""
   },
-  "synced_at": "2027-01-01T19:16:45Z",
+  "synced_at": "2027-01-01T19:32:27Z",
   "synced_event": "0479dxyfw",
-  "synced_hash": "5717eb304b9cc3aa"
+  "synced_hash": "27aae2f1aad36698"
 }
