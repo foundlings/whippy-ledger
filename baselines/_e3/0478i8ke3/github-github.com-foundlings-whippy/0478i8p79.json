@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Ten original and seventeen indexed annotations have no finding. Written let bindings initialized with direct free, inherent associated or method calls with fixed primitive or non-generic nominal returns, including borrowed method returns. Include primitive associated bounds, suffixed numbers, bool, str and borrowed byte arrays. Exclude expansion, inferred or generic returns, projections, aliases and arbitrary expressions.\n\n- [ ] Match redundant_type_annotations.rs 80,83,86,159,162,165,168,171,174,177,180,183,190,193,196,199,202. Compare all ten authored positives against pinned Clippy for full let ranges, levels, exact message and no edits.\n- [ ] Reject generic return inference, unsuffixed numbers, byte slice coercions, arrays of inferred integers, aliases and generated bindings. Verify served annotation removal and reversal against clean scans. Regenerate partial catalog and status.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect redundant local annotations on concrete calls and literals",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T09:00:29Z",
+  "synced_event": "0478i8kju",
+  "synced_hash": "7f289e2ba9896fe4"
+}
