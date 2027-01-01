@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "large_types_passed_by_value misses 8 indexed diagnostics. Written immutable parameters of private functions, inherent methods and private trait declarations. Use resolved Copy and known layout with the default limit. Exclude custom limits, general expansions and indirect exports.\n\n- [ ] Recover ui/large_types_passed_by_value.rs lines 20, 26, 33, 35, both parameters at 37, 64 and 69. Verify byte counts and MaybeIncorrect reference edits, including the boundary. Reject non-Copy types, mutable and self parameters, references, exports, trait implementations, inline(always), and allowed cases.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9770 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8290451989"
+      "8290451989",
+      "8290691650"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check large Copy arguments passed by value",
     "type": ""
   },
-  "synced_at": "2027-01-01T20:53:04Z",
-  "synced_event": "0479i5ecx",
-  "synced_hash": "b174e92f2e6b9053"
+  "synced_at": "2027-01-01T20:53:44Z",
+  "synced_event": "0479i66bn",
+  "synced_hash": "23dd0d36dcf1d440"
 }
