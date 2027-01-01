@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize indexed primitive vector addition assignments",
     "type": ""
   },
-  "synced_at": "2027-01-01T16:50:07Z",
+  "synced_at": "2027-01-01T17:02:07Z",
   "synced_event": "0479692fj",
-  "synced_hash": "680e6fba0563d3a1"
+  "synced_hash": "a5c12db25f2c4592"
 }
