@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:29:50Z
+evidence: nyztynmy
 ---
 Five let_underscore_untyped diagnostics are absent. Written let statements with worker type evidence including references, generic calls, Result and boxed trait objects. Exclude generated statements and help notes.
 
