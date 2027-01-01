@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T21:42:54Z", "commits": ["45747ad520eda1bb4b9e9abf470179fda7831af1"], "evidence_ref": "0479kkpeu", "results": [{"actual": "Original refs control failed against main fe2d10ed. Four pinned warning sites missing and zero extras before registration.", "check": 1, "outcome": "fail"}], "revision": "0479k3jm1", "type": "observation"}
