@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Suggest loops for written standard Iterator for_each closures",
+    "type": ""
+  },
+  "synced_at": "2027-01-01T03:55:59Z",
+  "synced_event": "04783bamj",
+  "synced_hash": "7fdd6692abce20f0"
+}
