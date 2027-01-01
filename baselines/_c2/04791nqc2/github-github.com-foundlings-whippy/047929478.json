@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize swaps on standard vectors and borrowed record fields",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:21:18Z",
+  "synced_at": "2027-01-01T15:28:41Z",
   "synced_event": "04791rw8f",
-  "synced_hash": "30221911efd90de4"
+  "synced_hash": "a597ca66d773af17"
 }
