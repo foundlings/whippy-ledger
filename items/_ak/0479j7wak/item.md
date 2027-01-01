@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T21:15:01Z
+evidence: zzkstzmp
 ---
 iter_not_returning_iterator misses 3 indexed diagnostics. Written inherent and trait iter and iter_mut signatures with resolved return types. Exclude macro expansions and external trait declarations.
 
