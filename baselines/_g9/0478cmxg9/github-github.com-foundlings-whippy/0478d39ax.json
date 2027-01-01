@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect volatile operations on concrete multi-variant enums",
     "type": ""
   },
-  "synced_at": "2027-01-01T07:11:56Z",
+  "synced_at": "2027-01-01T07:15:16Z",
   "synced_event": "0478cztm6",
-  "synced_hash": "a372c2b1040f396e"
+  "synced_hash": "fd7796cd8710feb6"
 }
