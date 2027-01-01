@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T10:45:30Z
+evidence: mvnukmnr
 ---
 Sixteen indirect collection uses are missing. Immutable named let followed by a single adjacent len, is_empty, contains or into_iter method use on a standard collection. Include annotated and inferred collection types. Exclude nested control flow, iterator adapters with captures, macros and nonadjacent uses.
 
