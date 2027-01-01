@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest copied for Copy payloads",
     "type": ""
   },
-  "synced_at": "2027-01-01T11:25:10Z",
+  "synced_at": "2027-01-01T11:28:49Z",
   "synced_event": "0478qf5j9",
-  "synced_hash": "c8e0493c0ae4aebc"
+  "synced_hash": "0b00f659621cc481"
 }
