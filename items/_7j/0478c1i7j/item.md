@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T06:53:48Z
+evidence: sulokvzs
 ---
 Whippy misses all 14 indexed volatile_composites diagnostics. Standard raw pointer methods, std/core ptr functions and standard NonNull methods acting on concrete repr(C) structs with at least two nonzero primitive integer fields. Exclude other layouts, generic, transparent, SIMD, zero-size and uncertain types, custom APIs and macros.
 
