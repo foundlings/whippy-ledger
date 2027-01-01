@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "implicit_hasher misses 4 scoped indexed diagnostics. Written top-level public function parameters using standard HashMap or HashSet with omitted hasher. Include borrowed inputs, async functions, generic bounds and matching direct new constructors. Exclude impls, macro expansions and nested functions.\n\n- [ ] Recover ui/implicit_hasher.rs lines 73, 76, 108 and ui/crashes/ice-3717.rs line 7. Require two-part MaybeIncorrect edits and a three-part edit with Default for a matching constructor. Reject explicit hashers, same-named custom types, private functions and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9855 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8293219095"
+      "8293219095",
+      "8293588226"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Generalize hashers on exported function inputs",
     "type": ""
   },
-  "synced_at": "2027-01-01T23:29:00Z",
-  "synced_event": "0479qsqbc",
-  "synced_hash": "52d47be57fead995"
+  "synced_at": "2027-01-01T23:29:35Z",
+  "synced_event": "0479qtdfh",
+  "synced_hash": "965366c3abf9bbaf"
 }
