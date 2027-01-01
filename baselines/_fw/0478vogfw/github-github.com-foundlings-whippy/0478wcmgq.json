@@ -5,7 +5,7 @@
       "sha": "c4d9daa31e5453c3"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "The six standard assertion macros lack missing_assert_message checks. Written direct assertion and debug assertion invocations outside test scopes. Exclude generated invocations and custom wrappers.\n\n- [ ] Match all sixteen missing_assert_message.rs sites for each of editions 2015 and 2021 against live Clippy separately from the index. Match six original positives with exact ranges, levels, messages and no edits. Reject supplied messages, lookalikes and test scopes. Cover nested arguments and trailing commas.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8281811381"
+      "8281811381",
+      "8282022751"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Require explanatory assertion messages",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:27:10Z",
-  "synced_event": "0478wb1jc",
-  "synced_hash": "df7e0447479ecf95"
+  "synced_at": "2027-01-01T13:28:14Z",
+  "synced_event": "0478wbyf5",
+  "synced_hash": "77bafac9aaee64c0"
 }
