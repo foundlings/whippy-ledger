@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:01:31Z
+evidence: qymrumuw
 ---
 Six indexed inefficient_to_string calls are missing. Written calls on shared references to str, String and Cow<str> under explicit MSRV. Exclude generated calls and mutable references.
 
