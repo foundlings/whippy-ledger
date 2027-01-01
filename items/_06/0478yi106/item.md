@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T14:12:11Z
+evidence: xtkztolo
 ---
 Three indexed exhaustive_items diagnostics are absent. Written enums and structs with export evidence, including reexports. Exclude generated items and conditional fields.
 
