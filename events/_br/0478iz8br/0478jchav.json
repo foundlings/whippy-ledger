@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T09:23:07Z", "commits": ["a43e1f069a30ab73695c068b8e08d1664e96a29f"], "evidence_ref": "0478jcha3", "results": [{"actual": "Pinned driver emitted nine MachineApplicable power checks. Baseline missed all nine.", "check": 1, "outcome": "fail"}], "revision": "0478iz8c2", "type": "observation"}
