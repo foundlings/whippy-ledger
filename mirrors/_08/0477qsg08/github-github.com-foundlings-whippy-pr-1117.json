@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "qew-0477qsg08-enum-derive-msrv",
+  "items": [
+    "0477qsg08"
+  ],
+  "kind": "pr",
+  "number": 1117,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
