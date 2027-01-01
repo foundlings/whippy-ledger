@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T23:20:25Z", "commits": ["a2232842ed308bd3b6cc6707ee44748024e74f3e"], "evidence_ref": "0479qcv8d", "results": [{"actual": "Replay put the diagnostic at comment line 95 instead of impl line 96. Original comment controls also failed the pinned location comparison.", "check": 1, "outcome": "fail"}], "revision": "0479psa5h", "type": "observation"}
