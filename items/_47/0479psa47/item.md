@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T23:08:25Z
+evidence: nrsxlpqo
 ---
 missing_fields_in_debug misses 3 scoped indexed diagnostics. Written manual Debug implementations for named structs using debug_struct with direct self-field accesses. Include chained and split builders. Exclude macros and tuple structs.
 
