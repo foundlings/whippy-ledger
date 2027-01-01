@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest find_map on filter_map followed by next",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:50:46Z",
+  "synced_at": "2027-01-01T14:56:05Z",
   "synced_event": "047908i7x",
-  "synced_hash": "d8b0dc979865bca8"
+  "synced_hash": "b0335899619521a8"
 }
