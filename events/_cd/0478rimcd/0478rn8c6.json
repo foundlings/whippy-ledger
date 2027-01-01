@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T11:51:43Z", "commits": ["e92ef0b3ef996286e12577da7c22b57695d5144c"], "evidence_ref": "0478rn89z", "results": [{"actual": "check-result-assertions.py missed five assert replacements on original pinned driver controls.", "check": 1, "outcome": "fail"}], "revision": "0478rime1", "type": "observation"}
