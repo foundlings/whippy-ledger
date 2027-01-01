@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T06:34:56Z
+evidence: nwlspkkn
 ---
 Whippy misses 5 indexed single_char_lifetime_names diagnostics. Written lifetime parameters on generic declarations, including structs, impls and functions. Exclude placeholder lifetimes, longer names, lifetime uses, labels and macro expansions.
 
