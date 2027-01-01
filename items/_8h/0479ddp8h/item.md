@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T19:15:54Z
+evidence: orvxuwzu
 ---
 manual_ilog2 is untracked in the Clippy catalog. Written integral ilog calls and unsigned fixed-width leading-zero subtraction including local declarative receiver macros. Exclude generated operators and procedural expansions.
 
