@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T07:12:57Z", "commits": ["47b6191f7d159ff9f2452f803396ab766e7f1f6d"], "evidence_ref": "0478czcg7", "results": [{"actual": "Before the fix allow(style) left an extra iter_cloned_collect at 4:29. Used corrected template interpolation for the driver comparison.", "check": 1, "outcome": "fail"}], "revision": "0478ceqca", "type": "observation"}
