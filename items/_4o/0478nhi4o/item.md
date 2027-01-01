@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T10:27:18Z
+evidence: zkxwtnpw
 ---
 All nine manual_string_new sites are missing. Written empty str literals converted to standard String via to_string, to_owned, into, String or From constructors and TryFrom with unwrap or expect. Exclude expansion and aliases.
 
