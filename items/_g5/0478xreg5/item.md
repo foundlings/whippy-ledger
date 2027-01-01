@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T13:56:39Z
+evidence: xnryqoyw
 ---
 Three indexed filetype_is_file sites are missing. Direct written calls on FileType values including negation and chains. Exclude expansions and help notes.
 
