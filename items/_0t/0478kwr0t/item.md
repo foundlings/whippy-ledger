@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T09:54:46Z
+evidence: vxmqxzkr
 ---
 Seven scalar equality checks are missing from float_cmp_const.rs. Written scalar f32 and f64 == and != against a resolved constant with a literal initializer. Exclude assertion macros, arrays and arbitrary constant evaluation.
 
