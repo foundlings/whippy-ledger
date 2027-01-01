@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T17:34:51Z", "commits": ["3ec7efc915a3e727d0cad3011c76f647cc67328d"], "evidence_ref": "04798fg43", "results": [{"actual": "test_ui_scan had one failure. The non-exhaustive helper importer shared the group with both neighbors.", "check": 1, "outcome": "fail"}], "revision": "04798cm8t", "type": "observation"}
