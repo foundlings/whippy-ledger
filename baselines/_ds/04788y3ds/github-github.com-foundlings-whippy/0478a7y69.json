@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Whippy misses 29 indexed option_if_let_else diagnostics. Written if let Some(binding) on resolved standard Option values, with noncapturing tuple and arithmetic bodies and literal or tuple fallbacks. Exclude matches, Result, ref adjustments and expansion-only bodies.\n\n- [ ] Recover ui/option_if_let_else.rs lines 10 and 59. Match full ranges, messages, levels and exact MaybeIncorrect map_or replacements on authored tuple and arithmetic controls. Reject user-defined Some, else-if, const contexts, complex patterns, control flow, unsupported captures and incompatible coercions.\n- [ ] Compare served edits and reversal to clean scans. Preserve all 9058 prior indexed matches with zero extras, wrong levels or failed inputs. Pass default and fresh-clone gates.",
     "comments": [
-      "8274301763"
+      "8274301763",
+      "8274682314"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize written option_if_let_else cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T06:06:24Z",
-  "synced_event": "04789rugw",
-  "synced_hash": "48bdf89651b3884f"
+  "synced_at": "2027-01-01T06:17:00Z",
+  "synced_event": "0478a5ves",
+  "synced_hash": "cda8384c0a37b714"
 }

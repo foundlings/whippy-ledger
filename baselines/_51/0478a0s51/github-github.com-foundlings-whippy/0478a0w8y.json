@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Whippy misses 22 indexed needless_type_cast diagnostics. Written integer locals initialized with unsuffixed literals and explicitly annotated with a primitive integer type. Require resolved local uses all cast to one different representable integer target. Exclude pointers, macro uses, unsafe and generic initializers.\n\n- [ ] Recover at least the pinned needless_type_cast.rs lines 17, 37, 43, 56, 63, 81, 103, 111 and 120. Match four authored warnings, complete annotation spans, levels and machine type replacements. Reject mixed targets, uncast reads, generic calls and out-of-range literals. Do not conflate uses of shadowed locals.\n- [ ] Compare served edits and reversal to clean scans. Preserve all 9065 prior indexed matches with zero extras, wrong levels or failed inputs. Pass default and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8274690862"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize written needless_type_cast cases",
     "type": ""
   },
-  "synced_at": "2027-01-01T06:12:36Z",
-  "synced_event": "0478a0sec",
-  "synced_hash": "c9b5394373c4e970"
+  "synced_at": "2027-01-01T06:17:01Z",
+  "synced_event": "0478a7dc1",
+  "synced_hash": "4fc232ad3069f86f"
 }
