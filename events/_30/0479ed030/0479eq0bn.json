@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T19:42:55Z", "commits": ["eb8a17166bd3e9128ed1b1035bf8c6bb9dca7b4d"], "evidence_ref": "0479eq054", "results": [{"actual": "Six original and six indexed sequence sites missed before integration.", "check": 1, "outcome": "fail"}], "revision": "0479ed0c3", "type": "observation"}
