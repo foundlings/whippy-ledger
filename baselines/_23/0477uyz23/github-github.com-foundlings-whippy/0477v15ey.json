@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8269723489"
+    ],
     "labels": [],
     "open": true,
     "title": "Report written empty enums when enabled",
     "type": ""
   },
-  "synced_at": "2027-01-01T01:05:52Z",
-  "synced_event": "0477uyz2v",
-  "synced_hash": "9bd9b005f187ab45"
+  "synced_at": "2027-01-01T01:06:33Z",
+  "synced_event": "0477v0p38",
+  "synced_hash": "e166bb2230f2cca6"
 }

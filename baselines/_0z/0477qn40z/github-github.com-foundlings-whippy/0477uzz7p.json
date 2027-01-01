@@ -17,11 +17,11 @@
       "8269694909"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Scan locked workspaces with default Cargo features disabled",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:52:56Z",
-  "synced_event": "0477u19e8",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T01:06:19Z",
+  "synced_event": "0477uxggv",
+  "synced_hash": "11cd3ff82b7ee7c3"
 }

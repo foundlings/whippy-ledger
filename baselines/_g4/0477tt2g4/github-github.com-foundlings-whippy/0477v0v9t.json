@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8269709292"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect dormant crate-local tuple structs and methods",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:41:35Z",
-  "synced_event": "0477tt2g5",
-  "synced_hash": "da6103cf6e9ff2b3"
+  "synced_at": "2027-01-01T01:06:20Z",
+  "synced_event": "0477uzbgg",
+  "synced_hash": "7a16d045c2374b28"
 }

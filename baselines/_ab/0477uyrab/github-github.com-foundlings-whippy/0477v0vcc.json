@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8269720941"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize runtime method operands in manual assertion inequalities",
     "type": ""
   },
-  "synced_at": "2027-01-01T01:05:52Z",
-  "synced_event": "0477uyrgm",
-  "synced_hash": "d60c55dd0e40208a"
+  "synced_at": "2027-01-01T01:06:20Z",
+  "synced_event": "0477v0fnc",
+  "synced_hash": "5dd23f91d821e505"
 }

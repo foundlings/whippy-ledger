@@ -17,11 +17,11 @@
       "8269694928"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Elide a single lifetime on a borrowed trait implementation",
     "type": ""
   },
-  "synced_at": "2027-01-01T00:52:42Z",
-  "synced_event": "0477u11g5",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T01:06:19Z",
+  "synced_event": "0477ux615",
+  "synced_hash": "fdff7c39629ce54b"
 }
