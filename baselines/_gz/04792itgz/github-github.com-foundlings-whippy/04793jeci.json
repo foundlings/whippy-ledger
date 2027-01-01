@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "or_fun_call misses eager calls nested inside ordinary blocks and additions. Option unwrap_or and map_or with ordinary written blocks and arithmetic in ui/or_fun_call.rs. Exclude unsafe blocks, aggregate constructors and macros.\n\n- [ ] Recover lines 395,400,405,411. Compare four original examples including direct function and closure suggestions. Reject custom methods, constant sums, deferred calls and allowed code.\n- [ ] Compare original messages, primary ranges, severity, replacement spans, text and applicability with pinned Clippy. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8284474742"
+      "8284474742",
+      "8284876690"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize eager Option fallbacks inside blocks and sums",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:54:23Z",
-  "synced_event": "04793ices",
-  "synced_hash": "5dda8b0782994259"
+  "synced_at": "2027-01-01T15:55:07Z",
+  "synced_event": "04793ja2d",
+  "synced_hash": "fc7cd5639726e7f0"
 }
