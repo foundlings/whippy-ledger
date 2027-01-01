@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check identity matches with simple guards and bound variants",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:28:15Z",
+  "synced_at": "2027-01-01T15:31:38Z",
   "synced_event": "04792befa",
-  "synced_hash": "cc486903d532f6ff"
+  "synced_hash": "b61557eb1c6b678d"
 }

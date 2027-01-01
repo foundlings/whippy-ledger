@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Compare borrowed values without standard ownership conversions",
     "type": ""
   },
-  "synced_at": "2027-01-01T15:28:29Z",
+  "synced_at": "2027-01-01T15:31:39Z",
   "synced_event": "04792bnbh",
-  "synced_hash": "b0eb6baf64ed5f1b"
+  "synced_hash": "c18f9e88aff92582"
 }
