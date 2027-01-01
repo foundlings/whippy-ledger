@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T08:07:50Z
+evidence: pzvntqrz
 ---
 Whippy misses two indexed Option matches and both original length and arithmetic controls. Only unguarded two-arm standard Option matches with Some(binding) then None, literal fallback and direct binding arithmetic or standard String or str length. Limit scrutinees to paths or explicitly written Some calls. Exclude Result, nested patterns, capture analysis and reference adjustments.
 
