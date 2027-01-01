@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Two authored absolute value branches and nine indexed sites are missed. Compare zero with typed f32/f64 parameter or direct named field in a two-tail if/else, either order and both signs. Exclude calls, macros, inferred complex types and arbitrary expressions.\n\n- [ ] Recover floating_point_abs.rs lines 5,20,25,30,35,40,45,50,56. Compare both signs and operand orders to pinned Clippy including full spans, level, messages and MachineApplicable replacements.\n- [ ] Reject different fields, changed operands, integers, nonzero thresholds, block statements and const MSRV 1.84. Accept const 1.85. Check served edits and reversal against clean scans.\n- [ ] Preserve every prior indexed match with zero extras, wrong levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8277216965"
+      "8277216965",
+      "8277576308"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect written floating absolute value branches",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:04:57Z",
-  "synced_event": "0478igh79",
-  "synced_hash": "1083a24d1d3e96fc"
+  "synced_at": "2027-01-01T09:05:34Z",
+  "synced_event": "0478ih7cj",
+  "synced_hash": "c2c545a58b8706d7"
 }
