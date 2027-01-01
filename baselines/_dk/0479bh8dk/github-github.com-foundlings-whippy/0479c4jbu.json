@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check strict floating point comparisons",
     "type": ""
   },
-  "synced_at": "2027-01-01T18:41:10Z",
+  "synced_at": "2027-01-01T18:50:14Z",
   "synced_event": "0479bp5bg",
-  "synced_hash": "68831bc6f6134643"
+  "synced_hash": "b38ca6251b09fdba"
 }
