@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-01T05:42:24Z
 discovered_from: 04787xrf3
+evidence: wvwopquw nywnvoms
 ---
 The new TupleArrayConversion evidence variant breaks exhaustive test doubles in resolved rules. The arithmetic test double also lists the older variants.
 
