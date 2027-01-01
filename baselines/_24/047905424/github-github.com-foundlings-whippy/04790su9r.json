@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Replace literal chars any equality with matches",
     "type": ""
   },
-  "synced_at": "2027-01-01T14:56:19Z",
+  "synced_at": "2027-01-01T14:58:46Z",
   "synced_event": "04790qfko",
-  "synced_hash": "849dccfa8abca691"
+  "synced_hash": "7993412a7b9d03d8"
 }
