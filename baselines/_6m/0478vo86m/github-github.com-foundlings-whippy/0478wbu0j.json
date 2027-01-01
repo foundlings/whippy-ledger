@@ -5,7 +5,7 @@
       "sha": "6506f9c6ea621a4e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Eight panicking_macros.rs diagnostics are missing. Direct standard unimplemented and unreachable invocations including aliases and qualified calls. Exclude generated calls and macro bodies.\n\n- [ ] Recover all eight indexed sites. Compare at least three original cases per macro with pinned Clippy for exact ranges, messages, severity and no edits. Reject shadowing, unrelated macros and allowed calls. Preserve inherited untracked lint configuration tests.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
     "comments": [
-      "8281808647"
+      "8281808647",
+      "8282022748"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect standard unimplemented and unreachable calls",
     "type": ""
   },
-  "synced_at": "2027-01-01T13:27:11Z",
-  "synced_event": "0478wb1ct",
-  "synced_hash": "54b5b0475a26b796"
+  "synced_at": "2027-01-01T13:27:46Z",
+  "synced_event": "0478wbq5x",
+  "synced_hash": "02b6c19a51b9576d"
 }
