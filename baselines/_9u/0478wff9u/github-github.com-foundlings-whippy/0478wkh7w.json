@@ -1,12 +1,15 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Five let_underscore_untyped diagnostics are absent. Written let statements with worker type evidence including references, generic calls, Result and boxed trait objects. Exclude generated statements and help notes.\n\n- [ ] Match all five indexed sites and five original sites with pinned Clippy. Exclude closure and opaque types, typed lets, assignments and suppressed statements.\n- [ ] Compare original messages, primary ranges, severity and absence of edits. Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8282087771"
+    ],
     "labels": [],
     "open": true,
     "title": "Check untyped wildcard lets with nameable initializers",
