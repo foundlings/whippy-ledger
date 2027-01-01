@@ -5,7 +5,7 @@
       "sha": "d5da81aa2f92ca20"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8289677352"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check bounded loops indexing constants, statics and tuple fields",
     "type": ""
   },
-  "synced_at": "2027-01-01T19:59:32Z",
-  "synced_event": "0479fihmw",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T20:00:27Z",
+  "synced_event": "0479fjig5",
+  "synced_hash": "40aeb9e9b30eb9f7"
 }
