@@ -16,11 +16,11 @@
       "8277760201"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect newline splitting on trimmed strings",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:38:20Z",
-  "synced_event": "0478jcqk8",
-  "synced_hash": ""
+  "synced_at": "2027-01-01T09:43:44Z",
+  "synced_event": "0478kb30q",
+  "synced_hash": "e5e6550e15ebabd7"
 }

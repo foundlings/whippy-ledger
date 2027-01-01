@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Check full-range dereferences and slice reborrows",
     "type": ""
   },
-  "synced_at": "2027-01-01T09:38:59Z",
-  "synced_event": "0478k4jgq",
-  "synced_hash": "c40463b3d7b5e054"
+  "synced_at": "2027-01-01T09:43:46Z",
+  "synced_event": "0478k685v",
+  "synced_hash": "caef89ae47545df7"
 }
