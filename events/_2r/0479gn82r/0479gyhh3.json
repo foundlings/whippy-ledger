@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-01T20:28:42Z", "commits": ["f19464801e8fa4cd2cf2d3c6da9400375067d626"], "evidence_ref": "0479gyh94", "results": [{"actual": "Four original and four indexed declarations missed before integration. Direct constructor already matched.", "check": 1, "outcome": "fail"}], "revision": "0479gn85b", "type": "observation"}
