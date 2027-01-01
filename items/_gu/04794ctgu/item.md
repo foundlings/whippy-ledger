@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T16:11:38Z
+evidence: ruqrxzzx
 ---
 manual_pattern_char_comparison misses comparison against a local character. Written standard str split and splitn closures comparing one parameter with a named character in ui/manual_pattern_char_comparison.rs. Exclude complex predicates and generated expressions.
 
