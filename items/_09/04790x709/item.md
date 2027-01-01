@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T15:01:17Z
+evidence: qymrumuw
 ---
 Four indexed rc_mutex uses are missing. Written standard Rc of standard Mutex in fields and function parameters with default API protection. Exclude macro types and nondefault configuration.
 
