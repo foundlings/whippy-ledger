@@ -1,12 +1,15 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Seven decimal_literal_representation sites missing. Written decimal integer expressions under the default threshold configuration. Exclude expansions and custom thresholds.\n\n- [ ] Recover all seven decimal_literal_representation.rs sites. Compare at least five original MaybeIncorrect replacements including grouping, suffixed and unsuffixed values, messages, levels and primary ranges with pinned Clippy. Reject small values, already hexadecimal literals, near misses and allowed values.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8280049669"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize decimal masks",

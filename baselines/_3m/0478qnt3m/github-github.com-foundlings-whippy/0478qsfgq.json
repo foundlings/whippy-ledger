@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "Five create_dir cases missing. Direct standard fs::create_dir calls with full, module or bare imports. Exclude aliases, indirect calls and expansions.\n\n- [ ] Recover all five create_dir.rs sites. Compare at least three original findings against pinned Clippy including ordered two-part bare import edits, MaybeIncorrect applicability, messages, levels and primary ranges. Reject custom functions, create_dir_all and allowed calls.\n- [ ] Match served edits and reversals against clean scans. Regenerate status and catalog with gaps. Preserve prior indexed matches with zero extras, wrong levels or failures. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8280047172"
+    ],
     "labels": [],
     "open": true,
     "title": "Suggest recursive directory creation",
