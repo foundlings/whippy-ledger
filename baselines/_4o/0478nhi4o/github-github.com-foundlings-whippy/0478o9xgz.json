@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Replace manual empty String construction",
     "type": ""
   },
-  "synced_at": "2027-01-01T10:40:09Z",
+  "synced_at": "2027-01-01T10:43:20Z",
   "synced_event": "0478o8k4w",
-  "synced_hash": "f71ea8afa64085c2"
+  "synced_hash": "b6a94e72f3c94e6f"
 }
