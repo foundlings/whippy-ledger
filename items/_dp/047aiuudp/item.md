@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T09:01:59Z
+evidence: zwlusvnv
 ---
 incompatible_msrv misses 3 indexed sites in this scope. Source-mapped direct standard calls in assertion arguments and same-file invoked declarative templates under written MSRV. Exclude generated standard internals, uninvoked templates, external templates, proc macros and recursive expansion.
 
