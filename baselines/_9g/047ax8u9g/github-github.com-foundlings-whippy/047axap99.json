@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8308063189"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish method calls from private free function references in dead_code",
     "type": ""
   },
-  "synced_at": "2027-01-02T13:35:38Z",
-  "synced_event": "047ax8ua2",
-  "synced_hash": "0c42b6360171557b"
+  "synced_at": "2027-01-02T13:36:42Z",
+  "synced_event": "047axak6m",
+  "synced_hash": "74a02b0c48276cab"
 }
