@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "useless_vec misses 3 scoped indexed diagnostics. Direct vec inputs with small unsuffixed integer lists or repeats in local declarative macros using them as for iterables or iter receivers. Exclude procedural macros, arbitrary element types and configured stack thresholds.\n\n- [ ] Recover ui/useless_vec.rs both sites at 154 and line 213. Check exact MachineApplicable array edits, one warning for repeated shared uses and separate same-line inputs. Reject mixed Vec-consuming uses, ignored arguments, custom vec macros and allow attributes.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default warnings and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9910 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Replace forwarded small vector literals after checking every use",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T00:38:17Z",
+  "synced_event": "0479u5ihq",
+  "synced_hash": "1808e1379683eb44"
+}
