@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T10:25:49Z
+evidence: xvzkzxyy otnyozno
 ---
 Cross-file rules need complete inputs and a deterministic join before they can report.
 
