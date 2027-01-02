@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T08:26:24Z
+evidence: zxnuytwl
 ---
 tests_outside_test_module misses 1 indexed sites in this scope. Direct written #[test] free functions in test targets, including plain nested modules. Exclude directly guarded functions, nested cfg(test) modules, helpers and normal targets. Macro expansion and cross-file cfg ancestry excluded.
 
