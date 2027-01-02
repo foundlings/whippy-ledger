@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T04:58:01Z
+evidence: mzltqnop
 ---
 option_if_let_else misses one scoped indexed diagnostic. Written if let Some(binding) on an Option path returning the binding with a single zero-argument local closure fallback. Exclude statementful fallback blocks, Result, complex patterns and generated code.
 
