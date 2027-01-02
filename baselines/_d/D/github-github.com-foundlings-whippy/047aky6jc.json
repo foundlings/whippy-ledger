@@ -1,5 +1,5 @@
 {
-  "column": "Backlog",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Sideload native lints in the Whippy process",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:41:14Z",
+  "synced_at": "2027-01-02T09:44:53Z",
   "synced_event": "047aew92o",
-  "synced_hash": "e0c8512d93f563cf"
+  "synced_hash": "d35da2ba825190fc"
 }
