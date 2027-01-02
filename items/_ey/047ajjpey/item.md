@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T09:16:29Z
+evidence: zpuzlwko
 ---
 significant_drop_in_scrutinee misses 2 indexed sites in this scope. Direct if let on copied first elements and while let on popped integer elements through unwrapped standard guards. Exclude borrowed outputs, named guards, plain vectors, let chains and macros.
 
