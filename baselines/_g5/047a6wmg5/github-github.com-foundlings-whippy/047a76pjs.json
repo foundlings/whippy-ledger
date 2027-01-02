@@ -1,5 +1,5 @@
 {
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -12,7 +12,7 @@
     "title": "Preserve lazy zero-argument Option fallback calls",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:58:18Z",
-  "synced_event": "047a6wmnf",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T05:04:13Z",
+  "synced_event": "047a76pce",
+  "synced_hash": "d9aa8e1c3714e670"
 }
