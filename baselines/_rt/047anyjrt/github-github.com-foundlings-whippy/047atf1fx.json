@@ -1,6 +1,15 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8306638009": {
+      "ledger": "047atf71d",
+      "sha": "5363a91676408f9b"
+    },
+    "8306638249": {
+      "ledger": "047atf79f",
+      "sha": "06671255be6a812c"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -16,7 +25,7 @@
     "title": "Track auxiliary files and directory membership in native verdicts",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:14:44Z",
-  "synced_event": "047atbxif",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T12:17:40Z",
+  "synced_event": "047atf79f",
+  "synced_hash": "092c13775b080688"
 }
