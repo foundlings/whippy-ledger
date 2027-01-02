@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-02T08:50:26Z
 discovered_from: 047ahxic8
+evidence: umttowny
 ---
 A pinned differential with written 1.70.1 on integer isqrt and const Cell::get reports 1.70.0 in both Whippy messages because the shared written MSRV parser discards patch values. Preserve major, minor and patch in incompatible_msrv written overrides, default an omitted patch to zero, preserve all existing two-component callers. Exclude manifest and config precedence, expansion and indirect-call support.
 
