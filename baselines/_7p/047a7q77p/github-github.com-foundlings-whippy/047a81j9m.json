@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest explicit unit patterns for inferred wildcard lets",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:15:37Z",
+  "synced_at": "2027-01-02T05:21:22Z",
   "synced_event": "047a7xicx",
-  "synced_hash": "1ba0d9794fd553a7"
+  "synced_hash": "d587cdc45005d10e"
 }
