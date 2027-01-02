@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,7 +7,9 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8311286813"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize const integer arithmetic tails on free functions",
@@ -14,5 +17,5 @@
   },
   "synced_at": "2027-01-02T16:25:16Z",
   "synced_event": "047b5ji6i",
-  "synced_hash": "d8c8524d8634cbc1"
+  "synced_hash": ""
 }
