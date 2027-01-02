@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect never-typed panic arguments in direct calls",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:25:03Z",
+  "synced_at": "2027-01-02T04:30:51Z",
   "synced_event": "047a5g20h",
-  "synced_hash": "26c388e89a444831"
+  "synced_hash": "23843f423400fe08"
 }
