@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "qew-047b50sdb-map-deref",
+  "items": [
+    "047b50sdb"
+  ],
+  "kind": "pr",
+  "number": 1709,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
