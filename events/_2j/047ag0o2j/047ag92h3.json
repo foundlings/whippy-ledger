@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T08:09:02Z", "commits": ["e10f0cc4f5b2295c235ba55be6f01053eb2e6e57"], "evidence_ref": "047ag920v", "results": [{"actual": "python3 -m unittest test_ui_reference reported three failures. Both new messages and mixed named/message annotations were unmapped.", "check": 1, "outcome": "fail"}], "revision": "047ag0oh4", "type": "observation"}
