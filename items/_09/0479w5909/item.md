@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T01:18:29Z
+evidence: mnuypquy
 ---
 no_effect misses one indexed diagnostic. Same-file union declarations with plain integer fields and literal construction statements. Exclude ambiguous types, destructors, indirect paths and side effects.
 
