@@ -17,11 +17,11 @@
       "8301830590"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Reuse initialized strings for formatted clone assignments",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:32:05Z",
-  "synced_event": "047aeeteb",
-  "synced_hash": "d666987d95150a0a"
+  "synced_at": "2027-01-02T07:32:25Z",
+  "synced_event": "047aeg1e3",
+  "synced_hash": "b5672b61a13766e3"
 }
