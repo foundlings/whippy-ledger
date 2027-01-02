@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8307749879"
+    ],
     "labels": [],
     "open": true,
     "title": "Correct stale disk census controls for independent test graphs",
     "type": ""
   },
-  "synced_at": "2027-01-02T13:18:32Z",
-  "synced_event": "047aweihv",
-  "synced_hash": "f834f7ebb58d388c"
+  "synced_at": "2027-01-02T13:19:03Z",
+  "synced_event": "047awf9jp",
+  "synced_hash": "395222a3867ecdfa"
 }
