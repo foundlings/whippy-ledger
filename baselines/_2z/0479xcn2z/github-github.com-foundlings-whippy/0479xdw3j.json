@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "missing_const_for_fn misses 6 scoped indexed diagnostics. Zero-argument inherent Self record constructors with integer or Option None fields and simple generic bounds. Exclude trait impls, method calls and complex bounds.\n\n- [ ] Recover could_be_const.rs lines 13,239,251,257,269,275. Compare exact const insertions with and without visibility. Check Rust 1.60 versus 1.61 trait bounds and relaxed Sized. Reject runtime expressions, trait impls and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9930 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8296021968"
+    ],
     "labels": [],
     "open": true,
     "title": "Check const eligibility of inherent record constructors",
     "type": ""
   },
-  "synced_at": "2027-01-02T01:43:18Z",
-  "synced_event": "0479xcn3s",
-  "synced_hash": "18aa9319aa175fcc"
+  "synced_at": "2027-01-02T01:43:59Z",
+  "synced_event": "0479xds4p",
+  "synced_hash": "0ef6acfa4844431b"
 }
