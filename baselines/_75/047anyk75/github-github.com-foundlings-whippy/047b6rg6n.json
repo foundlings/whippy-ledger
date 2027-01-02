@@ -1,5 +1,6 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -7,13 +8,15 @@
     "assignee": "",
     "assignees": [],
     "body": "Independent callbacks cannot currently request typed evidence from the shared semantic worker.\n\nCapability-gated batched type and definition requests using the existing worker and request-scoped handles. No second analyzer, project compilation or procedural macro execution.\n\n- [ ] Ask for the same receiver type and definition from two synthetic rules and a built-in on a locked workspace. Count one request per distinct semantic key and one parse per changed file. Repeat, change a dependency signature and reverse it. Require clean-equivalent results without cross-revision handle reuse.\n- [ ] Remove worker evidence, cancel a request and exercise unsupported expansion. Return typed unavailability and incomplete coverage, never cache a clean result. Verify build and macro sentinels remain untouched.",
-    "comments": [],
+    "comments": [
+      "8311760443"
+    ],
     "labels": [],
     "open": true,
     "title": "Deduplicate native semantic requests with built-in analysis",
     "type": ""
   },
-  "synced_at": "2027-01-02T10:26:06Z",
-  "synced_event": "047anym74",
-  "synced_hash": "797d0869845a8b7d"
+  "synced_at": "2027-01-02T16:49:40Z",
+  "synced_event": "047b6rddp",
+  "synced_hash": "8f63d4ffdb180d01"
 }
