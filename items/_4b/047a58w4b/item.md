@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T04:24:21Z
+evidence: qxmtlwxs
 ---
 len_without_is_empty misses 2 scoped indexed diagnostics. Local simple trait chains ending at Sized or a local trait, and public one-hop type aliases of exported local structs. Exclude generics, projections, unresolved imports and cross-file resolution.
 
