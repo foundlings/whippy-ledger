@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Move repeated integer casts to typed initializers",
     "type": ""
   },
-  "synced_at": "2027-01-02T00:22:11Z",
-  "synced_event": "0479tdjge",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T00:28:34Z",
+  "synced_event": "0479tnajj",
+  "synced_hash": "2ace4aba0bf1c511"
 }
