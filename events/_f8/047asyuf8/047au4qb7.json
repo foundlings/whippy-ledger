@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T12:31:55Z", "commits": ["6f987da1543bb7272a99a9b437426b53fc3616ee", "d3475a8beee41e317320ffb1a4c38dfb9a8b25bb"], "evidence_ref": "047au4q76", "results": [{"actual": "The baseline omitted both pending expectation targets at 3:10 and 6:10.", "check": 1, "outcome": "fail"}], "revision": "047asyuos", "type": "observation"}
