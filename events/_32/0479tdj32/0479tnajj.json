@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:27:10Z", "commits": ["ecdc1b6e11837f99f05a8ab6af855fc2bc04a62d"], "evidence_ref": "0479tnafj", "results": [{"actual": "Original cast differential failed on missing opt-in warnings before implementation.", "check": 1, "outcome": "fail"}], "revision": "0479tdjge", "type": "observation"}
