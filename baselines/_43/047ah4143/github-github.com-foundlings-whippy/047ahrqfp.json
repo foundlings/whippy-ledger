@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Choose equality or matches for single-value let patterns",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:36:19Z",
+  "synced_at": "2027-01-02T08:39:48Z",
   "synced_event": "047ahqf3w",
-  "synced_hash": "893acad14a6a517a"
+  "synced_hash": "88652a5d2adf0d5c"
 }
