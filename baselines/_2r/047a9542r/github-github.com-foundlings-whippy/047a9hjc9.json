@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Prefer alloc paths for direct standard type reexports",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:49:57Z",
+  "synced_at": "2027-01-02T05:51:07Z",
   "synced_event": "047a9f59b",
-  "synced_hash": "e823d4aa12ceda36"
+  "synced_hash": "07352c1cfd7a8cf3"
 }
