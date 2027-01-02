@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T06:42:08Z", "commits": ["3893164171351f2ab3a4654555009de464c02faa"], "evidence_ref": "047ac034m", "results": [{"actual": "Whippy missed four macro argument blocks compared to pinned Clippy with no extras.", "check": 1, "outcome": "fail"}], "revision": "047abwtnt", "type": "observation"}
