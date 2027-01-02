@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Detect unconditional never-typed statements before a fallback tail or in a directly entered loop. Exclude conditional execution and nested closures.\n\n- [ ] Compare positive and negative controls, suppression, ordered diagnostics and served reversals with the pinned driver. Record suggestions separately.\n- [ ] Recover all four indexed sites without losing prior matches. Run prior controls and both gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize diverging statements before a fallback tail",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T10:48:28Z",
+  "synced_event": "047ap259n",
+  "synced_hash": "048ef5d92b24dfae"
+}
