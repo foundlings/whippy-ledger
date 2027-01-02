@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check unused mutable receivers in private inherent methods",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T15:01:19Z",
+  "synced_event": "047b1fqfn",
+  "synced_hash": "e5f1eae83ce3b846"
+}
