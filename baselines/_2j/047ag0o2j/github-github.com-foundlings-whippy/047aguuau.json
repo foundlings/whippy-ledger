@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Index omitted pattern equality and test placement diagnostics",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:20:06Z",
+  "synced_at": "2027-01-02T08:21:12Z",
   "synced_event": "047agtgoi",
-  "synced_hash": "a456648837767c11"
+  "synced_hash": "f5ceb6a4a684c593"
 }
