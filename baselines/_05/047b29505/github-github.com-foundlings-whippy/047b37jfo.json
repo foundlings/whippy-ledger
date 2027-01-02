@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check unchanged records rebuilt from dereferences and range endpoints",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:35:49Z",
+  "synced_at": "2027-01-02T15:37:21Z",
   "synced_event": "047b35ce2",
-  "synced_hash": "b2fdb07dc04f6ed1"
+  "synced_hash": "d2d2f547b8269931"
 }
