@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Replace intermediate collections followed by pushes and iteration",
     "type": ""
   },
-  "synced_at": "2027-01-02T01:01:03Z",
+  "synced_at": "2027-01-02T01:11:08Z",
   "synced_event": "0479vmuh1",
-  "synced_hash": "eec915c330629c15"
+  "synced_hash": "7a1829b14b11e1bd"
 }
