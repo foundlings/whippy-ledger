@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T06:04:02Z", "commits": ["9c89979ff3fa39039347f0c7f4999e4a3e2813d6"], "evidence_ref": "047aa4sar", "results": [{"actual": "Earlier release missed both unused mutable parameters, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a9uph1", "type": "observation"}
