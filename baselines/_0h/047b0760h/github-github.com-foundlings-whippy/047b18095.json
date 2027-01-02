@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Distinguish discarded Vec queries and Option writes from collection reads",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:54:39Z",
+  "synced_at": "2027-01-02T14:56:52Z",
   "synced_event": "047b15qey",
-  "synced_hash": ""
+  "synced_hash": "6a86ac24924f20f2"
 }
