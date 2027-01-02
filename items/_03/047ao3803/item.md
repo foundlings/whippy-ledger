@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T10:28:33Z
+evidence: wkxxuklu wkokknvm onwwonyq qrosywtl
 ---
 wildcard_imports misses 3 pinned sites at ui/wildcard_imports.rs lines [154, 154, 205].
 
