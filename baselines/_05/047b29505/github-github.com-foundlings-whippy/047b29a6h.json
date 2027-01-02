@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check unchanged records rebuilt from dereferences and range endpoints",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T15:17:55Z",
+  "synced_event": "047b295dc",
+  "synced_hash": "a8274cad8d248d4a"
+}
