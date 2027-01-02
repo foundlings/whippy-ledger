@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T08:43:00Z
+evidence: umttowny
 ---
 incompatible_msrv misses 11 indexed sites in this scope. Resolved direct free calls, aliases, type paths and unit variants with written MSRV overrides. Use sysroot source attributes and exclude local names, test functions, macro expansions and indirect calls. No version table keyed by spelling.
 
