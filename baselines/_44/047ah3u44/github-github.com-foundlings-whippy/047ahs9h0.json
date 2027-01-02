@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect test functions outside cfg(test) modules",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:36:03Z",
+  "synced_at": "2027-01-02T08:40:06Z",
   "synced_event": "047ahq7jb",
-  "synced_hash": "de7a3ec25de3843e"
+  "synced_hash": "08c2a58a1a7a2956"
 }
