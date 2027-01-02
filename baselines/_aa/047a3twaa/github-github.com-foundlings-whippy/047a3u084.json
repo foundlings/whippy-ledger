@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "manual_let_else misses 5 scoped indexed diagnostics. Written identity if-let with nested if, else-if and match using proven never expressions. Exclude expanded bodies, unrelated patterns and new rewrite generation.\n\n- [ ] Recover manual_let_else.rs lines 69,100,109,120,131. Compare five deny diagnostics and reject a returning branch and deferred panic in closure. Record any missing placeholder edits separately.\n- [ ] Compare original controls with pinned Clippy for start positions, messages and levels. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9987 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8298275658"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize diverging nested conditions and match arms in let fallbacks",
     "type": ""
   },
-  "synced_at": "2027-01-02T03:55:15Z",
-  "synced_event": "047a3twgn",
-  "synced_hash": "97b3e5dea7c7ff8a"
+  "synced_at": "2027-01-02T04:01:16Z",
+  "synced_event": "047a43tga",
+  "synced_hash": "4f748af029025776"
 }
