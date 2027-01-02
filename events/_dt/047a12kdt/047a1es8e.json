@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T03:06:07Z", "commits": ["a024cafb4c4c4171f5a2e08069921bc25a405479"], "evidence_ref": "047a1es00", "results": [{"actual": "Pinned control failed on previous release. Missing 3 expected ancestor diagnostics, no extras.", "check": 1, "outcome": "fail"}], "revision": "047a12kho", "type": "observation"}
