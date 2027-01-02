@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T09:03:25Z", "commits": ["8fa301bad67b1555e936bb952ca86cfcdf6ca040"], "evidence_ref": "047aixago", "results": [{"actual": "check-msrv-indirect.py missed pinned const function item call at 5:5.", "check": 1, "outcome": "fail"}], "revision": "047aiv1cm", "type": "observation"}
