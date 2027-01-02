@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:04:38Z
+evidence: plxssyrk
 ---
 multiple_unsafe_ops_per_block misses 4 indexed sites in this scope. Same-file macro_rules templates containing unsafe calls inside unsafe blocks, including calls nested in standard assert_eq. Keep argument operations separate. Exclude proc macros and external templates.
 
