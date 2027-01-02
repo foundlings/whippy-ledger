@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T05:28:57Z
+evidence: rvyuvoko
 ---
 ref_option is untracked, with no indexed controls. Private free functions with one directly written shared standard Option parameter or return, preserving qualified paths and explicit lifetimes. Exclude public API, aliases, multiple affected types, closures, traits and expansions.
 
