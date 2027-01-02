@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T13:21:16Z", "commits": ["b4b3368d0b035aceb623adc1e1e3d0cb9fb8d126", "a20731e5543e2188fcb2002e1779f2c4c8826c8c"], "evidence_ref": "047awjba1", "results": [{"actual": "Original driver comparison missed the shared warning at 5:5 and mutable error at 9:17.", "check": 1, "outcome": "fail"}], "revision": "047avndh2", "type": "observation"}
