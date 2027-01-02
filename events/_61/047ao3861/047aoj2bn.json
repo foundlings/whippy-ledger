@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T10:37:47Z", "commits": ["3788f392e005ea59ae277c61baca5089719cf8c3"], "evidence_ref": "047aoj25t", "results": [{"actual": "Pinned Clippy suggested const at lines 2 and 3. Whippy missed both.", "check": 1, "outcome": "fail"}], "revision": "047ao38c6", "type": "observation"}
