@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Delay string literal allocation in Option fallbacks",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:18:27Z",
+  "synced_at": "2027-01-02T07:27:02Z",
   "synced_event": "047adtciq",
-  "synced_hash": "903a60715414b335"
+  "synced_hash": "64b07b5363d18998"
 }
