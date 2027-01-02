@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T08:44:28Z", "commits": ["31bc24070dc26fc7008b40ed3423d19da98c8952"], "evidence_ref": "047ahzt7n", "results": [{"actual": "check-stable-path.py missing all five pinned errors at lines 6,8,10,11,12.", "check": 1, "outcome": "fail"}], "revision": "047ahxadc", "type": "observation"}
