@@ -5,7 +5,7 @@
       "sha": "3effb3270c3e2eef"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8308725938"
+      "8308725938",
+      "8308933154"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check clone assignments through owned mutable dereference wrappers",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:21:53Z",
-  "synced_event": "047azis2x",
-  "synced_hash": "0e6e3ace8a476a78"
+  "synced_at": "2027-01-02T14:22:41Z",
+  "synced_event": "047azje9x",
+  "synced_hash": "80636b0fdfcc2d64"
 }
