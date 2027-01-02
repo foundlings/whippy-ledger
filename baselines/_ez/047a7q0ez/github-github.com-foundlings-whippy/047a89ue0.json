@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect written inline modules",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:21:08Z",
+  "synced_at": "2027-01-02T05:26:13Z",
   "synced_event": "047a87pfi",
-  "synced_hash": "219395aefbb23aad"
+  "synced_hash": "97b1509be60534ea"
 }
