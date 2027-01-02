@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T03:19:15Z
+evidence: wyxovtvx
 ---
 single_call_fn misses 6 scoped indexed diagnostics. Written private functions, local associated functions and private trait defaults with one resolved path use. Exclude method dispatch, expanded definitions and exported API configuration overrides.
 
