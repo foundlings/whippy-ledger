@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T00:03:54Z
+evidence: qtuzpwpm
 ---
 needless_pass_by_ref_mut misses 9 scoped indexed diagnostics. Private safe async free functions with plain mutable i32 reference parameters and a single direct standard println debug call. Exclude general async dataflow, captures, arbitrary macros, methods and awaits.
 
