@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8307869624"
+      "8307869624",
+      "8308348983"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Diagnose unused immutable locals initialized by direct function calls",
     "type": ""
   },
-  "synced_at": "2027-01-02T13:42:51Z",
-  "synced_event": "047axf0fx",
-  "synced_hash": "d874ca39533d2522"
+  "synced_at": "2027-01-02T13:52:11Z",
+  "synced_event": "047axzf01",
+  "synced_hash": "f820ac50de8947b6"
 }
