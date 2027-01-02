@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T07:09:15Z", "commits": ["3a019c918ff2a2c726e9b51e184db12504cfb6a7"], "evidence_ref": "047adbk9i", "results": [{"actual": "Additional negative control line 17 reproduced one extra diagnostic taking the raw address of a reference field without reading it.", "check": 1, "outcome": "fail"}], "revision": "047ad3vg9", "type": "observation"}
