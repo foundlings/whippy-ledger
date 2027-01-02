@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8305073492"
+    ],
     "labels": [],
     "open": true,
     "title": "Handle empty native result buffers at the SDK boundary",
     "type": ""
   },
-  "synced_at": "2027-01-02T10:42:33Z",
-  "synced_event": "047aoqo5z",
-  "synced_hash": "8bc5aa514295b329"
+  "synced_at": "2027-01-02T10:47:29Z",
+  "synced_event": "047ap0a6n",
+  "synced_hash": "af004b80f9f803d5"
 }
