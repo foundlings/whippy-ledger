@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T07:37:15Z", "commits": ["4a57adc6b39240f88fea5d8f07f2981606add26b"], "evidence_ref": "047aepkgw", "results": [{"actual": "Unsafe fallbacks missing at 4:7 and 5:7, zero extras", "check": 1, "outcome": "fail"}], "revision": "047aemuf2", "type": "observation"}
