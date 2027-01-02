@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8309671803"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve inferred raw pointer constness casts and edits",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:01:32Z",
-  "synced_event": "047b1fzbw",
-  "synced_hash": "1ee6739dce526553"
+  "synced_at": "2027-01-02T15:01:59Z",
+  "synced_event": "047b1gqfh",
+  "synced_hash": "a8920a70cb613be3"
 }
