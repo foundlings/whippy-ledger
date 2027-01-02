@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize matching borrowed IntoIterator on local containers",
     "type": ""
   },
-  "synced_at": "2027-01-02T02:36:07Z",
+  "synced_at": "2027-01-02T02:51:08Z",
   "synced_event": "047a05w0o",
-  "synced_hash": "df4dee304cd53f88"
+  "synced_hash": "ed3c5c0400c0fe3f"
 }
