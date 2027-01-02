@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Clear strict Clippy diagnostics in the Whippy command package",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:17:39Z",
+  "synced_event": "047awczeh",
+  "synced_hash": "eb63fd47b0721a26"
+}
