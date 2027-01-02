@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8309586291": {
+      "ledger": "047b18oec",
+      "sha": "8ae89d9201a6a5bd"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8309292105"
+      "8309292105",
+      "8309586291"
     ],
     "labels": [],
     "open": true,
     "title": "Follow returned break values for return_and_then",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:54:54Z",
-  "synced_event": "047b15hjq",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T14:57:41Z",
+  "synced_event": "047b18oec",
+  "synced_hash": "4dab18dd1d668280"
 }
