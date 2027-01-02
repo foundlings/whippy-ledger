@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T04:42:45Z
+evidence: wkntskmu
 ---
 significant_drop_in_scrutinee misses 4 scoped indexed diagnostics. Written match assignment or compound assignment to or from a scalar field of an unwrapped standard temporary guard. Exclude custom and named guards, other control flow and expanded assignments.
 
