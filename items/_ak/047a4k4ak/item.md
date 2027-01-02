@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T04:10:29Z
+evidence: zqoxvrts
 ---
 new_ret_no_self misses 2 scoped indexed diagnostics. Written opaque return bounds on local traits with explicit primitive or unit arguments or associated equality. Exclude qualified traits, unresolved aliases and projections.
 
