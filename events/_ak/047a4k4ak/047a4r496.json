@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T04:13:59Z", "commits": ["42ebd35df293788a2f040264db5e222e6c585b9b"], "evidence_ref": "047a4r45x", "results": [{"actual": "Prior release missed both pinned opaque diagnostics in the original control, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a4k4e9", "type": "observation"}
