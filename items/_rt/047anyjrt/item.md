@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T10:25:49Z
+evidence: xruwqlop wwpstvuu pzmwnrot luxvxwmk
 ---
 Path and source hashes can reuse stale verdicts after an auxiliary file or directory changes.
 
