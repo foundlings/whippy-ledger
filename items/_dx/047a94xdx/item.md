@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T05:43:42Z
+evidence: xzluzmsm
 ---
 std_instead_of_core is untracked, with no indexed controls. Direct std type paths and single imports for Ordering, Option, Result, Duration, PhantomData and NonZeroU8. Exclude grouped imports, aliases, generated paths, other definitions and general MSRV inference.
 
