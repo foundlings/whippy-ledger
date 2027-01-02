@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check stale indexing expectations on simple slice accessors",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:19:37Z",
+  "synced_at": "2027-01-02T12:31:34Z",
   "synced_event": "047aticgo",
-  "synced_hash": "b9909e48fdebe171"
+  "synced_hash": "6fb12180e6b2a487"
 }
