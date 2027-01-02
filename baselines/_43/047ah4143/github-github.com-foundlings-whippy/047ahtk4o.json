@@ -5,7 +5,7 @@
       "sha": "62d21314371137ea"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "equatable_if_let misses 20 indexed sites in this scope. Written literal, qualified variant, tuple, record, reference and Some patterns. Use resolved PartialEq and pattern adjustments, including nested payloads, and const contexts. Exclude expansions, bindings, wildcard, range, rest, or and slice patterns.\n\n- [ ] Recover all 18 equatable_if_let.rs and two equatable_if_let_const_cmp.rs misses. Compare seven original MachineApplicable edits including derived and manual equality, missing equality, borrowed payload and const cases. Verify excluded shapes stay quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10060 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8302725447"
+      "8302725447",
+      "8302937844"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Choose equality or matches for single-value let patterns",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:39:48Z",
-  "synced_event": "047ahsggb",
-  "synced_hash": "88652a5d2adf0d5c"
+  "synced_at": "2027-01-02T08:40:53Z",
+  "synced_event": "047ahteae",
+  "synced_hash": "de71bce265d879e8"
 }
