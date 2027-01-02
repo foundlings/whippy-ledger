@@ -5,7 +5,7 @@
       "sha": "84e62f033bdbd095"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8309998712"
+      "8309998712",
+      "8310354788"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Remove redundant owned tuple-field clones and PathBuf clones before join",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:37:02Z",
-  "synced_event": "047b37rca",
-  "synced_hash": "99012138c0c58317"
+  "synced_at": "2027-01-02T15:37:58Z",
+  "synced_event": "047b38fgf",
+  "synced_hash": "2ac72a85e82bebcb"
 }
