@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "assigning_clones misses 2 indexed sites. Single dereference of a mutable standard Box parameter with an owned source parameter and explicit Clone::clone_from. Include clone method and Clone::clone(&source). Exclude arbitrary Deref, default implementations, aliases and macros.\n\n- [ ] Recover assigning_clones.rs 210 and 225. Match both Unspecified edits including receiver parentheses or explicit mutable borrow. Keep derived clone quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10015 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8300310752"
+      "8300310752",
+      "8300743698"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest clone_from through a boxed destination",
     "type": ""
   },
-  "synced_at": "2027-01-02T06:23:06Z",
-  "synced_event": "047ab2mf4",
-  "synced_hash": "2e4ccc52cf9cb1ec"
+  "synced_at": "2027-01-02T06:23:42Z",
+  "synced_event": "047ab3ad6",
+  "synced_hash": "f8bbfef9a8518fbb"
 }
