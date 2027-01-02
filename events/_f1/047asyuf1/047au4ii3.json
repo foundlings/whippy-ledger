@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T12:31:48Z", "commits": ["d2b9ff77e3c1867439e09a65b7d78e423dceac99", "f2fa60ad9fdc5af92a4e3c0400a99dec98fd9f43"], "evidence_ref": "047au4ifc", "results": [{"actual": "The baseline missed all three direct locals at 2:19, 4:20 and 6:19, including the denied binding.", "check": 1, "outcome": "fail"}], "revision": "047asyuhg", "type": "observation"}
