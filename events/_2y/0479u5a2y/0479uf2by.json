@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:43:22Z", "commits": ["5e93463aefcd6976b7ee567005cb26c578a9a3cf"], "evidence_ref": "0479uf26p", "results": [{"actual": "Pinned default warnings for forwarded format inputs missing before implementation.", "check": 1, "outcome": "fail"}], "revision": "0479u5ac6", "type": "observation"}
