@@ -21,11 +21,11 @@
       "8304251020"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Load selected trusted lint libraries inside whippy",
     "type": ""
   },
-  "synced_at": "2027-01-02T10:22:07Z",
-  "synced_event": "047anpiac",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T10:22:26Z",
+  "synced_event": "047ans9gj",
+  "synced_hash": "9f1fa4b1099df53b"
 }
