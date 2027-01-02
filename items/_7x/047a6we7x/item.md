@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T04:57:54Z
+evidence: mzltqnop
 ---
 missing_const_for_fn misses one scoped indexed diagnostic. Inherent methods with shared self returning the sole borrowed array parameter unchanged and a const usize length parameter. Exclude trait methods, side effects, complex bodies and generated code.
 
