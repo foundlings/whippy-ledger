@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Remove redundant owned tuple-field clones and PathBuf clones before join",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T15:18:38Z",
+  "synced_event": "047b29da8",
+  "synced_hash": "2d4cd797faa326bd"
+}
