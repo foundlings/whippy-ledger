@@ -1,6 +1,15 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8305854754": {
+      "ledger": "047ar6ziq",
+      "sha": "8a9ca5de6480a328"
+    },
+    "8305855031": {
+      "ledger": "047ar6zkg",
+      "sha": "e5da1410852d3a8c"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -9,7 +18,9 @@
     "assignees": [],
     "body": "Attribute JSON alone cannot support structural rules over items, expressions and imports.\n\nVersioned borrowed syntax queries for child traversal, token kind, text and ranges. Use the existing parse cache. No Rust AST objects, allocator ownership or compiler internals cross the ABI.\n\n- [ ] Run independent item and expression visitors plus built-ins on a multibyte fixture with nested modules, comments and raw strings. Require exact ranges, token text and child order against the host tree. Ignore lookalike comments and strings. Observe one host parse per changed file and zero on warm repeat.\n- [ ] Exercise malformed input, unknown kinds and expired and foreign node handles. Require explicit unavailable or invalid results, zero cached clean verdicts on missing syntax and refusal beyond a configured 128-node request limit.",
     "comments": [
-      "8305411657"
+      "8305411657",
+      "8305854754",
+      "8305855031"
     ],
     "labels": [],
     "open": true,
@@ -18,5 +29,5 @@
   },
   "synced_at": "2027-01-02T11:28:24Z",
   "synced_event": "047ar2nhv",
-  "synced_hash": "55fa3a3afa4b55dc"
+  "synced_hash": ""
 }
