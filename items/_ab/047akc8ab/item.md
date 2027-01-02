@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T09:32:33Z
+evidence: nlqxlkzu
 ---
 float_cmp_const misses 1 indexed sites in this scope. Equality and inequality between two named same-type f32 or f64 array constants with explicit element lists, including standard assertion equality. Exclude repeats, computed elements and indexed expressions.
 
