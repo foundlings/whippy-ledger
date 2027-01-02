@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8294522972": {
+      "ledger": "0479t9d9c",
+      "sha": "e459743e67131273"
+    }
+  },
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -16,6 +21,6 @@
     "type": ""
   },
   "synced_at": "2027-01-02T00:19:20Z",
-  "synced_event": "0479t77ck",
+  "synced_event": "0479t9d9c",
   "synced_hash": "6d89c0d785e30cc5"
 }
