@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Report empty dbg invocations passed through local expression macros",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:59:40Z",
+  "synced_at": "2027-01-02T16:13:52Z",
   "synced_event": "047b4mdew",
-  "synced_hash": "907d27782913999f"
+  "synced_hash": "6b8c78428a3bf108"
 }
