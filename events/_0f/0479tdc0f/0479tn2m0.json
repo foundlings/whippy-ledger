@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:27:02Z", "commits": ["ec748c3278a6e595fc2d97c6287bdcdcfca4cb6a"], "evidence_ref": "0479tn2ev", "results": [{"actual": "Original product differential failed on missing opt-in warnings before implementation.", "check": 1, "outcome": "fail"}], "revision": "0479tdcdi", "type": "observation"}
