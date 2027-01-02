@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:41:22Z
+evidence: mlrtozys
 ---
 Rust trait objects and internal syntax types cannot serve as a stable distribution contract. SDK, ABI definitions, conformance host and two synthetic cdylibs only. No production loader or downstream rules.
 
