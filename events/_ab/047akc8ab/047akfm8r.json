@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T09:34:31Z", "commits": ["2777c9f8bfc43c29abd533a7edaf8e7c32f8f67e"], "evidence_ref": "047akfm0y", "results": [{"actual": "Two array comparisons at 9:13 and 10:13 and assertion at 15:5 missing.", "check": 1, "outcome": "fail"}], "revision": "047akc8hk", "type": "observation"}
