@@ -5,7 +5,7 @@
       "sha": "71d0b6f7435bd196"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8304269412"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check named float constants inside standard assertions",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:59:25Z",
-  "synced_event": "047amnjaj",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T10:00:00Z",
+  "synced_event": "047amor0d",
+  "synced_hash": "e0a270349961cc83"
 }
