@@ -5,7 +5,7 @@
       "sha": "9058f6702024d880"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8308386915"
+      "8308386915",
+      "8308663117"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Classify shadowed match, conditional and array closure bindings",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:07:35Z",
-  "synced_event": "047aytv67",
-  "synced_hash": "aa9c111cda530e63"
+  "synced_at": "2027-01-02T14:08:29Z",
+  "synced_event": "047ayv211",
+  "synced_hash": "80c50999f8aca3de"
 }
