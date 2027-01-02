@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check identifiers against the default Unicode script policy",
     "type": ""
   },
-  "synced_at": "2027-01-02T03:39:31Z",
+  "synced_at": "2027-01-02T03:49:51Z",
   "synced_event": "047a39cgx",
-  "synced_hash": "02cf796f1b87b510"
+  "synced_hash": "5f22d8ad8f5595f2"
 }
