@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect immediate queries through Vec wrappers",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:00:32Z",
+  "synced_at": "2027-01-02T08:01:28Z",
   "synced_event": "047aftwgc",
-  "synced_hash": "0c0d3a9c1ffeff68"
+  "synced_hash": "8355a96702711124"
 }
