@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:10:21Z", "commits": ["c4648ee68f6f0aab41683354556a67ae8941d306"], "evidence_ref": "0479stg55", "results": [{"actual": "Original pinned async control failed on missing opt-in warnings before wiring.", "check": 1, "outcome": "fail"}], "revision": "0479shej9", "type": "observation"}
