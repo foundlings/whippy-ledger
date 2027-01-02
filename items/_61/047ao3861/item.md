@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T10:28:33Z
+evidence: qvkwuvsw kqmzvnqw vmxwyoun qrosywtl
 ---
 missing_const_for_fn misses 1 pinned sites at ui/missing_const_for_fn/could_be_const.rs lines [220].
 
