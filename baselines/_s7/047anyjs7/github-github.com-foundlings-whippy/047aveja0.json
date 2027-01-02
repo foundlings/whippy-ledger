@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Schedule native crate and manifest checks on immutable units",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:41:56Z",
+  "synced_at": "2027-01-02T12:58:07Z",
   "synced_event": "047aua5e8",
-  "synced_hash": "f09582e52a1eaf44"
+  "synced_hash": "330f068d24ed7f6f"
 }
