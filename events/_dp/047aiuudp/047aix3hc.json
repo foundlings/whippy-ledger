@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T09:03:18Z", "commits": ["10e801ddeacca9c5a30fd0edadf0b285f65925b0"], "evidence_ref": "047aix3ew", "results": [{"actual": "check-msrv-macro.py missed pinned cases 4:22, 5:13 and 7:32.", "check": 1, "outcome": "fail"}], "revision": "047aiuufv", "type": "observation"}
