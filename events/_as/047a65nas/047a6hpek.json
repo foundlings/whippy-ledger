@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T04:49:54Z", "commits": ["fd7bde02641c3d5f1a082657ace9ab94b8c4b985"], "evidence_ref": "047a6hpd2", "results": [{"actual": "Prior release missed 3 original hasher diagnostics against pinned Clippy, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a65ncd", "type": "observation"}
