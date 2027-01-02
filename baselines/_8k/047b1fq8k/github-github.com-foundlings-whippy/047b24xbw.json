@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check unused mutable receivers in private inherent methods",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:13:52Z",
+  "synced_at": "2027-01-02T15:15:26Z",
   "synced_event": "047b22qax",
-  "synced_hash": "5e58aacbf87be7da"
+  "synced_hash": "bac462703345a8b5"
 }
