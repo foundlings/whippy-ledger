@@ -5,7 +5,7 @@
       "sha": "86cb22c7b036c0eb"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8307464430"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Reconcile the served database shard census with current observation queries",
     "type": ""
   },
-  "synced_at": "2027-01-02T13:02:37Z",
-  "synced_event": "047avnrfr",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T13:03:29Z",
+  "synced_event": "047avoe0r",
+  "synced_hash": "98880426e1dd8dcc"
 }
