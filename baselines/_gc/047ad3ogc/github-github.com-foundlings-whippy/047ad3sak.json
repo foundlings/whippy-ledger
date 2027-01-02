@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "multiple_unsafe_ops_per_block misses 4 indexed sites in this scope. Same-file macro_rules templates containing unsafe calls inside unsafe blocks, including calls nested in standard assert_eq. Keep argument operations separate. Exclude proc macros and external templates.\n\n- [ ] Recover lines 396, 407, 413, 430 in multiple_unsafe_ops_per_block.rs. Match four original two-operation blocks. A single repeated template, one nested invocation and a safe argument stay quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10029 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Count template unsafe operations once per written macro call",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T07:04:42Z",
+  "synced_event": "047ad3on2",
+  "synced_hash": "a4d7daedf92720dd"
+}
