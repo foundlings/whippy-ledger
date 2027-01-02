@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Inspect local length APIs through supertraits and aliases",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:25:14Z",
+  "synced_at": "2027-01-02T04:31:06Z",
   "synced_event": "047a5gb4j",
-  "synced_hash": "8a570a522518dee1"
+  "synced_hash": "d0b59085442455d8"
 }
