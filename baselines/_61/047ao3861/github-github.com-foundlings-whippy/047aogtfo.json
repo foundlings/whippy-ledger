@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize const integer updates through a mutable reference",
     "type": ""
   },
-  "synced_at": "2027-01-02T10:28:49Z",
-  "synced_event": "047ao38c6",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T10:37:03Z",
+  "synced_event": "047ao61im",
+  "synced_hash": "f1275d6cbeed2f7f"
 }
