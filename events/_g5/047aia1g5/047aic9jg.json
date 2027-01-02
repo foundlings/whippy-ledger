@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T08:51:44Z", "commits": ["5cf5821ff6d99b218c90b6cadd726230f23caf56"], "evidence_ref": "047aic9bd", "results": [{"actual": "Pinned 1.70.1 printed as 1.70.0 on both calls. Synthetic 1.80.2 equal boundary emitted one false positive.", "check": 1, "outcome": "fail"}], "revision": "047aia1gm", "type": "observation"}
