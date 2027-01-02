@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "significant_drop_in_scrutinee misses 2 indexed sites in this scope. Direct if let on copied first elements and while let on popped integer elements through unwrapped standard guards. Exclude borrowed outputs, named guards, plain vectors, let chains and macros.\n\n- [ ] Recover significant_drop_in_scrutinee.rs 783 and 798. Compare an original two-part MaybeIncorrect if let edit, no while let suggestion, borrowed and named negatives and an ordinary vector.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10100 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8303562407"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect temporary lock guards in let conditions",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:16:33Z",
-  "synced_event": "047ajjpg8",
-  "synced_hash": "159af266280b32df"
+  "synced_at": "2027-01-02T09:22:57Z",
+  "synced_event": "047ajpbb1",
+  "synced_hash": "e32aacf6208f2776"
 }
