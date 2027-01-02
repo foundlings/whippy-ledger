@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "multiple_unsafe_ops_per_block misses 4 indexed sites in this scope. Resolve caller-written unsafe calls through format, assert_eq and local declarative forwarding macros. Exclude procedural macros and template-generated operations.\n\n- [ ] Recover multiple_unsafe_ops_per_block.rs lines 326, 338, 356 and 362. Match four original two-operation blocks. Repeated use of a single argument, ignored arguments and lone calls stay quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10023 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8301024445"
+    ],
     "labels": [],
     "open": true,
     "title": "Deduplicate unsafe calls passed through macros",
     "type": ""
   },
-  "synced_at": "2027-01-02T06:40:30Z",
-  "synced_event": "047abwtnt",
-  "synced_hash": "d1beec0ba8acd458"
+  "synced_at": "2027-01-02T06:46:26Z",
+  "synced_event": "047ac6xg4",
+  "synced_hash": "8d3480c208e091d0"
 }

@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "multiple_unsafe_ops_per_block misses 2 indexed sites in this scope. Standard asm with literal templates and no operands alongside resolved operations. Exclude user macros, global assembly and operand semantics.\n\n- [ ] Recover lines 56 and 66 in multiple_unsafe_ops_per_block.rs. Match the counts in original mixed and two-asm blocks. Single asm and split nested blocks stay quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10023 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8301021836"
+    ],
     "labels": [],
     "open": true,
     "title": "Count standard inline assembly in unsafe blocks",
     "type": ""
   },
-  "synced_at": "2027-01-02T06:40:09Z",
-  "synced_event": "047abwkdb",
-  "synced_hash": "d4b9bc32f2c5fd5a"
+  "synced_at": "2027-01-02T06:46:25Z",
+  "synced_event": "047abzvf4",
+  "synced_hash": "d997afc00db4ce1b"
 }
