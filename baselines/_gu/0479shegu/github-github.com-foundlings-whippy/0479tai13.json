@@ -5,7 +5,7 @@
       "sha": "e459743e67131273"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "needless_pass_by_ref_mut misses 9 scoped indexed diagnostics. Private safe async free functions with plain mutable i32 reference parameters and a single direct standard println debug call. Exclude general async dataflow, captures, arbitrary macros, methods and awaits.\n\n- [ ] Recover ui/needless_pass_by_ref_mut.rs lines 124,129,134,139,144,149,154 and both parameters at 159. Verify exact Unspecified mut deletions for unused and debug-only parameters. Reject writes, forwarding, local mutating macros and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9879 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8294242759"
+      "8294242759",
+      "8294522972"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check async mutable parameters used only in debug printing",
     "type": ""
   },
-  "synced_at": "2027-01-02T00:19:20Z",
-  "synced_event": "0479t9d9c",
-  "synced_hash": "6d89c0d785e30cc5"
+  "synced_at": "2027-01-02T00:20:20Z",
+  "synced_event": "0479tada9",
+  "synced_hash": "bf4a9b07d84f6db7"
 }
