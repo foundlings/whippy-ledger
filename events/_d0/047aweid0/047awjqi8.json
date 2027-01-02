@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T13:21:30Z", "commits": ["e5f035ee189b5ad1467823d10552102409c92f74"], "evidence_ref": "047awjqaf", "results": [{"actual": "test_independent_graphs failed with [4,5,5] and [4,5,5,5] against [9,9,16] and [9,9,9,16].", "check": 1, "outcome": "fail"}], "revision": "047aweihv", "type": "observation"}
