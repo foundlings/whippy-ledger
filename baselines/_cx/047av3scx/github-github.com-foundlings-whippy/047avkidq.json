@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Reconcile the served database shard census with current observation queries",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:53:40Z",
+  "synced_at": "2027-01-02T13:01:36Z",
   "synced_event": "047av6t56",
-  "synced_hash": "3fe7dd83a99c56e2"
+  "synced_hash": "7c528509f05932d5"
 }
