@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Distinguish union projections from actual unsafe reads",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:10:57Z",
+  "synced_at": "2027-01-02T07:14:24Z",
   "synced_event": "047adiz4k",
-  "synced_hash": "658059f70907a16a"
+  "synced_hash": "2e226428b1b10884"
 }
