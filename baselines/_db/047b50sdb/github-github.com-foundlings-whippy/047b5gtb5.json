@@ -5,7 +5,7 @@
       "sha": "ae4e03958cb9b252"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8311143719"
+      "8311143719",
+      "8311240778"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check explicitly dereferenced standard HashMap parameters",
     "type": ""
   },
-  "synced_at": "2027-01-02T16:22:56Z",
-  "synced_event": "047b5g1ay",
-  "synced_hash": "a47f5052b4a3cf23"
+  "synced_at": "2027-01-02T16:23:36Z",
+  "synced_event": "047b5gpfu",
+  "synced_hash": "be103607c735f46d"
 }
