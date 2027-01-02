@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Correct stale disk census controls for independent test graphs",
     "type": ""
   },
-  "synced_at": "2027-01-02T13:21:02Z",
+  "synced_at": "2027-01-02T13:23:29Z",
   "synced_event": "047awkc9w",
-  "synced_hash": "f618ee79f1823f94"
+  "synced_hash": "395222a3867ecdfa"
 }
