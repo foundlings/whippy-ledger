@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8311290040"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize const indexing of Copy array parameters",
     "type": ""
   },
-  "synced_at": "2027-01-02T16:25:26Z",
-  "synced_event": "047b5jsfj",
-  "synced_hash": "f7ea390e19c66225"
+  "synced_at": "2027-01-02T16:25:57Z",
+  "synced_event": "047b5kihu",
+  "synced_hash": "71ae416b38d2f948"
 }
