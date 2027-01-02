@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T08:11:29Z", "commits": ["7a6eaa4f715c0291f2fa0e5267bd8080f5b31fc9"], "evidence_ref": "047agd9c4", "results": [{"actual": "The registry route test failed on all eight named controls in both main and the expanded reference set.", "check": 1, "outcome": "fail"}], "revision": "047agb6gp", "type": "observation"}
