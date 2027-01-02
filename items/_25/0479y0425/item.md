@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T01:56:19Z
+evidence: opmwsrpw
 ---
 map_with_unused_argument_over_ranges misses 8 scoped indexed diagnostics. Written integer lower bounds with literal, local, zero-argument call, shift or written macro upper bounds and wildcard or unused named closure parameters. Limit edits to direct lazy calls. Exclude arbitrary arithmetic, other iterator adaptors and expansion.
 
