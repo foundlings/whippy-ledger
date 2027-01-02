@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T16:29:06Z", "commits": ["f2cd129369c51b9536c867e5e997457129fbd249"], "evidence_ref": "047b5rb53", "results": [{"actual": "Pinned Clippy reported both generic array sites. Whippy missed lines 3 and 5 with zero extras. Focused Copy evidence test failed.", "check": 1, "outcome": "fail"}], "revision": "047b5jsfj", "type": "observation"}
