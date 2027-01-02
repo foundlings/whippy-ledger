@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "significant_drop_in_scrutinee misses 4 scoped indexed diagnostics. Written match assignment or compound assignment to or from a scalar field of an unwrapped standard temporary guard. Exclude custom and named guards, other control flow and expanded assignments.\n\n- [ ] Recover significant_drop_in_scrutinee.rs 536,543,550,557. Compare four two-part edits for both operand positions and exclude ordinary fields and named guards.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and MaybeIncorrect suggestions. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10002 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8299083578"
+      "8299083578",
+      "8299278958"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect temporary lock guards on both sides of match assignments",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:55:48Z",
-  "synced_event": "047a6sydh",
-  "synced_hash": "a44fcd0d78d5287d"
+  "synced_at": "2027-01-02T04:56:23Z",
+  "synced_event": "047a6tnb7",
+  "synced_hash": "600ca50fe78be3a0"
 }
