@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Resolve integer type aliases in manual_bits and retain the written name in fixes",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T14:23:26Z",
+  "synced_event": "047azktcw",
+  "synced_hash": "55cdc49433050525"
+}
