@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:43:30Z", "commits": ["5468d1f25522ce6e7fcc66187348f0586c2448fe"], "evidence_ref": "0479ufa15", "results": [{"actual": "Pinned default warnings for forwarded vector inputs missing before implementation.", "check": 1, "outcome": "fail"}], "revision": "0479u5ihq", "type": "observation"}
