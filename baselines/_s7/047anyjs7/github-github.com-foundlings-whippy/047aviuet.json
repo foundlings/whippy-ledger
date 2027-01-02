@@ -1,6 +1,15 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8307425922": {
+      "ledger": "047avj218",
+      "sha": "ad6359aa38bb742c"
+    },
+    "8307426193": {
+      "ledger": "047avj223",
+      "sha": "d133ae260f0cc3e7"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -17,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2027-01-02T13:00:40Z",
-  "synced_event": "047avggec",
+  "synced_event": "047avj223",
   "synced_hash": "f09582e52a1eaf44"
 }
