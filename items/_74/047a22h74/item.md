@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T03:19:22Z
+evidence: wyxovtvx
 ---
 unnecessary_semicolon misses one indexed diagnostic. Written if and match statements under unit proof, edition and attribute guards. Exclude expansions, postfix match and uncertain pre-2024 tail lifetimes.
 
