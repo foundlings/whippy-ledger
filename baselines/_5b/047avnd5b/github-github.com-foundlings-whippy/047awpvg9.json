@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8307836423": {
+      "ledger": "047awo9n4",
+      "sha": "79210cf3b84599e2"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8307469401",
+      "8307836423"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Preserve borrowed Option receivers in two-arm match suggestions",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:24:28Z",
+  "synced_event": "047awpgbm",
+  "synced_hash": "59fce93bbabb4480"
+}
