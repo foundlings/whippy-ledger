@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8308964892"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish single-use collection queries in loop headers and bodies",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:18:51Z",
-  "synced_event": "047azcxn6",
-  "synced_hash": "d1f4994109569ec5"
+  "synced_at": "2027-01-02T14:24:04Z",
+  "synced_event": "047azms73",
+  "synced_hash": "a66ebffa1547349c"
 }
