@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Map MSRV errors to macro arguments and selected local templates",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:08:54Z",
+  "synced_at": "2027-01-02T09:13:43Z",
   "synced_event": "047ajcw0f",
-  "synced_hash": "c7b44641a257e917"
+  "synced_hash": "8d743c32784dd325"
 }
