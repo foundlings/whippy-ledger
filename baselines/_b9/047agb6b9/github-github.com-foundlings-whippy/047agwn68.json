@@ -5,7 +5,7 @@
       "sha": "193f95c03932bddc"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8302633286"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Connect eight independent lint checks to the combined gate",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:10:57Z",
-  "synced_event": "047agvcee",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T08:22:15Z",
+  "synced_event": "047agwf4r",
+  "synced_hash": "aca3e739d9ff4263"
 }
