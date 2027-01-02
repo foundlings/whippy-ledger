@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T10:25:49Z
+evidence: kyoorlup uwvunltk nqomltpo nwnovlou vwyvsrnl zpyskltx
 ---
 Attribute JSON alone cannot support structural rules over items, expressions and imports.
 
