@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check adjacent intervals in logical comparison chains",
     "type": ""
   },
-  "synced_at": "2027-01-02T02:14:41Z",
+  "synced_at": "2027-01-02T02:28:29Z",
   "synced_event": "0479z8vea",
-  "synced_hash": "42dee2a00697b546"
+  "synced_hash": "2111d74b1156c23d"
 }
