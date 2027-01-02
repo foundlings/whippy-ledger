@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "qew-047ar499r-discard-match",
+  "items": [
+    "047ar499r"
+  ],
+  "kind": "pr",
+  "number": 1645,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
