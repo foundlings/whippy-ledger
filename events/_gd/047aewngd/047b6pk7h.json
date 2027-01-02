@@ -1,0 +1,1 @@
+{"absent": "no-code", "absent_reason": "This repository delivers the aggregate verification report in evidence/native-pilot.md. Both pilot libraries and their inventory landed downstream under a separate ledger. No downstream code or identifiers belong in this repository.", "actor": "887", "at": "2027-01-02T16:48:30Z", "type": "completed"}

@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:41:22Z
+evidence_absent: no-code: This repository delivers the aggregate verification report in evidence/native-pilot.md. Both pilot libraries and their inventory landed downstream under a separate ledger. No downstream code or identifiers belong in this repository.
 ---
 An existing rule suite needs a migration path without a second linter. One file-local pilot in the downstream repository only. Inventory all registrations at the chosen revision. Keep private code, names and fixtures downstream. No bulk migration or cutover.
 
