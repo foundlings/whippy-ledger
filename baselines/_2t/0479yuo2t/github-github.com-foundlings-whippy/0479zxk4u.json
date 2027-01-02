@@ -13,7 +13,8 @@
     "assignees": [],
     "body": "let_unit_value misses 2 scoped indexed diagnostics. Direct written underscore assignments to calls, blocks or if expressions with worker-proven unit type. Exclude macro expansion, awaits and general patterns.\n\n- [ ] Recover let_unit.rs lines 211,215. Match four MachineApplicable prefix deletions for match arms, tails, calls and blocks. Reject unit literals, nonunit expressions and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default warnings and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9957 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8296544843"
+      "8296544843",
+      "8296878480"
     ],
     "labels": [],
     "open": true,
@@ -22,5 +23,5 @@
   },
   "synced_at": "2027-01-02T02:28:13Z",
   "synced_event": "0479znod7",
-  "synced_hash": "01b7ff0c890444d0"
+  "synced_hash": ""
 }

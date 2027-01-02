@@ -13,7 +13,8 @@
     "assignees": [],
     "body": "manual_range_contains misses 2 scoped indexed diagnostics. Written same-operator left-associated chains of ordered comparisons. Preserve grouping boundaries and existing constant and MSRV guards. Limit fixes to simple integer intervals on names. Exclude custom operators and macro expansions.\n\n- [ ] Recover range_contains.rs lines 71,74 second interval. Compare four MachineApplicable replacements including first and second inclusive and negated pairs. Reject different subjects, mismatched grouping and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default warnings and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9957 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8296547442"
+      "8296547442",
+      "8296883420"
     ],
     "labels": [],
     "open": true,
@@ -22,5 +23,5 @@
   },
   "synced_at": "2027-01-02T02:28:29Z",
   "synced_event": "0479z8vea",
-  "synced_hash": "2111d74b1156c23d"
+  "synced_hash": ""
 }
