@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T05:18:58Z", "commits": ["fed6e87bba51e5b5606344dae75a943f7268cf53"], "evidence_ref": "047a7xi7o", "results": [{"actual": "Earlier release missed all three wildcard diagnostics, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a7q7fu", "type": "observation"}
