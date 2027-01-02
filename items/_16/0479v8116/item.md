@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T00:59:41Z
+evidence: puwzunmu
 ---
 needless_collect misses 6 scoped indexed diagnostics. Adjacent mutable Vec, LinkedList and VecDeque collect bindings from iterator parameters followed by literal pushes or simple extends then into_iter. Exclude arbitrary side effects, nonadjacent use and other collection types.
 
