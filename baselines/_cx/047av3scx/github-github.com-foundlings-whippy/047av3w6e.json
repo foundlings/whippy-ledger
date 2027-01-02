@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Reconcile the served database shard census with current observation queries",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T12:51:51Z",
+  "synced_event": "047av3sdo",
+  "synced_hash": "f1a9200fe44da817"
+}
