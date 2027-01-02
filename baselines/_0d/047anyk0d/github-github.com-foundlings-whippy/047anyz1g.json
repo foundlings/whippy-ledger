@@ -1,5 +1,8 @@
 {
+  "column": "Ready",
   "linked": [],
+  "parent_number": 1578,
+  "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
