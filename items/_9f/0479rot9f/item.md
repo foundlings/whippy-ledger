@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T23:47:13Z
+evidence: lxxlvvwl
 ---
 excessive_precision misses 3 scoped indexed diagnostics. Written decimal arguments of standard vec! in explicitly typed Vec<f32> or Vec<f64> lets and unsuffixed decimals in standard println! debug arguments. Exclude nested expansions, exponents and custom thresholds.
 
