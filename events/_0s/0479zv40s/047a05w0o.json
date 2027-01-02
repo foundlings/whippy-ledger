@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T02:40:31Z", "commits": ["340acf9efa2ce5941376f7940ad11df78246ad58"], "evidence_ref": "047a05w07", "results": [{"actual": "Pinned control failed before implementation. Three expected iter diagnostics missing, zero extras.", "check": 1, "outcome": "fail"}], "revision": "0479zv4c6", "type": "observation"}
