@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check direct string indexing of standard HashMap parameters",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:22:17Z",
+  "synced_event": "047awkx7k",
+  "synced_hash": "83d4b44f7975cddf"
+}
