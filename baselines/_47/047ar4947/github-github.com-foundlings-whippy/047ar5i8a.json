@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check owned byte slices with empty Result fallbacks",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:30:29Z",
-  "synced_event": "047ar49bt",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T11:31:15Z",
+  "synced_event": "047ar5c90",
+  "synced_hash": "b81c23d980932524"
 }
