@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "collection_is_never_read misses 2 indexed sites in this scope. Direct local Vec reassignment including self assignment. Exclude compound and projected writes and observed reads.\n\n- [ ] Recover collection_is_never_read.rs 112 and 121. Both original bindings warn without edits. The moved source and later length read stay quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10041 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize write-only vector reassignment",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T07:35:37Z",
+  "synced_event": "047aemmg9",
+  "synced_hash": "3aeb685408dfbc37"
+}
