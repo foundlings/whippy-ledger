@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-01T23:47:06Z
+evidence: lxxlvvwl
 ---
 result_large_err misses 4 scoped indexed diagnostics. Written standard Result error types with generic tuple, array, struct and union contents at the default threshold. Exclude configurable thresholds, macros, generic aliases and enums. Do not reinterpret missing layout as an exact size.
 
