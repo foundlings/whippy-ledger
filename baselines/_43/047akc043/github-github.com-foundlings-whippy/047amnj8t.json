@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8304269412": {
+      "ledger": "047amnjaj",
+      "sha": "71d0b6f7435bd196"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,14 +13,15 @@
     "assignees": [],
     "body": "float_cmp_const misses 3 indexed sites in this scope. Direct core assert_eq and assert_ne with literal-initialized f32 or f64 constants on either side. Exclude debug expansions, shadow macros and computed constants.\n\n- [ ] Recover float_cmp_const.rs 51, 54 and 58. Require four original scalar assertion spans without fixes, including a message argument. Reject zero, infinity, integer, local-only and shadow controls.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10104 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8303815529"
+      "8303815529",
+      "8304269412"
     ],
     "labels": [],
     "open": true,
     "title": "Check named float constants inside standard assertions",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:47:35Z",
-  "synced_event": "047amjkc7",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T09:59:25Z",
+  "synced_event": "047amnjaj",
+  "synced_hash": "50e7e1f157aa302f"
 }
