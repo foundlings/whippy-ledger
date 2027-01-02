@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T01:43:04Z
+evidence: qsmsyknn
 ---
 missing_const_for_fn misses 5 scoped indexed diagnostics. Empty zero-argument C, implicit C, C-unwind, system and system-unwind functions. Exclude foreign declarations, other ABIs and nonempty bodies.
 
