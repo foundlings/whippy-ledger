@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:13:38Z", "commits": ["9ecb8338affcccf296a27e79fa89d77d37fba65f"], "evidence_ref": "0479sz34z", "results": [{"actual": "Indexed and original cases produced one extra clone_into suggestion with Rust 1.62.", "check": 1, "outcome": "fail"}], "revision": "0479sh6kh", "type": "observation"}
