@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T02:34:06Z
+evidence: uzyyrrpo
 ---
 nonminimal_bool misses 2 scoped indexed diagnostics. Written negated conjunctions and disjunctions with is_some() and a negated bool name. Exclude macros and arbitrary formulas.
 
