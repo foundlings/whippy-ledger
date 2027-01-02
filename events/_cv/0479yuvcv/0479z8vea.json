@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T02:21:50Z", "commits": ["3c3d480981135b1fcab31d4a1ca888b777e6fff0"], "evidence_ref": "0479z8ve1", "results": [{"actual": "Before integration the interval comparison failed on missing default warnings.", "check": 1, "outcome": "fail"}], "revision": "0479yuvg8", "type": "observation"}
