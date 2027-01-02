@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Preserve unsafe blocks in lazy Option edits",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:47:00Z",
+  "synced_at": "2027-01-02T07:51:33Z",
   "synced_event": "047afcngk",
-  "synced_hash": "417d8b8278dd09ce"
+  "synced_hash": "6c7ed0ed6d9742f7"
 }
