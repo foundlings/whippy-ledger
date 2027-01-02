@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "map_with_unused_argument_over_ranges misses 8 scoped indexed diagnostics. Written integer lower bounds with literal, local, zero-argument call, shift or written macro upper bounds and wildcard or unused named closure parameters. Limit edits to direct lazy calls. Exclude arbitrary arithmetic, other iterator adaptors and expansion.\n\n- [ ] Recover map_with_unused_argument_over_ranges.rs lines 22,40,43,45,47,49,56,95. Check ten original three-part MaybeIncorrect repeat_with and take suggestions including reversed and singleton ranges. Reject used names, variable or negative starts, suppression and pre-1.28 lazy calls.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9941 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8296244678"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect unused range parameters with dynamic upper bounds",
     "type": ""
   },
-  "synced_at": "2027-01-02T01:56:23Z",
-  "synced_event": "0479y04eg",
-  "synced_hash": "375c9b2c9006475e"
+  "synced_at": "2027-01-02T01:57:05Z",
+  "synced_event": "0479y1985",
+  "synced_hash": "fbdcead1b343ed41"
 }
