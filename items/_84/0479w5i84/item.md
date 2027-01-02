@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T01:18:38Z
+evidence: mnuypquy
 ---
 diverging_sub_expression misses one indexed diagnostic. Single break statements inside labelled blocks directly supplying a break value. Exclude multiple statements, ordinary loop exits and macro expansions.
 
