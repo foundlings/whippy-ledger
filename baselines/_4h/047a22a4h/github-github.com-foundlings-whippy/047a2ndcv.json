@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect single-use function definitions",
     "type": ""
   },
-  "synced_at": "2027-01-02T03:25:16Z",
+  "synced_at": "2027-01-02T03:31:01Z",
   "synced_event": "047a2bsag",
-  "synced_hash": "22d2b8fc05d18ec9"
+  "synced_hash": "c310912daf6d8182"
 }
