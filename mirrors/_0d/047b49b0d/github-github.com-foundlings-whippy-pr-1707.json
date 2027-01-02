@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "qew-047b49b0d-runtime-panic",
+  "items": [
+    "047b49b0d"
+  ],
+  "kind": "pr",
+  "number": 1707,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
