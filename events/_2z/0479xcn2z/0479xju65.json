@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T01:47:24Z", "commits": ["05f3c7ba70d0cf41ebc5689cff927dc9a920f843"], "evidence_ref": "0479xju52", "results": [{"actual": "Original record comparison failed on missing opt-in const warnings before integration.", "check": 1, "outcome": "fail"}], "revision": "0479xcn3s", "type": "observation"}
