@@ -5,7 +5,7 @@
       "sha": "4ace0ff8a32dcfe9"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "- [ ] Verify simple unused locals and exclusions against the pinned driver.\n- [ ] Check served edits and indexed regression counts.",
     "comments": [
-      "8306663119"
+      "8306663119",
+      "8306913690"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect unused simple local bindings in direct functions",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:33:01Z",
-  "synced_event": "047au7937",
-  "synced_hash": "0ae40638f2e38402"
+  "synced_at": "2027-01-02T12:33:54Z",
+  "synced_event": "047au7x94",
+  "synced_hash": "bbbf070451068f08"
 }
