@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:48:45Z", "commits": ["fdad75e24f745daa54e37c249871093f1dbe19cc"], "evidence_ref": "0479upah2", "results": [{"actual": "An additional nested consumer made array replacement invalid. Original comparison showed one extra warning at line 22.", "check": 1, "outcome": "fail"}], "revision": "0479u5ihq", "type": "observation"}
