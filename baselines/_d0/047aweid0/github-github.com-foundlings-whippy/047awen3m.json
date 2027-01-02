@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Correct stale disk census controls for independent test graphs",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:18:32Z",
+  "synced_event": "047aweihv",
+  "synced_hash": "f834f7ebb58d388c"
+}
