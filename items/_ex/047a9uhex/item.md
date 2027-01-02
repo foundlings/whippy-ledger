@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T05:58:02Z
+evidence: qnrzkswn
 ---
 assigning_clones misses 2 indexed sites. Single dereference of a mutable standard Box parameter with an owned source parameter and explicit Clone::clone_from. Include clone method and Clone::clone(&source). Exclude arbitrary Deref, default implementations, aliases and macros.
 
