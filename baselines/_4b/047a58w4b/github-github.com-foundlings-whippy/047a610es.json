@@ -5,7 +5,7 @@
       "sha": "3b853c5cc6033acc"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "len_without_is_empty misses 2 scoped indexed diagnostics. Local simple trait chains ending at Sized or a local trait, and public one-hop type aliases of exported local structs. Exclude generics, projections, unresolved imports and cross-file resolution.\n\n- [ ] Recover len_without_is_empty.rs lines 180 and 470. Check named trait and alias diagnostics. Reject inherited is_empty and is_empty implemented on the underlying type.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and absence of suggestions. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9998 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8298788505"
+      "8298788505",
+      "8299022884"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Inspect local length APIs through supertraits and aliases",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:39:16Z",
-  "synced_event": "047a5zzfe",
-  "synced_hash": "8a570a522518dee1"
+  "synced_at": "2027-01-02T04:40:13Z",
+  "synced_event": "047a60wgy",
+  "synced_hash": "c94eb41f33d780d6"
 }
