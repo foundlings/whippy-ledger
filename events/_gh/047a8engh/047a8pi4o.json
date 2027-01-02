@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T05:34:43Z", "commits": ["93b5426573e2d1cfcfbc6fc38681ffd7f2d32582"], "evidence_ref": "047a8ph55", "results": [{"actual": "Earlier release missed three signature sites and produced no extras.", "check": 1, "outcome": "fail"}], "revision": "047a8enhn", "type": "observation"}
