@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T01:43:12Z
+evidence: qsmsyknn
 ---
 missing_const_for_fn misses 6 scoped indexed diagnostics. Zero-argument inherent Self record constructors with integer or Option None fields and simple generic bounds. Exclude trait impls, method calls and complex bounds.
 
