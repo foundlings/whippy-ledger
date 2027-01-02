@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:17:30Z
+evidence: xrtzvzoq
 ---
 assigning_clones misses 4 indexed sites in this scope. Mutable initialized String locals and parameters assigned from standard format! via clone or to_owned in method and trait function forms. Exclude unrelated macros, custom methods and complex destinations.
 
