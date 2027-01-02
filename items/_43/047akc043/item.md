@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T09:32:25Z
+evidence: nlqxlkzu
 ---
 float_cmp_const misses 3 indexed sites in this scope. Direct core assert_eq and assert_ne with literal-initialized f32 or f64 constants on either side. Exclude debug expansions, shadow macros and computed constants.
 
