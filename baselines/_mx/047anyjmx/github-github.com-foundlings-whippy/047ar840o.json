@@ -9,7 +9,7 @@
       "sha": "e5da1410852d3a8c"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -23,11 +23,11 @@
       "8305855031"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Share parsed Rust syntax with independent native rules",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:32:17Z",
-  "synced_event": "047ar6zkg",
-  "synced_hash": "57b34a7b159c3c61"
+  "synced_at": "2027-01-02T11:32:43Z",
+  "synced_event": "047ar80gh",
+  "synced_hash": "9e279ab7b30feec3"
 }
