@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:35:31Z
+evidence: koltvoqm
 ---
 collection_is_never_read misses 2 indexed sites in this scope. Direct local Vec reassignment including self assignment. Exclude compound and projected writes and observed reads.
 
