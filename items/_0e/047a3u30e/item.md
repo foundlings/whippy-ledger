@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T03:55:18Z
+evidence: tnvwqvrn
 ---
 or_fun_call misses 2 scoped indexed diagnostics. Direct Option unwrap_or indexing standard HashMap or BTreeMap with resolved evidence. Exclude unrelated fallback expressions and other receivers.
 
