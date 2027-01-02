@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Prefer core paths for direct standard type reexports",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:49:57Z",
+  "synced_at": "2027-01-02T05:50:51Z",
   "synced_event": "047a9adg9",
-  "synced_hash": "01549f3bde858099"
+  "synced_hash": "2ef712477947f3fc"
 }
