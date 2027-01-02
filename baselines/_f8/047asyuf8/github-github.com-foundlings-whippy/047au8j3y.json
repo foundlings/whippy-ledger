@@ -5,7 +5,7 @@
       "sha": "75b5550494702d1a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "- [ ] Check fulfilled and stale expectations against the pinned driver.\n- [ ] Check served transitions and indexed regression counts.",
     "comments": [
-      "8306665733"
+      "8306665733",
+      "8306913809"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check stale indexing expectations on simple slice accessors",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:33:20Z",
-  "synced_event": "047au79c9",
-  "synced_hash": "b9909e48fdebe171"
+  "synced_at": "2027-01-02T12:34:12Z",
+  "synced_event": "047au8f6k",
+  "synced_hash": "e4a301208c037ca5"
 }
