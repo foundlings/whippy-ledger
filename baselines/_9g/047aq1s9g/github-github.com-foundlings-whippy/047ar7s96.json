@@ -5,7 +5,7 @@
       "sha": "49e26769c5782911"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "Check direct standard String::new() and inline and moved Vec::new() initializers in inherent Self constructors.\n\n- [ ] Compare resolved cases, shadows, MSRV and served reversals with pinned Clippy.\n- [ ] Recover all three indexed sites and retain prior matches. Run both gates.",
     "comments": [
-      "8305435900"
+      "8305435900",
+      "8305857961"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check const readiness of empty standard strings and vectors",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:31:50Z",
-  "synced_event": "047ar6za8",
-  "synced_hash": "90ea0e81855575ec"
+  "synced_at": "2027-01-02T11:32:24Z",
+  "synced_event": "047ar7g06",
+  "synced_hash": "fd90035ac807ea11"
 }
