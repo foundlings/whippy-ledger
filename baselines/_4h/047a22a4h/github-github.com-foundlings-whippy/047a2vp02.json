@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "single_call_fn misses 6 scoped indexed diagnostics. Written private functions, local associated functions and private trait defaults with one resolved path use. Exclude method dispatch, expanded definitions and exported API configuration overrides.\n\n- [ ] Recover single_call_fn.rs 12,14,35,46,92,106. Compare five findings without fixes including captures, closures, trait defaults and local functions. Exclude unused, repeated, exported and required trait functions.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9978 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8297689739"
+      "8297689739",
+      "8297942262"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Detect single-use function definitions",
     "type": ""
   },
-  "synced_at": "2027-01-02T03:35:10Z",
-  "synced_event": "047a2upfo",
-  "synced_hash": "22d2b8fc05d18ec9"
+  "synced_at": "2027-01-02T03:35:53Z",
+  "synced_event": "047a2vh9u",
+  "synced_hash": "7d9c0a281910105b"
 }
