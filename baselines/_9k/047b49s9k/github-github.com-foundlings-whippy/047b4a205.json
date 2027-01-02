@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Report empty dbg invocations passed through local expression macros",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T15:59:12Z",
+  "synced_event": "047b49sca",
+  "synced_hash": "61a9f7270f688e2f"
+}

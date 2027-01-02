@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8310760894"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish callable const functions from constant panic expressions",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:58:50Z",
-  "synced_event": "047b49bc6",
-  "synced_hash": "54d689e587de1e13"
+  "synced_at": "2027-01-02T15:59:05Z",
+  "synced_event": "047b49j8y",
+  "synced_hash": "d21b7f59427d95f6"
 }
