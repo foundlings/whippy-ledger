@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T10:37:57Z", "commits": ["6bcfa3ef22097f789aa1e60bb250f7f922262603"], "evidence_ref": "047aojcgn", "results": [{"actual": "check-native-contract.py stopped before admission because the synthetic contract pack was absent.", "check": 2, "outcome": "fail"}], "revision": "047anykfb", "type": "observation"}
