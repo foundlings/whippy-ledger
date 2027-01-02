@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T10:25:49Z
+evidence: wkzklyzy
 ---
 Independent callbacks cannot currently request typed evidence from the shared semantic worker.
 
