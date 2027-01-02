@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T10:59:11Z", "commits": ["563ca71245c6d65919bc0c3623cded59204ed828"], "evidence_ref": "047apkr0i", "results": [{"actual": "cargo check -p whippy-conformance --features extension stopped at E0425 for the missing read_pointer helper before any null call.", "check": 1, "outcome": "fail"}], "revision": "047aoqo5z", "type": "observation"}
