@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8307869624"
+    ],
     "labels": [],
     "open": true,
     "title": "Diagnose unused immutable locals initialized by direct function calls",
     "type": ""
   },
-  "synced_at": "2027-01-02T13:22:41Z",
-  "synced_event": "047awm6gx",
-  "synced_hash": "fa0c63a0c9dabf15"
+  "synced_at": "2027-01-02T13:32:28Z",
+  "synced_event": "047awrxd2",
+  "synced_hash": "a64318d31788cfc6"
 }
