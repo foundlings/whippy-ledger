@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "assigning_clones misses 4 indexed sites in this scope. Mutable initialized String locals and parameters assigned from standard format! via clone or to_owned in method and trait function forms. Exclude unrelated macros, custom methods and complex destinations.\n\n- [ ] Recover assigning_clones.rs 74, 80, 279 and 285. Match four Unspecified edits with clone_from or clone_into. Plain format assignment and custom macro stay quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10035 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Reuse initialized strings for formatted clone assignments",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T07:17:37Z",
+  "synced_event": "047adqqgj",
+  "synced_hash": "1d4aba884bd67f5e"
+}
