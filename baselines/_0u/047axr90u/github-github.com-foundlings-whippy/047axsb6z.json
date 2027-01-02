@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Restore the strict all-target Clippy check for whippy-worker",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:46:21Z",
+  "synced_event": "047axr9dk",
+  "synced_hash": "75716a82b10a2e9b"
+}
