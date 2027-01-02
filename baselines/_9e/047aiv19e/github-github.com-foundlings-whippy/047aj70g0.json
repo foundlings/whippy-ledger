@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check const stability through local function items",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:02:51Z",
+  "synced_at": "2027-01-02T09:09:08Z",
   "synced_event": "047aixann",
-  "synced_hash": "a3d491c770fa05ea"
+  "synced_hash": "1e49178a91c93466"
 }
