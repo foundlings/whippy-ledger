@@ -5,7 +5,7 @@
       "sha": "f9449122beded071"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8311539633"
+      "8311539633",
+      "8311717219"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve function-local glob imports through a public glob reexport",
     "type": ""
   },
-  "synced_at": "2027-01-02T16:46:59Z",
-  "synced_event": "047b6ndcv",
-  "synced_hash": "263a3dc85a480cb3"
+  "synced_at": "2027-01-02T16:47:43Z",
+  "synced_event": "047b6o17y",
+  "synced_hash": "db38937fc5343282"
 }
