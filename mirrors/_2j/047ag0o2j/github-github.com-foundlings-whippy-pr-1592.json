@@ -1,0 +1,13 @@
+{
+  "forge": "github",
+  "head": "qew-047ag0o2j-reference-coverage",
+  "items": [
+    "047ag0o2j",
+    "047agb6b9",
+    "047aggag5"
+  ],
+  "kind": "pr",
+  "number": 1592,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
