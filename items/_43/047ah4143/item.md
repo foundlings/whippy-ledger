@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T08:26:31Z
+evidence: zxnuytwl
 ---
 equatable_if_let misses 20 indexed sites in this scope. Written literal, qualified variant, tuple, record, reference and Some patterns. Use resolved PartialEq and pattern adjustments, including nested payloads, and const contexts. Exclude expansions, bindings, wildcard, range, rest, or and slice patterns.
 
