@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize diverging statements before a fallback tail",
     "type": ""
   },
-  "synced_at": "2027-01-02T10:48:49Z",
+  "synced_at": "2027-01-02T11:05:37Z",
   "synced_event": "047apmy7f",
-  "synced_hash": "2e1ab54a5a3e100f"
+  "synced_hash": "f09948eb31384299"
 }
