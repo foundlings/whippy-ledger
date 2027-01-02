@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T00:37:48Z
+evidence: uykmpovl
 ---
 useless_vec misses 3 scoped indexed diagnostics. Direct vec inputs with small unsuffixed integer lists or repeats in local declarative macros using them as for iterables or iter receivers. Exclude procedural macros, arbitrary element types and configured stack thresholds.
 
