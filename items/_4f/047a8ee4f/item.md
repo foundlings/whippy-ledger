@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T05:28:49Z
+evidence: rvyuvoko
 ---
 get_unwrap is untracked, with no indexed controls. Written standard slice and Vec get or get_mut calls on path receivers with a single index followed by unwrap. Include immediate dereference and method receiver. Exclude maps, deques, macros and complex receivers.
 
