@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect temporary lock guards in let conditions",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:22:57Z",
+  "synced_at": "2027-01-02T09:25:32Z",
   "synced_event": "047ajpbb1",
-  "synced_hash": "e32aacf6208f2776"
+  "synced_hash": "b3eb23a351fc1690"
 }
