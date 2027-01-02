@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Handle empty native result buffers at the SDK boundary",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T10:42:33Z",
+  "synced_event": "047aoqo5z",
+  "synced_hash": "8bc5aa514295b329"
+}
