@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T04:28:32Z", "commits": ["999badc0703bb868c7507cab420e1f171b626cf7"], "evidence_ref": "047a5g184", "results": [{"actual": "Prior release missed both panic diagnostics in the original pinned control, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a58pfe", "type": "observation"}
