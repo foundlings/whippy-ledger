@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T03:38:42Z
+evidence: rlnkolwl
 ---
 with_capacity_zero is untracked and absent from the indexed sites. Written one-argument literal-zero constructors on eight standard types under worker proof. Exclude macro expansion, constant expressions and comment-bearing edits.
 
