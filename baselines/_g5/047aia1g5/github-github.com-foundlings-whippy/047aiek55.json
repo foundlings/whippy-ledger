@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Preserve patch versions in written MSRV diagnostics",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:51:05Z",
+  "synced_at": "2027-01-02T08:53:08Z",
   "synced_event": "047aic9jg",
-  "synced_hash": "e47874941e084bd6"
+  "synced_hash": "60ab9f0cd8d24cc6"
 }
