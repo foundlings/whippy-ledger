@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize write-only vector reassignment",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:36:33Z",
+  "synced_at": "2027-01-02T07:46:47Z",
   "synced_event": "047aepcfc",
-  "synced_hash": "33ca1a2b297474a4"
+  "synced_hash": "37cc57617bcb1854"
 }
