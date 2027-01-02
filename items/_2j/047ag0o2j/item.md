@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-02T08:04:08Z
 discovered_from: 047afis65
+evidence: onrokmsu
 ---
 Two equatable_if_let outputs and one tests_outside_test_module output exclude 21 pinned diagnostics from the reference index because of unmapped ERROR annotations. Only the two exact ERROR messages for matches! and test placement, and auxiliary NOTE handling for their attribution. Include focused importer tests and regenerated references, scan and docs. No lint implementation changes, no fixture-name attribution.
 
