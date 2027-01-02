@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T03:55:11Z
+evidence: tnvwqvrn
 ---
 manual_let_else misses 5 scoped indexed diagnostics. Written identity if-let with nested if, else-if and match using proven never expressions. Exclude expanded bodies, unrelated patterns and new rewrite generation.
 
