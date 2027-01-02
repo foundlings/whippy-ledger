@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T16:38:59Z", "commits": ["248f51b4fb35287eab9154e7c130659d83a1ee5a"], "evidence_ref": "047b6895x", "results": [{"actual": "check-glob-reexports.py missed both pinned warnings at 6:16 and 7:17 with no extra findings.", "check": 1, "outcome": "fail"}], "revision": "047b66kcg", "type": "observation"}
