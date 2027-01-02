@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T09:19:19Z", "commits": ["940bca62d891561e5a5eb381cabbb5d3e29d8857"], "evidence_ref": "047ajpj55", "results": [{"actual": "Original awaited guard 6:11 and closure 10:11 missing in cold controls.", "check": 1, "outcome": "fail"}], "revision": "047ajjwa3", "type": "observation"}
