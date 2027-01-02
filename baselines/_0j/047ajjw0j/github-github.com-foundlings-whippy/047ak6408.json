@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize guards returned by calls in match expressions",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:25:46Z",
+  "synced_at": "2027-01-02T09:29:03Z",
   "synced_event": "047ak4sbt",
-  "synced_hash": "4c4a3d04d376ed93"
+  "synced_hash": "ca471cc8bbe258ba"
 }
