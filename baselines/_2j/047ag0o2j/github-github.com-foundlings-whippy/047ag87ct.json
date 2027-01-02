@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Two equatable_if_let outputs and one tests_outside_test_module output exclude 21 pinned diagnostics from the reference index because of unmapped ERROR annotations. Only the two exact ERROR messages for matches! and test placement, and auxiliary NOTE handling for their attribution. Include focused importer tests and regenerated references, scan and docs. No lint implementation changes, no fixture-name attribution.\n\n- [ ] Index all 21 primary locations against their pinned stderr lines and columns with the correct lint and no NOTE counted. Unknown ERROR messages remain unmapped. Reject wrong source lines, ambiguity and unmatched counts in negative tests.\n- [ ] Compare the regenerated index to the previous one and preserve every previously indexed occurrence. Explain any other changed output individually. Replay newly indexed inputs alongside existing inputs and report actual matches, misses, extras and gaps separately. Pass focused Python tests and both local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8302418878"
+    ],
     "labels": [],
     "open": true,
     "title": "Index omitted pattern equality and test placement diagnostics",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:04:17Z",
-  "synced_event": "047ag0oh4",
-  "synced_hash": "7817fc5f41783714"
+  "synced_at": "2027-01-02T08:08:35Z",
+  "synced_event": "047ag83bj",
+  "synced_hash": "f5ceb6a4a684c593"
 }
