@@ -5,7 +5,7 @@
       "sha": "935855cc86f5b0b9"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8303245008"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish runtime and const stability on resolved methods",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:59:15Z",
-  "synced_event": "047aiqahq",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T09:00:03Z",
+  "synced_event": "047air9bu",
+  "synced_hash": "f12bfc1567629298"
 }

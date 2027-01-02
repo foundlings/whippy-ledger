@@ -5,7 +5,7 @@
       "sha": "3f59bc7f0dbfdd08"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "A pinned differential with written 1.70.1 on integer isqrt and const Cell::get reports 1.70.0 in both Whippy messages because the shared written MSRV parser discards patch values. Preserve major, minor and patch in incompatible_msrv written overrides, default an omitted patch to zero, preserve all existing two-component callers. Exclude manifest and config precedence, expansion and indirect-call support.\n\n- [ ] Compare original written 1.70.1, 1.70 and supported overrides with pinned Clippy for both runtime and const calls including exact messages, primary ranges, levels, no edits and served reversals. Test below, equal and above a synthetic 1.80.2 stabilization boundary and reject malformed patches. Preserve all indexed matches with no extras, wrong levels or failures, run version_policy and fresh and local gates.",
     "comments": [
-      "8303109791"
+      "8303109791",
+      "8303245014"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Preserve patch versions in written MSRV diagnostics",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:58:59Z",
-  "synced_event": "047aiqa8u",
-  "synced_hash": "e47874941e084bd6"
+  "synced_at": "2027-01-02T09:00:14Z",
+  "synced_event": "047airhe9",
+  "synced_hash": "2988e024240cceec"
 }
