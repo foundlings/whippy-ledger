@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "needless_pass_by_ref_mut misses 4 indexed sites. Private safe async free functions whose only statement awaits an async block with direct primitive mutations. Identify unused i32 and u32 mutable references. Exclude methods, forwarded references, macros inside awaited blocks and general alias analysis.\n\n- [ ] Recover needless_pass_by_ref_mut.rs 213 and 222 and needless_pass_by_ref_mut2.rs 7 and 16. Match both Unspecified mut removals and keep both-mutated control quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10015 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8300312830"
+    ],
     "labels": [],
     "open": true,
     "title": "Identify unused mutable parameters across an awaited block",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:58:27Z",
-  "synced_event": "047a9uph1",
-  "synced_hash": "c372e6688a521fad"
+  "synced_at": "2027-01-02T06:04:50Z",
+  "synced_event": "047aa5oh3",
+  "synced_hash": "3b9f2e9069a6c464"
 }
