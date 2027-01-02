@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "needless_collect misses 6 scoped indexed diagnostics. Adjacent mutable Vec, LinkedList and VecDeque collect bindings from iterator parameters followed by literal pushes or simple extends then into_iter. Exclude arbitrary side effects, nonadjacent use and other collection types.\n\n- [ ] Recover ui/needless_collect.rs lines 220,232,240,260,267,278. Check exact MaybeIncorrect multipart edits for back, front and mixed extend. Require native reversed push_front order and document pinned Clippy mode source order. Reject heap, extra reads, absent iteration and suppression.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9917 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8295267287"
+      "8295267287",
+      "8295512028"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Replace intermediate collections followed by pushes and iteration",
     "type": ""
   },
-  "synced_at": "2027-01-02T01:14:37Z",
-  "synced_event": "0479vysbb",
-  "synced_hash": "eec915c330629c15"
+  "synced_at": "2027-01-02T01:15:13Z",
+  "synced_event": "0479vzf9r",
+  "synced_hash": "fc41155cbeb8e7a9"
 }
