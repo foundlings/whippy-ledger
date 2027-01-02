@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize last-use owned clones passed to push or assigned to a local",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T14:08:55Z",
+  "synced_event": "047ayvw4a",
+  "synced_hash": "a95e4daafbbc772c"
+}
