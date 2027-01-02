@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "std_instead_of_core is untracked, with no indexed controls. Direct std type paths and single imports for Ordering, Option, Result, Duration, PhantomData and NonZeroU8. Exclude grouped imports, aliases, generated paths, other definitions and general MSRV inference.\n\n- [ ] Match six MachineApplicable std to core edits on crate tokens. Exclude shadow std, alloc types, core paths and collections::Bound. Reject missing evidence.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Require both lints partial. Regenerate catalog and status including limitations. Preserve all 10015 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8300076388"
+    ],
     "labels": [],
     "open": true,
     "title": "Prefer core paths for direct standard type reexports",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:43:46Z",
-  "synced_event": "047a94xg2",
-  "synced_hash": "9557b0e3170b75ab"
+  "synced_at": "2027-01-02T05:49:57Z",
+  "synced_event": "047a9adg9",
+  "synced_hash": "01549f3bde858099"
 }

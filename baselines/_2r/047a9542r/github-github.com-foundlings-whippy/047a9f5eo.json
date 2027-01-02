@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "std_instead_of_alloc is untracked, with no indexed controls. Direct std type paths and single imports for String, Vec, Box, Rc, Arc and Cow. Exclude grouped imports, aliases, generated paths, other definitions and general MSRV inference.\n\n- [ ] Match six MachineApplicable std to alloc edits on crate tokens. Exclude shadow std, core types, alloc paths and sync::Mutex. Reject missing evidence.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Require both lints partial. Regenerate catalog and status including limitations. Preserve all 10015 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8300079537"
+    ],
     "labels": [],
     "open": true,
     "title": "Prefer alloc paths for direct standard type reexports",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:44:06Z",
-  "synced_event": "047a9546q",
-  "synced_hash": "d9d1f704ee54dbc7"
+  "synced_at": "2027-01-02T05:49:57Z",
+  "synced_event": "047a9f59b",
+  "synced_hash": "e823d4aa12ceda36"
 }
