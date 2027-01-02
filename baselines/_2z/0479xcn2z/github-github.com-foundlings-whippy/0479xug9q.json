@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check const eligibility of inherent record constructors",
     "type": ""
   },
-  "synced_at": "2027-01-02T01:49:38Z",
+  "synced_at": "2027-01-02T01:53:04Z",
   "synced_event": "0479xt3dt",
-  "synced_hash": "b08a4aa7e9c3a425"
+  "synced_hash": "0ef6acfa4844431b"
 }
