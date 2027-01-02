@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T02:59:00Z
+evidence: urrykzpn
 ---
 wildcard_imports misses 6 scoped indexed diagnostics. Same-file inline ancestor modules, direct private function calls from one nested module, super chains or absolute crate paths. Exclude reexports, grouped globs, expansions and cross-file resolution.
 
