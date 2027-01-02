@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Classify shadowed match, conditional and array closure bindings",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:52:43Z",
+  "synced_event": "047ay34ib",
+  "synced_hash": "83cd0b6b6b5f2765"
+}
