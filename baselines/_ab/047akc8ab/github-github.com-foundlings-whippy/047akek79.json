@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "float_cmp_const misses 1 indexed sites in this scope. Equality and inequality between two named same-type f32 or f64 array constants with explicit element lists, including standard assertion equality. Exclude repeats, computed elements and indexed expressions.\n\n- [ ] Recover float_cmp_const.rs 79. Require two original operator spans and one assertion with the array message and no fixes. Reject all-zero and all-infinite sides, local pairs and ordering. Preserve scalar edits.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10104 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8303818356"
+    ],
     "labels": [],
     "open": true,
     "title": "Check named floating-point constant arrays",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:32:45Z",
-  "synced_event": "047akc8hk",
-  "synced_hash": "637183b54c0b2c11"
+  "synced_at": "2027-01-02T09:34:02Z",
+  "synced_event": "047ake04q",
+  "synced_hash": "165d8ee7f02dc596"
 }

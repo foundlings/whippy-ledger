@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check named float constants inside standard assertions",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:32:32Z",
-  "synced_event": "047akc07x",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T09:33:41Z",
+  "synced_event": "047akdqk1",
+  "synced_hash": "50e7e1f157aa302f"
 }
