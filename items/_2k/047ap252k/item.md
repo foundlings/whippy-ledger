@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T10:48:20Z
+evidence: uyzvzqzw zksmlwuq
 ---
 Detect unconditional never-typed statements before a fallback tail or in a directly entered loop. Exclude conditional execution and nested closures.
 
