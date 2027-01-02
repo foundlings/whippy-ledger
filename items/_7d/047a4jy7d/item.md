@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T04:10:23Z
+evidence: zqoxvrts
 ---
 must_use_unit misses 2 scoped indexed diagnostics. Direct bare must_use payloads inside cfg_attr(all(), ...) on written unit functions. Exclude nontrivial cfg predicates and expanded attributes.
 
