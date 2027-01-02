@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:10:13Z", "commits": ["d41f7e89044842e2fdd567c216b5e17c046bcf5f"], "evidence_ref": "0479st80e", "results": [{"actual": "Original pinned owned control failed on missing opt-in warnings before wiring.", "check": 1, "outcome": "fail"}], "revision": "0479sh6kh", "type": "observation"}
