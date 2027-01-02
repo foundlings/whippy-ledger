@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Deduplicate unsafe calls passed through macros",
     "type": ""
   },
-  "synced_at": "2027-01-02T06:46:26Z",
+  "synced_at": "2027-01-02T06:52:25Z",
   "synced_event": "047ac6xg4",
-  "synced_hash": "8d3480c208e091d0"
+  "synced_hash": "5b45004133d1d1a7"
 }
