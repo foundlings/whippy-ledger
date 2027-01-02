@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T11:08:32Z
+evidence: nlquqnmz yuwoupus vwyvsrnl zpyskltx
 ---
 Check direct standard String::new() and inline and moved Vec::new() initializers in inherent Self constructors.
 
