@@ -5,7 +5,7 @@
       "sha": "9a386291a14e5b77"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "modulo_arithmetic misses 6 scoped indexed diagnostics. Worker-resolved f16 and f128 variables in remainder and remainder assignment. Exclude constant evaluation at those widths, overloaded operators and macro expansions.\n\n- [ ] Recover modulo_arithmetic_float.rs 23,26,29,57,60,63. Compare six diagnostics with no edits, including reverse direction and compound assignments. Reject unsigned and suppressed cases.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9966 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8297352533"
+      "8297352533",
+      "8297636839"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check extended floating point remainder expressions",
     "type": ""
   },
-  "synced_at": "2027-01-02T03:16:25Z",
-  "synced_event": "047a1xz19",
-  "synced_hash": "7b3c666ddd865ea0"
+  "synced_at": "2027-01-02T03:17:21Z",
+  "synced_event": "047a1yu92",
+  "synced_hash": "5b6c6067eaa04084"
 }
