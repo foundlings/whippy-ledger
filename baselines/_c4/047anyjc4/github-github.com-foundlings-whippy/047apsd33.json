@@ -5,7 +5,7 @@
       "sha": "61d8ce8d29056a04"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -14,14 +14,15 @@
     "assignees": [],
     "body": "The file descriptor cannot express rule scope, dependencies or optional operations.\n\nSDK, loader and conformance fixtures only. Freeze the four existing functions and add a separately checked capability export. No new scheduling.\n\n- [ ] Run the same unchanged v1 fixture against the original and extended hosts. Require identical library digest, spans, fixes and release behavior. An old host must reject a library requiring the new operation before scan.\n- [ ] Select rules from one synthetic pack with independent scope, schema, inputs, groups and baseline policy. Verify all declarations round-trip. Mismatched layout, missing export, unsupported required capability and inconsistent descriptors each produce a typed refusal and zero scans.",
     "comments": [
-      "8304796066"
+      "8304796066",
+      "8305314261"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Negotiate native rule contracts without changing the v1 ABI",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:01:43Z",
-  "synced_event": "047apq4mh",
-  "synced_hash": "362ca720a47cd476"
+  "synced_at": "2027-01-02T11:03:10Z",
+  "synced_event": "047aprzbp",
+  "synced_hash": "95bfa610ac08816c"
 }
