@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T00:03:46Z
+evidence: qtuzpwpm
 ---
 assigning_clones misses 6 scoped indexed diagnostics. Direct str parameter method and ToOwned function calls into initialized String parameter, dereferenced mutable reference or doubly dereferenced Box and custom DerefMut wrapper. Exclude aliases, macros and unrelated Clone paths.
 
