@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "ref_option is untracked, with no indexed controls. Private free functions with one directly written shared standard Option parameter or return, preserving qualified paths and explicit lifetimes. Exclude public API, aliases, multiple affected types, closures, traits and expansions.\n\n- [ ] Match three Unspecified edits on parameter and return types with function primary spans and preserved lifetimes. Exclude mutable references, nested references, public functions and custom Option. Missing evidence must be quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Require both lints partial. Regenerate catalog and status including limitations. Preserve all 10015 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8299826182"
+    ],
     "labels": [],
     "open": true,
     "title": "Suggest Option of a reference for borrowed Option signatures",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:29:22Z",
-  "synced_event": "047a8enhn",
-  "synced_hash": "3762bf4014ddaebc"
+  "synced_at": "2027-01-02T05:32:59Z",
+  "synced_event": "047a8g77r",
+  "synced_hash": "23b598e3612bf232"
 }
