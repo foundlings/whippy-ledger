@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "- [ ] Compare all exits, shadowing, suppression and reversals with pinned Clippy.\n- [ ] Retain prior controls and recover all four sites in a full replay.",
-    "comments": [],
+    "comments": [
+      "8306280769"
+    ],
     "labels": [],
     "open": true,
     "title": "Check early and terminal success returns in unnecessary_wraps",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:57:17Z",
-  "synced_event": "047asf545",
-  "synced_hash": "f0f0a6c2b9b58d4e"
+  "synced_at": "2027-01-02T11:57:46Z",
+  "synced_event": "047asfqer",
+  "synced_hash": "1913ee10d13b969d"
 }
