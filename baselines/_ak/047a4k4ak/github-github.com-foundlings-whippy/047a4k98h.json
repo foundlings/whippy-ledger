@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "new_ret_no_self misses 2 scoped indexed diagnostics. Written opaque return bounds on local traits with explicit primitive or unit arguments or associated equality. Exclude qualified traits, unresolved aliases and projections.\n\n- [ ] Recover new_ret_no_self.rs lines 49 and 407. Check associated item and positional trait arguments. Exclude Self and concrete implementor in bounds.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and absence of suggestions. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9994 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check opaque new returns with local trait arguments",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T04:10:34Z",
+  "synced_event": "047a4k4e9",
+  "synced_hash": "1b956b71e8c30b88"
+}
