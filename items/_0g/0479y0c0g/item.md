@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T01:56:27Z
+evidence: opmwsrpw
 ---
 trait_duplication_in_bounds misses 8 scoped indexed diagnostics. Written matching inline and where bounds for type parameters, plus trait supertraits repeated on method Self predicates. Include identical simple associated type equalities. Exclude alias equivalence, complex projections and expansion.
 
