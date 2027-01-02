@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8311539633"
+    ],
     "labels": [],
     "open": true,
     "title": "Resolve function-local glob imports through a public glob reexport",
     "type": ""
   },
-  "synced_at": "2027-01-02T16:38:04Z",
-  "synced_event": "047b66kcg",
-  "synced_hash": "0ddef5103fff2fe8"
+  "synced_at": "2027-01-02T16:38:26Z",
+  "synced_event": "047b675ji",
+  "synced_hash": "263a3dc85a480cb3"
 }
