@@ -5,7 +5,7 @@
       "sha": "d6a815c7fcb09b06"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8308399873"
+      "8308399873",
+      "8308663101"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Delay cast string lengths in Option and Result map_or fallbacks",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:07:17Z",
-  "synced_event": "047aytv5f",
-  "synced_hash": "35203af1cdf9a6ce"
+  "synced_at": "2027-01-02T14:08:10Z",
+  "synced_event": "047ayujct",
+  "synced_hash": "1eb196cf2c36a5d1"
 }
