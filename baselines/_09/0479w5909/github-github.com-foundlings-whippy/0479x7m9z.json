@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect discarded primitive union literals",
     "type": ""
   },
-  "synced_at": "2027-01-02T01:27:46Z",
+  "synced_at": "2027-01-02T01:40:19Z",
   "synced_event": "0479x5gg2",
-  "synced_hash": "4ca419b28e7cb680"
+  "synced_hash": "149af3ca57b840cb"
 }
