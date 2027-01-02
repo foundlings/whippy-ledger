@@ -8,6 +8,7 @@ owner:
 priority: 2
 created: 2027-01-02T08:13:15Z
 discovered_from: 047ag0o2j
+evidence: onrokmsu
 ---
 The expanded equatable_if_let input exposed two iter_next_slice extras on plain borrowed slices. The pinned driver stays quiet even with that lint explicitly enabled. Direct iter and iter_mut followed by next on plain slice references, preserving supported Vec, array and literal open-range cases. No new lint or reference changes.
 
