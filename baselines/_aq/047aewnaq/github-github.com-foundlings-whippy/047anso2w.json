@@ -1,6 +1,15 @@
 {
-  "cmap": {},
-  "column": "In progress",
+  "cmap": {
+    "8304658264": {
+      "ledger": "047ans8g6",
+      "sha": "eae29b5c9ddf4b8f"
+    },
+    "8304658542": {
+      "ledger": "047ans8uj",
+      "sha": "665f0e440c1dd654"
+    }
+  },
+  "column": "Done",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -18,5 +27,5 @@
   },
   "synced_at": "2027-01-02T10:22:07Z",
   "synced_event": "047anpiac",
-  "synced_hash": "17eb333800a00217"
+  "synced_hash": ""
 }
