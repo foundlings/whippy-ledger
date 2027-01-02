@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T03:38:34Z
+evidence: rlnkolwl
 ---
 disallowed_script_idents misses 2 scoped indexed diagnostics. Written identifiers within a file under the default Latin whitelist using unicode-script. Exclude custom script policy, expansion, cross-file deduplication and tool-generated identifiers.
 
