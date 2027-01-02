@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Prove redundant else after never-returning operator and call branches",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:58:30Z",
+  "synced_at": "2027-01-02T13:00:36Z",
   "synced_event": "047avg9ac",
-  "synced_hash": "874a835837789e42"
+  "synced_hash": "5d3a1583cd3a4d5f"
 }
