@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T06:40:05Z
+evidence: nzvyyuut
 ---
 multiple_unsafe_ops_per_block misses 2 indexed sites in this scope. Standard asm with literal templates and no operands alongside resolved operations. Exclude user macros, global assembly and operand semantics.
 
