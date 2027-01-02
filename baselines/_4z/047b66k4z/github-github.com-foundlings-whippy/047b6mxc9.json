@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Resolve function-local glob imports through a public glob reexport",
     "type": ""
   },
-  "synced_at": "2027-01-02T16:45:19Z",
+  "synced_at": "2027-01-02T16:46:59Z",
   "synced_event": "047b6kxg8",
-  "synced_hash": "005ef5ac35179cd5"
+  "synced_hash": "263a3dc85a480cb3"
 }
