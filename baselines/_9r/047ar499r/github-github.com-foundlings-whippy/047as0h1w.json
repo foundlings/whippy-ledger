@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize discarded matches with diverging error blocks",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:31:33Z",
+  "synced_at": "2027-01-02T11:48:39Z",
   "synced_event": "047ar5mje",
-  "synced_hash": "5fbb240c8ec642dc"
+  "synced_hash": "916ffb71896edb25"
 }
