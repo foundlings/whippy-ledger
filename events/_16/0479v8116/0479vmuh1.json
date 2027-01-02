@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T01:07:44Z", "commits": ["b52c90013ebdb77fa2b6b5195a7d8993db9294b4"], "evidence_ref": "0479vmu90", "results": [{"actual": "Original collect differential failed on missing opt-in warnings before integration.", "check": 1, "outcome": "fail"}], "revision": "0479v81g5", "type": "observation"}
