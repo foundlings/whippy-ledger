@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Identify unused mutable parameters across an awaited block",
     "type": ""
   },
-  "synced_at": "2027-01-02T06:18:58Z",
+  "synced_at": "2027-01-02T06:22:51Z",
   "synced_event": "047ab0h9h",
-  "synced_hash": "2647eb5a73f2bc5d"
+  "synced_hash": "3b9f2e9069a6c464"
 }
