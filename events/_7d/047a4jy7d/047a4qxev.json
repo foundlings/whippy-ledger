@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T04:13:52Z", "commits": ["01badb6133474e9b682fff0d701b6f8dda46c5dd"], "evidence_ref": "047a4qxdz", "results": [{"actual": "Prior release missed both pinned unit diagnostics in the original control, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a4jyfn", "type": "observation"}
