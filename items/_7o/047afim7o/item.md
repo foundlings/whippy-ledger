@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:54:11Z
+evidence: rznwnqyx
 ---
 missing_const_for_fn misses 1 indexed sites in this scope. Inherent Self record constructors moving the sole plain owned argument directly into a field, shorthand or named. Exclude calls, unused arguments, trait impls, generics and destructuring in this extension.
 
