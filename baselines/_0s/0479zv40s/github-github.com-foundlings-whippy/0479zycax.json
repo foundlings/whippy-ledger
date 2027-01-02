@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "explicit_iter_loop misses 3 scoped indexed diagnostics. Direct loops over local containers with matching shared or mutable IntoIterator iterator type. Exclude macros, adapters and unresolved or mismatched implementations.\n\n- [ ] Recover explicit_iter_loop.rs 157,159,163. Compare MachineApplicable shared, mutable and already borrowed edits. Reject adapter chains, mismatched iterator types and missing IntoIterator.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9961 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8296932062"
+    ],
     "labels": [],
     "open": true,
     "title": "Recognize matching borrowed IntoIterator on local containers",
     "type": ""
   },
-  "synced_at": "2027-01-02T02:34:42Z",
-  "synced_event": "0479zv4c6",
-  "synced_hash": "a53da601e55475d3"
+  "synced_at": "2027-01-02T02:36:07Z",
+  "synced_event": "0479zwpb9",
+  "synced_hash": "df4dee304cd53f88"
 }

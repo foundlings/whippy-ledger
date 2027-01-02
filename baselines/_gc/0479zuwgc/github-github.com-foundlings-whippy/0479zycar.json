@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "nonminimal_bool misses 2 scoped indexed diagnostics. Written negated conjunctions and disjunctions with is_some() and a negated bool name. Exclude macros and arbitrary formulas.\n\n- [ ] Recover nonminimal_bool_methods.rs 20,22. Match two Option inversions and a custom method negation with Unspecified applicability. Leave the unnegated control quiet.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9961 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8296929507"
+    ],
     "labels": [],
     "open": true,
     "title": "Simplify negated predicate pairs with a negated boolean",
     "type": ""
   },
-  "synced_at": "2027-01-02T02:34:27Z",
-  "synced_event": "0479zuwns",
-  "synced_hash": "a277c13e59b81194"
+  "synced_at": "2027-01-02T02:36:07Z",
+  "synced_event": "0479zwfh3",
+  "synced_hash": "3dfd5416f89545a7"
 }

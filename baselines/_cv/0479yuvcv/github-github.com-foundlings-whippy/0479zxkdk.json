@@ -17,11 +17,11 @@
       "8296883420"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check adjacent intervals in logical comparison chains",
     "type": ""
   },
-  "synced_at": "2027-01-02T02:28:29Z",
-  "synced_event": "0479z8vea",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T02:36:07Z",
+  "synced_event": "0479zqvdm",
+  "synced_hash": "bf6c584f2b9861af"
 }
