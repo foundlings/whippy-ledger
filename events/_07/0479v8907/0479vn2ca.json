@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T01:07:52Z", "commits": ["bfeb6080612074001df9c9e6370075fbdbf0833d"], "evidence_ref": "0479vn28v", "results": [{"actual": "Original clone differential failed on missing opt-in warnings before integration.", "check": 1, "outcome": "fail"}], "revision": "0479v8980", "type": "observation"}
