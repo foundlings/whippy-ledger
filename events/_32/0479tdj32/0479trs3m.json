@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T00:29:47Z", "commits": ["fdd348399daec1ac86ff972a1abbf5764923a76f"], "evidence_ref": "0479trs0g", "results": [{"actual": "One extra on generic return initializer in pinned UI and independent identity call.", "check": 1, "outcome": "fail"}], "revision": "0479tdjge", "type": "observation"}
