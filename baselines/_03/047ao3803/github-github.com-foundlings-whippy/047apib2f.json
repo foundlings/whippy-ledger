@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check function-local glob leaves in nested and spaced imports",
     "type": ""
   },
-  "synced_at": "2027-01-02T10:30:08Z",
+  "synced_at": "2027-01-02T10:57:49Z",
   "synced_event": "047aoiuh0",
-  "synced_hash": "a2c9126689f5a332"
+  "synced_hash": "37828c24af08c18e"
 }
