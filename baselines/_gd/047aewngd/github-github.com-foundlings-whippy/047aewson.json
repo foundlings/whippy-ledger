@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 1578,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "An existing rule suite needs a migration path without a second linter. One file-local pilot in the downstream repository only. Inventory all registrations at the chosen revision. Keep private code, names and fixtures downstream. No bulk migration or cutover.\n\n- [ ] Reconcile inventory with the registered set, assign every entry a locality and port disposition, and link each deferred group to a bounded downstream follow-up.\n- [ ] Build the pilot separately. Compare old and new diagnostics on positive, negative and edited fixtures. Run Whippy alone with the library enabled and disabled, verify same PID and warm reuse. Publish only aggregate results.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Port a downstream lint and inventory remaining independent ports",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T07:41:27Z",
+  "synced_event": "047aewnwi",
+  "synced_hash": "8ba5a0209061782d"
+}

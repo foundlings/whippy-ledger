@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 1578,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Rust trait objects and internal syntax types cannot serve as a stable distribution contract. SDK, ABI definitions, conformance host and two synthetic cdylibs only. No production loader or downstream rules.\n\n- [ ] Build the v1 fixture separately and run its unchanged binary against v1 and additive v1.1 hosts on the same target. Compare byte spans and diagnostic payloads.\n- [ ] Reject wrong major, layout and required capability before invoking scan. Exercise owned output release, expired handles and typed errors.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Freeze a versioned stabby interface for independent lint libraries",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T07:41:27Z",
+  "synced_event": "047aewni1",
+  "synced_hash": "1007cce088be96c4"
+}

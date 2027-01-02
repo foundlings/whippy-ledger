@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 1578,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Separate plugin scans would duplicate work and risk stale diagnostics. Host snapshot API and bounded verdict storage for file, crate, manifest and workspace fixtures. No remote cache or downstream code.\n\n- [ ] Instrument built-in plus two plugin scans. Require one parse per changed file, one request per distinct semantic query and zero unchanged cacheable callbacks on warm repeat.\n- [ ] Compare clean and served results after file edits, path changes, manifest, declared external input, plugin, configuration and branch changes. Force eviction and incomplete evidence. Check no stale verdict or cross-plugin collision.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Share Whippy analysis and invalidation with native lints",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T07:41:27Z",
+  "synced_event": "047aewns7",
+  "synced_hash": "da5e53624640d6f8"
+}
