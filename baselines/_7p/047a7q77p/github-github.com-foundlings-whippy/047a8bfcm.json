@@ -5,7 +5,7 @@
       "sha": "ae292c3e7e3db086"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "ignored_unit_patterns is untracked, with no indexed controls. Written untyped let wildcard bindings with a unit initializer or explicit borrow of one. Use resolved unit evidence. Exclude typed lets, function parameters, complex patterns, implicit references and expansions.\n\n- [ ] Match three MachineApplicable wildcard replacements including a function call and a borrowed literal. Keep typed bindings, parameters and integers quiet. Reject absent unit evidence.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Require both lints partial. Regenerate catalog and status including limitations. Preserve all 10015 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8299595588"
+      "8299595588",
+      "8299772790"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest explicit unit patterns for inferred wildcard lets",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:25:52Z",
-  "synced_event": "047a8a1a5",
-  "synced_hash": "1ba0d9794fd553a7"
+  "synced_at": "2027-01-02T05:27:07Z",
+  "synced_event": "047a8ayan",
+  "synced_hash": "7444b6ea7c2c6ea8"
 }
