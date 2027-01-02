@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T05:04:20Z", "commits": ["4f9f87d731ca5429fcb3e9f1187de3ba94e5859f"], "evidence_ref": "047a77fdp", "results": [{"actual": "Earlier release missed lazy closure at line 4, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a6wmnf", "type": "observation"}
