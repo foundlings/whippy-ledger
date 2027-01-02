@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T05:47:00Z", "commits": ["6de311d4b0ad9a5e50b5187c21fde95c9d861129"], "evidence_ref": "047a9ak3a", "results": [{"actual": "Earlier release missed six alloc reexports against pinned Clippy, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a9546q", "type": "observation"}
