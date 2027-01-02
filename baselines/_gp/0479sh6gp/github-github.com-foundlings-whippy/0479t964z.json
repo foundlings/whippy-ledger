@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest clone_into for standard str to String assignments",
     "type": ""
   },
-  "synced_at": "2027-01-02T00:15:52Z",
+  "synced_at": "2027-01-02T00:19:34Z",
   "synced_event": "0479t6yee",
-  "synced_hash": "1f858d679b882438"
+  "synced_hash": "4bfde2819b0de19d"
 }
