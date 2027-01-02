@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T03:24:55Z", "commits": ["a55cba53aa6212a18152b3a49eaa42f665ff0e51"], "evidence_ref": "047a2c0fv", "results": [{"actual": "Prior release failed the pinned control with 3 missing semi diagnostics, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a22hg2", "type": "observation"}
