@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize diverging nested conditions and match arms in let fallbacks",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:05:02Z",
+  "synced_at": "2027-01-02T04:08:00Z",
   "synced_event": "047a4dmcp",
-  "synced_hash": "0dd3f49b2552422e"
+  "synced_hash": "4f748af029025776"
 }
