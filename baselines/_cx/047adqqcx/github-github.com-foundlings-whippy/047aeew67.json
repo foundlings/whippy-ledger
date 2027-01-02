@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8301830590": {
+      "ledger": "047aeeteb",
+      "sha": "385b42ccbd9be86e"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,14 +13,15 @@
     "assignees": [],
     "body": "assigning_clones misses 4 indexed sites in this scope. Mutable initialized String locals and parameters assigned from standard format! via clone or to_owned in method and trait function forms. Exclude unrelated macros, custom methods and complex destinations.\n\n- [ ] Recover assigning_clones.rs 74, 80, 279 and 285. Match four Unspecified edits with clone_from or clone_into. Plain format assignment and custom macro stay quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10035 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8301617985"
+      "8301617985",
+      "8301830590"
     ],
     "labels": [],
     "open": true,
     "title": "Reuse initialized strings for formatted clone assignments",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:26:43Z",
-  "synced_event": "047aec6fu",
-  "synced_hash": "ea85a3951d448e98"
+  "synced_at": "2027-01-02T07:32:05Z",
+  "synced_event": "047aeeteb",
+  "synced_hash": "d666987d95150a0a"
 }
