@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check inclusive range alternatives in independent call arguments",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:40:57Z",
+  "synced_at": "2027-01-02T15:53:48Z",
   "synced_event": "047b3ph36",
-  "synced_hash": "936e96c58643701b"
+  "synced_hash": "04a483b42d8bf92e"
 }
