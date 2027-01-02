@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "inline_modules is untracked, with no indexed controls. Written unconditional inline modules including nested and empty modules. Skip outline declarations, conditional and test modules and expansions. Exclude path resolution and move help.\n\n- [ ] Match three module spans including visibility, exact messages and no edits. Suppress allowed, disabled and test modules. Unit test outline declarations.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Require both lints partial. Regenerate catalog and status including limitations. Preserve all 10015 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8299592827"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect written inline modules",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:14:40Z",
-  "synced_event": "047a7q0i1",
-  "synced_hash": "33577ca39689f12a"
+  "synced_at": "2027-01-02T05:15:28Z",
+  "synced_event": "047a7r9b9",
+  "synced_hash": "97b1509be60534ea"
 }
