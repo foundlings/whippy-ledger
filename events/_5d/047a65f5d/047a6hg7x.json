@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T04:49:46Z", "commits": ["8f62e2529ceae974b60817c29daa8e382f226c74"], "evidence_ref": "047a6hg5y", "results": [{"actual": "Prior release missed 4 original guard diagnostics against pinned Clippy, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a65f8c", "type": "observation"}
