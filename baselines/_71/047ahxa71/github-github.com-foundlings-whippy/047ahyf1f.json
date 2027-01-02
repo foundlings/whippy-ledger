@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Read standard library stability for written paths",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:43:43Z",
-  "synced_event": "047ahyc4h",
-  "synced_hash": "5979291fc3f8925a"
+  "synced_at": "2027-01-02T08:49:59Z",
+  "synced_event": "047ahztbq",
+  "synced_hash": "535b37dc2f86d45e"
 }
