@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "incompatible_msrv misses 1 indexed sites in this scope. Const calls through a local binding inferred as a standard function item under written MSRV. Exclude runtime calls, ordinary path reads, function pointers, closures and nonstandard callees.\n\n- [ ] Recover incompatible_msrv.rs line 175. Compare the original local function call at the callee span with no edits. Exclude runtime, supported and shadow controls. Verify existing version-policy controls.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10096 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8303300248"
+    ],
     "labels": [],
     "open": true,
     "title": "Check const stability through local function items",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:02:13Z",
-  "synced_event": "047aiv1cm",
-  "synced_hash": "a7b7693d4ec9a96b"
+  "synced_at": "2027-01-02T09:02:51Z",
+  "synced_event": "047aiw4fh",
+  "synced_hash": "a3d491c770fa05ea"
 }
