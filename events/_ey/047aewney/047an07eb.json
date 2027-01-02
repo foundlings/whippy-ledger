@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T10:06:22Z", "commits": ["6ad8c89743e615423debc9c29843a5b62ba100fc"], "evidence_ref": "047an07b5", "results": [{"actual": "The served callback reuse control cannot run because Whippy rejects --plugin-manifest.", "check": 1, "outcome": "fail"}], "revision": "047aewns7", "type": "observation"}
