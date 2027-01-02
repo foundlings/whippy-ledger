@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Preserve lazy zero-argument Option fallback calls",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:04:13Z",
+  "synced_at": "2027-01-02T05:07:40Z",
   "synced_event": "047a77fky",
-  "synced_hash": "d9aa8e1c3714e670"
+  "synced_hash": "2b902d9df462a155"
 }
