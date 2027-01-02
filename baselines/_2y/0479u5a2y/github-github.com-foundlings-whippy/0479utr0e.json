@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Remove plain string formatting forwarded through declarative macros",
     "type": ""
   },
-  "synced_at": "2027-01-02T00:40:59Z",
+  "synced_at": "2027-01-02T00:51:25Z",
   "synced_event": "0479uf2by",
-  "synced_hash": "2c93c373afc17254"
+  "synced_hash": "0b8e9143de0328aa"
 }
