@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T02:40:23Z", "commits": ["869842dd58b9dd8dd9de953778fcdec59762a4f1"], "evidence_ref": "047a05o7w", "results": [{"actual": "Pinned control failed before implementation. Three expected predicate diagnostics missing, zero extras.", "check": 1, "outcome": "fail"}], "revision": "0479zuwns", "type": "observation"}
