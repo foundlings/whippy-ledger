@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check inclusive range alternatives in independent call arguments",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T15:40:41Z",
+  "synced_event": "047b3d5fs",
+  "synced_hash": "9bf00a5ed5c99ba7"
+}
