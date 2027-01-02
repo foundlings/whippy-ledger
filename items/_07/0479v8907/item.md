@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T00:59:49Z
+evidence: puwzunmu
 ---
 redundant_clone misses 5 scoped indexed diagnostics. Direct shared function arguments borrowing temporary standard CString, OsString, PathBuf, String and owned arrays with redundant conversions. Exclude local dataflow, user-defined conversions, arbitrary receiver chains and macro expansions.
 
