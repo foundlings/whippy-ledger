@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Restore the strict all-target Clippy check for whippy-syntax-rules",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:46:07Z",
+  "synced_event": "047axr2cc",
+  "synced_hash": "2f026310c8caa820"
+}
