@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T02:02:27Z", "commits": ["21ef77f8617a6a6edaee081d6c2f9d17f16b5df4"], "evidence_ref": "0479yanc7", "results": [{"actual": "Original map comparison failed on missing warnings before integration.", "check": 1, "outcome": "fail"}], "revision": "0479y04eg", "type": "observation"}
