@@ -5,7 +5,7 @@
       "sha": "1872bf5efe85855a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "diverging_sub_expression misses one indexed diagnostic. Single break statements inside labelled blocks directly supplying a break value. Exclude multiple statements, ordinary loop exits and macro expansions.\n\n- [ ] Recover ui/never_loop.rs line 268. Match both outer and local target controls, excluding plain exits and allowed sites.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default warnings and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9928 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8295593757"
+      "8295593757",
+      "8295963838"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Report nested breaks in labelled break values",
     "type": ""
   },
-  "synced_at": "2027-01-02T01:40:00Z",
-  "synced_event": "0479x7u3t",
-  "synced_hash": "25daa7ece5b23323"
+  "synced_at": "2027-01-02T01:41:02Z",
+  "synced_event": "0479x8p9f",
+  "synced_hash": "0e41cf4111a420ea"
 }
