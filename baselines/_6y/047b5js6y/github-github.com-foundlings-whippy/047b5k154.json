@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize const indexing of Copy array parameters",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T16:25:26Z",
+  "synced_event": "047b5jsfj",
+  "synced_hash": "f7ea390e19c66225"
+}
