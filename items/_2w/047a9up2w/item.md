@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T05:58:09Z
+evidence: qnrzkswn
 ---
 needless_pass_by_ref_mut misses 4 indexed sites. Private safe async free functions whose only statement awaits an async block with direct primitive mutations. Identify unused i32 and u32 mutable references. Exclude methods, forwarded references, macros inside awaited blocks and general alias analysis.
 
