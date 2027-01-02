@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T09:16:36Z
+evidence: zpuzlwko
 ---
 significant_drop_in_scrutinee misses 2 indexed sites in this scope. Match scrutinees using scalar methods through fields on a returned standard guard, and direct scalar dereference of an awaited unwrapped guard. Exclude borrowed results, named guards, custom guard types and non-scalar dereferences.
 
