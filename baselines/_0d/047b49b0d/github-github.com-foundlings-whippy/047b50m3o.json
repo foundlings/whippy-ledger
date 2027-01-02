@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Distinguish callable const functions from constant panic expressions",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:59:05Z",
+  "synced_at": "2027-01-02T16:14:09Z",
   "synced_event": "047b4m5nt",
-  "synced_hash": "d21b7f59427d95f6"
+  "synced_hash": "b509f0026248688d"
 }
