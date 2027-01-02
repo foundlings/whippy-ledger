@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect temporary lock guards on both sides of match assignments",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:48:57Z",
+  "synced_at": "2027-01-02T04:52:21Z",
   "synced_event": "047a6hg7x",
-  "synced_hash": "a44fcd0d78d5287d"
+  "synced_hash": "ffbdc28111b765e4"
 }
