@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T03:06:15Z", "commits": ["1e732d0aad3daaad68e82bfc5e34f6bbeec9a5f5"], "evidence_ref": "047a1f02v", "results": [{"actual": "Pinned control failed on previous release. Missing 6 expected float diagnostics, no extras.", "check": 1, "outcome": "fail"}], "revision": "047a12sis", "type": "observation"}
