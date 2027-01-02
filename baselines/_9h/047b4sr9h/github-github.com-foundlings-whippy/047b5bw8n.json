@@ -11,7 +11,7 @@
       "8311013475"
     ],
     "labels": [],
-    "open": false,
+    "open": true,
     "title": "Detect string indexing on borrowed standard HashMap parameters",
     "type": ""
   },

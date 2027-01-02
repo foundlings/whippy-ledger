@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8310760894"
+      "8310760894",
+      "8311123811"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Distinguish callable const functions from constant panic expressions",
     "type": ""
   },
-  "synced_at": "2027-01-02T16:14:09Z",
-  "synced_event": "047b4m5nt",
-  "synced_hash": "b509f0026248688d"
+  "synced_at": "2027-01-02T16:21:07Z",
+  "synced_event": "047b55ncv",
+  "synced_hash": "37ae28c06886f854"
 }
