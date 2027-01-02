@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T02:34:14Z
+evidence: uzyyrrpo
 ---
 explicit_iter_loop misses 3 scoped indexed diagnostics. Direct loops over local containers with matching shared or mutable IntoIterator iterator type. Exclude macros, adapters and unresolved or mismatched implementations.
 
