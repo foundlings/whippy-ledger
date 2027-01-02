@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T01:35:44Z", "commits": ["5a8db068e6e6657ac651376a78e5d981e24a3fd4"], "evidence_ref": "0479wzudr", "results": [{"actual": "Local struct regression found zero instead of one diagnostic. Replay reported one more unchecked expectation.", "check": 1, "outcome": "fail"}], "revision": "0479w594y", "type": "observation"}
