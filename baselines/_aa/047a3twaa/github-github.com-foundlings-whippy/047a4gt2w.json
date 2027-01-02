@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "manual_let_else misses 5 scoped indexed diagnostics. Written identity if-let with nested if, else-if and match using proven never expressions. Exclude expanded bodies, unrelated patterns and new rewrite generation.\n\n- [ ] Recover manual_let_else.rs lines 69,100,109,120,131. Compare five deny diagnostics and reject a returning branch and deferred panic in closure. Record any missing placeholder edits separately.\n- [ ] Compare original controls with pinned Clippy for start positions, messages and levels. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9987 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8298275658"
+      "8298275658",
+      "8298475963"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize diverging nested conditions and match arms in let fallbacks",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:08:00Z",
-  "synced_event": "047a4g0ey",
-  "synced_hash": "4f748af029025776"
+  "synced_at": "2027-01-02T04:08:35Z",
+  "synced_event": "047a4gp1r",
+  "synced_hash": "d824946f80f46bbc"
 }
