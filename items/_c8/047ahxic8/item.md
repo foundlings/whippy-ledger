@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T08:43:08Z
+evidence: umttowny
 ---
 incompatible_msrv misses 4 indexed sites in this scope. Direct written standard method calls under written MSRV overrides. Read stable and rustc_const_stable metadata and respect enabled features. Exclude macro output, indirect calls, test functions and local methods. Preserve existing configured Option behavior.
 
