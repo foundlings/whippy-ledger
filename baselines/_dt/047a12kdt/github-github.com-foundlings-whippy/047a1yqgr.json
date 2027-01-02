@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "wildcard_imports misses 6 scoped indexed diagnostics. Same-file inline ancestor modules, direct private function calls from one nested module, super chains or absolute crate paths. Exclude reexports, grouped globs, expansions and cross-file resolution.\n\n- [ ] Recover wildcard_imports.rs 217,256,265,275,285,294. Verify three MachineApplicable path replacements for parent, grandparent and crate-qualified imports. Exclude unused, shadowed and test-only imports.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9966 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8297350357"
+      "8297350357",
+      "8297636833"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Resolve private ancestor glob imports in nested modules",
     "type": ""
   },
-  "synced_at": "2027-01-02T03:16:39Z",
-  "synced_event": "047a1xz91",
-  "synced_hash": "a96e4b4dd3e2dec6"
+  "synced_at": "2027-01-02T03:17:12Z",
+  "synced_event": "047a1ymbx",
+  "synced_hash": "71397d2e1ce99c9f"
 }
