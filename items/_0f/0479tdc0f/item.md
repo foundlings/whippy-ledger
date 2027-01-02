@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T00:21:57Z
+evidence: tyyvouxl
 ---
 suspicious_operation_groupings misses 7 scoped indexed diagnostics. Two or three term additions of direct field products where one pair repeats a receiver. Include parenthesized, divided and call argument contexts. Exclude arbitrary nested fields, unary operations and overloaded operator resolution.
 
