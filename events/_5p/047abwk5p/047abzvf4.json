@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T06:42:00Z", "commits": ["8bb31f96a0c4f6e219d6ba6d3c7461a729514eb3"], "evidence_ref": "047abzv93", "results": [{"actual": "Pinned mixed and repeated assembly blocks reported counts three and two. Whippy missed both with no extras.", "check": 1, "outcome": "fail"}], "revision": "047abwkdb", "type": "observation"}
