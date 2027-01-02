@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T05:46:53Z", "commits": ["f0bcd8aafcc3e3c9fb6b26425619b2b425adc8a7"], "evidence_ref": "047a9ad8o", "results": [{"actual": "Earlier release missed six core reexports against pinned Clippy, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a94xg2", "type": "observation"}
