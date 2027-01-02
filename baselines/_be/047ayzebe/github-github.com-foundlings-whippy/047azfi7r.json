@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check clone assignments through owned mutable dereference wrappers",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:11:21Z",
+  "synced_at": "2027-01-02T14:20:22Z",
   "synced_event": "047az85m2",
-  "synced_hash": "0e6e3ace8a476a78"
+  "synced_hash": "6be17d8a477352b1"
 }
