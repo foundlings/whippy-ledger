@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest indexing for get and get_mut followed by unwrap",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:32:59Z",
+  "synced_at": "2027-01-02T05:36:43Z",
   "synced_event": "047a8pbcy",
-  "synced_hash": "7752a95667141885"
+  "synced_hash": "6ff4ccb16d5f5a33"
 }
