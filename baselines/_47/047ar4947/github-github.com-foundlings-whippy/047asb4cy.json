@@ -5,7 +5,7 @@
       "sha": "0fa0c65fb1a4d454"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8306217964"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check owned byte slices with empty Result fallbacks",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:53:57Z",
-  "synced_event": "047as8xa7",
-  "synced_hash": "b81c23d980932524"
+  "synced_at": "2027-01-02T11:54:53Z",
+  "synced_event": "047asaxa4",
+  "synced_hash": "414679a9be7eaa26"
 }
