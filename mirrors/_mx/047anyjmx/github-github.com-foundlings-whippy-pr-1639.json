@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "qew-047anyjmx-syntax-sdk",
+  "items": [
+    "047anyjmx"
+  ],
+  "kind": "pr",
+  "number": 1639,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
