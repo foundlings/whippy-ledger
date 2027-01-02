@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T08:28:02Z", "commits": ["976624e36c6bf3ab83667036fc65530cebc9c786"], "evidence_ref": "047ah6nbe", "results": [{"actual": "check-pattern-equality.py missed all seven pinned errors at lines 10 through 15 and 22.", "check": 1, "outcome": "fail"}], "revision": "047ah415o", "type": "observation"}
