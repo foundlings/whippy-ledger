@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T06:26:11Z", "commits": ["0c8375be1eee3d051528caa6924f0b2e21fbaebf"], "evidence_ref": "047ab7rbo", "results": [{"actual": "Pinned Clippy reported all four calls with MachineApplicable replacements. Whippy missed all four with no extras.", "check": 1, "outcome": "fail"}], "revision": "047ab6ko8", "type": "observation"}
