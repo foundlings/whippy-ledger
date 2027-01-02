@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check clone assignments through owned mutable dereference wrappers",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T14:11:00Z",
+  "synced_event": "047ayzeep",
+  "synced_hash": "e630589cf8ae05b1"
+}
