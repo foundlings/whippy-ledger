@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T09:48:41Z", "commits": ["ccda5d98e74827224dc2d33012f81228470e80a3"], "evidence_ref": "047am4w4x", "results": [{"actual": "check-lint-abi.py failed because the standalone good fixture package was absent.", "check": 1, "outcome": "fail"}], "revision": "047aewni1", "type": "observation"}
