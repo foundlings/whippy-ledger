@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T05:18:50Z", "commits": ["c5bb0e0bf4f54081afbe5d73b526059154d8f81e"], "evidence_ref": "047a7xa2e", "results": [{"actual": "Earlier release missed all three module diagnostics, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a7q0i1", "type": "observation"}
