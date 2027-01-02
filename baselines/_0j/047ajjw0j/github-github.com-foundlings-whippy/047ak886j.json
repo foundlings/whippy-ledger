@@ -5,7 +5,7 @@
       "sha": "e070fb5a37bd1867"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "significant_drop_in_scrutinee misses 2 indexed sites in this scope. Match scrutinees using scalar methods through fields on a returned standard guard, and direct scalar dereference of an awaited unwrapped guard. Exclude borrowed results, named guards, custom guard types and non-scalar dereferences.\n\n- [ ] Recover significant_drop_in_scrutinee.rs 387 and 809. Compare both original two-part MaybeIncorrect edits and exclude a named guard. Preserve existing guard assignment and scrutinee controls.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10100 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8303564804"
+      "8303564804",
+      "8303750746"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize guards returned by calls in match expressions",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:29:03Z",
-  "synced_event": "047ak6v1h",
-  "synced_hash": "ca471cc8bbe258ba"
+  "synced_at": "2027-01-02T09:30:17Z",
+  "synced_event": "047ak7x54",
+  "synced_hash": "7b3e5421bc9995fc"
 }
