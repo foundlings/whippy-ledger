@@ -5,7 +5,7 @@
       "sha": "1918698807d8fac4"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8302633371"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Index omitted pattern equality and test placement diagnostics",
     "type": ""
   },
-  "synced_at": "2027-01-02T08:21:12Z",
-  "synced_event": "047agvc9v",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T08:22:06Z",
+  "synced_event": "047agw49t",
+  "synced_hash": "06b608a54a5eaef2"
 }

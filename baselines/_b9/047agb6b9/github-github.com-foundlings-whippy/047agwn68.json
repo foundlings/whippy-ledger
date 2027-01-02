@@ -13,7 +13,8 @@
     "assignees": [],
     "body": "The verification route test reports eight missing registered Clippy controls on main. Only get_unwrap, ignored_unit_patterns, inline_modules, missing_assert_message, ref_option, std_instead_of_alloc, std_instead_of_core and with_capacity_zero. Wire existing independent scripts to the route inventory and combined gate. Keep the default gate unchanged.\n\n- [ ] Reproduce all eight missing routes before wiring. Verify exact registration, matching declared lint and one scheduled invocation per script. Preserve rejection of missing, stale and unscheduled controls.\n- [ ] Run all eight driver controls, full Python unittest discovery, and local and fresh-clone default gates. No Rust implementation or coverage label changes.",
     "comments": [
-      "8302457250"
+      "8302457250",
+      "8302633286"
     ],
     "labels": [],
     "open": true,
@@ -22,5 +23,5 @@
   },
   "synced_at": "2027-01-02T08:10:57Z",
   "synced_event": "047agvcee",
-  "synced_hash": "2bbd8b7a6b0ecf26"
+  "synced_hash": ""
 }
