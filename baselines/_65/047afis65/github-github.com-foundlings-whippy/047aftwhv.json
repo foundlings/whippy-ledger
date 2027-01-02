@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "needless_collect misses 2 indexed sites in this scope. Immediate is_empty and contains on Iterator collect through a Vec deref wrapper with equal iterator items and standard consumers. Include direct edits for these query forms. Exclude unrelated methods, length and index expansion and indirect bindings.\n\n- [ ] Recover needless_collect.rs 77 and 79. Match both MachineApplicable replacements including reference depth. Keep capacity quiet and preserve existing iterator effect guards.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10045 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
-    "comments": [],
+    "comments": [
+      "8302201894"
+    ],
     "labels": [],
     "open": true,
     "title": "Detect immediate queries through Vec wrappers",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:54:34Z",
-  "synced_event": "047afis9d",
-  "synced_hash": "83b8d5966839381f"
+  "synced_at": "2027-01-02T08:00:32Z",
+  "synced_event": "047aftwgc",
+  "synced_hash": "0c0d3a9c1ffeff68"
 }
