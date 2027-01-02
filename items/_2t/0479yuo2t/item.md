@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T02:13:33Z
+evidence: qtomluwt
 ---
 let_unit_value misses 2 scoped indexed diagnostics. Direct written underscore assignments to calls, blocks or if expressions with worker-proven unit type. Exclude macro expansion, awaits and general patterns.
 
