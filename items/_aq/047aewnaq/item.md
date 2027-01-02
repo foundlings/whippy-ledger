@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:41:22Z
+evidence: qqwuluzy
 ---
 Custom rules need the existing CLI and served lifecycle. Native loader, explicit user trust configuration, rule selection and diagnostic integration. Use synthetic v1 libraries only.
 
