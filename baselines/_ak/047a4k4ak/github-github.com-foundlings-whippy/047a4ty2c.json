@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Check opaque new returns with local trait arguments",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:11:17Z",
+  "synced_at": "2027-01-02T04:15:42Z",
   "synced_event": "047a4r496",
-  "synced_hash": "7a34ff35729c5eb9"
+  "synced_hash": "efb032a8daf49ae3"
 }
