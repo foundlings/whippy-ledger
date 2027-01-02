@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "- [ ] Verify simple unused locals and exclusions against the pinned driver.\n- [ ] Check served edits and indexed regression counts.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Detect unused simple local bindings in direct functions",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T12:08:21Z",
+  "synced_event": "047asyuhg",
+  "synced_hash": "19785b5e9166d64a"
+}

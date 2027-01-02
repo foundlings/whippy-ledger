@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "- [ ] Check fulfilled and stale expectations against the pinned driver.\n- [ ] Check served transitions and indexed regression counts.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check stale indexing expectations on simple slice accessors",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T12:08:21Z",
+  "synced_event": "047asyuos",
+  "synced_hash": "b4feafdea4e7cc9c"
+}
