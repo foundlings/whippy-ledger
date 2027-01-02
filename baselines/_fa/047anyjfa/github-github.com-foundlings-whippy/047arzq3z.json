@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Expose a bounded source inventory to native rules",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:31:54Z",
+  "synced_at": "2027-01-02T11:48:14Z",
   "synced_event": "047ar5wkf",
-  "synced_hash": "90b993e1549e023c"
+  "synced_hash": "abc3c281ca7f014f"
 }
