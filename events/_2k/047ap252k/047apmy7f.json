@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T10:59:53Z", "commits": ["d30b540bb5d0f579cbd375ddeb9c6fd7dfe72a9b"], "evidence_ref": "047apmy7d", "results": [{"actual": "Five missing diagnostics in check-early-never.py, two red Rust tests for direct calls and pre-break panic.", "check": 1, "outcome": "fail"}], "revision": "047ap259n", "type": "observation"}
