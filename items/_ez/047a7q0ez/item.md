@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T05:14:35Z
+evidence: tvwpnqkx
 ---
 inline_modules is untracked, with no indexed controls. Written unconditional inline modules including nested and empty modules. Skip outline declarations, conditional and test modules and expansions. Exclude path resolution and move help.
 
