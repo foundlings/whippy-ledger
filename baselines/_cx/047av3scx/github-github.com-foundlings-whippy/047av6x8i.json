@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8307298453"
+    ],
     "labels": [],
     "open": true,
     "title": "Reconcile the served database shard census with current observation queries",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:51:51Z",
-  "synced_event": "047av3sdo",
-  "synced_hash": "f1a9200fe44da817"
+  "synced_at": "2027-01-02T12:53:40Z",
+  "synced_event": "047av6t56",
+  "synced_hash": "3fe7dd83a99c56e2"
 }
