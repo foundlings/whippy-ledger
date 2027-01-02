@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:04:45Z
+evidence: plxssyrk
 ---
 multiple_unsafe_ops_per_block misses 2 indexed sites in this scope. Raw addresses of resolved union fields with local bases, explicit dereferences of raw borrows and reference adjustments through union fields. Exclude complex base expressions and overloaded dereferences.
 
