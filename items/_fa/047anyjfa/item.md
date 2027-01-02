@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T10:25:49Z
+evidence: rnoxvpry mqvmylzv tlnkswqo qklmpqvr ronlpmku
 ---
 Active Cargo modules omit unreferenced source files needed by repository checks.
 
