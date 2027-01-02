@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Generalize implicit hashers in public trait implementations",
     "type": ""
   },
-  "synced_at": "2027-01-02T04:52:37Z",
+  "synced_at": "2027-01-02T04:55:30Z",
   "synced_event": "047a6qv6v",
-  "synced_hash": "8c59b2f4ff6656de"
+  "synced_hash": "e1a218dc277e33fe"
 }
