@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "qew-047aia1g5-msrv-patch",
+  "items": [
+    "047aia1g5"
+  ],
+  "kind": "pr",
+  "number": 1602,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
