@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T04:24:14Z
+evidence: qxmtlwxs
 ---
 diverging_sub_expression misses 2 scoped indexed diagnostics. Written direct function arguments using unqualified panic with worker proof of never type. Exclude deferred closures, todo and macro-generated call sites.
 
