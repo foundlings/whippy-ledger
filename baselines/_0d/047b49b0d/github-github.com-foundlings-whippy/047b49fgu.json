@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Distinguish callable const functions from constant panic expressions",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T15:58:50Z",
+  "synced_event": "047b49bc6",
+  "synced_hash": "54d689e587de1e13"
+}
