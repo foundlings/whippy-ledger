@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T06:03:55Z", "commits": ["5f47b6048d26e6ae2609251fa24e473a8265ddbe"], "evidence_ref": "047aa4kee", "results": [{"actual": "Earlier release missed two boxed clone assignments, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a9uhgy", "type": "observation"}
