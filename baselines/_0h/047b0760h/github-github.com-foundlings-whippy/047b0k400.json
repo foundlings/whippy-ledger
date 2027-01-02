@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8309294331"
+    ],
     "labels": [],
     "open": true,
     "title": "Distinguish discarded Vec queries and Option writes from collection reads",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:36:29Z",
-  "synced_event": "047b0766b",
-  "synced_hash": "76769b0d521bfbbc"
+  "synced_at": "2027-01-02T14:43:24Z",
+  "synced_event": "047b0h07w",
+  "synced_hash": "6a86ac24924f20f2"
 }

@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "",
-    "comments": [],
+    "comments": [
+      "8309292105"
+    ],
     "labels": [],
     "open": true,
     "title": "Follow returned break values for return_and_then",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:35:48Z",
-  "synced_event": "047b06y5j",
-  "synced_hash": "a6afda0d6af764e0"
+  "synced_at": "2027-01-02T14:43:24Z",
+  "synced_event": "047b0grd0",
+  "synced_hash": "4dab18dd1d668280"
 }
