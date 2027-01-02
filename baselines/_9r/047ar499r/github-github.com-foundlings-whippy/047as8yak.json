@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8306217990": {
+      "ledger": "047as8xe0",
+      "sha": "e58c67c03437b0d0"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,14 +13,15 @@
     "assignees": [],
     "body": "- [ ] Check resolved variants and divergent fallbacks against the pinned driver.\n- [ ] Recover both discarded match sites and retain all prior matches.",
     "comments": [
-      "8305837904"
+      "8305837904",
+      "8306217990"
     ],
     "labels": [],
     "open": true,
     "title": "Recognize discarded matches with diverging error blocks",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:48:39Z",
-  "synced_event": "047as1ua0",
-  "synced_hash": "916ffb71896edb25"
+  "synced_at": "2027-01-02T11:53:57Z",
+  "synced_event": "047as8xe0",
+  "synced_hash": "5fbb240c8ec642dc"
 }

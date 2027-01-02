@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In review",
+  "cmap": {
+    "8306217964": {
+      "ledger": "047as8xa7",
+      "sha": "0fa0c65fb1a4d454"
+    }
+  },
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,14 +13,15 @@
     "assignees": [],
     "body": "- [ ] Verify resolved Result byte slice edits and negative controls.\n- [ ] Recover both pinned sites and preserve earlier matches.",
     "comments": [
-      "8305834818"
+      "8305834818",
+      "8306217964"
     ],
     "labels": [],
     "open": true,
     "title": "Check owned byte slices with empty Result fallbacks",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:48:28Z",
-  "synced_event": "047as24k6",
-  "synced_hash": "33860caa8e7ee9a9"
+  "synced_at": "2027-01-02T11:53:57Z",
+  "synced_event": "047as8xa7",
+  "synced_hash": "b81c23d980932524"
 }
