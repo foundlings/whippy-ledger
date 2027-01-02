@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect unused simple local bindings in direct functions",
     "type": ""
   },
-  "synced_at": "2027-01-02T12:19:28Z",
+  "synced_at": "2027-01-02T12:31:20Z",
   "synced_event": "047ati3ij",
-  "synced_hash": "0ae40638f2e38402"
+  "synced_hash": "4d06def664d7d17e"
 }
