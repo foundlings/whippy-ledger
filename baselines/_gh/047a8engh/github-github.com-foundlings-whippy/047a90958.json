@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Suggest Option of a reference for borrowed Option signatures",
     "type": ""
   },
-  "synced_at": "2027-01-02T05:36:59Z",
+  "synced_at": "2027-01-02T05:41:01Z",
   "synced_event": "047a8yxd6",
-  "synced_hash": "fbc9c2dd2ad10a3d"
+  "synced_hash": "23b598e3612bf232"
 }
