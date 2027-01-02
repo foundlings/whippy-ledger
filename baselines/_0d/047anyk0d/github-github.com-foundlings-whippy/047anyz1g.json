@@ -1,0 +1,16 @@
+{
+  "linked": [],
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "The original output row addresses only a byte range in the current Rust file.\n\nAdd a checked result operation for snapshot file IDs, whole-file locations, virtual targets and related spans. Leave the existing row layout and ordinary built-in output intact.\n\n- [ ] Return a finding on a different file, a whole-file finding, a virtual finding and a related location with a multibyte edit. Require correct path, location kind, message, severity, related span, applicability and deterministic ordering in CLI and serve, including duplicate messages at distinct sites.\n- [ ] Return an unknown target, stale ID, split UTF-8 offset and conflicting edit ranges. Reject each malformed batch, release once, preserve other rules and report incomplete. Existing v1 fixture must remain byte-compatible.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Represent cross-file and file-level findings from native rules",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T10:26:04Z",
+  "synced_event": "047anykyg",
+  "synced_hash": "3c4f4c5b57a7be63"
+}

@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 1578,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Attribute JSON alone cannot support structural rules over items, expressions and imports.\n\nVersioned borrowed syntax queries for child traversal, token kind, text and ranges. Use the existing parse cache. No Rust AST objects, allocator ownership or compiler internals cross the ABI.\n\n- [ ] Run independent item and expression visitors plus built-ins on a multibyte fixture with nested modules, comments and raw strings. Require exact ranges, token text and child order against the host tree. Ignore lookalike comments and strings. Observe one host parse per changed file and zero on warm repeat.\n- [ ] Exercise malformed input, unknown kinds and expired and foreign node handles. Require explicit unavailable or invalid results, zero cached clean verdicts on missing syntax and refusal beyond a configured 128-node request limit.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Share parsed Rust syntax with independent native rules",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T10:25:55Z",
+  "synced_event": "047anyki4",
+  "synced_hash": "47fc7a6048a2a452"
+}

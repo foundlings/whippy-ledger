@@ -1,0 +1,19 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "parent_number": 1578,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "Path and source hashes can reuse stale verdicts after an auxiliary file or directory changes.\n\nHost-owned declared relative file and directory reads, shared derived data and file-rule cache keys. Exclude remote access, arbitrary filesystem callbacks and workspace aggregation.\n\n- [ ] Use two rules over identical source, only one depending on a policy file and a directory. Change bytes, add, rename, delete and restore entries. Compare each served scan with clean output. Only dependent callbacks rerun on a new auxiliary identity, unchanged repeats run zero, and a shared derived table is built once per identity.\n- [ ] Inject an undeclared read, path escape, unreadable tree and a missing required file. Reject or report incomplete in each case, never publish partial data or retain a clean verdict. Recovery must equal a clean run.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Track auxiliary files and directory membership in native verdicts",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T10:25:55Z",
+  "synced_event": "047anykoc",
+  "synced_hash": "3885fc8ac98c36b8"
+}
