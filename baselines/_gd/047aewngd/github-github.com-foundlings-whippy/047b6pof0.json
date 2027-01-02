@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -12,11 +12,11 @@
       "8304483539"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Port a downstream lint and inventory remaining independent ports",
     "type": ""
   },
-  "synced_at": "2027-01-02T16:48:02Z",
-  "synced_event": "047b6ouac",
-  "synced_hash": "d0e835e47d70ed27"
+  "synced_at": "2027-01-02T16:48:38Z",
+  "synced_event": "047b6pk7h",
+  "synced_hash": "95c5372abe55b289"
 }
