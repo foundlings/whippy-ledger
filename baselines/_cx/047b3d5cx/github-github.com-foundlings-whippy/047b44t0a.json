@@ -5,7 +5,7 @@
       "sha": "3722bc382a17e5bd"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8310415878"
+      "8310415878",
+      "8310701145"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Check inclusive range alternatives in independent call arguments",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:55:17Z",
-  "synced_event": "047b44124",
-  "synced_hash": "936e96c58643701b"
+  "synced_at": "2027-01-02T15:56:10Z",
+  "synced_event": "047b44pgy",
+  "synced_hash": "c38ccbd959d0af13"
 }
