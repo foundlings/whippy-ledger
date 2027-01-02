@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Deduplicate native semantic requests with built-in analysis",
     "type": ""
   },
-  "synced_at": "2027-01-02T17:04:51Z",
+  "synced_at": "2027-01-02T17:05:44Z",
   "synced_event": "047b7hxdo",
-  "synced_hash": "c8a38a88187451ff"
+  "synced_hash": "8f63d4ffdb180d01"
 }
