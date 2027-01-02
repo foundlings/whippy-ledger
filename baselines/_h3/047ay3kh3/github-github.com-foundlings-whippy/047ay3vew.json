@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Delay cast string lengths in Option and Result map_or fallbacks",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:53:05Z",
+  "synced_event": "047ay3kp4",
+  "synced_hash": "a430a7f89465d608"
+}
