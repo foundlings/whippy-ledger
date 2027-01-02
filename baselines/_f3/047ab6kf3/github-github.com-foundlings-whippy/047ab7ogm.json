@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "Ready",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect written dbg calls in standard print arguments",
     "type": ""
   },
-  "synced_at": "2027-01-02T06:25:35Z",
-  "synced_event": "047ab6ko8",
-  "synced_hash": ""
+  "synced_at": "2027-01-02T06:26:12Z",
+  "synced_event": "047ab7rg1",
+  "synced_hash": "6bf063d660f49743"
 }
