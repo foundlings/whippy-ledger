@@ -5,7 +5,7 @@
       "sha": "c7f9f32525330c86"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "with_capacity_zero is untracked and absent from the indexed sites. Written one-argument literal-zero constructors on eight standard types under worker proof. Exclude macro expansion, constant expressions and comment-bearing edits.\n\n- [ ] Check all nine findings in pinned with_capacity_zero.rs separately from indexed totals. Compare eight machine-applicable new() edits and exclude custom, nonzero, variable, two-argument and suppressed calls.\n- [ ] Compare original controls with pinned Clippy for primary ranges, messages, levels and edits. Check default silence and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9985 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8298010535"
+      "8298010535",
+      "8298218202"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Suggest new for zero-capacity standard constructors",
     "type": ""
   },
-  "synced_at": "2027-01-02T03:51:47Z",
-  "synced_event": "047a3op07",
-  "synced_hash": "569b94dcd8248388"
+  "synced_at": "2027-01-02T03:52:50Z",
+  "synced_event": "047a3pocg",
+  "synced_hash": "f81fac1e7b570b5d"
 }
