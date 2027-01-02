@@ -18,7 +18,9 @@
     "assignees": [],
     "body": "Custom rules need the existing CLI and served lifecycle. Native loader, explicit user trust configuration, rule selection and diagnostic integration. Use synthetic v1 libraries only.\n\n- [ ] Run two independently built libraries together, separately and disabled in CLI and serve. Assert callback PID equals Whippy PID and no extra linter process starts. Compare levels, ordering, spans, fixes and suppression with built-ins enabled.\n- [ ] Reject a changed digest before mapping, duplicate IDs, invalid spans and workspace-only trust. Report failures as incomplete. Prove no inspected build script runs.",
     "comments": [
-      "8304251020"
+      "8304251020",
+      "8304658264",
+      "8304658542"
     ],
     "labels": [],
     "open": false,
