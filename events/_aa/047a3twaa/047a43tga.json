@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T04:00:58Z", "commits": ["36dfbc9301d7e6fd9a42c92222b854fb688bc80c"], "evidence_ref": "047a43tap", "results": [{"actual": "Prior release failed the original control with 5 missing diverge diagnostics and zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a3twgn", "type": "observation"}
