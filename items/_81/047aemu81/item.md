@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T07:35:39Z
+evidence: koltvoqm
 ---
 or_fun_call misses 2 indexed sites in this scope. Standard Option unwrap_or with a single unsafe block tail call with argument. Exclude raw dereference, literals and statementful blocks.
 
