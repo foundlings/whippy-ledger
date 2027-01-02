@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Simplify negated predicate pairs with a negated boolean",
     "type": ""
   },
-  "synced_at": "2027-01-02T02:36:07Z",
+  "synced_at": "2027-01-02T02:50:52Z",
   "synced_event": "047a05ocw",
-  "synced_hash": "3dfd5416f89545a7"
+  "synced_hash": "1789936c55a05532"
 }
