@@ -1,5 +1,10 @@
 {
-  "cmap": {},
+  "cmap": {
+    "8307464430": {
+      "ledger": "047avnrfr",
+      "sha": "86cb22c7b036c0eb"
+    }
+  },
   "column": "In progress",
   "linked": [],
   "priority": "P2",
@@ -16,6 +21,6 @@
     "type": ""
   },
   "synced_at": "2027-01-02T13:02:37Z",
-  "synced_event": "047avmbey",
+  "synced_event": "047avnrfr",
   "synced_hash": "3fe7dd83a99c56e2"
 }
