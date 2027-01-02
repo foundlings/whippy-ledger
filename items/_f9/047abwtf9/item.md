@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T06:40:13Z
+evidence: nzvyyuut
 ---
 multiple_unsafe_ops_per_block misses 4 indexed sites in this scope. Resolve caller-written unsafe calls through format, assert_eq and local declarative forwarding macros. Exclude procedural macros and template-generated operations.
 
