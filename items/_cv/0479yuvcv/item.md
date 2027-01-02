@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T02:13:40Z
+evidence: qtomluwt
 ---
 manual_range_contains misses 2 scoped indexed diagnostics. Written same-operator left-associated chains of ordered comparisons. Preserve grouping boundaries and existing constant and MSRV guards. Limit fixes to simple integer intervals on names. Exclude custom operators and macro expansions.
 
