@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T05:04:12Z", "commits": ["7cc3f1a57ff78d36495cdfd6433300f884bd0804"], "evidence_ref": "047a777fq", "results": [{"actual": "Earlier release missed public and private array identities at lines 4 and 5, zero extras.", "check": 1, "outcome": "fail"}], "revision": "047a6wefy", "type": "observation"}
