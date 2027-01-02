@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T10:06:15Z", "commits": ["6ad8c89743e615423debc9c29843a5b62ba100fc"], "evidence_ref": "047an002r", "results": [{"actual": "The CLI control rejected --plugin-manifest as an unexpected argument before even an empty selection could scan.", "check": 1, "outcome": "fail"}], "revision": "047aewnkp", "type": "observation"}
