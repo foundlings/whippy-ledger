@@ -5,7 +5,7 @@
       "sha": "5fdf86b715ea3592"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "or_fun_call misses 2 indexed sites in this scope. Standard Option unwrap_or with a single unsafe block tail call with argument. Exclude raw dereference, literals and statementful blocks.\n\n- [ ] Recover or_fun_call.rs 214 and 217. Match two HasPlaceholders edits preserving unsafe and normalizing outside whitespace. Dereference and literal stay quiet.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10041 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8301906246"
+      "8301906246",
+      "8302151473"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Preserve unsafe blocks in lazy Option edits",
     "type": ""
   },
-  "synced_at": "2027-01-02T07:51:33Z",
-  "synced_event": "047afemd0",
-  "synced_hash": "6c7ed0ed6d9742f7"
+  "synced_at": "2027-01-02T07:52:30Z",
+  "synced_event": "047affh2y",
+  "synced_hash": "9c8aba2e4d696d72"
 }
