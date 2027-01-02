@@ -5,7 +5,7 @@
       "sha": "076cd996e280bc4a"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "",
     "comments": [
-      "8310424069"
+      "8310424069",
+      "8310701154"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Preserve closed arithmetic fallback blocks in Option map_or_else edits",
     "type": ""
   },
-  "synced_at": "2027-01-02T15:55:36Z",
-  "synced_event": "047b441aw",
-  "synced_hash": "c685698d1d2f0617"
+  "synced_at": "2027-01-02T15:56:29Z",
+  "synced_event": "047b457df",
+  "synced_hash": "d0f1074a84d78362"
 }
