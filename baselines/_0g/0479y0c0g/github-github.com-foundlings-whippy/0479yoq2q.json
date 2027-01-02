@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Detect bounds repeated across generic and trait declarations",
     "type": ""
   },
-  "synced_at": "2027-01-02T02:07:12Z",
+  "synced_at": "2027-01-02T02:10:08Z",
   "synced_event": "0479yn8g9",
-  "synced_hash": "81426bdde878e2a7"
+  "synced_hash": "5b818af2a65cfab1"
 }
