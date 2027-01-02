@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T01:23:25Z", "commits": ["6a7e90b1af35bee423a959d504b878986a166f59"], "evidence_ref": "0479wdqeb", "results": [{"actual": "Original break differential failed on two missing default warnings before integration.", "check": 1, "outcome": "fail"}], "revision": "0479w5iei", "type": "observation"}
