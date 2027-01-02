@@ -5,7 +5,7 @@
       "sha": "e58c67c03437b0d0"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8306217990"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Recognize discarded matches with diverging error blocks",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:53:57Z",
-  "synced_event": "047as8xe0",
-  "synced_hash": "5fbb240c8ec642dc"
+  "synced_at": "2027-01-02T11:55:27Z",
+  "synced_event": "047asbn51",
+  "synced_hash": "208d3e65e43f32e0"
 }
