@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "- [ ] Check resolved variants and divergent fallbacks against the pinned driver.\n- [ ] Recover both discarded match sites and retain all prior matches.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Recognize discarded matches with diverging error blocks",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T11:30:29Z",
+  "synced_event": "047ar49ef",
+  "synced_hash": "f56d1a017074bac8"
+}

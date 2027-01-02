@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "- [ ] Verify resolved Result byte slice edits and negative controls.\n- [ ] Recover both pinned sites and preserve earlier matches.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check owned byte slices with empty Result fallbacks",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T11:30:29Z",
+  "synced_event": "047ar49bt",
+  "synced_hash": "2e7f45b0407b4dbf"
+}
