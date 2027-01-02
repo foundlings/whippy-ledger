@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8307425346": {
+      "ledger": "047avj28e",
+      "sha": "e268387fcd4cbe5b"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "- [ ] Compare typed branch exits with the pinned driver and check served invalidation.\n- [ ] Verify both operator-chain sites and the full indexed replay.",
+    "comments": [
+      "8306939704",
+      "8307425346"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Prove redundant else after never-returning operator and call branches",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T13:01:44Z",
+  "synced_event": "047avkebz",
+  "synced_hash": "1d68434a1f56f9f4"
+}
