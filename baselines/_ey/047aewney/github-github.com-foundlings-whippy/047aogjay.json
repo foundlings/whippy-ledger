@@ -14,7 +14,8 @@
     "assignees": [],
     "body": "Separate plugin scans would duplicate work and risk stale diagnostics. Host snapshot API and bounded verdict storage for file, crate, manifest and workspace fixtures. No remote cache or downstream code.\n\n- [ ] Instrument built-in plus two plugin scans. Require one parse per changed file, one request per distinct semantic query and zero unchanged cacheable callbacks on warm repeat.\n- [ ] Compare clean and served results after file edits, path changes, manifest, declared external input, plugin, configuration and branch changes. Force eviction and incomplete evidence. Check no stale verdict or cross-plugin collision.",
     "comments": [
-      "8304254445"
+      "8304254445",
+      "8304657753"
     ],
     "labels": [],
     "open": true,
