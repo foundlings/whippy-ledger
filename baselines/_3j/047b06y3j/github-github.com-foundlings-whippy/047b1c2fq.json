@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8309586291": {
+      "ledger": "047b18oec",
+      "sha": "8ae89d9201a6a5bd"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8309292105",
+      "8309586291"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Follow returned break values for return_and_then",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T14:59:05Z",
+  "synced_event": "047b1bngn",
+  "synced_hash": "71625b77fc34510d"
+}
