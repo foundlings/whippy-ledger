@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T01:23:17Z", "commits": ["d7190ff87e974a2f89b947918089aa7e4ce50522"], "evidence_ref": "0479wdhax", "results": [{"actual": "Original union differential failed on two missing default warnings before integration.", "check": 1, "outcome": "fail"}], "revision": "0479w594y", "type": "observation"}
