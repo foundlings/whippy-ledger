@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Recognize last-use owned clones passed to push or assigned to a local",
     "type": ""
   },
-  "synced_at": "2027-01-02T14:09:30Z",
+  "synced_at": "2027-01-02T14:20:36Z",
   "synced_event": "047az7xcv",
-  "synced_hash": "3fb519b83957b430"
+  "synced_hash": "ff8304390bd42eb4"
 }
