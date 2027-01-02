@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T05:43:49Z
+evidence: xzluzmsm
 ---
 std_instead_of_alloc is untracked, with no indexed controls. Direct std type paths and single imports for String, Vec, Box, Rc, Arc and Cow. Exclude grouped imports, aliases, generated paths, other definitions and general MSRV inference.
 
