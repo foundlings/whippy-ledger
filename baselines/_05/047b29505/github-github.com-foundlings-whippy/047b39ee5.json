@@ -1,0 +1,27 @@
+{
+  "cmap": {
+    "8310354750": {
+      "ledger": "047b37rjt",
+      "sha": "cc8d3c445e53ec79"
+    }
+  },
+  "column": "Done",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [
+      "8309987221",
+      "8310354750"
+    ],
+    "labels": [],
+    "open": false,
+    "title": "Check unchanged records rebuilt from dereferences and range endpoints",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T15:38:24Z",
+  "synced_event": "047b38z9e",
+  "synced_hash": "801f69dbc79d6dbd"
+}
