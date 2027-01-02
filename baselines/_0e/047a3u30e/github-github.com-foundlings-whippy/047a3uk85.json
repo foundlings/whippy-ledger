@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "or_fun_call misses 2 scoped indexed diagnostics. Direct Option unwrap_or indexing standard HashMap or BTreeMap with resolved evidence. Exclude unrelated fallback expressions and other receivers.\n\n- [ ] Recover or_fun_call.rs lines 136,139. Compare both placeholder edits. Reject vector, array and already lazy defaults.\n- [ ] Compare original controls with pinned Clippy for start positions, messages and levels. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 9987 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Identify eager standard map indexing in Option unwrap_or",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T03:55:35Z",
+  "synced_event": "047a3u3dx",
+  "synced_hash": "f31b18574d9a2c81"
+}
