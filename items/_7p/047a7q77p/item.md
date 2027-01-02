@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T05:14:42Z
+evidence: tvwpnqkx
 ---
 ignored_unit_patterns is untracked, with no indexed controls. Written untyped let wildcard bindings with a unit initializer or explicit borrow of one. Use resolved unit evidence. Exclude typed lets, function parameters, complex patterns, implicit references and expansions.
 
