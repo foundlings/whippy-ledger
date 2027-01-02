@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T00:37:40Z
+evidence: uykmpovl
 ---
 useless_format misses 4 scoped indexed diagnostics. Direct format!("{}", function()) arguments forwarded as the expression or block tail of local declarative wrappers. Exclude procedural macros, arbitrary templates and nested wrappers.
 
