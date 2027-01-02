@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T08:44:36Z", "commits": ["f6ce4c4dc15c5cf73ba0ecd1c2729161c1ba55a5"], "evidence_ref": "047ai01d3", "results": [{"actual": "check-stable-method.py missing both pinned errors at 5:28 and 7:39.", "check": 1, "outcome": "fail"}], "revision": "047ahxid0", "type": "observation"}
