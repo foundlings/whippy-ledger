@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -15,7 +15,7 @@
     "title": "Classify shadowed match, conditional and array closure bindings",
     "type": ""
   },
-  "synced_at": "2027-01-02T13:52:58Z",
+  "synced_at": "2027-01-02T14:06:02Z",
   "synced_event": "047ayizgw",
-  "synced_hash": "aa9c111cda530e63"
+  "synced_hash": "b9f636d843b25a4a"
 }
