@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2027-01-02T08:14:34Z", "commits": ["2880b64e93361758cc73610f1b7bce4edfce0ae5"], "evidence_ref": "047agijas", "results": [{"actual": "Three extras in original shared i32 and char and mutable u8 slice controls. Two indexed extras at equatable_if_let.rs 93:28 and 101:26.", "check": 1, "outcome": "fail"}], "revision": "047aggaof", "type": "observation"}
