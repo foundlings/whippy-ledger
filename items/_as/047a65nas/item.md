@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T04:42:52Z
+evidence: wkntskmu
 ---
 implicit_hasher misses 7 scoped indexed diagnostics. Written exported trait implementations for standard HashMap and HashSet, including singleton tuple wrappers. Exclude generated impls, reexports and general constructor inference.
 
