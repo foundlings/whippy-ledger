@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In review",
+  "column": "In progress",
   "linked": [],
   "parent_number": 1578,
   "priority": "P2",
@@ -16,7 +16,7 @@
     "title": "Combine versioned native file facts into workspace diagnostics",
     "type": ""
   },
-  "synced_at": "2027-01-02T13:20:36Z",
+  "synced_at": "2027-01-02T13:23:13Z",
   "synced_event": "047awk5gt",
-  "synced_hash": "201e36f48f6330bf"
+  "synced_hash": "8ab359a9e056168c"
 }
