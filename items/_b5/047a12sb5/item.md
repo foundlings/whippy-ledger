@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T02:59:07Z
+evidence: urrykzpn
 ---
 modulo_arithmetic misses 6 scoped indexed diagnostics. Worker-resolved f16 and f128 variables in remainder and remainder assignment. Exclude constant evaluation at those widths, overloaded operators and macro expansions.
 
