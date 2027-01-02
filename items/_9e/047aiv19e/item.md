@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 2
 created: 2027-01-02T09:02:06Z
+evidence: zwlusvnv
 ---
 incompatible_msrv misses 1 indexed sites in this scope. Const calls through a local binding inferred as a standard function item under written MSRV. Exclude runtime calls, ordinary path reads, function pointers, closures and nonstandard callees.
 
