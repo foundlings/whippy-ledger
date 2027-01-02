@@ -13,14 +13,15 @@
     "assignees": [],
     "body": "incompatible_msrv misses 3 indexed sites in this scope. Source-mapped direct standard calls in assertion arguments and same-file invoked declarative templates under written MSRV. Exclude generated standard internals, uninvoked templates, external templates, proc macros and recursive expansion.\n\n- [ ] Recover incompatible_msrv.rs lines 16,69,76. Compare original assert_eq method, assert path and selected local template diagnostics with no edits. Exclude supported overrides, older APIs and uninvoked templates.\n- [ ] Compare original controls with pinned Clippy for ordered primary spans, messages, levels and suggestions with applicability. Check explicit allow and served reversals against clean results. Regenerate catalog and status including limitations. Preserve all 10096 indexed matches with no extras, incorrect levels or failed inputs. Pass local and fresh-clone gates.",
     "comments": [
-      "8303297912"
+      "8303297912",
+      "8303487552"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Map MSRV errors to macro arguments and selected local templates",
     "type": ""
   },
-  "synced_at": "2027-01-02T09:13:43Z",
-  "synced_event": "047ajf3f6",
-  "synced_hash": "8d743c32784dd325"
+  "synced_at": "2027-01-02T09:14:21Z",
+  "synced_event": "047ajfsdo",
+  "synced_hash": "cf94bcab919e7399"
 }
