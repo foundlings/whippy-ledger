@@ -1,0 +1,11 @@
+{
+  "forge": "github",
+  "head": "qew-047aemu81-unsafe-fallback",
+  "items": [
+    "047aemu81"
+  ],
+  "kind": "pr",
+  "number": 1584,
+  "opener": "887",
+  "url": "https://github.com/foundlings/whippy"
+}
